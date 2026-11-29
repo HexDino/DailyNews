@@ -1,0 +1,1507 @@
+{
+  "date": "2026-11-29",
+  "edition": "chieu",
+  "edition_label": "Số buổi chiều",
+  "date_vn": "Số buổi chiều · Chủ Nhật, ngày 29 tháng 11 năm 2026",
+  "masthead": "Daily News",
+  "tagline": "Số buổi chiều ngày 29/11/2026 · Chủ Nhật · Tin trong ngày · Giờ Việt Nam (UTC+7)",
+  "cover": true,
+  "highlights": [
+    "Mưa lũ miền Trung: lũ vào hàng nghìn nhà ở Quảng Ngãi, Đà Nẵng ngập sâu, làng hoa cúc Tết chìm",
+    "Tổng Bí thư Tô Lâm: 'phòng ngừa từ sớm, xử lý từ gốc' tội phạm môi trường; đẩy nhanh xử lý sai phạm sân bay Long Thành",
+    "Tây Ban Nha bầu cử sớm, phe cực hữu có thể vào chính phủ lần đầu từ thời Franco",
+    "Netanyahu – Eisenkot đàm phán luân phiên ghế thủ tướng; Zelensky bác thỏa thuận Mỹ đề xuất",
+    "Fact: 29/11/1972 Atari phát hành Pong"
+  ],
+  "followups": [
+    {
+      "title": "Mưa lũ miền Trung",
+      "update": "Lũ tràn vào hàng nghìn nhà ở Quảng Ngãi, Đà Nẵng ngập sâu, quốc lộ 27C sạt lở; đường sắt qua Gia Lai đang sửa, trung chuyển khách bằng ô tô.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-11-27-chieu",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/lu-tran-vao-hang-ngan-nha-dan-quang-ngai-nhieu-khu-vuc-con-nguy-co-sat-lo-185261129105347955.htm"
+        },
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/quoc-lo-27c-noi-nha-trang-da-lat-hu-hong-deo-khanh-le-sat-lo-185261129144021636.htm"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/do-be-tong-sua-sat-lo-duong-sat-trung-chuyen-khach-qua-ga-dieu-tri-100261129093317373.htm"
+        }
+      ]
+    },
+    {
+      "title": "Lập chính phủ mới ở Israel",
+      "update": "Netanyahu và Eisenkot đã bắt đầu gặp đàm phán sau đề xuất luân phiên ghế thủ tướng.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-11-08-chieu",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival"
+        }
+      ]
+    },
+    {
+      "title": "Bầu cử địa phương ở Đài Loan",
+      "update": "Bắc Kinh khẳng định lập trường 'thống nhất' sau kết quả; Quốc dân đảng giữ ghế thị trưởng Đài Bắc.",
+      "status": "đã kết thúc",
+      "first_issue": "2026-11-27-chieu",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo"
+        }
+      ]
+    },
+    {
+      "title": "Căng thẳng Mỹ – Iran",
+      "update": "Iran tuyên bố bắn rơi drone ở Hormuz và dàn quân dọc biên giới; Pakistan đưa quân sang Saudi Arabia khi Houthi tăng tấn công.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-11-27-chieu",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/iran-tuyen-bo-ban-roi-drone-o-hormuz-dan-quan-doc-bien-gioi-doi-pho-my-100261129102929558.htm"
+        },
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/pakistan-tuyen-bo-trien-khai-quan-toi-a-rap-xe-ut-giua-luc-houthi-tang-tap-kich-185261129150927503.htm"
+        }
+      ]
+    },
+    {
+      "title": "Xung đột Nga – Ukraine",
+      "update": "Zelensky bác thỏa thuận do Mỹ trung gian mà ông nói 'bắt Ukraine trả giá cho cuộc chiến'.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-11-13",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for"
+        }
+      ]
+    },
+    {
+      "title": "Costa Rica cấm nhập cảnh bà Francesca Albanese",
+      "status": "đã kết thúc",
+      "first_issue": "2026-11-27-chieu",
+      "update": "Bà Albanese đã tới Mexico.",
+      "sources": [
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482"
+        }
+      ]
+    },
+    {
+      "title": "Bầu cử sớm ở Tây Ban Nha",
+      "status": "đang diễn biến",
+      "first_issue": "2026-11-29",
+      "update": "Cử tri đi bầu trong ngày 29/11; Thủ tướng Sánchez trong cuộc đua sít sao, phe cực hữu nhắm vai trò trong chính phủ.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-11-29",
+      "title": "Bầu cử sớm ở Tây Ban Nha",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/10/spain-braces-for-nationwide-walkout-as-anger-over-housing-costs-boils-over"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Chặng MotoGP Valencia — cuộc đua cuối cùng của Marc Márquez",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/spanish-rider-marc-marquez-announces-motogp-retirement-days-after-clinching-record-8th-world-title/a-80079930"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Netanyahu và Eisenkot gặp đàm phán liên minh",
+      "topic": "Chính trị",
+      "note": "Theo Al Jazeera.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Ngoại hạng Anh: Arsenal – Man City",
+      "topic": "Bóng đá",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/11/24/arsenal-and-dortmund-draw-1-1-as-gyokeres-goes-from-hero-to-villain"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Phà Bình Quới (TP.HCM) tạm ngưng hoạt động",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/pha-binh-quoi-lai-tam-ngung-hoat-dong-tu-ngay-29-11-100261124150356334.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Thụy Sĩ trưng cầu ý dân về nới lỏng xuất khẩu vũ khí",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Hạn đại lý vé số TP.HCM áp dụng quy định cấm bán cho người dưới 18 tuổi",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/dai-ly-ve-so-tphcm-dan-bang-cam-tre-duoi-18-tuoi-mua-ve-so-truoc-3011-185261110094016179.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Mưa lớn từ Huế đến Khánh Hòa kéo dài đến sáng 30/11, có nơi trên 500 mm",
+      "topic": "Thời tiết",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/trung-bo-mua-lon-toi-30-11-canh-bao-ngap-lut-dien-rong-dong-bang-ven-bien-tu-hue-den-khanh-hoa-100261123183618703.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "title": "TP.HCM bắt đầu miễn giấy phép xây dựng cho nhà ở riêng lẻ, công trình tạm, trạm sạc",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/tphcm-mien-giay-phep-xay-dung-nha-o-rieng-le-cong-trinh-tam-tram-sac-100261125184407072.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Phiên xử Rodrigo Duterte tại Tòa Hình sự Quốc tế (ICC) bắt đầu",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Nghị định 389 về xử phạt kinh doanh xổ số có hiệu lực",
+      "topic": "Chính sách",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/nghi-dinh-389-co-hieu-luc-tu-ngay-mai-3011-dai-ly-ve-so-thong-bao-gi-18526112914364411.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Estonia đóng các cửa khẩu biên giới với Nga",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqp83nk673reo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Hai sở mới của Ninh Bình (VH-TT-DL; Dân tộc và Tôn giáo) đi vào hoạt động",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/ninh-binh-to-chuc-lai-va-thanh-lap-2-so-moi-hoat-dong-tu-1-12-100261127100545122.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Jensen Huang làm việc với ba ủy ban Hạ viện Mỹ; Tổng cố vấn Nvidia Tim Teter ngày 2/12",
+      "topic": "Công nghệ",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/jensen-huang-se-trinh-dien-truoc-cac-uy-ban-ha-vien-my-5145849.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Jeremy Latcham tiếp quản DC Studios thay James Gunn và Peter Safran",
+      "topic": "Văn hoá",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/entertainment/1030022/james-gunn-peter-safran-dc-studios-out-leaving"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Quy định mới: người vào công chức có thể xếp lương từ bậc 3",
+      "topic": "Chính sách",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/tu-112-moi-vao-cong-chuc-co-the-duoc-huong-luong-ngay-tu-bac-3-185261128114350796.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Jensen Huang điều trần trước Ủy ban Ngân hàng Thượng viện Mỹ",
+      "topic": "Công nghệ",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "",
+      "title": "Hạn 28 ngày để ông Eisenkot gom đủ 61 phiếu lập chính phủ Israel (tính từ 7/11; có thể gia hạn tối đa 14 ngày)",
+      "topic": "Chính trị",
+      "note": "Ngày 5/12 là mốc tính toán từ thông báo ngày 7/11.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/doi-thu-cua-thu-tuong-israel-duoc-chi-dinh-thanh-lap-chinh-phu-moi-5142108.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Hạn Bộ Chính trị yêu cầu hoàn thành phương án biên chế",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/bo-chinh-tri-yeu-cau-hoan-thanh-phuong-an-bien-che-truoc-512-185261127220100258.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Ban chấp hành UEFA họp tại Belfast, dự kiến chốt địa điểm VCK Nations League",
+      "topic": "Bóng đá",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/xac-dinh-4-cap-dau-tu-ket-uefa-nations-league-5147263.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Nhà thờ Đức Bà Sài Gòn thắp đèn Giáng sinh",
+      "topic": "Lễ hội",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/toi-812-nha-tho-duc-ba-sai-gon-chinh-thuc-len-den-giang-sinh-2026-185261129162003284.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Tidal xóa toàn bộ 27 triệu bài nhạc do AI tạo, cấm tải nhạc AI mới",
+      "topic": "Văn hoá",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Webinar Bentley: AI tạo sinh × AutoPIPE × STAAD.Pro",
+      "topic": "Xây dựng",
+      "note": "Thông báo trên trang tin Bentley (IPROS).",
+      "sources": [
+        {
+          "name": "Bentley (IPROS)",
+          "url": "https://pr.www.ipros.com/en/ja_bentley/news/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Hạn ngân sách liên bang Mỹ — nguy cơ chính phủ đóng cửa",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/chinh-phu-my-doi-dien-voi-nguy-co-dong-cua-lan-thu-tu-100261120200910188.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Hạn doanh nghiệp TP.HCM lập trước 1/7/2025 bổ sung thông tin chủ sở hữu hưởng lợi",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/hon-nua-trieu-doanh-nghiep-tren-ca-nuoc-phai-ke-khai-thong-tin-chu-so-huu-huong-loi-100261115192010975.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Bà Sheikh Hasina dự định trở về Bangladesh",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c60rk1yj07xeo"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/24/sheikh-hasina-plans-to-return-to-bangladesh-from-exile-on-december-16"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Sân bay Cà Mau dự kiến hoạt động trở lại",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/san-bay-ca-mau-lui-ngay-khai-thac-tro-lai-den-18-12-5141694.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Anthropic dự kiến vào chỉ số Nasdaq 100",
+      "topic": "Công nghệ",
+      "note": "Theo Stock Analysis",
+      "sources": [
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/news/anthropic-prices-ipo-83-per-share/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Hạn đề xuất hoàn thành 6 dự án dịch vụ sân bay Long Thành",
+      "topic": "Xây dựng",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/de-xuat-lui-han-hoan-thanh-6-du-an-tai-san-bay-long-thanh-5141701.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "time": "trong ngày",
+      "title": "Dự kiến chuyến bay Long Thành – Hà Nội đầu tiên của Vietnam Airlines, Vietjet",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/vietnam-airlines-vietjet-sap-mo-duong-bay-tu-long-thanh-ra-bac-5147412.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Hạn đăng ký và luật an toàn AI RAISE của New York có hiệu lực",
+      "topic": "Công nghệ",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-01",
+      "title": "Luật BHXH sửa đổi có hiệu lực: bỏ giới hạn 12 tháng ủy quyền nhận lương hưu",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/uy-quyen-nhan-luong-huu-khong-con-gioi-han-12-thang-5147725.html"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "title": "Chính trị Việt Nam",
+      "tags": [
+        "politics"
+      ],
+      "intro": "Tội phạm môi trường, Ban Chỉ đạo chống tham nhũng cấp tỉnh, sai phạm Long Thành, vụ AIC Quảng Nam, giảm án vượt khung, Đồng Nai.",
+      "items": [
+        {
+          "headline": "Tổng Bí thư, Chủ tịch nước Tô Lâm: đưa 'phòng ngừa từ sớm, xử lý từ gốc' thành phương châm chống tội phạm môi trường",
+          "meta": "Tuổi Trẻ",
+          "body": [
+            "Tổng Bí thư yêu cầu lực lượng cảnh sát phòng, chống tội phạm về môi trường có phương án phòng ngừa và kịch bản ứng phó."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-phong-ngua-tu-som-xu-ly-vi-pham-moi-truong-tu-goc-100261129143251826.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Ban Bí thư ban hành quy định mới về bộ máy, quyền hạn của Ban Chỉ đạo phòng, chống tham nhũng, lãng phí, tiêu cực cấp tỉnh",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/ban-bi-thu-quy-dinh-moi-ve-bo-may-quyen-han-cua-ban-chi-dao-phong-chong-tham-nhung-cap-tinh-100261129064825239.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Phó Thủ tướng yêu cầu Bộ Công an đẩy nhanh điều tra, xử lý sai phạm tại dự án sân bay Long Thành",
+          "meta": "29/11 · Thanh Niên, Tuổi Trẻ",
+          "body": [
+            "Yêu cầu làm rõ mức độ sai phạm ở từng gói thầu, hạng mục công trình."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://tuoitre.vn/pho-thu-tuong-yeu-cau-day-nhanh-tien-do-dieu-tra-xu-ly-sai-pham-tai-du-an-san-bay-long-thanh-100261129113427652.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Khởi tố nguyên Giám đốc Sở GD-ĐT Quảng Nam Hà Thanh Quốc, Chủ tịch AIC Nguyễn Thị Thanh Nhàn và 5 người khác",
+          "meta": "29/11 · Tuổi Trẻ, Thanh Niên",
+          "body": [
+            "Công an Đà Nẵng khởi tố trong vụ nâng khống giá thiết bị dạy ngoại ngữ."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/khoi-to-nguyen-giam-doc-so-gd-dt-quang-nam-ha-thanh-quoc-va-ba-nguyen-thi-thanh-nhan-aic-100261129144204481.htm"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/khoi-to-7-bi-can-sai-pham-dau-thau-mua-sam-thiet-bi-aic-o-da-nang-18526112915295518.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Từ 1/3/2027, người tự nguyện nhận tội có thể được giảm án vượt khung",
+          "meta": "29/11 · Thanh Niên",
+          "body": [
+            "Tòa án có thể áp dụng hình phạt thấp nhất, không bị giới hạn bởi khung hình phạt, nếu người phạm tội tự nguyện nhận tội và chấp nhận hình phạt được đề nghị cùng một số điều kiện khác."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/tu-132027-nguoi-tu-nguyen-nhan-toi-co-the-duoc-giam-an-vuot-khung-185261129151314707.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Đồng Nai hướng tới 'đô thị đặc biệt' dẫn dắt công nghiệp hàng không",
+          "meta": "29/11 · Thanh Niên",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/dong-nai-se-la-do-thi-dac-biet-dan-dat-cong-nghiep-hang-khong-vu-tru-185261129145925521.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Đã tìm thấy 1.166 hài cốt liệt sĩ tại công viên Lê Thị Riêng, vượt con số ước tính khoảng 900",
+          "meta": "Tuổi Trẻ",
+          "body": [
+            "Con số tính đến ngày 28/11, vượt ước tính ban đầu dựa trên tư liệu lịch sử."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/tu-lieu-lich-su-ghi-nhan-khoang-900-hai-cot-den-nay-da-tim-thay-1166-liet-si-tai-cong-vien-le-thi-rieng-100261128185602113.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Đà Nẵng: chèo ghe đưa hòm phiếu đến tận nhà dân trong ngày bầu tổ trưởng tổ dân phố giữa vùng ngập",
+          "meta": "29/11 · Thanh Niên, Tuổi Trẻ",
+          "body": [
+            "Nhiều khu dân cư ở phường Tam Kỳ ngập sâu sau mưa lớn."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/nuoc-lu-ngap-sau-cheo-ghe-dua-hom-phieu-den-tan-nha-dan-o-da-nang-185261129114323019.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/cheo-ghe-giua-vung-ngap-de-dan-bau-to-truong-to-dan-pho-o-da-nang-100261129120210327.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chính trị thế giới",
+      "tags": [
+        "politics"
+      ],
+      "intro": "Tây Ban Nha và Thụy Sĩ đi bầu, Israel, Ukraine, Duterte ra tòa ICC, Đài Loan, Palestine, Yemen, Iran.",
+      "items": [
+        {
+          "headline": "Tây Ban Nha bầu cử sớm: Thủ tướng Sánchez trong cuộc đua sít sao, phe cực hữu có thể vào chính phủ lần đầu từ thời Franco",
+          "meta": "29/11 · BBC, Al Jazeera, The Guardian",
+          "body": [
+            "Ông Sánchez kêu gọi bầu cử sớm sau khi Quốc hội bác các thay đổi luật nhà ở. Nhà ở và nhập cư là hai chủ đề chính; kết quả dự kiến có vào tối nay (giờ châu Âu)."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
+            }
+          ]
+        },
+        {
+          "headline": "Israel: Netanyahu và Eisenkot bắt đầu đàm phán sau đề xuất luân phiên ghế thủ tướng",
+          "meta": "29/11 · BBC, Al Jazeera",
+          "body": [
+            "Thủ tướng tạm quyền Netanyahu đề xuất chính phủ đoàn kết, theo Tuổi Trẻ là nhường đối thủ làm thủ tướng trước."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/thu-tuong-netanyahu-de-xuat-luan-phien-cam-quyen-nhuong-doi-thu-lam-thu-tuong-truoc-100261129084445597.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Zelensky bác thỏa thuận do Mỹ trung gian 'bắt Ukraine trả giá cho cuộc chiến'",
+          "meta": "29/11 · Al Jazeera",
+          "body": [
+            "Ông cũng nói Ukraine tôn trọng chủ quyền Libya sau khi tàu Nga bị tấn công, khẳng định các đòn đánh không nhắm vào người dân hay cảng của Libya."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit"
+            }
+          ]
+        },
+        {
+          "headline": "Thụy Sĩ trưng cầu ý dân về nới lỏng quy định xuất khẩu vũ khí giữa tranh luận về trung lập",
+          "meta": "29/11 · Al Jazeera, DW",
+          "body": [
+            "Phe phản đối cho rằng sửa luật có thể làm tăng nguy cơ vũ khí Thụy Sĩ bị dùng trong xung đột."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality"
+            },
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/switzerland-votes-on-easing-weapons-export-rules/a-80089598"
+            }
+          ]
+        },
+        {
+          "headline": "Rodrigo Duterte sẽ hầu tòa ICC từ thứ Hai 30/11, thành lãnh đạo châu Á đầu tiên bị xét xử tại đây",
+          "meta": "29/11 · The Guardian, BBC",
+          "body": [
+            "Cựu tổng thống Philippines 81 tuổi đối mặt cáo buộc tội ác chống loài người liên quan 'cuộc chiến chống ma túy'."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo"
+            }
+          ]
+        },
+        {
+          "headline": "Trung Quốc khẳng định lập trường 'thống nhất' sau khi DPP thắng lớn bầu cử địa phương Đài Loan; Quốc dân đảng giữ ghế thị trưởng Đài Bắc",
+          "meta": "29/11 · Al Jazeera, BBC",
+          "body": [
+            "Đài Bắc kêu gọi Bắc Kinh tiếp cận thực tế với kết quả bầu cử và đối thoại."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo"
+            }
+          ]
+        },
+        {
+          "headline": "Tám nước châu Âu kêu gọi Chính quyền Palestine tổ chức bầu cử trong quý I/2027",
+          "meta": "29/11 · Al Jazeera",
+          "body": [
+            "Sớm hơn mốc tháng 9 mà ông Mahmoud Abbas đã đặt ra."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections"
+            }
+          ]
+        },
+        {
+          "headline": "Liên quân do Saudi Arabia dẫn đầu không kích Houthi ở Yemen; Pakistan tuyên bố đưa quân sang Saudi Arabia",
+          "meta": "29/11 · Al Jazeera, Thanh Niên",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/pakistan-tuyen-bo-trien-khai-quan-toi-a-rap-xe-ut-giua-luc-houthi-tang-tap-kich-185261129150927503.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Iran tuyên bố bắn rơi drone ở Hormuz, dàn quân dọc biên giới",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/iran-tuyen-bo-ban-roi-drone-o-hormuz-dan-quan-doc-bien-gioi-doi-pho-my-100261129102929558.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Thủ tướng Thái Lan Anutin viết thư tay gửi Tổng thống Trump, đề nghị miễn thuế một số mặt hàng",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/thu-tuong-thai-lan-viet-gi-trong-thu-tay-gui-tong-thong-trump-100261128205701.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Albania: cảnh sát bị đốt cháy trong biểu tình chống chính phủ do sinh viên dẫn đầu",
+          "meta": "29/11 · Al Jazeera",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests"
+            }
+          ]
+        },
+        {
+          "headline": "Bà Francesca Albanese tới Mexico sau khi bị Costa Rica từ chối nhập cảnh",
+          "meta": "29/11 · DW",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482"
+            }
+          ]
+        },
+        {
+          "headline": "Châu Âu sắp quyết định chương trình đưa người vào vũ trụ đầu tiên, trị giá 10 tỉ euro",
+          "meta": "29/11 · The Guardian",
+          "body": [
+            "Mục tiêu là bớt phụ thuộc vào Mỹ để đưa phi hành gia lên quỹ đạo."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống trong nước",
+      "tags": [
+        "lifestyle"
+      ],
+      "intro": "Mưa lũ miền Trung, sạt lở đường sắt và QL27C, vụ nổ pháo tự chế, Nghị định xổ số, giải tỏa Cát Lái – Mả Lạng.",
+      "items": [
+        {
+          "headline": "Mưa lũ miền Trung: lũ tràn vào hàng nghìn nhà ở Quảng Ngãi, Đà Nẵng ngập sâu, dân trắng đêm kê đồ",
+          "meta": "29/11 · Thanh Niên, Tuổi Trẻ",
+          "body": [
+            "Tuổi Trẻ cho biết miền Trung vẫn mưa xối xả trong ngày 29/11; các hồ chứa đang xả lũ."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/lu-tran-vao-hang-ngan-nha-dan-quang-ngai-nhieu-khu-vuc-con-nguy-co-sat-lo-185261129105347955.htm"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/nguoi-dan-da-nang-cheo-ghe-di-lai-trang-dem-ke-do-chay-lu-185261129131608161.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/thoi-tiet-hom-nay-29-11-mien-trung-van-mua-xoi-xa-mien-nam-chieu-mua-to-100261128175118807.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/mien-trung-mua-lon-cac-ho-chua-dang-xa-lu-the-nao-100261128194005486.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Lũ nhấn chìm làng hoa cúc Tết lớn nhất miền Trung ở Quảng Ngãi",
+          "meta": "29/11 · Tuổi Trẻ, Thanh Niên",
+          "body": [
+            "Hàng chục nghìn chậu hoa bị ngập, hàng trăm nghìn chậu khác có nguy cơ."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/lu-tran-vao-lang-hoa-cuc-tet-lon-nhat-mien-trung-nguoi-trong-hoa-lo-mat-trang-100261128191940929.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Sạt lở đường sắt qua Gia Lai: đổ bê tông sửa chữa, trung chuyển khách bằng ô tô giữa ga Tuy Hòa và Diêu Trì",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/do-be-tong-sua-sat-lo-duong-sat-trung-chuyen-khach-qua-ga-dieu-tri-100261129093317373.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/duong-sat-qua-gia-lai-sat-lo-dai-10-met-dang-khan-truong-khac-phuc-100261128185622172.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Quốc lộ 27C nối Nha Trang – Đà Lạt hư hỏng, đèo Khánh Lê tiếp tục sạt lở",
+          "meta": "29/11 · Thanh Niên, Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/quoc-lo-27c-noi-nha-trang-da-lat-hu-hong-deo-khanh-le-sat-lo-185261129144021636.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/duong-noi-nha-trang-da-lat-hu-hong-nang-nhung-khong-co-bien-canh-bao-nguy-hiem-100261129140620309.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Đà Nẵng: 5 học sinh nhập viện sau vụ nổ dưới nhà gươl, nghi tự chế pháo từ hóa chất mua trên mạng",
+          "meta": "29/11 · Thanh Niên",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/no-lon-5-hoc-sinh-da-nang-nhap-vien-cap-cuu-185261129073317681.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/5-tre-bi-bong-duoi-nha-guol-o-da-nang-nghi-do-tu-lam-phao-no-100261128214403347.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Cháy nhà thờ Nam Trực (Ninh Bình) lúc rạng sáng 29/11",
+          "meta": "29/11 · Thanh Niên",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/chay-nha-tho-o-ninh-binh-luc-rang-sang-185261129083214719.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Nghị định 389 về xử phạt kinh doanh xổ số có hiệu lực từ 30/11, đại lý vé số ra thông báo mới",
+          "meta": "29/11 · Thanh Niên",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/nghi-dinh-389-co-hieu-luc-tu-ngay-mai-3011-dai-ly-ve-so-thong-bao-gi-18526112914364411.htm"
+            }
+          ]
+        },
+        {
+          "headline": "TP.HCM thu hồi hơn 15 ha ở Cát Lái làm đường liên cảng gần 8.800 tỉ đồng; dân Mả Lạng dỡ nhà giao mặt bằng",
+          "meta": "29/11 · Thanh Niên, Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://tuoitre.vn/phuong-cat-lai-du-kien-hoan-thanh-thu-hoi-hon-15-ha-dat-truoc-30-4-2027-lam-duong-lien-cang-100261129130733839.htm"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/nguoi-dan-khu-ma-lang-tphcm-do-nha-giao-mat-bang-cho-du-an-16300-ti-185261128163205026.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Bộ Nội vụ hướng dẫn xếp lương công chức khi thay đổi vị trí việc làm từ 1/12",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/bo-noi-vu-huong-dan-xep-luong-cong-chuc-khi-thay-doi-vi-tri-viec-lam-tu-ngay-1-12-100261129100134764.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Bác bỏ tin đồn mưa lớn làm ngập ngang mặt biển Nha Trang thành 'hồ vô cực'",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/khong-co-viec-mua-lon-gay-ngap-ngang-mat-bien-nha-trang-tao-thanh-ho-vo-cuc-100261129142739499.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống quốc tế",
+      "tags": [
+        "lifestyle"
+      ],
+      "intro": "Ngân hàng Mỹ đổ vỡ, Black Friday kỷ lục, giá năng lượng châu Âu, hỗ trợ sinh con ở Nhật, tấn công mạng DWP, Mike Love qua đời.",
+      "items": [
+        {
+          "headline": "Mỹ đóng cửa ngân hàng United Fidelity gần 6 tỉ USD tài sản, vụ đổ vỡ lớn nhất từ 2024",
+          "meta": "29/11 · Thanh Niên",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/mot-ngan-hang-lon-o-my-pha-san-185261129072621149.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Mỹ: chi tiêu trực tuyến Black Friday lập kỷ lục 13,1 tỉ USD, tăng 11%",
+          "meta": "Tuổi Trẻ",
+          "body": [
+            "Dự báo Cyber Monday đạt 15,1 tỉ USD."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/lam-phat-cao-nguoi-my-van-chi-ky-luc-13-ti-usd-mua-sam-truc-tuyen-ngay-black-friday-100261129084139515.htm"
+            }
+          ]
+        },
+        {
+          "headline": "IEA cảnh báo mùa đông khắc nghiệt có thể đẩy giá năng lượng châu Âu 'cao hơn nữa'",
+          "meta": "29/11 · BBC",
+          "body": [
+            "Ông Fatih Birol nói 'không thể' hình dung hệ thống năng lượng trở lại như trước chiến tranh."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo"
+            }
+          ]
+        },
+        {
+          "headline": "Nhật Bản: đảng cầm quyền đề xuất hỗ trợ khoảng 10 triệu yen cho gia đình sinh con thứ ba",
+          "meta": "29/11 · Thanh Niên",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/nhat-ban-tinh-ho-tro-10-trieu-yen-cho-gia-dinh-sinh-con-thu-3-185261129083054319.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Anh: hệ thống lương hưu và trợ cấp của Bộ Lao động và Hưu trí (DWP) bị ngừng sau tấn công mạng; lương hưu giáo viên bị dừng do chuyển đơn vị quản lý",
+          "meta": "29/11 · BBC, The Guardian",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/money/2026/nov/29/teachers-pensions-stopped-new-administrator-england-wales-scheme-chaos-tata"
+            }
+          ]
+        },
+        {
+          "headline": "Anh cân nhắc thu phí 180 bảng/năm với người xem Netflix để bổ sung tài chính cho BBC",
+          "meta": "29/11 · The Guardian",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates"
+            }
+          ]
+        },
+        {
+          "headline": "WHO kêu gọi Mỹ dỡ bỏ trừng phạt Cuba giữa khủng hoảng kinh tế",
+          "meta": "29/11 · Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/who-keu-goi-my-do-bo-lenh-trung-phat-cuba-100261129122445331.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Mỹ: tài xế Uber gốc Somalia tử vong sau vụ tấn công bị nghi do thù ghét ở Minneapolis",
+          "meta": "29/11 · Al Jazeera, The Guardian",
+          "body": [
+            "Ông Mohamed Yusuf, 51 tuổi, hôn mê từ vụ tấn công ngày 14/11."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries"
+            }
+          ]
+        },
+        {
+          "headline": "Úc trao Huân chương Thập tự Dũng cảm cho người tay không tước súng trong vụ tấn công Bondi",
+          "meta": "29/11 · DW, Thanh Niên",
+          "body": [
+            "Ông Ahmed Al-Amed là người thứ sáu nhận danh hiệu này."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/bondi-beach-attack-hero-receives-australia-s-civilian-bravery-award/a-80088957"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/anh-hung-tay-khong-tuoc-sung-cua-ke-xa-sung-sydney-duoc-trao-huan-chuong-185261129090211897.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Pakistan: buôn lừa sang Trung Quốc đe dọa sinh kế nông thôn Balochistan",
+          "meta": "29/11 · Al Jazeera",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/11/29/pakistans-donkey-trade-to-china-puts-rural-livelihoods-at-risk"
+            }
+          ]
+        },
+        {
+          "headline": "Mike Love, đồng sáng lập The Beach Boys, qua đời ở tuổi 85",
+          "meta": "29/11 · BBC, DW",
+          "body": [
+            "Ông gắn với các bản hit California Girls, Good Vibrations, I Get Around."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Công nghệ (tin ngắn)",
+      "tags": [
+        "tech"
+      ],
+      "items": [
+        {
+          "headline": "Startup bỏ bài kiểm tra tuyển dụng làm tại nhà vì ứng viên lạm dụng AI",
+          "meta": "29/11 · VnExpress",
+          "body": [],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/startup-bo-kiem-tra-tuyen-dung-tai-nha-vi-ung-vien-lam-dung-ai-5150187.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bên lề & Fact hôm nay",
+      "tags": [
+        "culture",
+        "lifestyle"
+      ],
+      "intro": "Cà ri Halal trên trạm vũ trụ, chuông nhà thờ 700 lần mỗi đêm, chó robot chịu lửa, kỳ thủ 48 tuổi hạ nhà vô địch thế giới — cùng các sự kiện ngày 29/11 (máy hát Edison 1877, FC Barcelona 1899, Pong 1972, Thriller 1982).",
+      "items": [
+        {
+          "headline": "Trung Quốc thiết kế thực đơn cà ri chuẩn Halal cho phi hành gia Pakistan trên trạm vũ trụ",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/trung-quoc-tao-bao-nau-ca-mon-ca-ri-kieu-halal-cho-phi-hanh-gia-pakistan-tren-tram-vu-tru-100261128181743071.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Hai con chó xông vào trang trại ở Quảng Trị cắn chết 700 con gà sắp xuất chuồng",
+          "meta": "Tuổi Trẻ, Thanh Niên",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/2-con-cho-xong-vao-trang-trai-can-chet-700-con-ga-cong-an-dang-tim-chu-so-huu-cho-100261129161023676.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Nhà thờ ở làng La Garnache (Pháp) đánh chuông khoảng 700 lần mỗi đêm: người mất ngủ đòi ngưng, nhiều người muốn giữ",
+          "meta": "Tuổi Trẻ",
+          "body": [
+            "Tiếng chuông đã có từ năm 1942."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/nha-tho-phap-danh-chuong-hon-700-lan-moi-dem-nguoi-mat-ngu-doi-ngung-nguoi-quyet-giu-di-san-100261129130345158.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Trang trại cần sa ngầm trị giá hàng triệu euro giấu dưới khu vui chơi trẻ em",
+          "meta": "29/11 · VnExpress",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/trang-trai-can-sa-bi-phat-hien-duoi-nen-khu-vui-choi-tre-em-5150219.html"
+            }
+          ]
+        },
+        {
+          "headline": "Chó robot cứu hỏa Trung Quốc chịu nóng 1.000 độ C nhờ áo từ vật liệu tên lửa",
+          "meta": "29/11 · VnExpress",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/cho-robot-chiu-nong-1-000-do-c-nho-mac-ao-chong-chay-5150126.html"
+            }
+          ]
+        },
+        {
+          "headline": "Ở tuổi 48, Nguyễn Thành Bảo đánh bại đương kim vô địch cờ tướng thế giới Lại Lý Huynh",
+          "meta": "Tuổi Trẻ",
+          "body": [
+            "Giúp Đồng Nai giành HCV cờ nhanh đôi nam tại Đại hội Thể thao toàn quốc 2026."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/o-tuoi-48-nguyen-thanh-bao-van-danh-bai-nha-vo-dich-co-tuong-the-gioi-100261129132711618.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Người tìm vàng ở bang Victoria (Úc) nhặt được thứ quý giá 'ngàn năm có một'",
+          "meta": "29/11 · Thanh Niên",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/di-dao-vang-roi-tim-duoc-thu-quy-gia-ngan-nam-co-mot-185261129123125775.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Ba Lan: người lái xe scooter điện lao vào sân làm gián đoạn trận bóng hạng ba",
+          "meta": "29/11 · Al Jazeera",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match"
+            }
+          ]
+        },
+        {
+          "headline": "Người dân Khánh Hòa giao nộp tê tê Java quý hiếm 3,5 kg đi lạc gần nhà",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/nguoi-dan-phat-hien-giao-nop-te-te-java-quy-hiem-100261128162932886.htm"
+            }
+          ]
+        },
+        {
+          "headline": "DW kể chuyện Đông Đức giúp xây dựng ngành cà phê Việt Nam sau 'khủng hoảng cà phê' năm 1977",
+          "meta": "29/11 · DW",
+          "body": [
+            "Khi không đủ ngoại tệ nhập cà phê, Đông Đức tung hỗn hợp pha lúa mạch đen và rau diếp xoăn, gây phản ứng dữ dội; lời giải nằm ở Việt Nam, cách 9.000 km."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/how-east-germany-boosted-vietnam-s-coffee-industry/a-80029974"
+            }
+          ]
+        },
+        {
+          "headline": "Fact hôm nay · 29/11/1877: Thomas Edison trình diễn máy hát (phonograph) lần đầu",
+          "meta": "Wikipedia",
+          "body": [],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/November_29"
+            },
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Phonograph"
+            }
+          ]
+        },
+        {
+          "headline": "Fact hôm nay · 29/11/1899: câu lạc bộ FC Barcelona được thành lập",
+          "meta": "Wikipedia",
+          "body": [],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/November_29"
+            },
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/FC_Barcelona"
+            }
+          ]
+        },
+        {
+          "headline": "Fact hôm nay · 29/11/1947: Đại hội đồng Liên Hợp Quốc thông qua Kế hoạch phân chia Palestine",
+          "meta": "Wikipedia",
+          "body": [],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/November_29"
+            },
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/United_Nations_Partition_Plan_for_Palestine"
+            }
+          ]
+        },
+        {
+          "headline": "Fact hôm nay · 29/11/1972: Atari phát hành Pong, trò chơi điện tử đầu tiên thành công thương mại",
+          "meta": "Wikipedia",
+          "body": [],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/November_29"
+            },
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Pong"
+            }
+          ]
+        },
+        {
+          "headline": "Fact hôm nay · 29/11/1982: Michael Jackson phát hành Thriller, album bán chạy nhất mọi thời đại",
+          "meta": "Wikipedia",
+          "body": [],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/November_29"
+            },
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Thriller_(album)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer_note": "Số buổi chiều tổng hợp từ các nguồn công khai đến khoảng 17h ngày 29/11/2026 (giờ VN). Không lặp tin số sáng (Hun Manet, CLMV, Tết Dương lịch 2027, động đất Los Angeles…) trừ khi có cập nhật cùng ngày."
+}
