@@ -1,0 +1,1543 @@
+{
+  "date": "2026-12-02",
+  "edition": "chieu",
+  "edition_label": "Số buổi chiều",
+  "date_vn": "Số buổi chiều · Thứ Tư, ngày 2 tháng 12 năm 2026",
+  "masthead": "Daily News",
+  "tagline": "Số buổi chiều ngày 2/12/2026 · Thứ Tư · Tin trong ngày · Giờ Việt Nam (UTC+7)",
+  "cover": true,
+  "highlights": [
+    "Huyền thoại đầu tư Warren Buffett qua đời ở tuổi 96",
+    "Tổng Bí thư, Chủ tịch nước Tô Lâm đón Tổng thống Belarus Lukashenko; Thủ tướng: tăng trưởng hai chữ số là hiện hữu",
+    "Iran dọa chặn dầu vùng Vịnh; Pentagon nói Trung Quốc thử vũ khí trên quỹ đạo; NATO bất đồng về UAV Nga",
+    "Hà Nội mù mịt bụi mịn; 90 trạm khí tượng lập kỷ lục nhiệt tháng 11; Quảng Ngãi sơ tán vì nứt núi",
+    "Fact: 2/12/1942 phản ứng dây chuyền hạt nhân tự duy trì đầu tiên (Chicago Pile-1)"
+  ],
+  "followups": [
+    {
+      "title": "Bầu cử sớm ở Tây Ban Nha",
+      "update": "Feijóo hứa cầm quyền nhưng không bám ghế bằng mọi giá; PP vẫn cần Vox để có đa số.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-11-29",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo"
+        }
+      ]
+    },
+    {
+      "title": "Xét xử Duterte tại ICC",
+      "update": "Luật sư bào chữa gọi cáo buộc biệt đội tử thần là 'truyện dân gian'.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-11-30-chieu",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o"
+        }
+      ]
+    },
+    {
+      "title": "Jensen Huang điều trần trước Quốc hội Mỹ",
+      "update": "Sau phiên điều trần kín 11–12 giờ, nghị sĩ Cộng hòa cho rằng ông Huang 'né tránh', 'cố tình làm ngơ' trong vụ gián điệp; Trump lại khen ông 'thành thật'.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-11-30-chieu",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/jensen-huang-bi-chi-trich-qua-ngay-tho-sau-phien-dieu-tran-11-tieng-5151309.html"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/ong-trump-jensen-huang-rat-thanh-that-voi-quoc-hoi-my-5151222.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links"
+        }
+      ]
+    },
+    {
+      "title": "Xung đột Nga – Ukraine",
+      "update": "NATO họp bộ trưởng, bất đồng về đề xuất bắn hạ UAV Nga trên Ukraine; Anh triệu quan chức Nga sau khi nhà đại sứ ở Kiev trúng mảnh UAV; Nga nói hạ hơn 850 UAV.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-11-13",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/nato-bat-dong-ve-de-xuat-ha-ten-lua-uav-nga-o-ukraine-5151378.html"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/anh-trieu-quan-chuc-nga-sau-vu-nha-dai-su-o-kiev-trung-manh-vo-uav-5151233.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo"
+        }
+      ]
+    },
+    {
+      "title": "Lập chính phủ mới ở Israel",
+      "update": "Ông Eisenkot tự tin sắp trở thành thủ tướng sau thỏa thuận liên minh với B'Yachad.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-11-08-chieu",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/doi-thu-cua-ong-netanyahu-tu-tin-sap-tro-thanh-thu-tuong-israel-5151224.html"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/doi-thu-cua-thu-tuong-netanyahu-tien-gan-viec-lap-chinh-phu-moi-tai-israel-1002612012226047.htm"
+        }
+      ]
+    },
+    {
+      "title": "Mưa lũ miền Trung",
+      "update": "Quảng Ngãi sơ tán khẩn cấp hơn 200 người vì vết nứt núi; hơn 30 điểm sạt lở trên các tuyến giao thông.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-11-27-chieu",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/quang-ngai-di-doi-200-nguoi-khi-phat-hien-vet-nut-nui-5151258.html"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/hon-30-diem-sat-lo-bua-vay-hang-loat-tuyen-giao-thong-quang-ngai-100261202085631868.htm"
+        }
+      ]
+    },
+    {
+      "title": "Phiên xử ba anh em Shark Thủy",
+      "update": "Ngày xử thứ hai: Shark Thủy nói 'kiếp này không trả hết nợ thì nhiều kiếp sau trả'; lộ phi vụ hối lộ 20 tỉ.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-11-30-chieu",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/shark-thuy-kiep-nay-khong-tra-het-no-thi-nhieu-kiep-sau-tra-5151319.html"
+        },
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/phi-vu-shark-thuy-hoi-lo-20-ti-cho-nu-giam-doc-o-tphcm-185261202085706253.htm"
+        }
+      ]
+    },
+    {
+      "title": "Căng thẳng Mỹ – Iran",
+      "update": "Iran dọa cả vùng Vịnh 'đừng mong xuất khẩu dầu' nếu dầu Iran bị chặn; Trump nói không tìm kiếm thỏa thuận.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-11-27-chieu",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/iran-canh-bao-neu-dau-iran-bi-chan-ca-vung-vinh-cung-dung-mong-xuat-khau-dau-100261202135942351.htm"
+        }
+      ]
+    },
+    {
+      "title": "Chuyến thăm Trung Quốc của Kim Jong Un",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-01-chieu",
+      "update": "Ông Tập và ông Kim thưởng trà, dùng bữa trưa tại Trung Nam Hải; hai bên cam kết quan hệ chiến lược chặt chẽ hơn.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/ong-tap-ong-kim-thuong-tra-tai-trung-nam-hai-5151463.html"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-tap-can-binh-thuong-tra-dung-bua-trua-cung-chu-tich-kim-jong-un-100261202140524423.htm"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-seeks-stronger-strategic-ties-with-china/a-80113986"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-03",
+      "title": "Jensen Huang điều trần trước Ủy ban Ngân hàng Thượng viện Mỹ",
+      "topic": "Công nghệ",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Lễ trao Giải thưởng CAF 2026 tại Lagos",
+      "topic": "Bóng đá",
+      "note": "Morocco và Senegal áp đảo đề cử hạng mục nam.",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6808d2krmelo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Thủ tướng Singapore Lawrence Wong thăm làm việc tại Việt Nam",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/thu-tuong-singapore-lawrence-wong-tham-lam-viec-tai-viet-nam-vao-ngay-3-12-100261130183208014.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "",
+      "title": "Hạn 28 ngày để ông Eisenkot gom đủ 61 phiếu lập chính phủ Israel (tính từ 7/11; có thể gia hạn tối đa 14 ngày)",
+      "topic": "Chính trị",
+      "note": "Ngày 5/12 là mốc tính toán từ thông báo ngày 7/11.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/doi-thu-cua-thu-tuong-israel-duoc-chi-dinh-thanh-lap-chinh-phu-moi-5142108.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Hạn Bộ Chính trị yêu cầu hoàn thành phương án biên chế",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/bo-chinh-tri-yeu-cau-hoan-thanh-phuong-an-bien-che-truoc-512-185261127220100258.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Rosatom đề xuất ngừng bắn cục bộ để sửa đường dây điện tới nhà máy hạt nhân Zaporizhzhia",
+      "topic": "Chính trị",
+      "note": "Mới là đề xuất phía Nga, chưa có xác nhận từ Ukraine.",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/nga-muon-ngung-ban-de-sua-day-cap-dien-185261201224543059.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Ban chấp hành UEFA họp tại Belfast, dự kiến chốt địa điểm VCK Nations League",
+      "topic": "Bóng đá",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/xac-dinh-4-cap-dau-tu-ket-uefa-nations-league-5147263.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Nhà thờ Đức Bà Sài Gòn thắp đèn Giáng sinh",
+      "topic": "Lễ hội",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/toi-812-nha-tho-duc-ba-sai-gon-chinh-thuc-len-den-giang-sinh-2026-185261129162003284.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Tidal xóa toàn bộ 27 triệu bài nhạc do AI tạo, cấm tải nhạc AI mới",
+      "topic": "Văn hoá",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Hạn ngân sách liên bang Mỹ — nguy cơ chính phủ đóng cửa",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/chinh-phu-my-doi-dien-voi-nguy-co-dong-cua-lan-thu-tu-100261120200910188.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Hạn doanh nghiệp TP.HCM lập trước 1/7/2025 bổ sung thông tin chủ sở hữu hưởng lợi",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/hon-nua-trieu-doanh-nghiep-tren-ca-nuoc-phai-ke-khai-thong-tin-chu-so-huu-huong-loi-100261115192010975.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Bà Sheikh Hasina dự định trở về Bangladesh",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c60rk1yj07xeo"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/24/sheikh-hasina-plans-to-return-to-bangladesh-from-exile-on-december-16"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Sân bay Cà Mau dự kiến hoạt động trở lại",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/san-bay-ca-mau-lui-ngay-khai-thac-tro-lai-den-18-12-5141694.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Anthropic dự kiến vào chỉ số Nasdaq 100",
+      "topic": "Công nghệ",
+      "note": "Theo Stock Analysis",
+      "sources": [
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/news/anthropic-prices-ipo-83-per-share/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Hạn đề xuất hoàn thành 6 dự án dịch vụ sân bay Long Thành",
+      "topic": "Xây dựng",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/de-xuat-lui-han-hoan-thanh-6-du-an-tai-san-bay-long-thanh-5141701.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "time": "trong ngày",
+      "title": "Dự kiến chuyến bay Long Thành – Hà Nội đầu tiên của Vietnam Airlines, Vietjet",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/vietnam-airlines-vietjet-sap-mo-duong-bay-tu-long-thanh-ra-bac-5147412.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Hạn đăng ký và luật an toàn AI RAISE của New York có hiệu lực",
+      "topic": "Công nghệ",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-01",
+      "title": "Luật BHXH sửa đổi có hiệu lực: bỏ giới hạn 12 tháng ủy quyền nhận lương hưu",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/uy-quyen-nhan-luong-huu-khong-con-gioi-han-12-thang-5147725.html"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "title": "Chính trị Việt Nam",
+      "tags": [
+        "politics"
+      ],
+      "intro": "Tổng thống Belarus thăm Việt Nam, mục tiêu tăng trưởng hai chữ số, triển lãm quốc phòng, phiên xử Shark Thủy, vụ BMC, Long Thành.",
+      "items": [
+        {
+          "headline": "Tổng Bí thư, Chủ tịch nước Tô Lâm chủ trì lễ đón Tổng thống Belarus Aleksandr Lukashenko thăm chính thức Việt Nam",
+          "meta": "2/12 · VnExpress, Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-chu-tri-le-don-tong-thong-belarus-5151469.html"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/tong-thong-belarus-bat-dau-tham-chinh-thuc-viet-nam-100261201171103637.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Tổng Bí thư, Chủ tịch nước: bảo đảm quân đội mạnh hơn, sức chiến đấu cao hơn, cơ động nhanh hơn; tiếp Chánh án Tòa án Nhân dân Tối cao Cuba",
+          "meta": "2/12 · Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-bao-dam-cho-quan-doi-manh-hon-suc-chien-dau-cao-hon-co-dong-nhanh-hon-phan-ung-kip-thoi-hon-100261130185533671.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-chanh-an-toa-an-nhan-dan-toi-cao-cuba-100261201215837598.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Thủ tướng: khả năng đạt tăng trưởng hai chữ số là hiện hữu; yêu cầu tăng tốc tháng 12, kiểm soát lạm phát, khai thác sức mua cuối năm",
+          "meta": "2/12 · VnExpress, Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/thu-tuong-kha-nang-dat-muc-tieu-tang-truong-hai-chu-so-la-hien-huu-5151299.html"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/thu-tuong-yeu-cau-tang-toc-trong-thang-12-khai-thac-hieu-qua-suc-mua-dip-cuoi-nam-100261202093334599.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/thu-tuong-yeu-cau-hanh-dong-quyet-liet-hon-nua-nhan-manh-muc-tieu-tang-truong-va-kiem-soat-lam-phat-10026120214182598.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Ước tính Hà Nội, TP.HCM tăng trưởng cả năm trên 10%; TP.HCM thu ngân sách vượt dự toán, hơn 830.000 tỉ đồng",
+          "meta": "2/12 · Tuổi Trẻ, Thanh Niên",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/uoc-tinh-ha-noi-tphcm-tang-truong-ca-nam-tren-10-quang-ninh-bac-ninh-dan-dau-ca-nuoc-100261202075624357.htm"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/thu-ngan-sach-tphcm-vuot-du-toan-dat-hon-830000-ti-dong-185261201221725028.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Triển lãm quốc phòng: pháo tự hành bánh xích nội địa ra mắt; sắp có đạn thông minh do Việt Nam phát triển chuyên diệt UAV 'nhỏ như chim'",
+          "meta": "2/12 · VnExpress, Thanh Niên",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/phao-tu-hanh-banh-xich-noi-dia-ra-mat-tai-trien-lam-quoc-phong-5151113.html"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/sap-ra-mat-dan-thong-minh-do-viet-nam-phat-trien-chuyen-diet-uav-nho-nhu-chim-185261202154642563.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Shark Thủy tại tòa: 'Kiếp này không trả hết nợ thì nhiều kiếp sau trả'; lộ phi vụ hối lộ 20 tỉ cho nữ giám đốc ở TP.HCM",
+          "meta": "2/12 · VnExpress, Thanh Niên, Tuổi Trẻ",
+          "body": [
+            "Nhiều bị hại là người cao tuổi kể đã mất tiền dưỡng già; một thương binh 85 tuổi đòi lại hai căn nhà hơn 60 tỉ cho mượn."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/shark-thuy-kiep-nay-khong-tra-het-no-thi-nhieu-kiep-sau-tra-5151319.html"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/phi-vu-shark-thuy-hoi-lo-20-ti-cho-nu-giam-doc-o-tphcm-185261202085706253.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/bi-kich-cho-muon-nha-trong-vu-shark-thuy-thuong-binh-85-tuoi-mon-moi-doi-hai-can-nha-hon-60-ti-100261202150448825.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Cựu Chủ tịch BMC bị cáo buộc lấy tiền công ty mua 14 lô đất, trả nợ 18 biệt thự; khai bà Trương Mỹ Lan 'gật đầu', xe ôm 'ký khống' vay ngàn tỉ",
+          "meta": "2/12 · VnExpress, Thanh Niên",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/cuu-chu-tich-bmc-lay-tien-cong-ty-mua-14-lo-dat-tra-no-18-biet-thu-lo-cho-con-rieng-5151356.html"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/ba-truong-my-lan-gat-dau-cuu-chu-tich-bmc-nho-bao-ve-xe-om-ky-khong-vay-ngan-ti-185261202064735652.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Phó tổng giám đốc Pixel Perfect lãnh 10 năm tù vì phát lậu 33.500 bộ phim, thu 315 tỉ đồng",
+          "meta": "2/12 · Thanh Niên, VnExpress",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/pho-tong-giam-doc-pixel-perfect-phat-lau-33500-bo-phim-lanh-10-nam-tu-185261202142525515.htm"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/nhom-thanh-nien-gay-vu-an-lon-hiem-co-khi-thu-315-ty-dong-tu-phat-phim-lau-5151370.html"
+            }
+          ]
+        },
+        {
+          "headline": "Hải Phòng: người đàn ông 70 tuổi nổ súng bắn 3 người, 1 người chết; người dân khống chế nghi phạm",
+          "meta": "2/12 · Tuổi Trẻ, VnExpress, Thanh Niên",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/cong-an-xac-dinh-nguoi-dan-ong-70-tuoi-no-sung-ban-3-nguoi-tai-hai-phong-100261201220828075.htm"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/phut-khong-che-ke-no-sung-ban-3-nguoi-o-hai-phong-5151346.html"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/vu-no-sung-o-hai-phong-benh-vien-thong-tin-ve-suc-khoe-2-nan-nhan-185261202103933916.htm"
+            }
+          ]
+        },
+        {
+          "headline": "TP.HCM thu hồi 220 ha đất dự án khu nghỉ dưỡng Paradise ở Vũng Tàu; thu hồi đất xây cầu gần 22.000 tỉ nối sân bay Long Thành",
+          "meta": "2/12 · VnExpress, Thanh Niên",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/tp-hcm-thu-hoi-220-ha-dat-du-an-khu-nghi-duong-paradise-5151213.html"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/tphcm-thong-bao-thu-hoi-dat-xay-cau-gan-22000-ti-dong-ket-noi-san-bay-long-thanh-185261201151803821.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Vietnam Airlines, Vietjet, Vietravel đề xuất lùi mốc khai thác thương mại sân bay Long Thành",
+          "meta": "2/12 · VnExpress, Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/vietnam-airlines-vietjet-vietravel-de-xuat-lui-khai-thac-thuong-mai-o-long-thanh-5151297.html"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/sau-vietnam-airlines-them-hai-hang-de-xuat-lui-moc-khai-thac-san-bay-long-thanh-100261202102036705.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Nghệ An dự kiến giảm gần 4.000 biên chế đến 2031; chủ tịch MTTQ một xã ở Quảng Trị xin thôi việc giữa lùm xùm bằng cấp",
+          "meta": "2/12 · Tuổi Trẻ, Thanh Niên",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/nghe-an-du-kien-giam-gan-4000-bien-che-den-nam-2031-100261202105705179.htm"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/chu-tich-uy-ban-mttq-xa-o-quang-tri-xin-thoi-viec-giua-lum-xum-bang-cap-185261202121329432.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Bộ Công an gửi thư khen lực lượng truy bắt 4 phạm nhân trốn Trại giam A2",
+          "meta": "2/12 · Thanh Niên, Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/bo-cong-an-gui-thu-khen-luc-luong-truy-bat-4-pham-nhan-tron-trai-giam-a2-185261202084752005.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/lanh-dao-bo-cong-an-gui-thu-khen-cac-luc-luong-truy-bat-4-pham-nhan-tron-trai-giam-a2-100261202073853445.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chính trị thế giới",
+      "tags": [
+        "politics"
+      ],
+      "intro": "Warren Buffett qua đời, Tập – Kim ở Trung Nam Hải, Iran dọa dầu vùng Vịnh, vũ khí không gian, NATO, Thaksin trắng án.",
+      "items": [
+        {
+          "headline": "Huyền thoại đầu tư Warren Buffett qua đời ở tuổi 96; Obama, Clinton dẫn đầu làn sóng tưởng nhớ",
+          "meta": "2/12 · DW, BBC, VnExpress, Tuổi Trẻ, Thanh Niên",
+          "body": [
+            "'Nhà tiên tri xứ Omaha' từng cam kết cho đi phần lớn tài sản; câu hỏi lớn giờ là số phận khối tài sản khoảng 160 tỉ USD."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/legendary-investor-warren-buffett-dead-at-96/a-80112756"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/gioi-dau-tu-tuong-nho-ty-phu-warren-buffett-5151246.html"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/huyen-thoai-dau-tu-warren-buffett-qua-doi-o-tuoi-96-100261202063043704.htm"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death"
+            }
+          ]
+        },
+        {
+          "headline": "Ông Tập, ông Kim thưởng trà tại Trung Nam Hải; Kim Jong Un cam kết quan hệ 'đặc biệt nhất' với Trung Quốc",
+          "meta": "2/12 · VnExpress, Al Jazeera, BBC, DW",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/ong-tap-ong-kim-thuong-tra-tai-trung-nam-hai-5151463.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo"
+            },
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-seeks-stronger-strategic-ties-with-china/a-80113986"
+            }
+          ]
+        },
+        {
+          "headline": "Iran dọa chặn xuất khẩu dầu vùng Vịnh nếu dầu Iran bị chặn; Trump nói không cần thỏa thuận",
+          "meta": "2/12 · Al Jazeera, Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/iran-canh-bao-neu-dau-iran-bi-chan-ca-vung-vinh-cung-dung-mong-xuat-khau-dau-100261202135942351.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/bong-ma-dai-khung-hoang-tro-lai-sau-loi-de-doa-cua-iran-100261201191139938.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Pentagon: Trung Quốc đã thử vũ khí mới trên quỹ đạo; Bắc Kinh phản bác",
+          "meta": "2/12 · BBC, VnExpress, Thanh Niên",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/trung-quoc-co-the-da-thu-vu-khi-tren-quy-dao-5151373.html"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/my-noi-trung-quoc-thu-nghiem-vu-khi-trong-khong-gian-bac-kinh-phan-ung-sao-185261202144806886.htm"
+            }
+          ]
+        },
+        {
+          "headline": "NATO họp bộ trưởng: bất đồng quanh đề xuất bắn hạ tên lửa, UAV Nga trên bầu trời Ukraine; Tổng thư ký cảnh báo Nga 'chúng tôi mạnh hơn'",
+          "meta": "2/12 · VnExpress, DW, Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/nato-bat-dong-ve-de-xuat-ha-ten-lua-uav-nga-o-ukraine-5151378.html"
+            },
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/nato-russian-provocations-ukraine-funding-and-us-troop-levels-on-agenda-as-ministers-gather-for-summit/live-80113178"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/tong-thu-ky-nato-canh-bao-nga-chung-toi-manh-hon-cac-vi-100261201204534554.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Anh triệu quan chức Nga sau khi nhà đại sứ ở Kiev trúng mảnh vỡ UAV; Nga nói bắn hạ hơn 850 UAV Ukraine",
+          "meta": "2/12 · VnExpress, Al Jazeera",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/anh-trieu-quan-chuc-nga-sau-vu-nha-dai-su-o-kiev-trung-manh-vo-uav-5151233.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"
+            }
+          ]
+        },
+        {
+          "headline": "Hạ viện Mỹ thông qua dự luật buộc công bố thêm hồ sơ Epstein",
+          "meta": "2/12 · Al Jazeera",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/2/us-house-passes-bill-to-force-further-epstein-file-releases"
+            }
+          ]
+        },
+        {
+          "headline": "Thái Lan: tòa tuyên cựu Thủ tướng Thaksin Shinawatra trắng án tội khi quân",
+          "meta": "2/12 · Al Jazeera, DW, Thanh Niên",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/2/thailand-court-acquits-thaksin-shinawatra-of-royal-defamation-charge"
+            },
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/thai-court-upholds-thaksin-shinawatra-s-acquittal-in-royal-insult-case/a-80113181"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/toa-phuc-tham-tuyen-cuu-thu-tuong-thai-lan-thaksin-shinawatra-trang-an-185261202114100398.htm"
+            }
+          ]
+        },
+        {
+          "headline": "LHQ nêu 'cơ sở hợp lý' cho thấy Israel phạm tội ác chiến tranh; Giám mục Jerusalem lo 'chiến tranh tôn giáo' sau vụ tấn công nhà thờ",
+          "meta": "2/12 · VnExpress, Al Jazeera",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/lhq-neu-co-so-hop-ly-cho-thay-israel-pham-toi-ac-chien-tranh-5151244.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jerusalem-bishop-fears-religious-war-after-church-attacks"
+            }
+          ]
+        },
+        {
+          "headline": "UAE bất ngờ rút khỏi nhóm Bộ Tứ về chấm dứt chiến tranh Sudan",
+          "meta": "2/12 · Al Jazeera, Thanh Niên",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/uae-bat-ngo-rut-khoi-nhom-bo-tu-ve-sudan-185261202160833445.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Papua New Guinea bác yêu cầu độc lập của Bougainville",
+          "meta": "2/12 · Al Jazeera",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence"
+            }
+          ]
+        },
+        {
+          "headline": "Paraguay bắt cựu đệ nhất phu nhân trong vụ điều tra sụp đổ ngân hàng Ueno; El Salvador xét xử tập thể hơn 560 thành viên băng đảng",
+          "meta": "2/12 · Al Jazeera, BBC",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/paraguay-arrests-former-first-lady-in-ueno-bank-collapse-inquiry"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o"
+            }
+          ]
+        },
+        {
+          "headline": "Ấn Độ tranh luận dự luật mở rộng quốc hội; Baghdad và Erbil đạt thỏa thuận 3/4 vấn đề tồn đọng",
+          "meta": "2/12 · DW, BBC, Al Jazeera",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/india-news-rajya-sabha-debates-parliament-expansion-after-lok-sabha-nod/live-80112968"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống trong nước",
+      "tags": [
+        "lifestyle"
+      ],
+      "intro": "Bụi mịn Hà Nội, kỷ lục nhiệt tháng 11, sạt lở Quảng Ngãi, hạn mặn, thưởng Tết, đón hài cốt liệt sĩ.",
+      "items": [
+        {
+          "headline": "Hà Nội mù mịt từ sáng đến đêm: lớp nghịch nhiệt 'khóa chặt' bụi mịn, ô nhiễm còn kéo dài vài ngày",
+          "meta": "2/12 · VnExpress, Thanh Niên",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/ha-noi-mu-mit-tu-sang-den-dem-5151262.html"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/lop-nghich-nhiet-khoa-chat-bui-min-ha-noi-o-nhiem-khong-khi-vai-ngay-toi-185261202022138028.htm"
+            }
+          ]
+        },
+        {
+          "headline": "90 trạm khí tượng lập kỷ lục nhiệt độ tháng 11; sau 24 năm Biển Đông có 2 tháng không bão, áp thấp; miền Bắc sắp nắng bất thường giữa mùa đông",
+          "meta": "2/12 · VnExpress, Thanh Niên, Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/90-tram-khi-tuong-lap-ky-luc-nhiet-do-trong-thang-11-5151311.html"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/sau-24-nam-bien-dong-co-2-thang-khong-xuat-hien-bao-ap-thap-nhiet-doi-18526120206434501.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/mien-bac-sap-nang-manh-nhiet-do-tang-bat-thuong-giua-mua-dong-10026120117380268.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Quảng Ngãi sơ tán khẩn cấp hơn 200 người vì vết nứt lớn trên sườn núi; hơn 30 điểm sạt lở bủa vây giao thông",
+          "meta": "2/12 · VnExpress, Tuổi Trẻ, Thanh Niên",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/quang-ngai-di-doi-200-nguoi-khi-phat-hien-vet-nut-nui-5151258.html"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/hon-30-diem-sat-lo-bua-vay-hang-loat-tuyen-giao-thong-quang-ngai-100261202085631868.htm"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/loi-bun-bang-sat-lo-khieng-phu-nu-o-quang-ngai-bi-gay-chan-di-cap-cuu-185261202093035307.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Xâm nhập mặn ĐBSCL có thể lấn sâu 45 km trong tháng 12; Đồng Tháp sẵn sàng mở 19 giếng khoan",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/xam-nhap-man-o-dong-bang-song-cuu-long-co-the-lan-sau-45km-trong-thang-12-100261202145218643.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/dong-thap-san-sang-mo-19-gieng-khoan-de-ung-pho-han-man-mua-kho-100261202101007749.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Thưởng Tết Nguyên đán 2027 bình quân 8,91 triệu đồng, cao nhất hơn 1,8 tỉ đồng",
+          "meta": "2/12 · VnExpress, Thanh Niên",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/thuong-tet-nguyen-dan-2027-cao-nhat-hon-1-8-ty-dong-5151407.html"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/thuong-tet-nguyen-dan-2027-binh-quan-891-trieu-dong-cao-nhat-1843-ti-dong-185261201224012328.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Tây Ninh đón 200 hài cốt liệt sĩ hy sinh tại Campuchia qua cửa khẩu Bình Hiệp",
+          "meta": "2/12 · VnExpress, Tuổi Trẻ, Thanh Niên",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/tay-ninh-don-200-hai-cot-liet-si-hy-sinh-tai-campuchia-ve-nuoc-5151462.html"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/nguoi-dan-tay-ninh-cam-co-hoa-cuc-trang-nghiem-trang-don-200-hai-cot-liet-si-tro-ve-tu-campuchia-100261202113502643.htm"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/qua-cua-khau-quoc-te-binh-hiep-dua-200-hai-cot-liet-si-tro-ve-dat-me-185261202130741678.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Hà Nội dự kiến chuyển 31 tuyến xe khách từ Giáp Bát, Nước Ngầm về Yên Sở; lắp 4 trạm cân điện tử ở cửa ngõ; phân luồng dịp Tết",
+          "meta": "2/12 · VnExpress, Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/du-kien-chuyen-31-tuyen-van-tai-tu-giap-bat-nuoc-ngam-ve-yen-so-5151384.html"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/ha-noi-lap-4-tram-can-dien-tu-tai-cac-cua-ngo-5151337.html"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/ha-noi-phan-luong-giao-thong-dip-tet-nguyen-dan-dinh-mui-de-han-che-un-tac-100261202115041568.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Nhà ở TP.HCM có lộ giới từ 16 m được xây tối đa 6 tầng; Sở Xây dựng đề nghị không đặt thêm thủ tục khi miễn giấy phép",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/nha-o-tai-tphcm-co-lo-gioi-tu-16m-tro-len-duoc-phep-xay-toi-da-6-tang-100261130175434907.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/trien-khai-mien-giay-phep-xay-dung-so-xay-dung-tphcm-de-nghi-xa-phuong-khong-dat-them-thu-tuc-100261130160613028.htm"
+            }
+          ]
+        },
+        {
+          "headline": "30 người sập bẫy 'thuê căn hộ 50 năm' ở TP.HCM, một bị cáo lãnh chung thân; mẹ bị lừa 885 triệu khi tìm lớp 'học kỳ chiến sĩ'",
+          "meta": "2/12 · Thanh Niên, Tuổi Trẻ, VnExpress",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/30-nguoi-sap-bay-thue-can-ho-dai-han-50-nam-o-tphcm-185261202113449769.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/lua-30-khach-hang-thue-can-ho-50-nam-mot-bi-cao-lanh-an-tu-chung-than-100261202142929617.htm"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/nguoi-me-bi-lua-885-trieu-dong-khi-tim-lop-hoc-ky-chien-si-cho-con-5151506.html"
+            }
+          ]
+        },
+        {
+          "headline": "Ô tô 16 chỗ cháy dữ dội trước chợ Bến Thành",
+          "meta": "2/12 · VnExpress, Thanh Niên",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/oto-16-cho-chay-ngun-ngut-truoc-cho-ben-thanh-5151379.html"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/o-to-16-cho-bat-ngo-boc-chay-du-doi-gan-cho-ben-thanh-185261202112200635.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Giá vé xe Tết 2027 từ TP.HCM về quê dự kiến tăng; Hải Âu đổi tên thành Masterise Air",
+          "meta": "2/12 · Thanh Niên, Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/gia-ve-xe-tet-2027-tu-tphcm-ve-que-du-kien-tang-bao-nhieu-185261201131009849.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/hang-khong-hai-au-doi-ten-thanh-masterise-air-con-dau-sinh-nam-1995-mot-ti-phu-usd-lam-chu-tich-100261202133409011.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống quốc tế",
+      "tags": [
+        "lifestyle"
+      ],
+      "intro": "Lũ California – Mexico, ẩm thực Trung Hoa thành di sản UNESCO, dân số Mỹ, an toàn đường ray Tokyo.",
+      "items": [
+        {
+          "headline": "Bão mạnh gây lũ chết người ở nam California và bắc Mexico; Anh cảnh báo cam vì mưa lớn",
+          "meta": "2/12 · Al Jazeera, DW, Tuổi Trẻ, BBC",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico"
+            },
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/california-storm-at-least-one-person-missing-feared-dead/a-80112786"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/bao-lon-can-quet-gay-ngap-lut-nghiem-trong-tai-bang-dong-nguoi-viet-o-my-100261202071332023.htm"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/weather/articles/cwvg2r4vpjelo"
+            }
+          ]
+        },
+        {
+          "headline": "Ẩm thực Trung Hoa được UNESCO công nhận di sản văn hóa",
+          "meta": "2/12 · BBC",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko"
+            }
+          ]
+        },
+        {
+          "headline": "Dân số Mỹ có thể giảm lần đầu sau hơn một thế kỷ",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/dan-so-my-co-the-giam-lan-dau-sau-hon-mot-the-ky-100261202120556939.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Nhật: đẩy nữ sinh xuống đường ray ở Tokyo, nghi phạm người Trung Quốc bị khởi tố tội giết người",
+          "meta": "2/12 · BBC, VnExpress",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/tam-ly-bat-on-cua-thanh-nien-trung-quoc-day-nu-sinh-nhat-xuong-duong-ray-5151406.html"
+            }
+          ]
+        },
+        {
+          "headline": "Hàn Quốc tính cấm thi 10 năm với thí sinh gian lận nghiêm trọng kỳ thi đại học",
+          "meta": "2/12 · Thanh Niên",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/han-quoc-tinh-cam-thi-10-nam-voi-thi-sinh-thi-dai-hoc-gian-lan-nghiem-trong-185261202155506461.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Anh: NHS đổi quy tắc ghép tạng từng ưu tiên người lớn trước trẻ em",
+          "meta": "2/12 · BBC",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmz9d3nxjz57o"
+            }
+          ]
+        },
+        {
+          "headline": "Kashmir: người dân phản đối Ấn Độ đưa máy ủi làm đường sát hồ băng Himalaya",
+          "meta": "2/12 · Al Jazeera",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/2/bulldozer-at-glacial-lake-kashmiris-protest-india-building-himalayan-road"
+            }
+          ]
+        },
+        {
+          "headline": "Malaysia: game thủ đội tuyển quốc gia sẽ nhận lương tối thiểu khoảng 60 triệu đồng",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/game-thu-quoc-gia-o-malaysia-se-nhan-luong-toi-thieu-60-trieu-dong-100261202135531116.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Công nghệ (tin ngắn)",
+      "tags": [
+        "tech"
+      ],
+      "items": [
+        {
+          "headline": "Apple cáo buộc OpenAI đánh cắp 481 bí mật thương mại; mô hình OpenAI vượt bài kiểm tra an ninh mạng khó nhất của Anh trong 5 giờ",
+          "meta": "2/12 · VnExpress, Al Jazeera, Thanh Niên",
+          "body": [],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/apple-cao-buoc-openai-danh-cap-481-bi-mat-thuong-mai-5151193.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/mo-hinh-openai-giai-bai-kiem-tra-an-ninh-mang-kho-nhat-cua-anh-chi-trong-5-gio-185261202104125714.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Nvidia ra mắt siêu máy tính cho trung tâm dữ liệu không gian; viện toán băn khoăn trao giải 1 triệu USD cho nhà khoa học dùng AI",
+          "meta": "2/12 · VnExpress, BBC",
+          "body": [],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/nvidia-ra-mat-sieu-may-tinh-cho-trung-tam-du-lieu-khong-gian-5151415.html"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bên lề & Fact hôm nay",
+      "tags": [
+        "culture",
+        "lifestyle"
+      ],
+      "intro": "Ngón chân đem đấu giá, Thủ tướng Nhật xin lỗi vì ảnh món ăn, bài phát biểu 12 giờ, hà mã trên phố — cùng các sự kiện ngày 2/12 (Napoleon 1804, Chicago Pile-1 1942, UAE 1971).",
+      "items": [
+        {
+          "headline": "Phi tiêu: huyền thoại 'Legend George' đem đấu giá ngón chân bị cắt cụt của mình",
+          "meta": "2/12 · BBC",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/sport/darts/articles/c5n4eddv7n4eo"
+            }
+          ]
+        },
+        {
+          "headline": "Tài khoản X của Thủ tướng Nhật Takaichi xin lỗi vì đăng ảnh món khoai hầm thịt chưa xin phép chủ quán",
+          "meta": "2/12 · Thanh Niên, Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/dang-anh-mon-an-chua-xin-phep-chu-so-huu-tai-khoan-x-cua-thu-tuong-takaichi-xin-loi-185261202150720722.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/tai-khoan-x-cua-thu-tuong-takaichi-dang-loi-xin-loi-vi-anh-mon-khoai-ham-thit-100261202151338406.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Một bộ trưởng Israel phát biểu liên tục hơn 12 giờ; nữ nghị sĩ Ấn Độ bỏ dở lễ cưới để đi họp quốc hội",
+          "meta": "2/12 · Thanh Niên, VnExpress",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/mot-bo-truong-israel-phat-bieu-lien-tuc-trong-hon-12-gio-18526120215264546.htm"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/nu-nghi-si-an-do-bo-do-nghi-thuc-cuoi-de-du-hop-quoc-hoi-5151284.html"
+            }
+          ]
+        },
+        {
+          "headline": "Thực đơn ăn nhanh suốt nhiều thập kỷ của Warren Buffett",
+          "meta": "2/12 · VnExpress",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/thuc-don-an-nhanh-suot-nhieu-thap-ky-cua-ty-phu-warren-buffett-5151241.html"
+            }
+          ]
+        },
+        {
+          "headline": "Nhà Trắng có cây thông Noel hologram đầu tiên",
+          "meta": "2/12 · VnExpress",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/nha-trang-long-lay-voi-cay-thong-noel-hologram-dau-tien-5150847.html"
+            }
+          ]
+        },
+        {
+          "headline": "Du khách thiệt mạng vì bị hà mã tấn công ngay trên phố",
+          "meta": "2/12 · VnExpress",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/du-khach-thiet-mang-do-bi-ha-ma-tan-cong-tren-pho-5151249.html"
+            }
+          ]
+        },
+        {
+          "headline": "Vụ hai con chó cắn chết 700 con gà: chủ chó phải bồi thường",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/vu-2-con-cho-can-chet-700-con-ga-cho-gay-thiet-hai-chu-phai-boi-thuong-100261201195932615.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Nữ runner cao 1,14 m chạy marathon dưới 3 giờ 45 phút; thủ môn lên đá tiền đạo, ghi bàn ở Đại hội Thể thao",
+          "meta": "2/12 · VnExpress",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/nu-runner-cao-1-14-m-chay-marathon-sub3-45-5151296.html"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/thu-mon-len-da-tien-dao-ghi-ban-o-dai-hoi-5151304.html"
+            }
+          ]
+        },
+        {
+          "headline": "Vườn cà phê Lâm Đồng có 'nhân công miễn phí' toàn người nước ngoài",
+          "meta": "2/12 · Thanh Niên",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/vuon-ca-phe-o-lam-dong-bat-ngo-co-nhan-cong-mien-phi-toan-nguoi-nuoc-ngoai-185261202160752075.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Fact hôm nay · 2/12/1804: Napoleon Bonaparte tự đội vương miện Hoàng đế Pháp tại Nhà thờ Đức Bà Paris; đúng một năm sau (2/12/1805) ông thắng trận Austerlitz",
+          "meta": "Wikipedia",
+          "body": [],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/December_2"
+            },
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Coronation_of_Napoleon"
+            },
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Austerlitz"
+            }
+          ]
+        },
+        {
+          "headline": "Fact hôm nay · 2/12/1942: nhóm của Enrico Fermi tạo ra phản ứng dây chuyền hạt nhân tự duy trì nhân tạo đầu tiên (Chicago Pile-1)",
+          "meta": "Wikipedia",
+          "body": [],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/December_2"
+            },
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Chicago_Pile-1"
+            }
+          ]
+        },
+        {
+          "headline": "Fact hôm nay · 2/12/1971: sáu tiểu vương quốc Abu Dhabi, Ajman, Fujairah, Sharjah, Dubai, Umm al-Quwain lập nên UAE; 2/12/1975: nước CHDCND Lào được tuyên bố thành lập",
+          "meta": "Wikipedia",
+          "body": [],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/December_2"
+            },
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/United_Arab_Emirates"
+            },
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Laos"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer_note": "Số buổi chiều tổng hợp từ các nguồn công khai đến khoảng 17h ngày 2/12/2026 (giờ VN). Không lặp tin số sáng (Michael Caine qua đời, sân bay John Wayne, Ford dừng sản xuất ở Đức, metro tăng chuyến…) trừ khi có cập nhật cùng ngày."
+}
