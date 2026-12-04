@@ -1,0 +1,1141 @@
+{
+  "date": "2026-12-04",
+  "edition": "chieu",
+  "edition_label": "Số buổi chiều",
+  "date_vn": "Số buổi chiều · Thứ Sáu, ngày 4 tháng 12 năm 2026",
+  "masthead": "Daily News",
+  "tagline": "Số buổi chiều ngày 4/12/2026 · Thứ Sáu · Tin trong ngày · Giờ Việt Nam (UTC+7)",
+  "cover": true,
+  "highlights": [
+    "Cháy trung tâm nghiên cứu hạt nhân Nga, 5 người chết",
+    "Xử Shark Thủy: điều tra viên nói thực nhận 17.000 tỉ, không phải 51.000 tỉ",
+    "Indonesia: bạo loạn Papua làm ít nhất 62 người chết",
+    "Thế giới lần đầu có hơn 3.000 tỉ phú; California lũ kỷ lục",
+    "Fact: 4/12/1872 tàu ma Mary Celeste được tìm thấy trôi dạt"
+  ],
+  "followups": [
+    {
+      "title": "Jensen Huang điều trần trước Quốc hội Mỹ",
+      "update": "Sau phiên điều trần, TNS Elizabeth Warren nói ông Huang 'nói dối Quốc hội'; Tổng thống Trump để ngỏ khả năng rút ủng hộ.",
+      "status": "đã kết thúc",
+      "first_issue": "2026-11-30-chieu",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/tong-thong-trump-de-ngo-kha-nang-rut-ung-ho-ceo-nvidia-jensen-huang-100261204122040654.htm"
+        }
+      ]
+    },
+    {
+      "title": "Xung đột Nga – Ukraine",
+      "update": "Ngoại trưởng Rubio nói xung đột kéo dài hơn dự kiến; Anh bác cáo buộc 'cuộc gọi giả' của Nga, Moscow triệu đại sứ Anh, Pháp.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-11-13",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/ngoai-truong-rubio-xung-dot-ukraine-keo-dai-hon-du-kien-my-se-tiep-tuc-co-gang-100261203151335038.htm"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/nga-trieu-tap-dai-su-anh-phap-vi-van-ban-he-lo-tinh-toan-ve-xung-dot-ukraine-100261204080627138.htm"
+        }
+      ]
+    },
+    {
+      "title": "Lập chính phủ mới ở Israel",
+      "update": "Cuộc đua lập liên minh bị ảnh hưởng bởi một tối hậu thư; nỗ lực của ông Eisenkot khiến ông Bennett bị cô lập.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-11-08-chieu",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/eisenkots-push-to-form-israel-government-leaves-bennett-isolated"
+        }
+      ]
+    },
+    {
+      "title": "Căng thẳng Mỹ – Iran",
+      "update": "Al Jazeera thống kê khoảng 150 vụ tấn công tàu ở eo Hormuz và lân cận từ khi chiến sự Mỹ – Iran nổ ra.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-11-27-chieu",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war"
+        }
+      ]
+    },
+    {
+      "title": "Phiên xử ba anh em Shark Thủy",
+      "update": "Điều tra viên: Shark Thủy thực nhận khoảng 17.000 tỉ chứ không phải 51.000 tỉ; bị hại phản bác lời kêu không có tiền.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-11-30-chieu",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/dieu-tra-vien-shark-thuy-thuc-nhan-17000-ti-chu-khong-phai-51000-ti-da-tieu-het-185261204113016012.htm"
+        },
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/bi-hai-shark-thuy-keu-khong-co-tien-ma-co-toi-8-luat-su-185261204105020721.htm"
+        }
+      ]
+    },
+    {
+      "title": "Bạo lực ở Papua (Indonesia)",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-03-chieu",
+      "update": "Cảnh sát Indonesia nâng số người chết trong bạo loạn liên quan phong trào độc lập lên ít nhất 62 (số chiều 3/12 ghi ít nhất 17).",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
+        }
+      ]
+    },
+    {
+      "title": "Viêm não mô cầu ở Cà Mau",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-04",
+      "update": "Hơn 300 người tiếp xúc với học sinh mắc bệnh đã được uống kháng sinh dự phòng.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/hon-300-nguoi-tiep-xuc-hoc-sinh-ca-mau-mac-viem-nao-mo-cau-da-duoc-uong-khang-sinh-du-phong-100261204122953766.htm"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-05",
+      "title": "Bế mạc Lễ hội Đèn lồng quốc tế Hội An (3–5/12)",
+      "topic": "Văn hoá",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/hoi-an-lung-linh-huyen-ao-trong-dem-khai-mac-le-hoi-den-long-quoc-te-lan-dau-duoc-to-chuc-100261203220115008.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "",
+      "title": "Hạn 28 ngày để ông Eisenkot gom đủ 61 phiếu lập chính phủ Israel (tính từ 7/11; có thể gia hạn tối đa 14 ngày)",
+      "topic": "Chính trị",
+      "note": "Ngày 5/12 là mốc tính toán từ thông báo ngày 7/11.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/doi-thu-cua-thu-tuong-israel-duoc-chi-dinh-thanh-lap-chinh-phu-moi-5142108.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Hạn Bộ Chính trị yêu cầu hoàn thành phương án biên chế",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/bo-chinh-tri-yeu-cau-hoan-thanh-phuong-an-bien-che-truoc-512-185261127220100258.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Rosatom đề xuất ngừng bắn cục bộ để sửa đường dây điện tới nhà máy hạt nhân Zaporizhzhia",
+      "topic": "Chính trị",
+      "note": "Mới là đề xuất phía Nga, chưa có xác nhận từ Ukraine.",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/nga-muon-ngung-ban-de-sua-day-cap-dien-185261201224543059.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Chương trình 'Lời thề non sông' với 2.000 quả pháo hoa (tối 5/12)",
+      "topic": "Sự kiện",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/tran-dia-2000-qua-phao-hoa-san-sang-cho-chuong-trinh-loi-the-non-song-toi-5-12-100261204164328021.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Chủ tịch Quốc hội Singapore Seah Kian Peng thăm chính thức Việt Nam (6–8/12)",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/chu-tich-quoc-hoi-singapore-va-phu-nhan-sap-tham-chinh-thuc-viet-nam-10026120309290772.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Thủ tướng Czech Andrej Babiš thăm chính thức Việt Nam (6–9/12)",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/thu-tuong-czech-andrej-babis-sap-tham-chinh-thuc-viet-nam-1002612031150466.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Ban chấp hành UEFA họp tại Belfast, dự kiến chốt địa điểm VCK Nations League",
+      "topic": "Bóng đá",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/xac-dinh-4-cap-dau-tu-ket-uefa-nations-league-5147263.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Nhà thờ Đức Bà Sài Gòn thắp đèn Giáng sinh",
+      "topic": "Lễ hội",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/toi-812-nha-tho-duc-ba-sai-gon-chinh-thuc-len-den-giang-sinh-2026-185261129162003284.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Tidal xóa toàn bộ 27 triệu bài nhạc do AI tạo, cấm tải nhạc AI mới",
+      "topic": "Văn hoá",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Hạn ngân sách liên bang Mỹ — nguy cơ chính phủ đóng cửa",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/chinh-phu-my-doi-dien-voi-nguy-co-dong-cua-lan-thu-tu-100261120200910188.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Hạn doanh nghiệp TP.HCM lập trước 1/7/2025 bổ sung thông tin chủ sở hữu hưởng lợi",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/hon-nua-trieu-doanh-nghiep-tren-ca-nuoc-phai-ke-khai-thong-tin-chu-so-huu-huong-loi-100261115192010975.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Ngày của Phở (12–13/12)",
+      "topic": "Lễ hội",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/ngay-cua-pho-se-rat-vui-dam-bao-thuan-tien-di-chuyen-cho-nguoi-dan-va-du-khach-100261203112359686.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Bà Sheikh Hasina dự định trở về Bangladesh",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c60rk1yj07xeo"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/24/sheikh-hasina-plans-to-return-to-bangladesh-from-exile-on-december-16"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/sheikh-hasina-says-return-to-bangladesh-could-be-delayed"
+        }
+      ],
+      "note": "Trợ lý (3/12): có thể về bất kỳ ngày nào từ 16 đến 31/12, hoặc sớm hơn."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Sân bay Cà Mau dự kiến hoạt động trở lại",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/san-bay-ca-mau-lui-ngay-khai-thac-tro-lai-den-18-12-5141694.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Anthropic dự kiến vào chỉ số Nasdaq 100",
+      "topic": "Công nghệ",
+      "note": "Theo Stock Analysis",
+      "sources": [
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/news/anthropic-prices-ipo-83-per-share/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Hạn đề xuất hoàn thành 6 dự án dịch vụ sân bay Long Thành",
+      "topic": "Xây dựng",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/de-xuat-lui-han-hoan-thanh-6-du-an-tai-san-bay-long-thanh-5141701.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "time": "trong ngày",
+      "title": "Dự kiến chuyến bay Long Thành – Hà Nội đầu tiên của Vietnam Airlines, Vietjet",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/vietnam-airlines-vietjet-sap-mo-duong-bay-tu-long-thanh-ra-bac-5147412.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Hạn đăng ký và luật an toàn AI RAISE của New York có hiệu lực",
+      "topic": "Công nghệ",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-01",
+      "title": "Luật BHXH sửa đổi có hiệu lực: bỏ giới hạn 12 tháng ủy quyền nhận lương hưu",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/uy-quyen-nhan-luong-huu-khong-con-gioi-han-12-thang-5147725.html"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "title": "Chính trị Việt Nam",
+      "tags": [
+        "politics"
+      ],
+      "intro": "Phát biểu của Tổng Bí thư, Chủ tịch nước, phiên xử Shark Thủy, hóa đơn khống xăng dầu, cao tốc Quảng Ngãi – Kon Tum, thu hồi đất ở Hà Nội.",
+      "items": [
+        {
+          "headline": "Tổng Bí thư, Chủ tịch nước Tô Lâm: người dân dù thu nhập ở mức nào đều có quyền sử dụng thực phẩm an toàn",
+          "meta": "Tối 3/12 · Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-nguoi-dan-du-thu-nhap-o-muc-nao-deu-co-quyen-su-dung-thuc-pham-an-toan-100261203185611259.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Xử Shark Thủy: điều tra viên nói bị cáo thực nhận khoảng 17.000 tỉ chứ không phải 51.000 tỉ; sáu người thân một gia đình đầu tư 23 tỉ, vợ chồng già giờ dè sẻn",
+          "meta": "4/12 · Thanh Niên, Tuổi Trẻ",
+          "body": [
+            "Bị hại phản bác lời kêu không có tiền của Shark Thủy; bị cáo nói 'kiếp sau' sẽ trả nợ."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/dieu-tra-vien-shark-thuy-thuc-nhan-17000-ti-chu-khong-phai-51000-ti-da-tieu-het-185261204113016012.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/sau-nguoi-than-dau-tu-23-ti-vao-doanh-nghiep-shark-thuy-vo-chong-gia-gio-de-sen-tung-bua-com-100261204124632026.htm"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/bi-hai-shark-thuy-keu-khong-co-tien-ma-co-toi-8-luat-su-185261204105020721.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/shark-thuy-noi-kiep-sau-se-tra-no-ban-doc-hoi-nhung-bi-hai-tuoi-80-con-bao-nhieu-thoi-gian-de-cho-100261204120001245.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Phi vụ mua hóa đơn khống cho 2,6 tỉ lít xăng dầu đưa giám đốc doanh nghiệp vào vòng lao lý",
+          "meta": "4/12 · Thanh Niên",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/phi-vu-mua-hoa-don-khong-26-ti-lit-xang-dau-khien-giam-doc-bi-khoi-to-185261204072023177.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Chỉ định Đại tá Nguyễn Đình Dương tham gia Ban Thường vụ Thành ủy",
+          "meta": "4/12 · Thanh Niên",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/chi-dinh-dai-ta-nguyen-dinh-duong-tham-gia-ban-thuong-vu-thanh-uy-hue-185261204151632104.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Bộ Công an tiếp tục 'dọn rác', làm sạch môi trường mạng",
+          "meta": "4/12 · Thanh Niên",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/bo-cong-an-tiep-tuc-don-rac-lam-sach-moi-truong-mang-185261204110933693.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Quốc hội quyết chủ trương đầu tư cao tốc Quảng Ngãi – Kon Tum hơn 48.000 tỉ đồng",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/quoc-hoi-quyet-chu-truong-lam-cao-toc-quang-ngai-kon-tum-hon-48000-ti-dong-100261204150741774.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Hà Nội đề xuất thu hồi thêm hơn 746 ha đất cho 139 dự án; lãnh đạo Thành ủy yêu cầu gắn trách nhiệm cá nhân",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/ha-noi-tiep-tuc-de-xuat-thu-hoi-hon-746ha-dat-de-thuc-hien-139-du-an-100261204112223454.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/lanh-dao-thanh-uy-ha-noi-yeu-cau-gan-trach-nhiem-ca-nhan-voi-viec-xu-ly-cac-du-an-ton-dong-100261204140151863.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Phó Thủ tướng: đào tạo nhân lực AI phải gắn với nhu cầu thực tiễn",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/pho-thu-tuong-dao-tao-nhan-luc-ai-phai-gan-voi-nhu-cau-thuc-tien-100261203195342525.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chính trị thế giới",
+      "tags": [
+        "politics"
+      ],
+      "intro": "Cháy cơ sở hạt nhân Nga, luận tội Sara Duterte, Papua, Mỹ – Nga bắt nhà báo, cánh hữu châu Âu, Haiti.",
+      "items": [
+        {
+          "headline": "Cháy tại trung tâm nghiên cứu hạt nhân của Nga, 5 nhân viên thiệt mạng; giới chức nói không có rủi ro phóng xạ lan rộng",
+          "meta": "4/12 · BBC, Al Jazeera, DW",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre"
+            },
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/fire-at-russian-nuclear-research-center-kills-five-employees/a-80138476"
+            }
+          ]
+        },
+        {
+          "headline": "Phó Tổng thống Philippines Sara Duterte ra điều trần tại phiên luận tội, tố bị 'đàn áp'",
+          "meta": "4/12 · Al Jazeera",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/philippine-vp-sara-duterte-testifies-at-impeachment-trial"
+            }
+          ]
+        },
+        {
+          "headline": "Indonesia: bạo loạn liên quan phong trào độc lập Papua khiến ít nhất 62 người chết",
+          "meta": "4/12 · Al Jazeera, The Guardian, DW",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
+            }
+          ]
+        },
+        {
+          "headline": "Mỹ bắt một nhà báo Nga ở Virginia; Moscow cảnh báo đáp trả nếu không được thả",
+          "meta": "4/12 · Al Jazeera, Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/my-bat-nha-bao-nga-tai-bang-virginia-matxcova-phan-ung-manh-100261204091644959.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Ngoại trưởng Anh gọi cáo buộc của Nga về 'cuộc gọi giả' là 'vô lý'; Nga triệu đại sứ Anh, Pháp",
+          "meta": "4/12 · The Guardian, Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/nga-trieu-tap-dai-su-anh-phap-vi-van-ban-he-lo-tinh-toan-ve-xung-dot-ukraine-100261204080627138.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Bà Meloni đón Le Pen và Abascal tại cuộc họp các đảng cánh hữu châu Âu",
+          "meta": "4/12 · The Guardian",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/04/giorgia-meloni-welcomes-marine-le-pen-meeting-europe-aspiring-far-right"
+            }
+          ]
+        },
+        {
+          "headline": "Quân El Salvador trong lực lượng quốc tế giành lại hạ tầng then chốt từ băng đảng ở Haiti",
+          "meta": "4/12 · Al Jazeera",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs"
+            }
+          ]
+        },
+        {
+          "headline": "Nhà ngoại giao UAE bị cáo buộc phủ nhận tội ác chiến tranh có thể thành Tổng thư ký LHQ?",
+          "meta": "4/12 · DW",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/will-uae-diplomat-accused-of-denying-war-crimes-be-un-s-next-boss/a-80133156"
+            }
+          ]
+        },
+        {
+          "headline": "Đan Mạch hợp tác với Pháp về răn đe hạt nhân khi quan hệ với Mỹ rạn nứt",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/quan-he-voi-my-ran-nut-dan-mach-hop-tac-voi-phap-ve-ran-de-hat-nhan-100261203161728933.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống trong nước",
+      "tags": [
+        "lifestyle"
+      ],
+      "intro": "Nắng nóng tháng 12, thưởng Tết, vé số, các vụ án, cháy kho lạnh, nhà ở xã hội, pháo hoa.",
+      "items": [
+        {
+          "headline": "Tháng 12 Nam Bộ và TP.HCM có thể nóng 35–36°C, giữa giai đoạn El Niño mạnh nhất",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/thang-12-nam-bo-va-tphcm-nong-35-36-do-c-roi-vao-giai-doan-el-nino-manh-nhat-hiem-co-ngay-mat-me-100261204101633138.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Thưởng Tết ở Đà Nẵng cao nhất gần 1,6 tỉ đồng; còn 64 ngày đến Tết 2027, doanh nghiệp bắt đầu báo lịch nghỉ",
+          "meta": "Tuổi Trẻ, Thanh Niên",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/thuong-tet-o-da-nang-cao-nhat-gan-16-ti-dong-100261204132341535.htm"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/con-64-ngay-den-tet-2027-cong-ty-o-tphcm-thong-bao-lich-chuyen-khoan-thuong-tet-185261203080128496.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Cấm khuyến mãi vé số: đại lý kêu ế, người bán dạo lại vui",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/cam-khuyen-mai-ve-so-dai-ly-keu-e-am-nguoi-ban-dao-vui-100261204115256828.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Đồng Nai: bắt khẩn cấp em chồng nghi sát hại chị dâu và cháu 4 tuổi; Hưng Yên bắt nghi phạm nổ súng giết người sau 5 giờ truy bắt",
+          "meta": "4/12 · Thanh Niên, Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/bat-khan-cap-nghi-pham-sat-hai-hai-me-con-o-dong-nai-185261204122823879.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/bat-khan-cap-em-chong-nghi-sat-hai-chi-dau-va-chau-ruot-4-tuoi-o-dong-nai-100261204135513482.htm"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/hung-yen-nghi-pham-no-sung-ban-chet-nguoi-bi-bat-sau-5-tieng-gay-an-185261204111828493.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Kho lạnh trong khu công nghiệp ở Hà Nội bốc cháy dữ dội",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/kho-lanh-trong-khu-cong-nghiep-o-ha-noi-boc-chay-du-doi-canh-sat-dang-ngan-chay-lan-100261204131241652.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Gia Lai: giếng khoan phun khí CO₂, người dân lo thiếu nước tưới",
+          "meta": "4/12 · Thanh Niên",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/gieng-khoan-phun-khi-co-o-gia-lai-nguoi-dan-lo-thieu-nuoc-tuoi-mua-kho-185261204140550093.htm"
+            }
+          ]
+        },
+        {
+          "headline": "TP.HCM rà soát 29 khu đất công để làm nhà ở xã hội; cầu đi bộ qua sông Sài Gòn đang thảm nhựa, lắp chiếu sáng",
+          "meta": "4/12 · Thanh Niên, Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/tphcm-ra-soat-29-khu-dat-cong-de-phat-trien-nha-o-xa-hoi-185261204090622016.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/cau-di-bo-qua-song-sai-gon-dang-duoc-tham-nhua-lap-he-thong-chieu-sang-my-thuat-100261203191914959.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Trận địa 2.000 quả pháo hoa sẵn sàng cho chương trình 'Lời thề non sông' tối 5/12",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/tran-dia-2000-qua-phao-hoa-san-sang-cho-chuong-trinh-loi-the-non-song-toi-5-12-100261204164328021.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống quốc tế",
+      "tags": [
+        "lifestyle"
+      ],
+      "intro": "Kỷ lục tỉ phú, lũ California, nắng nóng Sydney, vụ Abby Choi, xe đạp điện New York, cúm ở Anh.",
+      "items": [
+        {
+          "headline": "Lần đầu thế giới có hơn 3.000 tỉ phú, tổng tài sản lập kỷ lục (UBS)",
+          "meta": "4/12 · BBC, Al Jazeera, Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/the-gioi-lan-dau-co-hon-3300-ti-phu-tong-tai-san-lap-ky-luc-chau-a-dong-nhat-100261204104641893.htm"
+            }
+          ]
+        },
+        {
+          "headline": "California mưa kỷ lục gây lũ, sạt bùn; hơn 260 con vật chết ở một trang trại",
+          "meta": "4/12 · The Guardian",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood"
+            }
+          ]
+        },
+        {
+          "headline": "Sydney oằn mình trong đợt nắng nóng lớn đầu mùa cháy rừng",
+          "meta": "4/12 · Al Jazeera, The Guardian",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger"
+            }
+          ]
+        },
+        {
+          "headline": "Hong Kong: chồng cũ và nhà chồng của người mẫu Abby Choi bị kết tội sát hại cô",
+          "meta": "4/12 · BBC, Al Jazeera",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro"
+            }
+          ]
+        },
+        {
+          "headline": "New York sẽ cấm xe đạp điện tốc độ cao sau loạt tai nạn chết người",
+          "meta": "4/12 · BBC",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o"
+            }
+          ]
+        },
+        {
+          "headline": "Anh: số ca nhập viện vì cúm cao kỷ lục so với cùng kỳ, lo ngại cho mùa Giáng sinh",
+          "meta": "4/12 · The Guardian",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/society/2026/dec/03/flu-hospital-england-record-number-nhs-vaccine"
+            }
+          ]
+        },
+        {
+          "headline": "Tòa Úc: Woolworths lừa khách bằng giảm giá giả",
+          "meta": "4/12 · BBC, The Guardian",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/04/coles-and-woolworths-illegally-misled-customers-on-prices-you-can-bet-your-tiny-teddy-theyre-still-playing-tricks"
+            }
+          ]
+        },
+        {
+          "headline": "CHDC Congo có hy vọng mới với vaccine Ebola thử nghiệm",
+          "meta": "4/12 · DW",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/new-hope-in-drc-after-introduction-of-trial-ebola-vaccine/a-80128409"
+            }
+          ]
+        },
+        {
+          "headline": "Thái Lan cải tổ bệnh viện công: thời gian chờ khám không quá 2 giờ",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/thai-lan-cai-to-thoi-gian-cho-kham-tai-benh-vien-cong-khong-duoc-qua-2-gio-100261203205049929.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Công nghệ (tin ngắn)",
+      "tags": [
+        "tech"
+      ],
+      "items": [
+        {
+          "headline": "Lo OpenAI hụt mục tiêu doanh thu kéo cổ phiếu công nghệ giảm; Bitcoin xuống đáy hai năm; TNS Warren nói Jensen Huang 'nói dối Quốc hội'",
+          "meta": "4/12 · The Guardian, BBC",
+          "body": [],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bên lề & Fact hôm nay",
+      "tags": [
+        "culture",
+        "lifestyle"
+      ],
+      "intro": "Người hùng đường ray 62 tuổi, ông già Noel leo ban công, xe máy may, hộp mồi phân chó — cùng các sự kiện ngày 4/12 (The Observer 1791, Mary Celeste 1872, Wilson 1918).",
+      "items": [
+        {
+          "headline": "'Người hùng' lao ra đường ray cứu người ở Đà Nẵng tiết lộ tuổi thật 62, xin 'đừng gọi tôi là người hùng'; báo quốc tế cũng đưa tin",
+          "meta": "4/12 · Tuổi Trẻ, Thanh Niên, Al Jazeera",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/nguoi-hung-than-nhon-lao-ra-duong-ray-cuu-nguoi-tiet-lo-tuoi-that-62-hoi-nho-tung-cuu-nguoi-duoi-nuoc-100261204121135352.htm"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/cuu-nguoi-nam-bat-dong-truoc-mui-tau-hoa-o-da-nang-dung-goi-toi-la-nguoi-hung-185261204084444103.htm"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-vietnam-train"
+            }
+          ]
+        },
+        {
+          "headline": "Ông già Noel leo ban công khách sạn giữa trung tâm TP.HCM gây sốt",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/ong-gia-noel-leo-ban-cong-khach-san-hot-ran-ran-giua-trung-tam-tphcm-100261204120730506.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Người cựu binh trở về sau hơn 30 năm gia đình nhận giấy báo tử",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/nguoi-cuu-binh-tro-ve-sau-hon-30-nam-gia-dinh-nhan-duoc-giay-bao-tu-100261203165718672.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Chế xe máy điện từ... máy may: nhấc lên được, vẫn lái được",
+          "meta": "Tuổi Trẻ",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/che-xe-may-dien-tu-may-may-co-the-nhac-len-van-lai-duoc-100261204094633062.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Anh: nạn nhân trộm bưu kiện tự làm 'thám tử', đặt cả hộp mồi chứa phân chó",
+          "meta": "4/12 · BBC",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o"
+            }
+          ]
+        },
+        {
+          "headline": "Vũng Tàu đề xuất đốn cây xoài biển chứa độc tố có thể gây chết người",
+          "meta": "4/12 · Thanh Niên",
+          "body": [],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/mot-cong-vien-o-tphcm-trong-cay-chua-doc-to-co-the-gay-chet-nguoi-185261204061504838.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Fact hôm nay · 4/12/1791: tờ The Observer ra số đầu tiên — tờ báo Chủ nhật đầu tiên của thế giới",
+          "meta": "Wikipedia",
+          "body": [],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/December_4"
+            },
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/The_Observer"
+            }
+          ]
+        },
+        {
+          "headline": "Fact hôm nay · 4/12/1872: tàu buồm Mary Celeste được phát hiện trôi dạt trên Đại Tây Dương, thủy thủ đoàn không bao giờ được tìm thấy",
+          "meta": "Wikipedia",
+          "body": [],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/December_4"
+            },
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Mary_Celeste"
+            }
+          ]
+        },
+        {
+          "headline": "Fact hôm nay · 4/12/1918: Woodrow Wilson lên tàu sang dự hòa đàm Versailles, thành tổng thống Mỹ đầu tiên đến châu Âu khi đương nhiệm; 4/12/1881: Los Angeles Times ra số đầu",
+          "meta": "Wikipedia",
+          "body": [],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/December_4"
+            },
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Woodrow_Wilson"
+            },
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Los_Angeles_Times"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer_note": "Số buổi chiều tổng hợp từ các nguồn công khai đến khoảng 17h ngày 4/12/2026 (giờ VN). Không lặp tin số sáng trừ khi có cập nhật cùng ngày."
+}
