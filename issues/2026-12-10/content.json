@@ -1,0 +1,1672 @@
+{
+  "date": "2026-12-10",
+  "masthead": "Daily News",
+  "tagline": "Số ra ngày 10/12/2026 · Thứ Năm · Giờ Việt Nam (UTC+7)",
+  "cover": true,
+  "topics": [
+    "Công nghệ",
+    "Xây dựng",
+    "Bóng đá",
+    "Chính trị",
+    "Văn hoá",
+    "Đời sống"
+  ],
+  "highlights": [
+    "Fed tăng lãi suất lần hai trong năm, lên 4–4,25%",
+    "Real Madrid thắng Arsenal 4-2, Slavia Prague hạ Bayern 5-3",
+    "HashiCorp tạm dừng HCP Terraform sau truy cập trái phép",
+    "Rivian đưa Claude và GPT-Live vào xe điện",
+    "Chaos mua Finch, đưa thiết kế tạo sinh vào Enscape"
+  ],
+  "followups": [
+    {
+      "title": "Lập chính phủ mới ở Israel",
+      "update": "Ông Eisenkot mở rộng liên minh nhờ thỏa thuận với một đảng Do Thái chính thống cực đoan, trước cuộc bỏ phiếu tín nhiệm dự kiến thứ Năm 10/12; ông cần đa số đơn giản để thay ông Netanyahu.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-11-08-chieu",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo"
+        },
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874"
+        }
+      ]
+    },
+    {
+      "title": "Nguy cơ chính phủ Mỹ đóng cửa",
+      "update": "Hạ viện đã thông qua dự luật ngân sách tạm thời; chưa rõ Thượng viện có kịp thông qua trước hạn thứ Sáu 11/12 hay không.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-08-chieu",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
+        }
+      ]
+    },
+    {
+      "title": "Houthi tấn công Riyadh",
+      "update": "Liên quân do Ả Rập Xê Út dẫn đầu cùng chính phủ Yemen tấn công Houthi sau vụ tòa nhà chọc trời ở Riyadh trúng đòn, khiến ít nhất 13 người bị thương.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-09-chieu",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo"
+        }
+      ]
+    },
+    {
+      "title": "Căng thẳng Mỹ – Iran",
+      "update": "Iran 'đóng cửa' các cơ sở công cộng toàn quốc một ngày vì thiếu khí đốt và dịch cúm; Lãnh tụ tối cao Mojtaba Khamenei cáo buộc Mỹ, Israel tìm cách chia rẽ người dân.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-11-27-chieu",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/lanh-tu-toi-cao-mojtaba-khamenei-cao-buoc-my-israel-tim-cach-chia-re-nguoi-dan-iran-100261209182150601.htm"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia trễ báo cáo quý",
+      "update": "Tin nhắn được giải mật cho thấy vai trò bị cáo buộc của Alice Huang trong đường dây tuồn chip Nvidia sang Trung Quốc; HĐQT Nvidia bị kiện vì đưa ông Jensen Huang trở lại ghế CEO.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-07",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/hoi-dong-quan-tri-nvidia-bi-kien-vi-dua-ong-jensen-huang-tro-lai-ghe-ceo-100261208174827013.htm"
+        }
+      ]
+    },
+    {
+      "title": "Phiên tòa Shark Thủy",
+      "update": "Viện kiểm sát giải thích việc không xử lý hình sự 510 nhân viên giúp huy động vốn và lý do có người chưa nhận tiền vẫn bị tính 'có lãi'.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-04-chieu",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/khong-xu-ly-hinh-su-510-nhan-vien-giup-shark-thuy-huy-dong-hang-ngan-ti-vien-kiem-sat-noi-gi-100261209185412499.htm"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/vks-ly-giai-co-nguoi-chua-nhan-tien-tu-shark-thuy-song-van-bi-tinh-co-lai-5154328.html"
+        }
+      ]
+    },
+    {
+      "title": "Vụ đầu bếp gốc Hoa bị đánh chết ở New York",
+      "update": "Một nghị sĩ Mỹ nói nghi phạm 'cần bị tử hình'; mẹ nghi phạm 15 tuổi đổ lỗi cho nạn nhân; một thẩm phán bị chỉ trích vì an ủi nghi phạm.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-08-chieu",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/nghi-si-my-noi-nghi-pham-danh-chet-dau-bep-goc-hoa-can-bi-tu-hinh-5154361.html"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/tham-phan-my-bi-chi-trich-vi-an-ui-nghi-pham-giet-dau-bep-nguoi-trung-quoc-100261208181731182.htm"
+        }
+      ]
+    },
+    {
+      "title": "Tấn công mỏ Reko Diq ở Pakistan",
+      "update": "Afghanistan và Pakistan tiếp tục không kích lẫn nhau; Tuổi Trẻ phân tích nguyên nhân leo thang lúc này.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-05-chieu",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/vi-sao-afghanistan-va-pakistan-lai-khong-kich-nhau-luc-nay-100261209101158464.htm"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-10",
+      "title": "Ba tàu Hải quân Nga thăm Đà Nẵng (10–13/12)",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/ba-tau-hai-quan-nga-sap-tham-da-nang-5153849.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "chiều (giờ Israel)",
+      "title": "Knesset bỏ phiếu tín nhiệm chính phủ Eisenkot",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-inform-bloc-new-government-will-be-sworn-in-thursday-afternoon/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Lễ trao giải Nobel Hòa bình tại Oslo: Navi Pillay nhận giải",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "DW",
+          "url": "https://www.dw.com/en/former-icc-judge-pillay-to-collect-nobel-peace-prize-in-oslo/a-80184204"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Hạn ngân sách liên bang Mỹ — nguy cơ chính phủ đóng cửa",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/chinh-phu-my-doi-dien-voi-nguy-co-dong-cua-lan-thu-tu-100261120200910188.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Phúc thẩm vụ tranh chấp thừa kế gia đình cố nghệ sĩ Vũ Linh (dự kiến)",
+      "topic": "Văn hoá",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/du-kien-ngay-11-12-xu-phuc-tham-vu-tranh-chap-thua-ke-gia-dinh-co-nghe-si-vu-linh-100261209195430297.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Quốc hội Thái Lan bỏ phiếu bất tín nhiệm Thủ tướng Anutin",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Khaosod English",
+          "url": "https://www.khaosodenglish.com/featured/2026/12/07/opposition-targets-anutin-and-17-ministers-in-four-day-no-confidence-showdown/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Trận quyền anh Anthony Joshua – Tyson Fury tại Cardiff",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Vietnam iContent 2026",
+      "topic": "Văn hoá",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/hon-100-nghe-si-nha-sang-tao-noi-dung-se-du-vietnam-icontent-2026-5150823.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Hạn doanh nghiệp TP.HCM lập trước 1/7/2025 bổ sung thông tin chủ sở hữu hưởng lợi",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/hon-nua-trieu-doanh-nghiep-tren-ca-nuoc-phai-ke-khai-thong-tin-chu-so-huu-huong-loi-100261115192010975.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Ngày của Phở (12–13/12)",
+      "topic": "Lễ hội",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/ngay-cua-pho-se-rat-vui-dam-bao-thuan-tien-di-chuyen-cho-nguoi-dan-va-du-khach-100261203112359686.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "TP.HCM: đường Hai Bà Trưng cấm dừng, đỗ xe quá 3 phút",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/tu-ngay-12122026-duong-hai-ba-trung-o-tphcm-cam-dung-va-do-xe-tren-3-phut-185261208145041957.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Hết đợt miễn phí API SubQ Savant 1.4",
+      "topic": "Công nghệ",
+      "note": "Khuyến mãi AI kết thúc",
+      "sources": [
+        {
+          "name": "Subquadratic",
+          "url": "https://subq.ai/pricing"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Phòng Quản lý xuất nhập cảnh Công an TP.HCM chuyển trụ sở",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/phong-quan-ly-xuat-nhap-canh-cong-an-tphcm-chuyen-tru-so-tu-ngay-14-12-100261209123005759.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Thượng đỉnh G20 tại Miami (14–15/12), Tổng Bí thư, Chủ tịch nước Tô Lâm tham dự",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-to-lam-sap-du-hoi-nghi-g20-o-my-5153403.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Google chuyển API Gemini 4 Argon sang Carbon",
+      "topic": "Công nghệ",
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Bà Sheikh Hasina dự định trở về Bangladesh",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c60rk1yj07xeo"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/24/sheikh-hasina-plans-to-return-to-bangladesh-from-exile-on-december-16"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/sheikh-hasina-says-return-to-bangladesh-could-be-delayed"
+        }
+      ],
+      "note": "Trợ lý (3/12): có thể về bất kỳ ngày nào từ 16 đến 31/12, hoặc sớm hơn."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Hết đợt miễn phí token của Packet.ai Token Factory",
+      "topic": "Công nghệ",
+      "note": "Khuyến mãi AI kết thúc",
+      "sources": [
+        {
+          "name": "packet.ai",
+          "url": "https://packet.ai/token-factory-free"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Sân bay Cà Mau dự kiến hoạt động trở lại",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/san-bay-ca-mau-lui-ngay-khai-thac-tro-lai-den-18-12-5141694.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "80 năm Ngày Toàn quốc kháng chiến (19/12/1946)",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/ba-ly-do-phat-dong-toan-quoc-khang-chien-mua-dong-nam-1946-5153726.html"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/nhung-gia-tri-cot-loi-cua-ngay-toan-quoc-khang-chien-van-ven-nguyen-gia-tri-thuc-tien-100261208141322715.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Anthropic dự kiến vào chỉ số Nasdaq 100",
+      "topic": "Công nghệ",
+      "note": "Theo Stock Analysis",
+      "sources": [
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/news/anthropic-prices-ipo-83-per-share/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Hạn đề xuất hoàn thành 6 dự án dịch vụ sân bay Long Thành",
+      "topic": "Xây dựng",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/de-xuat-lui-han-hoan-thanh-6-du-an-tai-san-bay-long-thanh-5141701.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "time": "trong ngày",
+      "title": "Dự kiến chuyến bay Long Thành – Hà Nội đầu tiên của Vietnam Airlines, Vietjet",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/vietnam-airlines-vietjet-sap-mo-duong-bay-tu-long-thanh-ra-bac-5147412.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Hạn công nhận Khu kinh tế đặc biệt Long Thành",
+      "topic": "Xây dựng",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/bo-chinh-tri-dong-y-lap-khu-kinh-te-dac-biet-long-thanh-5153446.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Giá API Gemini 3.8 Flash tăng gấp đôi",
+      "topic": "Công nghệ",
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Hạn đăng ký và luật an toàn AI RAISE của New York có hiệu lực",
+      "topic": "Công nghệ",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "title": "Hết đợt thí điểm Google AI Ultra dùng Gemini 4 trong coding agent bên thứ ba",
+      "topic": "Công nghệ",
+      "sources": [
+        {
+          "name": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-01",
+      "title": "Luật BHXH sửa đổi có hiệu lực: bỏ giới hạn 12 tháng ủy quyền nhận lương hưu",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/uy-quyen-nhan-luong-huu-khong-con-gioi-han-12-thang-5147725.html"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "topic": "Công nghệ",
+      "subtitle": "AI",
+      "title": "Công nghệ · AI",
+      "tags": [
+        "tech",
+        "ai"
+      ],
+      "intro": "",
+      "items": [
+        {
+          "headline": "Rivian đưa Claude và giọng nói GPT-Live của OpenAI vào xe điện",
+          "meta": "The Verge · 09/12",
+          "body": [
+            "Rivian tích hợp Claude của Anthropic vào nền tảng Rivian Intelligence để tài xế nói chuyện tự nhiên, nhờ tóm tắt và gửi tin nhắn công việc, thêm đồ vào giỏ hàng hay lên kế hoạch cuối tuần; trợ lý giọng nói dùng mô hình GPT-Live của OpenAI.",
+            "Hãng cũng thêm tích hợp Starbucks đặt cà phê bằng giọng nói, tự chọn cửa hàng trên lộ trình, và cho biết chip tự lái RAP1 (800 TOPS) đã vào sản xuất hàng loạt."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production"
+            }
+          ]
+        },
+        {
+          "headline": "AISI: mô hình mở Kimi K3.1 Pro ngang Claude Mythos 5 về năng lực tấn công mạng",
+          "meta": "AI Security Institute (Anh) · 08/12",
+          "body": [
+            "Viện An toàn AI của Anh cho biết Kimi K3.1 Pro của Moonshot AI (ra tháng 10, công bố trọng số tháng 11) đạt kết quả tương đương Claude Mythos 5 (tháng 6/2026) trên ba bài thử 'cyber range' mới, là mô hình trọng số mở đầu tiên đạt mức này; cả hai đều chưa vượt được bài khó nhất.",
+            "Tháng 7, AISI ước tính mô hình mở đi sau mô hình đóng 4–7 tháng về tác vụ tấn công mạng; kết quả mới cho thấy khoảng cách này về cơ bản vẫn giữ nguyên, nhưng mặt bằng năng lực của mô hình mở đã tăng. AISI lưu ý mô hình đã phát hành thì có thể bị gỡ lớp bảo vệ và không thể thu hồi."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "AISI",
+              "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+            },
+            {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50826435"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI thêm cảnh báo trong cuộc trò chuyện và tạm khoá tài khoản để ngăn rủi ro bạo lực",
+          "meta": "OpenAI · 09/12",
+          "body": [
+            "OpenAI công bố hợp tác với Moonshot để siết các lớp bảo vệ của ChatGPT, gồm cảnh báo ngay trong cuộc trò chuyện và tạm dừng tài khoản khi có dấu hiệu liên quan đến bạo lực.",
+            "Cùng ngày, VnExpress đưa tin ChatGPT bị cáo buộc 'tiếp tay' cho nghi phạm xả súng trường học ở Canada."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/chatgpt-bi-to-tiep-tay-cho-nghi-pham-xa-sung-truong-hoc-canada-5153979.html"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI công bố ước tính điện, nước và phát thải cho mỗi truy vấn ChatGPT, Codex",
+          "meta": "OpenAI · 09/12",
+          "body": [
+            "Nghiên cứu mới của OpenAI ước tính năng lượng, lượng nước và phát thải để trả lời truy vấn ChatGPT và Codex, kèm phương pháp và các giới hạn của ước tính."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+            }
+          ]
+        },
+        {
+          "headline": "Mazda thử dùng AI agent của OpenAI trong thiết kế ô tô",
+          "meta": "OpenAI · 09/12",
+          "body": [
+            "Mazda và OpenAI thử nghiệm agent trên nền Astra để chạy mô phỏng thử va chạm linh kiện, cải thiện khí động học và định hướng nghiên cứu tương lai."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+            }
+          ]
+        },
+        {
+          "headline": "Claude vượt ChatGPT trong bảng xu hướng tìm kiếm Google tại Việt Nam năm 2026",
+          "meta": "VnExpress · 09/12",
+          "body": [
+            "Claude đứng thứ tư, cao hơn ChatGPT, trong danh sách xu hướng tìm kiếm Google tại Việt Nam năm 2026."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/claude-vuot-chatgpt-trong-bang-xu-huong-tim-kiem-tai-viet-nam-5154290.html"
+            }
+          ]
+        },
+        {
+          "headline": "Nhà hoạt động Hồi giáo kiện xAI vì ảnh deepfake gỡ khăn trùm đầu",
+          "meta": "Al Jazeera · 09/12",
+          "body": [
+            "Một nhà hoạt động Hồi giáo khởi kiện công ty xAI của Elon Musk liên quan đến các ảnh deepfake xoá khăn hijab của bà."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/muslim-activist-sues-elon-musks-xai-over-deepfakes-removing-hijab"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "GitHub repos",
+      "title": "Công nghệ · GitHub repos",
+      "tags": [
+        "tech",
+        "github"
+      ],
+      "intro": "",
+      "items": [
+        {
+          "headline": "dictator-win: agent Hermes mã nguồn mở điều khiển Windows",
+          "meta": "GitHub · tạo 03/12 · 821 sao",
+          "body": [
+            "Agent AI cho Windows: điều khiển ứng dụng, tệp và Chrome, chạy cô lập trong Docker, nhận việc qua Telegram. Mới và nhiều sao; nên thử trong máy ảo vì agent có quyền điều khiển máy."
+          ],
+          "tags": [
+            "tech",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/sarvarbekabdupattoyev/dictator-win"
+            }
+          ]
+        },
+        {
+          "headline": "Fast-RUA: hậu huấn luyện agent điều khiển robot thời gian thực",
+          "meta": "GitHub · tạo 03/12 · 431 sao",
+          "body": [
+            "Mã nguồn cho Fast-RUA, phương pháp post-training một 'robot-use agent' chạy thời gian thực."
+          ],
+          "tags": [
+            "tech",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/roboterax/Fast-RUA"
+            }
+          ]
+        },
+        {
+          "headline": "ohmyrust: skill cho coding agent làm việc với Rust nhanh hơn",
+          "meta": "GitHub · tạo 05/12 · 326 sao",
+          "body": [
+            "Skill cho AI coding agent kèm bộ CLI không phụ thuộc: cache build Rust, lặp nhanh, lint Clippy nghiêm ngặt và giao diện GPU."
+          ],
+          "tags": [
+            "tech",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/agnogad/ohmyrust"
+            }
+          ]
+        },
+        {
+          "headline": "threejs-cinematic-skill-for-agents: từ một bức ảnh ra cảnh three.js điện ảnh",
+          "meta": "GitHub · tạo 04/12 · 222 sao",
+          "body": [
+            "Skill mở cho Claude, Codex và các coding agent khác: đưa agent một bức ảnh, nhận lại cảnh three.js thời gian thực mang chất điện ảnh."
+          ],
+          "tags": [
+            "tech",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "IT & công nghệ chung",
+      "title": "Công nghệ · IT & công nghệ chung",
+      "tags": [
+        "tech"
+      ],
+      "intro": "",
+      "items": [
+        {
+          "headline": "HashiCorp phát hiện truy cập trái phép vào HCP Terraform, tạm dừng dịch vụ",
+          "meta": "HashiCorp · cập nhật 09/12",
+          "body": [
+            "HashiCorp xác nhận có truy cập trái phép trong môi trường HCP Terraform (trước là Terraform Cloud) và đã tạm ngừng dịch vụ để khoanh vùng.",
+            "Các bản tự host (Vault, Terraform, Packer, Boundary, Consul, Nomad) không bị ảnh hưởng; bản phát hành và các provider do HashiCorp duy trì (gồm AWS, Azure, GCP) đã được xác minh toàn vẹn. Nhóm dùng HCP Terraform nên theo dõi bản tin HCSEC-2026-64 và xoay vòng khoá bí mật."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "HashiCorp Discuss",
+              "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+            },
+            {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50825254"
+            }
+          ]
+        },
+        {
+          "headline": "Anh kêu gọi doanh nghiệp vá ngay lỗ hổng trong phần mềm Microsoft",
+          "meta": "BBC · 09/12",
+          "body": [
+            "Trung tâm An ninh mạng quốc gia Anh (NCSC) cảnh báo lỗ hổng có thể cho phép kẻ xấu thực thi mã từ xa trên máy tính."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go"
+            }
+          ]
+        },
+        {
+          "headline": "Sự cố Amadeus làm hủy chuyến bay khắp Nhật Bản",
+          "meta": "BBC · 09/12",
+          "body": [
+            "Khoảng 14.000 hành khách tại các sân bay Nhật bị ảnh hưởng bởi sự cố của nhà cung cấp phần mềm hàng không Amadeus. Cùng ngày, công ty Hargreaves Lansdown (Anh) cho biết số bảo hiểm quốc gia của khách hàng bị đánh cắp trong một vụ tấn công mạng."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo"
+            }
+          ]
+        },
+        {
+          "headline": "Meta thua kháng cáo trước lệnh hạn chế quảng cáo nhắm mục tiêu của EU",
+          "meta": "DW · 09/12",
+          "body": [
+            "Toà án cấp cao thứ hai của EU bác đơn của Meta, viện dẫn quy mô và tính xâm phạm của việc xử lý dữ liệu ảnh hưởng hàng triệu người dùng."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/meta-loses-appeal-against-eu-s-ban-on-targeted-advertising/a-80179087"
+            }
+          ]
+        },
+        {
+          "headline": "TikTok là công ty đầu tiên bị phạt theo luật cấm mạng xã hội dưới 16 tuổi của Úc",
+          "meta": "BBC · 09/12",
+          "body": [
+            "Lý do: TikTok không nộp tài liệu khi Úc điều tra các vi phạm luật. Luật này vừa tròn một năm."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked"
+            }
+          ]
+        },
+        {
+          "headline": "Windows 11 bỏ khung WebView2 trong ô tìm kiếm thanh tác vụ",
+          "meta": "Ars Technica · 09/12",
+          "body": [
+            "Microsoft xử lý than phiền nhiều năm về Windows Search: tìm kiếm trên taskbar bỏ lớp vỏ WebView2 và khung xem trước."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/"
+            }
+          ]
+        },
+        {
+          "headline": "Backblaze bị phát hiện gắn pixel theo dõi gửi tên tệp người dùng cho LinkedIn",
+          "meta": "Ars Technica · 09/12",
+          "body": [
+            "Một khách hàng phát hiện pixel theo dõi gửi tên tệp sang LinkedIn; năm 2021 Backblaze cũng từng vô tình gắn pixel Facebook."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
+            }
+          ]
+        },
+        {
+          "headline": "iPhone chiếm một nửa doanh thu smartphone toàn cầu",
+          "meta": "VnExpress · 09/12",
+          "body": [
+            "Theo Counterpoint, doanh thu iPhone quý III/2026 tăng 17% so với cùng kỳ, chiếm 50% tổng doanh thu điện thoại thông minh toàn cầu."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/iphone-chiem-mot-nua-doanh-thu-smartphone-toan-cau-5154261.html"
+            }
+          ]
+        },
+        {
+          "headline": "Google sẽ vận hành máy tính lượng tử tại MIT từ năm 2028",
+          "meta": "Ars Technica · 09/12",
+          "body": [
+            "MIT trả Google một khoản không công bố để xây dựng và vận hành máy."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/"
+            }
+          ]
+        },
+        {
+          "headline": "Kodak hồi sinh vi phim làm bản sao lưu analog, tuổi thọ 500 năm",
+          "meta": "Ars Technica, The Verge · 09/12",
+          "body": [
+            "Vi phim được giới thiệu như lớp dự phòng trước tấn công mạng và mất dữ liệu số."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss"
+            }
+          ]
+        },
+        {
+          "headline": "LibreOffice tăng vọt lượt tải và quyên góp khi châu Âu dè chừng công nghệ Mỹ",
+          "meta": "The Register · 08/12",
+          "body": [
+            "Bài viết được bàn luận sôi nổi trên Hacker News."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "The Register",
+              "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "Khuyến mãi đặc biệt",
+      "title": "Công nghệ · Khuyến mãi đặc biệt",
+      "tags": [
+        "tech",
+        "ai"
+      ],
+      "intro": "",
+      "items": [
+        {
+          "headline": "Google AI Ultra: dùng Gemini 4 ngay trong Amp, OpenCode, Hermes Agent… đến 9/1/2027",
+          "meta": "Google · 09/12",
+          "body": [
+            "Ưu đãi: thí điểm cho thuê bao Google AI Ultra cá nhân một hạn mức riêng hằng tháng để dùng Gemini 4 trong các coding agent bên thứ ba: Amp, fx (Vercel), Hermes Agent, omp, OpenClaw, OpenCode và Pi. Hạn mức này không trừ vào giới hạn trong Antigravity, ứng dụng Gemini hay AI Studio.",
+            "Điều kiện: phải có gói Google AI Ultra (trả phí). Cách nhận: trong phần cài đặt nhà cung cấp mô hình của agent, chọn 'Google AI Ultra plan', đăng nhập tài khoản Google gắn với gói rồi chọn Connect. Hết hạn mức thì có thể gắn Gemini API key và dùng tín dụng API kèm gói. Thời hạn: từ 09/12/2026 đến 09/01/2027."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Google Blog",
+              "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+            }
+          ]
+        },
+        {
+          "headline": "TP.HCM cấp miễn phí hơn 15.000 tài khoản AI cho người dân, học sinh, doanh nghiệp",
+          "meta": "Tuổi Trẻ · 09/12",
+          "body": [
+            "Ưu đãi: tài khoản AI tích hợp nhiều mô hình (thiết kế ảnh, tạo video, viết nội dung, tổng hợp tài liệu), nằm trong chương trình 'Vibrant HCMC 2026' với hơn 30 doanh nghiệp tham gia, dịp cuối năm 2026 và Tết 2027.",
+            "Đối tượng: người dân, học sinh, sinh viên và doanh nghiệp tại TP.HCM. Cách nhận: qua ứng dụng Công dân số của TP.HCM. Thời hạn: chưa rõ ngày kết thúc. Lưu ý: giới hạn ở TP.HCM, nên đọc điều khoản dữ liệu trước khi dùng."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/tphcm-cap-mien-phi-hon-15000-tai-khoan-ai-cho-nguoi-dan-lam-sao-de-nhan-100261209160114724.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Xây dựng",
+      "subtitle": "Phần mềm",
+      "title": "Xây dựng · Phần mềm",
+      "tags": [
+        "construction"
+      ],
+      "intro": "",
+      "items": [
+        {
+          "headline": "Chaos mua Finch, đưa thiết kế mặt bằng tạo sinh bằng AI vào Enscape",
+          "meta": "AEC Magazine · 09/12",
+          "body": [
+            "Finch (Malmö, Thụy Điển) tự động tạo mặt bằng trong khối công trình, phản hồi chỉ tiêu theo thời gian thực; agent Archie lo đặt cửa, kiểm tra tuân thủ, phối hợp thay đổi giữa các căn; xuất mô hình LOD 300 sang phần mềm BIM.",
+            "Chaos nhắm tích hợp với Enscape vào quý II/2027; hơn 130.000 dự án đã làm bằng Finch ở trên 70 nước. Giá trị thương vụ không công bố."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "AEC Magazine",
+              "url": "https://aecmag.com/cad/chaos-acquires-finch-to-expand-into-ai-driven-architectural-design/"
+            }
+          ]
+        },
+        {
+          "headline": "Alice Agent chuyển từ phân tích sang trực tiếp sửa tiến độ thi công",
+          "meta": "AEC Magazine · 09/12",
+          "body": [
+            "Agent trong nền tảng lập tiến độ tạo sinh của Alice Technologies giờ có thể soạn thay đổi hàng loạt từ câu lệnh tự nhiên (ví dụ tăng dần tổ đội cốp pha trong bốn tuần, tạo lịch làm việc thay thế), sau khi nhập tiến độ Primavera P6 hoặc MS Project.",
+            "Agent đưa ra kế hoạch rà soát liệt kê từng thao tác và lý do; không thay đổi nào được áp dụng khi kỹ sư kế hoạch chưa duyệt."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "AEC Magazine",
+              "url": "https://aecmag.com/project-management/alice-agent-moves-from-analysing-schedules-to-editing-them/"
+            }
+          ]
+        },
+        {
+          "headline": "Cựu PM SketchUp tự viết kernel hình học mã nguồn mở cho kiến trúc",
+          "meta": "AEC Magazine · 09/12",
+          "body": [
+            "John Bacus, 18 năm làm product manager SketchUp, phát hành Commonplace Kernel 0.1 (giấy phép Apache 2.0): kernel bề mặt chính xác viết bằng TypeScript, khoảng 281.000 dòng mã và 214.000 dòng kiểm thử, làm trong khoảng một năm cùng các AI coding agent.",
+            "Bài viết cho rằng điều này có thể làm thay đổi bài toán chi phí phát triển phần mềm CAD."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "AEC Magazine",
+              "url": "https://aecmag.com/cad/the-one-man-geometry-kernel/"
+            }
+          ]
+        },
+        {
+          "headline": "HP ra máy trạm AI cấp tới 160 GB bộ nhớ cho GPU, bổ sung skill MCP cho CAD",
+          "meta": "AEC Magazine · 09/12",
+          "body": [
+            "HP Z2 Mini G3a và ZBook Ultra G3a 16 inch có thể cấp tới 160 GB cho GPU để chạy CAD, LLM và máy chủ MCP trên cùng một thiết bị."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "AEC Magazine",
+              "url": "https://aecmag.com/workstations/hp-expands-ai-workstation-range-and-builds-out-mcp-cad-skills/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Bóng đá",
+      "subtitle": "",
+      "title": "Bóng đá",
+      "tags": [
+        "football"
+      ],
+      "intro": "",
+      "items": [
+        {
+          "headline": "Real Madrid thắng Arsenal 4-2 tại Emirates, Mbappé phá kỷ lục của Messi",
+          "meta": "Al Jazeera, BBC Sport · 10/12",
+          "body": [
+            "Real ghi bốn bàn trong hiệp một, Mbappé lập cú đúp, phá một kỷ lục Champions League của Messi, và Real giành vé vào vòng 16 đội. Arsenal nối dài chuỗi sáu trận không thắng."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal"
+            },
+            {
+              "name": "BBC Sport",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo"
+            }
+          ]
+        },
+        {
+          "headline": "Slavia Prague thắng Bayern 5-3 ngay tại Allianz Arena",
+          "meta": "BBC Sport · 10/12",
+          "body": [
+            "Slavia có chiến thắng đầu tiên ở Champions League sau 19 năm chờ đợi và giữ hy vọng đi tiếp từ vòng phân hạng."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cw772meljzyno"
+            }
+          ]
+        },
+        {
+          "headline": "Porto ngược dòng hạ Liverpool ở Anfield",
+          "meta": "BBC Sport · 10/12",
+          "body": [
+            "Porto ghi hai bàn muộn để lội ngược dòng, giành trọn ba điểm trước Liverpool."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo"
+            }
+          ]
+        },
+        {
+          "headline": "Kết quả Champions League khác: Dortmund 2-1 Inter, Napoli 2-1 Brugge, Man Utd 1-1 Leipzig",
+          "meta": "BBC Sport · 10/12",
+          "body": [
+            "Beier ghi bàn phút bù giờ giúp Dortmund ngược dòng thắng Inter; Højlund và De Bruyne (phạt đền) ghi bàn cho Napoli; Man Utd bị Leipzig cầm hòa ở Old Trafford. Pepi gỡ hòa muộn giúp PSV cầm chân Atlético; AEK Athens hòa kịch tính Galatasaray."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "url": "https://www.bbc.co.uk/sport/football/videos/ck20vdj71v6go"
+            },
+            {
+              "name": "BBC Sport",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cm1j67klpg04o"
+            },
+            {
+              "name": "BBC Sport",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cx1l0975vpe6o"
+            },
+            {
+              "name": "BBC Sport",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cwyvd19p94geo"
+            }
+          ]
+        },
+        {
+          "headline": "Christian Eriksen giải nghệ ở tuổi 34",
+          "meta": "Tuổi Trẻ, BBC Sport · 09/12",
+          "body": [
+            "Cựu tiền vệ Man United khép lại sự nghiệp 16 năm, vài tháng sau lần thứ hai đổ gục trên sân."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/eriksen-chinh-thuc-giai-nghe-o-tuoi-34-sau-bien-co-benh-tim-100261209200759649.htm"
+            },
+            {
+              "name": "BBC Sport",
+              "url": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o"
+            }
+          ]
+        },
+        {
+          "headline": "Nhà đầu tư Ả Rập Xê Út thăm dò mua Man Utd, định giá có thể tới 10 tỷ USD",
+          "meta": "VnExpress · 09/12",
+          "body": [
+            "Các cuộc thảo luận mới ở mức sơ bộ."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/nha-dau-tu-arab-saudi-tham-do-mua-man-utd-5154411.html"
+            }
+          ]
+        },
+        {
+          "headline": "CLB Công an TP.HCM hòa đáng tiếc trên sân Singapore",
+          "meta": "Tuổi Trẻ · 09/12",
+          "body": [
+            "Olaha Mạnh Đức ghi bàn nhưng đội bóng không giữ được chiến thắng trước Á quân Singapore; HLV Phùng Thanh Phương tiếc vì đội bỏ lỡ nhiều cơ hội."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/clb-cong-an-tphcm-hoa-dang-tiec-tai-singapore-du-olaha-manh-duc-ghi-ban-100261209213129457.htm"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/cong-an-tp-hcm-roi-chien-thang-truoc-a-quan-singapore-5154381.html"
+            }
+          ]
+        },
+        {
+          "headline": "HLV Norwich Clement được chẩn đoán ung thư",
+          "meta": "BBC Sport · 09/12",
+          "body": [
+            "Norwich City thông báo HLV trưởng Clement mắc ung thư."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Chính trị",
+      "subtitle": "",
+      "title": "Chính trị",
+      "tags": [
+        "politics"
+      ],
+      "intro": "",
+      "items": [
+        {
+          "headline": "Fed tăng lãi suất lần hai trong năm, lên 4–4,25%",
+          "meta": "Al Jazeera, BBC · 10/12",
+          "body": [
+            "Cục Dự trữ Liên bang Mỹ tăng 0,25 điểm phần trăm ở cuộc họp cuối năm, dù Tổng thống Trump gọi lãi suất cao là 'rất bất công'. Lần tăng trước là tháng 9.",
+            "Chủ tịch Fed Kevin Warsh nói điều kiện tài chính đã thắt chặt với một số doanh nghiệp, hộ gia đình; BBC cho biết Fed phát tín hiệu có thể tăng tiếp trong năm 2027."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo"
+            }
+          ]
+        },
+        {
+          "headline": "Tổng Bí thư, Chủ tịch nước Tô Lâm hội đàm với Tổng thống Tajikistan",
+          "meta": "Tuổi Trẻ · 09/12",
+          "body": [
+            "Tổng thống Emomali Rahmon thăm chính thức Việt Nam lần đầu sau 27 năm; hai bên ưu tiên hợp tác kinh tế, thương mại, đầu tư và kết nối giao thương với Trung Á."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-don-va-hoi-dam-voi-tong-thong-tajikistan-100261209110542667.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/viet-nam-va-tajikistan-uu-tien-hop-tac-kinh-te-thuong-mai-va-dau-tu-100261209171730198.htm"
+            }
+          ]
+        },
+        {
+          "headline": "APEC thống nhất chủ đề và ba ưu tiên hợp tác cho Năm APEC 2027 tại Việt Nam",
+          "meta": "VnExpress, Tuổi Trẻ · 09/12",
+          "body": [
+            "Các thành viên APEC đã đồng thuận về chủ đề và ba ưu tiên hợp tác cho năm Việt Nam đăng cai."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/apec-dong-thuan-ve-ba-uu-tien-hop-tac-nam-2027-5154309.html"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/thong-nhat-chu-de-va-3-uu-tien-nam-apec-2027-tai-viet-nam-100261209151856773.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Đề nghị kỷ luật nguyên Thứ trưởng Y tế Nguyễn Tri Thức",
+          "meta": "VnExpress · 09/12",
+          "body": [
+            "Ủy ban Kiểm tra Trung ương đề nghị Ban Bí thư kỷ luật ông do vi phạm trong quá trình công tác gây hậu quả rất nghiêm trọng."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/uy-ban-kiem-tra-trung-uong-de-nghi-ky-luat-ong-nguyen-tri-thuc-5154364.html"
+            }
+          ]
+        },
+        {
+          "headline": "Tên lửa Cổ Loa, đạn hành trình Sông Mã ra mắt tại Triển lãm Quốc phòng quốc tế",
+          "meta": "VnExpress · 09/12",
+          "body": [
+            "Nhiều khí tài mang tên Việt như Cổ Loa, Vân Phong, Sông Mã, Tia Chớp lần đầu được giới thiệu. Bên lề triển lãm, Việt Nam và Philippines ký bản ghi nhớ về hỗ trợ hậu cần quốc phòng."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/to-hop-ten-lua-co-loa-dan-hanh-trinh-song-ma-lan-dau-ra-mat-5153391.html"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/viet-nam-philippines-ky-ban-ghi-nho-ve-hop-tac-ho-tro-hau-can-quoc-phong-185261209173829388.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Việt Nam đề nghị sớm hoàn tất thủ tục để ký hiệp định thương mại Việt – Mỹ",
+          "meta": "Tuổi Trẻ · 09/12",
+          "body": [
+            "Việt Nam đề nghị phía Mỹ khẩn trương hoàn tất thủ tục kỹ thuật để sớm ký hiệp định."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/hiep-dinh-thuong-mai-viet-my-viet-nam-de-nghi-khan-truong-hoan-tat-thu-tuc-ky-thuat-som-ky-va-thuc-thi-100261209183540799.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Rubio gọi Zelensky 'vô ơn'; Ukraine thay 50 chỉ huy quân sự",
+          "meta": "BBC, Tuổi Trẻ · 09/12",
+          "body": [
+            "Ngoại trưởng Mỹ phản ứng sau khi ông Zelensky nói chính quyền Trump không muốn Ukraine thắng. Ukraine thay 50 chỉ huy và cho biết cần 163 tỷ USD cho quốc phòng năm 2027; ông Zelensky nói không muốn tiếp tục làm tổng thống khi chiến sự kết thúc."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/ukraine-thay-the-50-chi-huy-quan-su-can-163-ti-usd-cho-nhu-cau-quoc-phong-2027-100261209201100892.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/ong-zelensky-khong-muon-tiep-tuc-lam-tong-thong-sau-khi-chien-su-ket-thuc-100261208233618289.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Cực hữu AfD lần đầu nắm quyền một bang ở Đức từ sau Thế chiến II",
+          "meta": "BBC, DW · 09/12",
+          "body": [
+            "AfD thắng cuộc bỏ phiếu để lãnh đạo bang Saxony-Anhalt; Thủ tướng Merz bị chỉ trích là thất bại về lãnh đạo và tuyên bố sẽ bảo vệ quyền của mọi người, kể cả các nhóm thiểu số."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo"
+            },
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/germany-merz-vows-to-protect-rights-of-everyone-including-minorities/live-80174550"
+            }
+          ]
+        },
+        {
+          "headline": "Lãnh đạo đối lập Azerbaijan Karimli lĩnh 17 năm tù",
+          "meta": "DW · 09/12",
+          "body": [
+            "Toà án Azerbaijan tuyên án lãnh đạo đối lập Ali Karimli 17 năm tù."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095"
+            }
+          ]
+        },
+        {
+          "headline": "Colombia: một người chết trong vụ tấn công drone mà Tổng thống nói nhắm vào ông",
+          "meta": "Al Jazeera · 09/12",
+          "body": [
+            "Tổng thống Colombia cho biết vụ tấn công bằng drone nhắm vào ông; một người thiệt mạng."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him"
+            }
+          ]
+        },
+        {
+          "headline": "Cựu thẩm phán ICC Navi Pillay nhận Nobel Hòa bình tại Oslo",
+          "meta": "DW · 09/12",
+          "body": [
+            "Luật gia Nam Phi được vinh danh vì công lao vận động cho công lý toàn cầu."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/former-icc-judge-pillay-to-collect-nobel-peace-prize-in-oslo/a-80184204"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Văn hoá",
+      "subtitle": "",
+      "title": "Văn hoá",
+      "tags": [
+        "culture"
+      ],
+      "intro": "",
+      "items": [
+        {
+          "headline": "Chiếc 'váy báo thù' của Công nương Diana lập kỷ lục đấu giá",
+          "meta": "BBC, Al Jazeera · 09/12",
+          "body": [
+            "Chiếc váy dạ hội Diana mặc tới bữa tối sau khi Thái tử Charles khi đó công khai thừa nhận ngoại tình được bán tại New York: BBC ghi 5,8 triệu USD, Al Jazeera ghi 7,2 triệu USD và gọi đây là kỷ lục thế giới."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record"
+            }
+          ]
+        },
+        {
+          "headline": "Ngày của Phở 12–13/12: hơn 100 nhà hàng ở châu Âu cùng hưởng ứng",
+          "meta": "Tuổi Trẻ · 09/12",
+          "body": [
+            "Sự kiện năm nay có nhiều món phở lạ như phở sâm Ngọc Linh, phở bê miệt vườn, phở gà tre; nhiều khách sạn lâu đời ở TP.HCM tham gia."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/hon-100-nha-hang-o-chau-au-huong-ung-ngay-cua-pho-100261208114730187.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/lam-moi-trai-nghiem-truyen-thong-nao-cung-hen-nhau-vao-ngay-cua-pho-12-12-100261207092816142.htm"
+            }
+          ]
+        },
+        {
+          "headline": "100 năm ngày sinh nhà văn Sơn Nam, 'ông già Nam Bộ'",
+          "meta": "Tuổi Trẻ · 09/12",
+          "body": [
+            "Báo Tuổi Trẻ nhắc lại một nhà văn chính trực, trọng nghĩa tình của Nam Bộ."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/100-nam-ngay-sinh-nha-van-son-nam-nho-ong-gia-nam-bo-chinh-truc-trong-nghia-tinh-100261206135248222.htm"
+            }
+          ]
+        },
+        {
+          "headline": "60.000 khách tới Lễ hội Đèn lồng quốc tế Hội An trong 4 ngày",
+          "meta": "Tuổi Trẻ, VnExpress · 09/12",
+          "body": [
+            "VnExpress cũng kể chuyện người đưa đèn lồng Hội An đi khắp thế giới."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/60-ngan-khach-toi-le-hoi-den-long-quoc-te-hoi-an-chi-trong-4-ngay-100261207162147593.htm"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/nguoi-dua-den-long-hoi-an-di-khap-the-gioi-5153029.html"
+            }
+          ]
+        },
+        {
+          "headline": "Công nghiệp văn hoá đặt mục tiêu tăng trưởng từ 12% trở lên năm 2027",
+          "meta": "Tuổi Trẻ · 09/12",
+          "body": [
+            "Phó Thủ tướng đặt mục tiêu công nghiệp văn hoá tăng trưởng từ 12% trở lên trong năm 2027."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/pho-thu-tuong-nam-2027-cong-nghiep-van-hoa-phan-dau-tang-truong-tu-12-tro-len-100261207142209201.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Đạo diễn Lê Hoàng: 'Khán giả ra rạp xem con người, AI khó thay thế'",
+          "meta": "Tuổi Trẻ · 09/12",
+          "body": [
+            "Ông cho rằng điều khán giả tìm khi ra rạp là con người, thứ AI khó thay thế."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/dao-dien-le-hoang-khan-gia-ra-rap-xem-con-nguoi-ai-kho-thay-the-100261209190310121.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Trailer 'Spaceballs: The New One' giễu Star Wars, Dune, Avatar",
+          "meta": "Ars Technica · 09/12",
+          "body": [
+            "Teaser phần mới của phim hài kinh điển Mel Brooks nhại lại các thương hiệu khoa học viễn tưởng lớn."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Đời sống",
+      "subtitle": "",
+      "title": "Đời sống",
+      "tags": [
+        "lifestyle"
+      ],
+      "intro": "",
+      "items": [
+        {
+          "headline": "Thời tiết 10/12: miền Nam oi bức dù đang tháng 12",
+          "meta": "Tuổi Trẻ · 10/12",
+          "body": [
+            "Cùng lúc, mùa đông ấm bất thường khiến dâu tây giảm năng suất, rau củ kém mã."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/thoi-tiet-hom-nay-10-12-mien-nam-nong-oi-buc-du-dang-thang-12-100261209170337798.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/dau-tay-giam-nang-suat-rau-cu-kem-ma-trong-mua-dong-am-bat-thuong-100261209181509642.htm"
+            }
+          ]
+        },
+        {
+          "headline": "TP.HCM: tiếp tục miễn phí xe buýt năm 2027, hỗ trợ 100% BHYT cho người 60–dưới 65 tuổi",
+          "meta": "Tuổi Trẻ · 09/12",
+          "body": [
+            "HĐND TP.HCM thông qua 111 nghị quyết ở kỳ họp cuối năm, gồm mở rộng nhóm được trợ giúp xã hội và hỗ trợ đến 35 triệu đồng/hộ lắp điện mặt trời mái nhà."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/tphcm-tiep-tuc-mien-phi-di-xe-buyt-nam-2027-100261209144503416.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/tphcm-ho-tro-100-muc-dong-bhyt-cho-nguoi-tu-du-60-tuoi-den-duoi-65-tuoi-100261209164559438.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/hdnd-tphcm-thong-qua-111-nghi-quyet-tai-ky-hop-cuoi-nam-100261209165804907.htm"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/tphcm-ho-tro-den-35-trieu-dong-ho-lap-dien-mat-troi-mai-nha-185261209154800071.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Từ 1/3/2027, người tự nguyện nhận tội có thể được xử dưới khung hình phạt",
+          "meta": "Tuổi Trẻ · 09/12",
+          "body": [
+            "Theo Tuổi Trẻ, quy định này có hiệu lực từ 1/3/2027."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/tu-1-3-2027-nguoi-tu-nguyen-nhan-toi-co-the-duoc-xu-duoi-khung-hinh-phat-100261209171618273.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Đăng ký nghĩa vụ quân sự được làm trực tuyến",
+          "meta": "Thanh Niên, Tuổi Trẻ · 09/12",
+          "body": [
+            "Chính phủ ban hành quy định mới về đăng ký nghĩa vụ quân sự."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/co-the-dang-ky-nghia-vu-quan-su-truc-tuyen-185261209153151863.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/chinh-phu-quy-dinh-moi-ve-dang-ky-nghia-vu-quan-su-100261209113054607.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Ấn Độ: virus Nipah làm 5 người chết, gần 700 người bị cách ly",
+          "meta": "Al Jazeera · 09/12",
+          "body": [
+            "Giới chức nghi ổ dịch bắt nguồn từ đồ uống có cồn nhiễm bẩn tại một buổi tụ tập."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india"
+            }
+          ]
+        },
+        {
+          "headline": "Tháng 11 nóng kỷ lục, khoảng 1 tỷ người bị ảnh hưởng",
+          "meta": "Thanh Niên · 09/12",
+          "body": [
+            "Theo Thanh Niên, tháng 11/2026 nóng kỷ lục, ảnh hưởng tới khoảng 1 tỷ người trên thế giới."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/thang-11-nong-ky-luc-khoang-1-ti-nguoi-tren-the-gioi-bi-anh-huong-185261209185740797.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Thảo Cầm Viên 'làm nail' cho voi, đánh răng cho hà mã",
+          "meta": "VnExpress · 09/12",
+          "body": [
+            "Một ngày chăm sóc voi, hà mã ở Thảo Cầm Viên Sài Gòn."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/lam-nail-cho-voi-danh-rang-cho-ha-ma-o-thao-cam-vien-5154283.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer_note": "Báo được tổng hợp từ các nguồn công khai sáng 10/12/2026 (giờ VN). Mọi con số, trích dẫn lấy từ nguồn ghi kèm; số sao GitHub lấy từ GitHub API tại thời điểm tra cứu."
+}
