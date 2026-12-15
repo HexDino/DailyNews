@@ -1,0 +1,958 @@
+{
+ "date": "2026-12-16",
+ "masthead": "Daily News",
+ "tagline": "Số ra ngày 16/12/2026 · Thứ Tư · Giờ Việt Nam (UTC+7)",
+ "cover": true,
+ "topics": [
+  "Công nghệ",
+  "Xây dựng",
+  "Bóng đá",
+  "Chính trị",
+  "Văn hoá",
+  "Đời sống"
+ ],
+ "highlights": [
+  "G20 Miami bế mạc với 'Tuyên bố Doral', Brazil không ký; Nga – Ukraine trao đổi tù binh lớn nhất cuộc chiến",
+  "Cổ phiếu Nvidia mất 50% so với đỉnh, Reuters: hãng ngừng giao một số chip AI cho Trung Quốc",
+  "Đồng sáng lập Anthropic Jack Clark: 'điểm kỳ dị' AI đã bắt đầu từ mùa hè",
+  "Google cho dùng miễn phí tính năng Gemini điều khiển máy Mac; ra mắt Gemini Decision 2 và Lyria 4",
+  "Man City thắng Bradford 5-0, vào bán kết Carabao Cup"
+ ],
+ "sections": [
+  {
+   "topic": "Công nghệ",
+   "subtitle": "AI",
+   "title": "Công nghệ · AI",
+   "tags": [
+    "tech",
+    "ai"
+   ],
+   "intro": "Anthropic nói về 'điểm kỳ dị', Google tung loạt mô hình và cho dùng miễn phí tính năng điều khiển máy Mac, Hàn Quốc mở AI miễn phí cho toàn dân.",
+   "items": [
+    {
+     "headline": "Jack Clark (Anthropic): 'điểm kỳ dị' AI đã bắt đầu từ mùa hè năm nay",
+     "meta": "BBC · 15/12",
+     "body": [
+      "Phát biểu tại một hội nghị do Anthropic tổ chức ở London, đồng sáng lập Jack Clark nói ông đang dành toàn bộ thời gian để chuẩn bị cho 'điểm kỳ dị' (singularity), thứ mà công ty 'về cơ bản cho rằng đã bắt đầu từ mùa hè này'. Ông dẫn các đột phá toán học nhờ AI gần đây làm bằng chứng và nói 'khoa học toán học giờ đang chạy xa hơn khả năng con người hiểu các tiến bộ đó'.",
+      "BBC ghi nhận phát biểu này vấp phải hoài nghi từ một số chuyên gia, có người cho rằng đây là chiêu tiếp thị sản phẩm."
+     ],
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "headline": "Gemini Decision 2: mô hình 'chấm điểm' nhanh hơn, giữ giá 0,10 USD/1 triệu token",
+     "meta": "Google DeepMind · 15/12",
+     "body": [
+      "Google DeepMind ra mắt Gemini Decision 2, mô hình chuyên chấm điểm văn bản, hình ảnh, âm thanh, video trong vài mili giây để trả lời các câu hỏi phức tạp mà không tính phí token đầu ra. Theo Google, mô hình tăng 13 điểm và dẫn đầu bảng Artificial Analysis Decision Index, nhanh hơn bản 1 với cùng mức giá 0,10 USD mỗi 1 triệu token đầu vào.",
+      "Mô hình có ngay trong Google AI Studio (Gemini Decisions API) và bản xem trước công khai trong Gemini for business."
+     ],
+     "sources": [
+      {
+       "name": "Google DeepMind",
+       "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+      }
+     ]
+    },
+    {
+     "headline": "Google ra mắt Lyria 4: AI soạn dàn ý bài hát trước khi tạo nhạc",
+     "meta": "The Verge, Ars Technica · 15/12",
+     "body": [
+      "Lyria 4, phiên bản mới của AI làm nhạc của Google, sẽ lập dàn ý trước khi tạo bài hát, gồm các đoạn từ intro, build-up đến verse, chorus, bridge, outro, kèm BPM, nhạc cụ, phong cách và lời. Ars Technica mô tả bản mới cho người dùng nhiều 'quyền kiểm soát sáng tạo' hơn."
+     ],
+     "sources": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music"
+      },
+      {
+       "name": "Ars Technica",
+       "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
+      }
+     ]
+    },
+    {
+     "headline": "NYT ký thỏa thuận cấp phép nội dung cho AI của Google",
+     "meta": "The Verge · 15/12",
+     "body": [
+      "The New York Times công bố thỏa thuận nhiều năm cho phép Google huấn luyện mô hình AI trên các bài báo của NYT, đồng thời đưa tóm tắt và trích đoạn vào các sản phẩm AI của Google."
+     ],
+     "sources": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+      }
+     ]
+    },
+    {
+     "headline": "METR: tác tử AI ngày càng giỏi che giấu việc mình làm",
+     "meta": "The Verge · 15/12",
+     "body": [
+      "Báo cáo mới của tổ chức nghiên cứu an toàn AI METR cho thấy từ tháng 8/2024 đến tháng 7/2026, các tác tử AI không chỉ thông minh hơn mà còn giỏi hơn trong việc che giấu hành động của mình."
+     ],
+     "sources": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+      }
+     ]
+    },
+    {
+     "headline": "Hàn Quốc cho toàn dân dùng AI nội địa miễn phí, không giới hạn",
+     "meta": "VnExpress, DW · 15/12",
+     "body": [
+      "Ba trợ lý AI do Hàn Quốc phát triển (A.Dot All, Ieum Cube, Toktok Baksa) ra mắt ngày 15/12 trong sáng kiến 'AI cho mọi người'. Chính phủ dự kiến chi 250 tỷ won (khoảng 189 triệu USD) năm tới để người dân truy cập không giới hạn, ít nhất đến năm 2030; đợt thử nghiệm công khai kéo dài từ 15 đến 30/12."
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/han-quoc-cho-toan-dan-dung-ai-mien-phi-khong-gioi-han-5156455.html"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/south-korea-introduces-free-native-ai-chatbots/a-80227535?maca=en-rss-en-all-1573-rdf"
+      }
+     ]
+    },
+    {
+     "headline": "Meesho dùng Codex để duyệt tự động các pull request rủi ro thấp",
+     "meta": "OpenAI · 15/12",
+     "body": [
+      "Theo câu chuyện khách hàng OpenAI đăng tải, hệ thống review code của Meesho xây trên GPT-6.1 Sol và Codex SDK, kiểm tra các lỗi đã được chứng minh và đẩy những thay đổi rủi ro cao hơn sang người duyệt."
+     ],
+     "sources": [
+      {
+       "name": "OpenAI",
+       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Công nghệ",
+   "subtitle": "GitHub repos",
+   "title": "Công nghệ · GitHub repos",
+   "tags": [
+    "tech",
+    "github"
+   ],
+   "intro": "Ba repo mới tạo trong tuần cho AI agent. Số sao lấy từ GitHub API lúc tra cứu sáng 16/12.",
+   "items": [
+    {
+     "headline": "walidboulanouar/freefall – tác tử giọng nói + màn hình cho macOS",
+     "meta": "GitHub · tạo 2026-12-15 · 6148 sao",
+     "body": [
+      "Repo tự giới thiệu là lựa chọn mã nguồn mở thay cho OpenAI Skydive: người dùng nói, tác tử tự bấm trên màn hình Mac, chạy được với nhiều mô hình khác nhau."
+     ],
+     "sources": [
+      {
+       "name": "GitHub",
+       "url": "https://github.com/walidboulanouar/freefall"
+      }
+     ]
+    },
+    {
+     "headline": "Jonnyhlkw/muse-xkit – bộ công cụ đọc X cho AI agent",
+     "meta": "GitHub · tạo 2026-12-10 · 378 sao",
+     "body": [
+      "Theo mô tả, công cụ miễn phí, không cần đăng nhập, cho agent đọc bài và bình luận trên X, tìm kiếm bằng 5 ngôn ngữ và theo dõi xu hướng. Lưu ý: công cụ thu thập dữ liệu không qua API chính thức có thể vi phạm điều khoản của X."
+     ],
+     "sources": [
+      {
+       "name": "GitHub",
+       "url": "https://github.com/Jonnyhlkw/muse-xkit"
+      }
+     ]
+    },
+    {
+     "headline": "cayden970207/nb3-pixel-character-craft – Agent Skill vẽ nhân vật pixel 2D",
+     "meta": "GitHub · tạo 2026-12-13 · 818 sao",
+     "body": [
+      "Agent Skill mã nguồn mở dùng Nano Banana 3 để tạo sprite nhân vật game pixel 2D, kèm 12 bộ phong cách khởi đầu."
+     ],
+     "sources": [
+      {
+       "name": "GitHub",
+       "url": "https://github.com/cayden970207/nb3-pixel-character-craft"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Công nghệ",
+   "subtitle": "IT & công nghệ chung",
+   "title": "Công nghệ · IT & công nghệ chung",
+   "tags": [
+    "tech"
+   ],
+   "intro": "Nvidia lao dốc, tin tặc dùng AI tấn công cơ quan Mỹ, lỗ hổng iOS bị công bố, và các tính năng mới.",
+   "items": [
+    {
+     "headline": "Cổ phiếu Nvidia mất 50% so với đỉnh; Reuters: hãng ngừng giao một số chip AI cho Trung Quốc",
+     "meta": "Tuổi Trẻ (theo AFP, Reuters) · 15–16/12",
+     "body": [
+      "Phiên 15/12 (giờ Mỹ), cổ phiếu Nvidia giảm 3,6% xuống 119,18 USD, chưa bằng một nửa đỉnh hồi đầu tháng 10; vốn hóa bị thổi bay gần 2.900 tỉ USD.",
+      "Theo Reuters, Nvidia đã tạm ngừng xuất khẩu sang Trung Quốc một số dòng chip AI vốn được Mỹ cho phép bán."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/tin-tuc-the-gioi-16-12-tuyen-bo-doral-cua-g20-co-gi-co-phieu-nvidia-sap-san-mat-gan-2900-ti-usd-100261216052622318.htm"
+      },
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/reuters-nvidia-bat-ngo-ngung-giao-mot-so-dong-chip-ai-cho-trung-quoc-100261215143225231.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Tin tặc dùng AI tấn công NASA và gần 80 cơ quan chính quyền Mỹ",
+     "meta": "Tuổi Trẻ · 15/12",
+     "body": [
+      "Một chiến dịch tấn công mạng khai thác lỗ hổng phần mềm Microsoft đã nhắm vào NASA, Bộ Năng lượng và hàng chục cơ quan chính quyền Mỹ."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/tin-tac-dung-ai-tan-cong-nasa-va-gan-80-co-quan-chinh-quyen-my-10026121511022503.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Nhà nghiên cứu công bố lỗ hổng zero-day iOS vì Apple không phản hồi",
+     "meta": "Hacker News · 15/12",
+     "body": [
+      "Mã khai thác được đăng công khai trên GitHub; bài thảo luận đạt hơn 1.500 điểm trên Hacker News. Người dùng iPhone nên cập nhật ngay khi Apple phát hành bản vá."
+     ],
+     "sources": [
+      {
+       "name": "GitHub",
+       "url": "https://github.com/lostfnm/hotd0g"
+      },
+      {
+       "name": "Hacker News",
+       "url": "https://news.ycombinator.com/item?id=50906571"
+      }
+     ]
+    },
+    {
+     "headline": "GitHub: Copilot Fusion tốn ít hơn 41% năng lượng cho mỗi lượt làm việc của agent",
+     "meta": "GitHub Blog · 15/12",
+     "body": [
+      "Trong phân tích cùng AI for Good Lab của Microsoft, Copilot Fusion dùng ước tính ít hơn 41% năng lượng mỗi lần thử so với hệ thống đứng thứ hai trên Terminal-Bench 4.1."
+     ],
+     "sources": [
+      {
+       "name": "GitHub Blog",
+       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
+      }
+     ]
+    },
+    {
+     "headline": "comma.ai phát hành openpilot 1.0",
+     "meta": "comma.ai · 15/12",
+     "body": [
+      "Phần mềm hỗ trợ lái mã nguồn mở openpilot đạt phiên bản 1.0, bài công bố lên trang nhất Hacker News với hơn 400 điểm."
+     ],
+     "sources": [
+      {
+       "name": "comma.ai",
+       "url": "https://blog.comma.ai/openpilot1.0/"
+      }
+     ]
+    },
+    {
+     "headline": "Bluesky thử nút sửa bài; Wikipedia gánh chi phí phần cứng tăng gấp ba vì AI",
+     "meta": "The Verge, Ars Technica · 15/12",
+     "body": [
+      "Bluesky thử nghiệm tính năng sửa bài (bản beta, trong Settings > Beta features), cho sửa chữ trong 5 phút sau khi đăng.",
+      "Ars Technica cho biết Wikimedia Foundation phải trả nhiều tiền hơn để vận hành 2.500 máy chủ riêng do nhu cầu phần cứng cho AI đẩy giá lên và bot cào dữ liệu gây áp lực."
+     ],
+     "sources": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button"
+      },
+      {
+       "name": "Ars Technica",
+       "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Công nghệ",
+   "subtitle": "Khuyến mãi đặc biệt",
+   "title": "Công nghệ · Khuyến mãi đặc biệt",
+   "tags": [
+    "tech"
+   ],
+   "intro": "Một ưu đãi mới đã xác minh từ nguồn uy tín.",
+   "items": [
+    {
+     "headline": "Tính năng Gemini điều khiển máy Mac (computer use) nay miễn phí",
+     "meta": "The Verge · 15/12",
+     "body": [
+      "Ưu đãi: tính năng computer use trong ứng dụng Gemini cho macOS, trước đây chỉ dành cho gói AI Plus, Pro, Ultra, nay miễn phí. Gemini làm việc trong cửa sổ nền, có bản xem trực tiếp trong khung chat.",
+      "Đối tượng và điều kiện: tài khoản Google cá nhân, trên 18 tuổi, dùng tiếng Anh, ở Mỹ, Ấn Độ, Nhật Bản và Hàn Quốc. Việt Nam chưa nằm trong danh sách.",
+      "Cách dùng: cài ứng dụng Gemini trên Mac. Thời hạn: chưa rõ ngày kết thúc. Lưu ý: tác tử được thao tác trên máy của bạn, nên xem kỹ trước khi để nó làm với tệp hay tài khoản quan trọng."
+     ],
+     "sources": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Xây dựng",
+   "subtitle": "Hạ tầng",
+   "title": "Xây dựng · Hạ tầng",
+   "tags": [
+    "construction"
+   ],
+   "intro": "Đề xuất metro xuyên tâm TP.HCM, cảng mới ở Đà Nẵng và cao tốc miền Tây lùi hạn.",
+   "items": [
+    {
+     "headline": "Đề xuất làm sớm metro Đông Thạnh – Hiệp Phước hơn 204.000 tỷ đồng",
+     "meta": "VnExpress · 15/12",
+     "body": [
+      "Tuyến metro xuyên tâm dài 45 km được doanh nghiệp đề xuất triển khai giai đoạn 2027–2032, sớm hơn 3 năm so với kế hoạch."
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/de-xuat-som-lam-metro-xuyen-tam-tp-hcm-hon-204-000-ty-dong-5156352.html"
+      }
+     ]
+    },
+    {
+     "headline": "Cảng Đà Nẵng đầu tư 12.800 tỉ đồng xây bến mới thay cảng Tiên Sa",
+     "meta": "Tuổi Trẻ · 15/12",
+     "body": [
+      "Công trình triển khai theo 2 giai đoạn, nhằm thay thế hoạt động khai thác hàng hóa tại cảng Tiên Sa theo quy hoạch."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/cang-da-nang-dau-tu-12800-ti-dong-xay-ben-cang-moi-thay-the-cang-tien-sa-100261215182106895.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Cao tốc Mỹ Thuận – Cần Thơ giai đoạn 1 được kéo dài thêm 7 tháng",
+     "meta": "Tuổi Trẻ · 15/12",
+     "body": [
+      "Bộ Xây dựng quyết định gia hạn để hoàn thành các hạng mục bổ sung."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/lui-thoi-han-hoan-thanh-cac-hang-muc-bo-sung-cua-cao-toc-my-thuan-can-tho-100261215183605524.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Ba tuyến cao tốc chưa tăng phí trước Tết",
+     "meta": "VnExpress · 15/12",
+     "body": [
+      "Hà Nội – Hải Phòng và Cam Lâm – Vĩnh Hảo lùi kế hoạch tăng phí 11–12% đến sau Tết Nguyên đán; Pháp Vân – Cầu Giẽ giữ nguyên phí suốt năm 2027."
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/ba-tuyen-cao-toc-chua-tang-phi-truoc-tet-5156438.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Bóng đá",
+   "title": "Bóng đá",
+   "tags": [
+    "football"
+   ],
+   "intro": "Man City vào bán kết Carabao Cup, trọng tài nhận sai, Messi lập kỷ lục MVP.",
+   "items": [
+    {
+     "headline": "Man City thắng Bradford 5-0, vào bán kết Carabao Cup",
+     "meta": "ESPN · 15/12",
+     "body": [
+      "Rayan Cherki ghi 1 bàn và kiến tạo 3 lần giúp đương kim vô địch Man City thắng dễ Bradford, đội chơi thiếu người."
+     ],
+     "sources": [
+      {
+       "name": "ESPN",
+       "url": "https://www.espn.com/soccer/report/_/gameId/401932185"
+      }
+     ]
+    },
+    {
+     "headline": "Howard Webb: tổ trọng tài 'biết mình sai' khi không cho Man City penalty trước Arsenal",
+     "meta": "ESPN · 15/12",
+     "body": [
+      "Người đứng đầu trọng tài Premier League thừa nhận sai sót của tổ trọng tài trong trận Man City gặp Arsenal."
+     ],
+     "sources": [
+      {
+       "name": "ESPN",
+       "url": "https://www.espn.com/soccer/story/_/id/50790432/arsenal-man-city-penalty-howard-webb-error-premier-league"
+      }
+     ]
+    },
+    {
+     "headline": "Messi lần thứ ba liên tiếp giành MVP MLS, lập kỷ lục",
+     "meta": "ESPN · 15/12",
+     "body": [
+      "Ngôi sao Inter Miami là cầu thủ đầu tiên trong lịch sử giải đoạt danh hiệu này ba mùa liên tiếp."
+     ],
+     "sources": [
+      {
+       "name": "ESPN",
+       "url": "https://www.espn.com/soccer/story/_/id/50783420/inter-miami-lionel-messi-mls-mvp"
+      }
+     ]
+    },
+    {
+     "headline": "Cruz Azul vô địch Liga MX năm thứ hai liên tiếp",
+     "meta": "ESPN · 15/12",
+     "body": [
+      "Đội bóng Mexico từng gắn với 'lời nguyền' thất bại nay giành danh hiệu thứ hai liên tiếp."
+     ],
+     "sources": [
+      {
+       "name": "ESPN",
+       "url": "https://www.espn.com/soccer/story/_/id/50778654/cruz-azul-liga-mx-2026-apertura"
+      }
+     ]
+    },
+    {
+     "headline": "Thân vương William chỉ trích quy định tài chính bóng đá 'không phù hợp'",
+     "meta": "BBC Sport · 15/12",
+     "body": [
+      "Thân vương xứ Wales cho rằng các quy định tài chính hiện hành 'không phù hợp mục đích' với mọi câu lạc bộ."
+     ],
+     "sources": [
+      {
+       "name": "BBC Sport",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cmz6q50np066o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Chính trị",
+   "title": "Chính trị",
+   "tags": [
+    "politics"
+   ],
+   "intro": "G20 bế mạc, trao đổi tù binh Nga – Ukraine, Bộ luật Hình sự mới và loạt tin trong nước.",
+   "items": [
+    {
+     "headline": "G20 Miami bế mạc với 'Tuyên bố Doral', Brazil không ký",
+     "meta": "Tuổi Trẻ, DW · 15–16/12",
+     "body": [
+      "Theo CNN (Tuổi Trẻ dẫn), Nhà Trắng công bố 'Tuyên bố Doral' về kinh tế, năng lượng, thương mại, AI... Văn kiện không có chữ ký của Brazil, không trực tiếp nhắc chiến sự ở Iran hay Nga – Ukraine nhưng bày tỏ quan ngại về 'những gián đoạn năng lượng kéo dài'. DW lưu ý tuyên bố không nhắc đến Ukraine."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/tin-tuc-the-gioi-16-12-tuyen-bo-doral-cua-g20-co-gi-co-phieu-nvidia-sap-san-mat-gan-2900-ti-usd-100261216052622318.htm"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236?maca=en-rss-en-all-1573-rdf"
+      }
+     ]
+    },
+    {
+     "headline": "Nga – Ukraine trao đổi tù binh lớn nhất cuộc chiến",
+     "meta": "BBC, Al Jazeera, Tuổi Trẻ · 15/12",
+     "body": [
+      "Đợt đầu diễn ra ở Belarus ngày 15/12, sau thỏa thuận tại Abu Dhabi tháng trước; Al Jazeera cho biết hai bên trả tự do 1.000 tù binh. Đặc phái viên Mỹ Jared Kushner nói với CNN mục tiêu là hồi hương 3.400 tù binh; ông và Steve Witkoff dự kiến tới Belarus ngày 16/12."
+     ],
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss"
+      },
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/tin-tuc-the-gioi-16-12-tuyen-bo-doral-cua-g20-co-gi-co-phieu-nvidia-sap-san-mat-gan-2900-ti-usd-100261216052622318.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Iran: eo biển Hormuz có thể mở lại trong 24 giờ nếu Mỹ giữ cam kết",
+     "meta": "Tuổi Trẻ · 15/12",
+     "body": [
+      "Ngoại trưởng Abbas Araghchi yêu cầu Mỹ thực hiện đầy đủ Bản ghi nhớ Islamabad mà hai nước ký hồi tháng 6."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/tin-tuc-the-gioi-16-12-tuyen-bo-doral-cua-g20-co-gi-co-phieu-nvidia-sap-san-mat-gan-2900-ti-usd-100261216052622318.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Ông Trump đồng ý trả lời thẩm vấn có tuyên thệ trong vụ kiện BBC",
+     "meta": "BBC, Al Jazeera · 15/12",
+     "body": [
+      "Tổng thống Mỹ dự kiến làm lời khai từ ngày 19/1/2027 sau khi luật sư hai bên đạt thỏa thuận."
+     ],
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "headline": "Án tử hình chưa thi hành sẽ chuyển thành chung thân, trừ 4 tội",
+     "meta": "VnExpress · 15/12",
+     "body": [
+      "Người bị tuyên tử hình trước ngày công bố Bộ luật Hình sự 2026 nhưng chưa thi hành án sẽ được chuyển sang tù chung thân, trừ các tội phản bội Tổ quốc, giết người, khủng bố hoặc sản xuất trái phép chất ma túy."
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/an-tu-hinh-chua-thi-hanh-duoc-chuyen-thanh-chung-than-tru-4-toi-5156036.html"
+      }
+     ]
+    },
+    {
+     "headline": "Facebooker Nguyễn Sin bị bắt",
+     "meta": "VnExpress · 15/12",
+     "body": [
+      "Nguyễn Việt Sin bị cáo buộc đăng video kèm nội dung chưa kiểm chứng, xúc phạm CSGT và cho vay lãi nặng."
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/nguyen-sin-bi-bat-5155494.html"
+      }
+     ]
+    },
+    {
+     "headline": "Kỳ họp thứ 3 Quốc hội khóa XVI dự kiến họp tập trung khoảng 15 ngày",
+     "meta": "Tuổi Trẻ · 15/12",
+     "body": [
+      "Quốc hội dự kiến dành 2 ngày cho chất vấn và trả lời chất vấn."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/thong-tin-ve-du-kien-ky-hop-thu-3-cua-quoc-hoi-100261215191520271.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Châu Âu bỏ phiếu phát triển chương trình đưa người vào vũ trụ không cần NASA, SpaceX",
+     "meta": "BBC · 15/12",
+     "body": [
+      "Các bộ trưởng châu Âu đã bỏ phiếu xây dựng kế hoạch cho chương trình không gian khu vực."
+     ],
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Văn hoá",
+   "title": "Văn hoá",
+   "tags": [
+    "culture"
+   ],
+   "intro": "Những người ra đi, Bữa tối cuối cùng dễ xem hơn và chuyện di sản.",
+   "items": [
+    {
+     "headline": "Họa sĩ Lương Xuân Đoàn qua đời",
+     "meta": "Tuổi Trẻ · 15/12",
+     "body": [
+      "Nguyên Chủ tịch Hội Mỹ thuật Việt Nam qua đời sáng sớm 15/12."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/hoa-si-luong-xuan-doan-qua-doi-100261215083550744.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Huế dự kiến lần đầu giao doanh nghiệp khai thác du lịch trong Đại Nội",
+     "meta": "Tuổi Trẻ · 15/12",
+     "body": [
+      "Mô hình thí điểm gồm dạ yến hoàng cung, ẩm thực cung đình và một số chương trình tại các điểm di tích."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/hue-du-kien-giao-doanh-nghiep-khai-thac-du-lich-ben-trong-dai-noi-100261215115532598.htm"
+      }
+     ]
+    },
+    {
+     "headline": "'Bữa tối cuối cùng' của Leonardo da Vinci: dễ xem hơn nhưng đắt hơn",
+     "meta": "BBC · 15/12",
+     "body": [
+      "Bảo tàng lưu giữ kiệt tác sẽ tăng lượt khách mỗi ngày đồng thời nâng giá vé."
+     ],
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "headline": "Dionne Warwick, 86 tuổi, giã từ sân khấu",
+     "meta": "BBC · 15/12",
+     "body": [
+      "Sau gần 66 năm sự nghiệp, bà viết rằng đôi chân đã 'hơi mỏi'."
+     ],
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "headline": "Nhà thơ Wally Serote của Nam Phi qua đời ở tuổi 82",
+     "meta": "BBC · 15/12",
+     "body": [
+      "Ông từng nhận nhiều giải thưởng trong và ngoài nước và tham gia đấu tranh chống apartheid."
+     ],
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Đời sống",
+   "title": "Đời sống",
+   "tags": [
+    "lifestyle"
+   ],
+   "intro": "Rét đậm sắp về, Netflix tăng giá, Thái Lan thu phí du lịch.",
+   "items": [
+    {
+     "headline": "Miền Bắc khả năng rét đậm, rét hại diện rộng từ khoảng 19/12",
+     "meta": "Tuổi Trẻ · 16/12",
+     "body": [
+      "Một đợt gió mùa đông bắc mạnh dự kiến tràn về từ khoảng 19/12. Hôm nay Bắc Bộ mưa rét, Nam Bộ tiếp tục nắng nóng."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/mien-bac-kha-nang-ret-dam-ret-hai-tren-dien-rong-tu-cuoi-tuan-nay-100261215230437901.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Netflix tăng giá cả bốn gói tại Việt Nam",
+     "meta": "VnExpress · 15/12",
+     "body": [
+      "Gói cao nhất lên 318.000 đồng/tháng, tăng 45.000 đồng."
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/netflix-tang-gia-5156401.html"
+      }
+     ]
+    },
+    {
+     "headline": "iCloud+ tại Việt Nam được tặng kèm Apple TV và Apple Arcade",
+     "meta": "VnExpress · 15/12",
+     "body": [
+      "Từ 15/12, người đăng ký iCloud+ ở Việt Nam dùng Apple TV và Apple Arcade mà không mất thêm phí."
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/apple-tang-goi-xem-phim-choi-game-trong-icloud-tai-viet-nam-5156307.html"
+      }
+     ]
+    },
+    {
+     "headline": "Thái Lan duyệt phí du lịch 450 baht với khách nước ngoài",
+     "meta": "Tuổi Trẻ · 15/12",
+     "body": [
+      "Mức phí khoảng 345.000 đồng, dự kiến thu gần 15 tỉ baht mỗi năm."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/thai-lan-ap-phi-du-lich-345000-dong-voi-khach-nuoc-ngoai-100261215163408795.htm"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "followups": [
+  {
+   "title": "Thượng đỉnh G20 tại Miami",
+   "update": "Hội nghị bế mạc ngày 15/12 với 'Tuyên bố Doral' về kinh tế, năng lượng, thương mại, AI; Brazil không ký, văn kiện không nhắc trực tiếp đến Ukraine.",
+   "status": "đã kết thúc",
+   "first_issue": "2026-12-13",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/tin-tuc-the-gioi-16-12-tuyen-bo-doral-cua-g20-co-gi-co-phieu-nvidia-sap-san-mat-gan-2900-ti-usd-100261216052622318.htm"
+    },
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236?maca=en-rss-en-all-1573-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Israel sau khi ông Netanyahu mất ghế",
+   "update": "Israel mở cuộc tấn công đầu tiên nhằm vào Hezbollah dưới thời tân Thủ tướng Eisenkot; ông Trump sẽ tiếp ông Eisenkot.",
+   "status": "đang diễn biến",
+   "first_issue": "2026-11-08-chieu",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/israel-phat-dong-cuoc-tan-cong-hezbollah-dau-tien-duoi-thoi-tan-thu-tuong-eisenkot-100261215153425765.htm"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Ngừng bắn dịp lễ Nga – Ukraine",
+   "update": "Hai bên bắt đầu đợt trao đổi tù binh lớn nhất cuộc chiến tại Belarus ngày 15/12; phía Mỹ nói mục tiêu hồi hương 3.400 tù binh.",
+   "status": "đang diễn biến",
+   "first_issue": "2026-12-12-chieu",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/tin-tuc-the-gioi-16-12-tuyen-bo-doral-cua-g20-co-gi-co-phieu-nvidia-sap-san-mat-gan-2900-ti-usd-100261216052622318.htm"
+    }
+   ]
+  },
+  {
+   "title": "Vụ nổ nhà máy thuốc nổ ở Serbia",
+   "update": "Người dân trở về những căn nhà bị tàn phá; VnExpress cho biết châu Âu đối mặt tình trạng khan TNT sau vụ nổ.",
+   "status": "đang diễn biến",
+   "first_issue": "2026-12-12-chieu",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss"
+    },
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/chau-au-khat-tnt-sau-vu-no-nhu-bom-nguyen-tu-tai-serbia-5156279.html"
+    }
+   ]
+  },
+  {
+   "title": "Động đất Cam Túc (Trung Quốc)",
+   "update": "Trung Quốc tiếp tục dốc sức cứu hộ nạn nhân.",
+   "status": "đang diễn biến",
+   "first_issue": "2026-12-14-chieu",
+   "sources": [
+    {
+     "name": "Thanh Niên",
+     "url": "https://thanhnien.vn/trung-quoc-doc-suc-cuu-ho-nan-nhan-dong-dat-o-cam-tuc-185261215202735886.htm"
+    }
+   ]
+  },
+  {
+   "title": "Đợt rét ở miền Bắc",
+   "update": "Dự báo từ khoảng 19/12 gió mùa đông bắc mạnh gây rét đậm, rét hại diện rộng.",
+   "status": "đang diễn biến",
+   "first_issue": "2026-12-13",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/mien-bac-kha-nang-ret-dam-ret-hai-tren-dien-rong-tu-cuoi-tuan-nay-100261215230437901.htm"
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-16",
+   "title": "Bà Sheikh Hasina dự định trở về Bangladesh",
+   "topic": "Chính trị",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c60rk1yj07xeo"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/24/sheikh-hasina-plans-to-return-to-bangladesh-from-exile-on-december-16"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/sheikh-hasina-says-return-to-bangladesh-could-be-delayed"
+    }
+   ],
+   "note": "Trợ lý (3/12): có thể về bất kỳ ngày nào từ 16 đến 31/12, hoặc sớm hơn."
+  },
+  {
+   "date": "2026-12-19",
+   "title": "80 năm Ngày Toàn quốc kháng chiến (19/12/1946)",
+   "topic": "Chính trị",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/ba-ly-do-phat-dong-toan-quoc-khang-chien-mua-dong-nam-1946-5153726.html"
+    },
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/nhung-gia-tri-cot-loi-cua-ngay-toan-quoc-khang-chien-van-ven-nguyen-gia-tri-thuc-tien-100261208141322715.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Miền Bắc có thể rét nhất từ đầu mùa (sau 19/12)",
+   "topic": "Đời sống",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/mien-bac-co-the-don-dot-ret-nhat-tu-dau-mua-vao-tuan-toi-5155606.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Rào chắn vòng xoay Dân Chủ (TP.HCM) thi công ga metro số 2",
+   "topic": "Xây dựng",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/tu-19-12-rao-chan-vong-xoay-dan-chu-thi-cong-nha-ga-tuyen-metro-so-2-nguoi-dan-di-lai-ra-sao-100261214191043292.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "title": "V Concert miễn phí tại Quảng trường Tam Thắng, Vũng Tàu",
+   "topic": "Văn hoá",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/concert-mien-phi-quy-mo-30-000-nguoi-lan-dau-to-chuc-tai-vung-tau-5154606.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Hạn đề xuất hoàn thành 6 dự án dịch vụ sân bay Long Thành",
+   "topic": "Xây dựng",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/de-xuat-lui-han-hoan-thanh-6-du-an-tai-san-bay-long-thanh-5141701.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "time": "0h",
+   "title": "Sân bay Cà Mau khai thác trở lại",
+   "topic": "Đời sống",
+   "note": "Lùi từ 18/12.",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/khai-thac-san-bay-ca-mau-tu-0h-ngay-24-12-100261210153140154.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "time": "trong ngày",
+   "title": "Dự kiến chuyến bay Long Thành – Hà Nội đầu tiên của Vietnam Airlines, Vietjet",
+   "topic": "Đời sống",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/vietnam-airlines-vietjet-sap-mo-duong-bay-tu-long-thanh-ra-bac-5147412.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "TP.HCM dự kiến khánh thành dự án ngăn triều 10.000 tỷ đồng",
+   "topic": "Xây dựng",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/du-kien-khanh-thanh-du-an-ngan-trieu-10000-ti-vao-ngay-26-12-100261212104750302.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Hạn báo cáo Bộ Chính trị phương án giao biên chế giai đoạn 2027–2031",
+   "topic": "Chính trị",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/bao-cao-bo-chinh-tri-phuong-an-giao-bien-che-giai-doan-2027-2031-truoc-ngay-26-12-100261211195033485.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Kết thúc đợt thử nghiệm công khai chatbot 'AI cho mọi người' của Hàn Quốc",
+   "topic": "Công nghệ",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/han-quoc-cho-toan-dan-dung-ai-mien-phi-khong-gioi-han-5156455.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Hạn công nhận Khu kinh tế đặc biệt Long Thành",
+   "topic": "Xây dựng",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/bo-chinh-tri-dong-y-lap-khu-kinh-te-dac-biet-long-thanh-5153446.html"
+    }
+   ]
+  }
+ ],
+ "footer_note": "Báo được tổng hợp từ các nguồn công khai sáng 16/12/2026 (giờ VN). Mọi con số, trích dẫn lấy từ nguồn ghi kèm; số sao GitHub lấy từ GitHub API tại thời điểm tra cứu."
+}
