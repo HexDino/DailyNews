@@ -1,0 +1,918 @@
+{
+ "date": "2026-12-15",
+ "edition": "chieu",
+ "edition_label": "Số buổi chiều",
+ "date_vn": "Số buổi chiều · Thứ Ba, ngày 15 tháng 12 năm 2026",
+ "masthead": "Daily News",
+ "tagline": "Số buổi chiều ngày 15/12/2026 · Thứ Ba · Tin trong ngày · Giờ Việt Nam (UTC+7)",
+ "cover": true,
+ "topics": [
+  "Chính trị",
+  "Đời sống",
+  "Văn hoá"
+ ],
+ "highlights": [
+  "Thủ tướng yêu cầu nghiên cứu cảnh cáo, trừ điểm bằng lái thay phạt tiền với lỗi giao thông nhẹ",
+  "Đến năm 2030, các bộ, ngành giảm tối thiểu 5% biên chế",
+  "Colombia cắt quan hệ ngoại giao với Cuba và Nicaragua; Venezuela ân xá hơn 1.000 người",
+  "Hà Nội đề xuất 4 tầng hầm phía đông hồ Gươm, giảm gần 54.000 dân vùng lõi",
+  "Fact: 15/12/1970 – Venera 7 là tàu đầu tiên hạ cánh mềm xuống một hành tinh khác"
+ ],
+ "sections": [
+  {
+   "title": "Chính trị Việt Nam",
+   "tags": [
+    "politics"
+   ],
+   "intro": "Thủ tướng nói về phạt giao thông, mức thuế với Mỹ và tầm nhìn cho Đà Nẵng; bộ máy tiếp tục tinh giản biên chế; Tổng Bí thư, Chủ tịch nước có loạt gặp song phương bên lề G20.",
+   "items": [
+    {
+     "headline": "Thủ tướng yêu cầu nghiên cứu giảm phạt tiền với lỗi giao thông vô ý, lần đầu",
+     "meta": "15/12 · VnExpress, Tuổi Trẻ",
+     "body": [
+      "Thủ tướng Lê Minh Hưng yêu cầu nghiên cứu áp dụng cảnh cáo hoặc trừ điểm giấy phép lái xe thay cho phạt tiền với các lỗi vô ý, ít nghiêm trọng, vi phạm lần đầu và chưa gây hậu quả. Mức xử phạt được đề nghị căn cứ mức lương cơ bản và chỉ số đời sống xã hội."
+     ],
+     "tags": [
+      "politics"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/thu-tuong-yeu-cau-nghien-cuu-giam-phat-tien-voi-loi-giao-thong-nhe-5156298.html"
+      },
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/can-cu-muc-luong-co-ban-chi-so-doi-song-xa-hoi-de-de-xuat-muc-xu-phat-vi-pham-giao-thong-vo-y-100261215110705312.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Thủ tướng: mức thuế Mỹ dành cho Việt Nam sẽ thấp hơn rất nhiều",
+     "meta": "15/12 · Tuổi Trẻ, VnExpress",
+     "body": [
+      "Sau khi hai nước ký tuyên bố chung kết thúc đàm phán Hiệp định thương mại đối ứng rạng sáng 15/12, Thủ tướng Lê Minh Hưng cho biết hiệp định sẽ được ký trong thời gian sớm nhất và sẽ mang lại mức thuế ưu đãi, thấp hơn nhiều so với mức Mỹ công bố trước đây."
+     ],
+     "tags": [
+      "politics"
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/thu-tuong-le-minh-hung-muc-thue-danh-cho-viet-nam-se-thap-hon-rat-nhieu-so-voi-muc-vua-qua-my-cong-bo-100261215120912393.htm"
+      },
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/thu-tuong-viet-my-se-ky-hiep-dinh-thuong-mai-doi-ung-trong-thoi-gian-som-nhat-5156318.html"
+      }
+     ]
+    },
+    {
+     "headline": "Đến năm 2030, các bộ, ngành giảm tối thiểu 5% biên chế",
+     "meta": "15/12 · Thanh Niên",
+     "body": [
+      "Việt Nam đang xây dựng vị trí việc làm và dùng phần mềm để giảm biên chế theo từng năm; mục tiêu đến 2030 các bộ, ngành giảm ít nhất 5% biên chế."
+     ],
+     "tags": [
+      "politics"
+     ],
+     "sources": [
+      {
+       "name": "Thanh Niên",
+       "url": "https://thanhnien.vn/den-nam-2030-cac-bo-nganh-giam-toi-thieu-5-bien-che-185261215151537016.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Tổng Bí thư, Chủ tịch nước Tô Lâm gặp lãnh đạo 7 nước bên lề G20",
+     "meta": "15/12 · Tuổi Trẻ",
+     "body": [
+      "Bên lề Thượng đỉnh G20 tại Miami, Tổng Bí thư, Chủ tịch nước có các cuộc gặp song phương với lãnh đạo Pháp, Indonesia, Ý, Uzbekistan, UAE, Kazakhstan và Kenya."
+     ],
+     "tags": [
+      "politics"
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-gap-lanh-dao-cac-nuoc-tai-hoi-nghi-thuong-dinh-g20-100261215121007872.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Thủ tướng muốn Đà Nẵng thành trung tâm kinh tế Đông Nam Á; 20 dự án hơn 15 tỉ USD",
+     "meta": "15/12 · VnExpress, Tuổi Trẻ",
+     "body": [
+      "Tại lễ công bố quy hoạch chung Đà Nẵng, Thủ tướng yêu cầu thành phố giữ tăng trưởng hai con số, ưu tiên thu hút đầu tư vào 4 lĩnh vực để đến 2050 thành trung tâm kinh tế lớn của cả nước và khu vực. Thành phố trao quyết định, biên bản hợp tác cho 20 dự án tổng vốn dự kiến hơn 15 tỉ USD."
+     ],
+     "tags": [
+      "politics"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/thu-tuong-muon-da-nang-thanh-trung-tam-kinh-te-dong-nam-a-5156301.html"
+      },
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/cong-bo-quy-hoach-da-nang-trao-quyet-dinh-bien-ban-hop-tac-20-du-an-tong-von-hon-15-ti-usd-10026121513510653.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Cục CSGT gửi dữ liệu vi phạm giao thông năm 2026 về xã, phường",
+     "meta": "15/12 · VnExpress",
+     "body": [
+      "Dữ liệu vi phạm của người dân trong năm được thống kê và gửi lãnh đạo xã, phường để địa phương chủ động phòng ngừa tai nạn."
+     ],
+     "tags": [
+      "politics"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/cuc-csgt-gui-du-lieu-vi-pham-giao-thong-ve-xa-phuong-5156269.html"
+      },
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/cuc-csgt-neu-ly-do-gui-danh-sach-vi-pham-giao-thong-cho-chu-tich-ubnd-xa-phuong-100261215113337929.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chính trị thế giới",
+   "tags": [
+    "politics"
+   ],
+   "intro": "Ngày cuối G20 với cuộc gặp Trump – Tập; Mỹ Latinh xáo trộn ngoại giao; nhiều diễn biến pháp lý, nhân quyền ở Mỹ, châu Phi, châu Âu.",
+   "items": [
+    {
+     "headline": "Trump: 'Phải có hai người mới nhảy được tango' để chấm dứt chiến tranh Ukraine",
+     "meta": "15/12 · BBC, Al Jazeera",
+     "body": [
+      "Tổng thống Mỹ phản bác chỉ trích của các lãnh đạo châu Âu nhắm vào ông Putin tại G20 Miami. Ngày làm việc cuối tập trung vào AI, năng lượng và cuộc gặp riêng giữa ông Trump và ông Tập Cận Bình – lần thứ tư trong năm."
+     ],
+     "tags": [
+      "politics"
+     ],
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "headline": "Colombia cắt quan hệ ngoại giao với Cuba và Nicaragua",
+     "meta": "15/12 · Al Jazeera",
+     "body": [
+      "Tổng thống Colombia Abelardo de la Espriella chính thức cắt quan hệ với hai nước và yêu cầu các nhà ngoại giao rời đi. Colombia cũng dự định dẫn độ bốn nghi phạm sang Mỹ trong vụ âm mưu nhằm vào tổng thống."
+     ],
+     "tags": [
+      "politics"
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "headline": "Venezuela ân xá hơn 1.000 người bị giam giữ",
+     "meta": "15/12 · DW, Al Jazeera",
+     "body": [
+      "Nhiều tù nhân chính trị được trả tự do sau đợt ân xá hàng loạt, với những cuộc đoàn tụ xúc động."
+     ],
+     "tags": [
+      "politics"
+     ],
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "headline": "Tòa bác vụ án rò rỉ tài liệu mật nhằm vào cựu giám đốc FBI James Comey",
+     "meta": "15/12 · BBC",
+     "body": [
+      "Đây là vụ hình sự thứ ba Bộ Tư pháp Mỹ khởi tố ông Comey; ông Trump nói vụ án sẽ được nộp lại."
+     ],
+     "tags": [
+      "politics"
+     ],
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "headline": "Dự luật chống LGBT gây tranh cãi của Ghana tới bàn tổng thống",
+     "meta": "15/12 · BBC",
+     "body": [
+      "Luật thuộc diện khắt khe nhất châu Phi, có án tù cho người bị kết tội 'cổ súy' đồng tính."
+     ],
+     "tags": [
+      "politics"
+     ],
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "headline": "Chính quyền AfD ở Saxony-Anhalt tìm cách cắt ngân sách đài công",
+     "meta": "15/12 · DW",
+     "body": [
+      "Đảng cực hữu AfD bắt đầu kế hoạch hủy hợp đồng của bang với đài phát thanh – truyền hình công khu vực."
+     ],
+     "tags": [
+      "politics"
+     ],
+     "sources": [
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/saxony-anhalt-s-afd-government-moves-to-defund-public-broadcaster/a-80227523?maca=en-rss-en-all-1573-rdf"
+      }
+     ]
+    },
+    {
+     "headline": "Ông Guterres chia tay LHQ, than về xung đột và chia rẽ",
+     "meta": "15/12 · BBC",
+     "body": [
+      "Tổng thư ký rời nhiệm sở cuối tháng này nhưng vẫn chưa có người kế nhiệm."
+     ],
+     "tags": [
+      "politics"
+     ],
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Đời sống trong nước",
+   "tags": [
+    "lifestyle"
+   ],
+   "intro": "Học sinh Hà Nội sắp thi chung đề, phố cổ có thể giãn dân, TP.HCM chuẩn bị Tết.",
+   "items": [
+    {
+     "headline": "Hà Nội miễn kiểm tra chung đề học kỳ I cho thêm hai nhóm học sinh",
+     "meta": "15/12 · VnExpress, Tuổi Trẻ",
+     "body": [
+      "Học sinh lớp 5, 9, 12 học chương trình quốc tế, tích hợp hoặc trong đội tuyển quốc gia không phải làm bài kiểm tra chung Toán, Văn (Tiếng Việt) do Sở ra đề ngày 18/12."
+     ],
+     "tags": [
+      "lifestyle"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/ha-noi-mien-thi-de-chung-hoc-ky-i-voi-hai-nhom-hoc-sinh-5156305.html"
+      },
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/ha-noi-bo-sung-nhom-hoc-sinh-lop-5-9-12-duoc-mien-thi-chung-de-do-so-ra-100261215122111734.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Đề xuất 4 tầng hầm phía đông hồ Gươm, giãn gần 54.000 dân vùng lõi",
+     "meta": "15/12 · Tuổi Trẻ, Thanh Niên",
+     "body": [
+      "Viện Quy hoạch xây dựng Hà Nội đề xuất hệ thống hầm chung 4 tầng ở khu vực phía đông hồ Gươm, trụ sở UBND TP và vườn hoa Lý Thái Tổ, cùng phương án giảm dân số vùng lõi nội đô."
+     ],
+     "tags": [
+      "lifestyle"
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/ha-noi-de-xuat-xay-4-tang-ham-phia-dong-ho-guom-giam-gan-54000-dan-o-vung-loi-noi-do-100261215124922475.htm"
+      },
+      {
+       "name": "Thanh Niên",
+       "url": "https://thanhnien.vn/de-xuat-gian-dan-vung-loi-noi-do-ha-noi-rong-358-ha-dan-so-khong-qua-94800-nguoi-185261214193320967.htm"
+      }
+     ]
+    },
+    {
+     "headline": "TP.HCM vào mùa khô vẫn mưa dông, sấm sét",
+     "meta": "15/12 · Tuổi Trẻ",
+     "body": [
+      "Chuyên gia khí tượng giải thích hai hình thế thời tiết thường gây mưa trái mùa và khả năng thành phố se lạnh những ngày tới."
+     ],
+     "tags": [
+      "lifestyle"
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/cuoi-nam-ma-tphcm-con-mua-dong-sam-set-sap-toi-co-lanh-khong-100261215105811345.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Đường hoa Nguyễn Huệ Tết Đinh Mùi 2027 mở cửa từ 2/2/2027",
+     "meta": "15/12 · Thanh Niên",
+     "body": [
+      "Chủ đề năm nay là 'Vận mới khai hoa – Phúc đến muôn nhà'."
+     ],
+     "tags": [
+      "lifestyle"
+     ],
+     "sources": [
+      {
+       "name": "Thanh Niên",
+       "url": "https://thanhnien.vn/duong-hoa-nguyen-hue-tet-dinh-mui-2027-mo-cua-tu-ngay-222027-185261215084306328.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Tháo dỡ sân vận động Long An hơn 40 tuổi, làm điểm đón giao thừa",
+     "meta": "15/12 · Thanh Niên",
+     "body": [
+      "Trước mắt mặt bằng dành cho người dân vui Xuân Đinh Mùi 2027."
+     ],
+     "tags": [
+      "lifestyle"
+     ],
+     "sources": [
+      {
+       "name": "Thanh Niên",
+       "url": "https://thanhnien.vn/thao-do-san-van-dong-long-an-lam-diem-don-giao-thua-2027-185261215121104547.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Đời sống quốc tế",
+   "tags": [
+    "lifestyle"
+   ],
+   "intro": "Hàng nghìn người mất nhà trong giá rét ở Trung Quốc, kinh tế Anh hụt hơi, dịch bệnh theo El Nino.",
+   "items": [
+    {
+     "headline": "Hơn 7.000 người phải di dời sau động đất ở Cam Túc, sống trong lều giữa giá rét",
+     "meta": "15/12 · Al Jazeera, Thanh Niên",
+     "body": [
+      "Số người chết đã lên ít nhất 62, gần 150 người bị thương; lực lượng cứu hộ vẫn tìm người mắc kẹt."
+     ],
+     "tags": [
+      "lifestyle"
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-deadly-quake-in-china-leaves-thousands-homeless-in-freezing-cold?traffic_source=rss"
+      },
+      {
+       "name": "Thanh Niên",
+       "url": "https://thanhnien.vn/thuong-vong-tang-sau-tran-dong-dat-o-tay-bac-trung-quoc-185261215065718919.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Anh: lương lần đầu không tăng nhanh hơn giá cả sau hơn ba năm",
+     "meta": "15/12 · BBC",
+     "body": [
+      "Thu nhập thường xuyên tăng 3,4% trong ba tháng đến tháng 10, không tăng khi đã trừ lạm phát. Chính phủ Anh cũng sẽ hạ mục tiêu doanh số xe điện năm 2030."
+     ],
+     "tags": [
+      "lifestyle"
+     ],
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "headline": "Peru ban bố tình trạng khẩn cấp toàn quốc vì sốt xuất huyết",
+     "meta": "15/12 · Tuổi Trẻ",
+     "body": [
+      "Nhiệt độ tăng bất thường do El Nino khiến số ca mắc dự báo tăng mạnh."
+     ],
+     "tags": [
+      "lifestyle"
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/hien-tuong-el-nino-peru-ban-bo-tinh-trang-khan-cap-toan-quoc-ve-sot-xuat-huyet-100261215052701605.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Di chúc Warren Buffett chia tiền cho nhân viên trụ sở Berkshire",
+     "meta": "15/12 · VnExpress, Al Jazeera",
+     "body": [
+      "Ngoài phần cho gia đình, mọi nhân viên làm ít nhất 6 tháng tại trụ sở chính Berkshire Hathaway đều được chia tiền."
+     ],
+     "tags": [
+      "lifestyle"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/ty-phu-warren-buffett-chia-tai-san-cho-nhan-vien-5156191.html"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "headline": "Stellantis tạm đóng 9 nhà máy ở Bắc Mỹ vì tồn kho",
+     "meta": "15/12 · VnExpress",
+     "body": [
+      "Các nhà máy tại Mỹ, Canada và Mexico tạm ngừng từ đầu năm 2027."
+     ],
+     "tags": [
+      "lifestyle"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/hang-ton-kho-ngap-dai-ly-stellantis-tam-dong-cua-9-nha-may-5156182.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Công nghệ (tin ngắn)",
+   "tags": [
+    "tech"
+   ],
+   "items": [
+    {
+     "headline": "Netflix tăng giá; Apple gộp Apple TV, Arcade vào iCloud+ tại Việt Nam",
+     "meta": "15/12 · VnExpress",
+     "body": [
+      "Từ 15/12, người dùng iCloud+ ở Việt Nam có thêm Apple TV và Apple Arcade không mất phí."
+     ],
+     "tags": [
+      "tech"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/netflix-tang-gia-5156401.html"
+      },
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/apple-tang-goi-xem-phim-choi-game-trong-icloud-tai-viet-nam-5156307.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bên lề & Fact hôm nay",
+   "tags": [
+    "culture",
+    "lifestyle"
+   ],
+   "intro": "Vài chuyện lạ, chuyện người trong ngày và hai mốc lịch sử ngày 15/12.",
+   "items": [
+    {
+     "headline": "Quay lại 170 km tìm balô 50 triệu đồng, đôi vợ chồng bật khóc",
+     "meta": "15/12 · VnExpress",
+     "body": [
+      "Gần về đến nhà mới phát hiện để quên balô ở quán bún, cặp vợ chồng trẻ Lai Châu quay lại và nhận đủ tài sản."
+     ],
+     "tags": [
+      "lifestyle"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/nguoi-dan-ong-bat-khoc-khi-nhan-lai-balo-chua-50-trieu-dong-5156447.html"
+      }
+     ]
+    },
+    {
+     "headline": "Cả sở cảnh sát một thị trấn Mỹ từ chức sau vụ chích điện cụ bà 70 tuổi",
+     "meta": "15/12 · Al Jazeera, BBC",
+     "body": [
+      "Toàn bộ lực lượng cảnh sát một thị trấn ở Oklahoma nghỉ việc sau khi một sĩ quan xịt hơi cay và dùng súng điện với cụ bà khi dừng xe."
+     ],
+     "tags": [
+      "lifestyle"
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "headline": "Trung Quốc phát hiện đoạn Vạn Lý Trường Thành thời Tùy đầu tiên tại Bắc Kinh",
+     "meta": "15/12 · Tuổi Trẻ",
+     "body": [
+      "Cùng phát hiện có ba xác thuyền gỗ khoảng 1.800 năm tuổi."
+     ],
+     "tags": [
+      "culture"
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/trung-quoc-phat-hien-doan-van-ly-truong-thanh-chua-tung-duoc-biet-den-100261215102745776.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Chó Shiba 'viết thư pháp', vẽ lại 'Đêm đầy sao'",
+     "meta": "15/12 · Tuổi Trẻ",
+     "body": [
+      "Chú chó ở Trung Quốc gây chú ý khi tái hiện kiệt tác của Van Gogh."
+     ],
+     "tags": [
+      "culture"
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/cho-shiba-o-trung-quoc-tro-tai-viet-thu-phap-tai-hien-kiet-tac-cua-van-gogh-100261215130640519.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Sơn vàng nải chuối để lừa đổi lấy vàng thật",
+     "meta": "15/12 · Tuổi Trẻ",
+     "body": [
+      "Công an Vĩnh Long cảnh báo chiêu giả vờ đào được vàng, 'hàng độc' để dụ người dân đổi tiền, vàng thật."
+     ],
+     "tags": [
+      "lifestyle"
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/mang-nai-chuoi-son-mau-vang-di-lua-nguoi-dan-doi-vang-that-100261214180955917.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Cụ bà 79 tuổi 6 lần chạy chân đất cự ly 21 km",
+     "meta": "15/12 · VnExpress",
+     "body": [
+      "Từng tràn dịch khớp gối và đau thần kinh tọa, bà Nguyễn Thị Đối thay đổi lối sống và hiện tập 5–10 km mỗi buổi."
+     ],
+     "tags": [
+      "lifestyle"
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/cu-ba-79-tuoi-6-lan-chay-chan-dat-chinh-phuc-cu-ly-21-km-5155909.html"
+      }
+     ]
+    },
+    {
+     "headline": "Fact: 15/12/1970 – Venera 7 hạ cánh mềm xuống Sao Kim",
+     "meta": "Fact hôm nay · Wikipedia",
+     "body": [
+      "Tàu thăm dò Venera 7 của Liên Xô là tàu vũ trụ đầu tiên hạ cánh mềm thành công xuống một hành tinh khác và đầu tiên truyền dữ liệu từ bề mặt hành tinh đó về Trái Đất."
+     ],
+     "tags": [
+      "culture"
+     ],
+     "sources": [
+      {
+       "name": "Wikipedia – Venera 7",
+       "url": "https://en.wikipedia.org/wiki/Venera_7"
+      }
+     ]
+    },
+    {
+     "headline": "Fact: 15/12/1791 – Tuyên ngôn Nhân quyền Mỹ (Bill of Rights) được phê chuẩn",
+     "meta": "Fact hôm nay · Wikipedia",
+     "body": [
+      "Mười tu chính án đầu tiên của Hiến pháp Mỹ, bảo đảm các quyền như tự do ngôn luận, được phê chuẩn ngày 15/12/1791."
+     ],
+     "tags": [
+      "culture"
+     ],
+     "sources": [
+      {
+       "name": "Wikipedia – Bill of Rights",
+       "url": "https://en.wikipedia.org/wiki/United_States_Bill_of_Rights"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "followups": [
+  {
+   "title": "Thượng đỉnh G20 tại Miami",
+   "update": "Ngày cuối: ông Trump bênh ông Putin trước chỉ trích của châu Âu ('phải có hai người mới nhảy tango'), gặp riêng ông Tập; Tổng Bí thư, Chủ tịch nước Tô Lâm gặp lãnh đạo 7 nước.",
+   "status": "đang diễn biến",
+   "first_issue": "2026-12-13",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss"
+    },
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-gap-lanh-dao-cac-nuoc-tai-hoi-nghi-thuong-dinh-g20-100261215121007872.htm"
+    }
+   ]
+  },
+  {
+   "title": "Hiệp định thương mại đối ứng Việt – Mỹ",
+   "update": "Thủ tướng Lê Minh Hưng nói hiệp định sẽ được ký sớm nhất, mức thuế sẽ thấp hơn nhiều so với mức Mỹ công bố trước đây.",
+   "status": "đang diễn biến",
+   "first_issue": "2026-12-15",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/thu-tuong-viet-my-se-ky-hiep-dinh-thuong-mai-doi-ung-trong-thoi-gian-som-nhat-5156318.html"
+    },
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/thu-tuong-le-minh-hung-muc-thue-danh-cho-viet-nam-se-thap-hon-rat-nhieu-so-voi-muc-vua-qua-my-cong-bo-100261215120912393.htm"
+    }
+   ]
+  },
+  {
+   "title": "Ngừng bắn dịp lễ Nga – Ukraine",
+   "update": "Hai bên chuẩn bị cuộc trao đổi tù binh lớn nhất kể từ khi chiến sự toàn diện nổ ra.",
+   "status": "đang diễn biến",
+   "first_issue": "2026-12-12-chieu",
+   "sources": [
+    {
+     "name": "DW",
+     "url": "https://www.dw.com/en/russia-and-ukraine-set-for-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Israel sau khi ông Netanyahu mất ghế",
+   "update": "Quân đội Israel lần đầu oanh tạc mục tiêu Hezbollah dưới thời tân Thủ tướng Gadi Eisenkot.",
+   "status": "đang diễn biến",
+   "first_issue": "2026-11-08-chieu",
+   "sources": [
+    {
+     "name": "Thanh Niên",
+     "url": "https://thanhnien.vn/quan-doi-israel-lan-dau-oanh-tac-hezbollah-duoi-thoi-tan-thu-tuong-185261215103739294.htm"
+    }
+   ]
+  },
+  {
+   "title": "Động đất ở Cam Túc (Trung Quốc)",
+   "update": "Ít nhất 62 người chết; hơn 7.000 người phải di dời, ở lều giữa giá rét.",
+   "status": "đang diễn biến",
+   "first_issue": "2026-12-14-chieu",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-deadly-quake-in-china-leaves-thousands-homeless-in-freezing-cold?traffic_source=rss"
+    },
+    {
+     "name": "Thanh Niên",
+     "url": "https://thanhnien.vn/thuong-vong-tang-sau-tran-dong-dat-o-tay-bac-trung-quoc-185261215065718919.htm"
+    }
+   ]
+  },
+  {
+   "title": "Nổ mỏ than ở Tây Bengal (Ấn Độ)",
+   "update": "Hơn 50 thợ mỏ vẫn mắc kẹt từ Chủ nhật; khí độc và nhiệt độ cao cản trở cứu hộ.",
+   "status": "đang diễn biến",
+   "first_issue": "2026-12-15",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-rescue-teams-race-to-save-trapped-coal-miners-in-west-bengal-india?traffic_source=rss"
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-15",
+   "title": "Ngày làm việc thứ hai, bế mạc Thượng đỉnh G20 Miami",
+   "topic": "Chính trị",
+   "note": "Theo giờ Mỹ (Miami).",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Hạn khắc phục lún lệch trên cao tốc Cần Thơ – Cà Mau",
+   "topic": "Xây dựng",
+   "sources": [
+    {
+     "name": "Thanh Niên",
+     "url": "https://thanhnien.vn/bo-xay-dung-yeu-cau-khac-phuc-lun-lech-tren-cao-toc-can-tho-ca-mau-truoc-1512-185261211160552703.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Bà Sheikh Hasina dự định trở về Bangladesh",
+   "topic": "Chính trị",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c60rk1yj07xeo"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/24/sheikh-hasina-plans-to-return-to-bangladesh-from-exile-on-december-16"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/sheikh-hasina-says-return-to-bangladesh-could-be-delayed"
+    }
+   ],
+   "note": "Trợ lý (3/12): có thể về bất kỳ ngày nào từ 16 đến 31/12, hoặc sớm hơn."
+  },
+  {
+   "date": "2026-12-18",
+   "time": "trong ngày",
+   "title": "Hà Nội kiểm tra chung đề học kỳ I (Toán, Văn) lớp 5, 9, 12",
+   "topic": "Đời sống",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/ha-noi-mien-thi-de-chung-hoc-ky-i-voi-hai-nhom-hoc-sinh-5156305.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "title": "80 năm Ngày Toàn quốc kháng chiến (19/12/1946)",
+   "topic": "Chính trị",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/ba-ly-do-phat-dong-toan-quoc-khang-chien-mua-dong-nam-1946-5153726.html"
+    },
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/nhung-gia-tri-cot-loi-cua-ngay-toan-quoc-khang-chien-van-ven-nguyen-gia-tri-thuc-tien-100261208141322715.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Miền Bắc có thể rét nhất từ đầu mùa (sau 19/12)",
+   "topic": "Đời sống",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/mien-bac-co-the-don-dot-ret-nhat-tu-dau-mua-vao-tuan-toi-5155606.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Rào chắn vòng xoay Dân Chủ (TP.HCM) thi công ga metro số 2",
+   "topic": "Xây dựng",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/tu-19-12-rao-chan-vong-xoay-dan-chu-thi-cong-nha-ga-tuyen-metro-so-2-nguoi-dan-di-lai-ra-sao-100261214191043292.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "title": "V Concert miễn phí tại Quảng trường Tam Thắng, Vũng Tàu",
+   "topic": "Văn hoá",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/concert-mien-phi-quy-mo-30-000-nguoi-lan-dau-to-chuc-tai-vung-tau-5154606.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Hạn đề xuất hoàn thành 6 dự án dịch vụ sân bay Long Thành",
+   "topic": "Xây dựng",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/de-xuat-lui-han-hoan-thanh-6-du-an-tai-san-bay-long-thanh-5141701.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "time": "0h",
+   "title": "Sân bay Cà Mau khai thác trở lại",
+   "topic": "Đời sống",
+   "note": "Lùi từ 18/12.",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/khai-thac-san-bay-ca-mau-tu-0h-ngay-24-12-100261210153140154.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "time": "trong ngày",
+   "title": "Dự kiến chuyến bay Long Thành – Hà Nội đầu tiên của Vietnam Airlines, Vietjet",
+   "topic": "Đời sống",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/vietnam-airlines-vietjet-sap-mo-duong-bay-tu-long-thanh-ra-bac-5147412.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "TP.HCM dự kiến khánh thành dự án ngăn triều 10.000 tỷ đồng",
+   "topic": "Xây dựng",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/du-kien-khanh-thanh-du-an-ngan-trieu-10000-ti-vao-ngay-26-12-100261212104750302.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Hạn báo cáo Bộ Chính trị phương án giao biên chế giai đoạn 2027–2031",
+   "topic": "Chính trị",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/bao-cao-bo-chinh-tri-phuong-an-giao-bien-che-giai-doan-2027-2031-truoc-ngay-26-12-100261211195033485.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Hạn công nhận Khu kinh tế đặc biệt Long Thành",
+   "topic": "Xây dựng",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/bo-chinh-tri-dong-y-lap-khu-kinh-te-dac-biet-long-thanh-5153446.html"
+    }
+   ]
+  }
+ ],
+ "footer_note": "Daily News · Số buổi chiều 15/12/2026 · Tổng hợp từ VnExpress, Tuổi Trẻ, Thanh Niên, BBC, Al Jazeera, DW, Wikipedia. Mỗi tin dẫn nguồn gốc."
+}
