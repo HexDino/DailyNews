@@ -1,0 +1,1045 @@
+{
+ "date": "2026-12-17",
+ "masthead": "Daily News",
+ "tagline": "Số ra ngày 17/12/2026 · Thứ Năm · Giờ Việt Nam (UTC+7)",
+ "cover": true,
+ "topics": [
+  "Công nghệ",
+  "Xây dựng",
+  "Bóng đá",
+  "Chính trị",
+  "Văn hoá",
+  "Đời sống"
+ ],
+ "highlights": [
+  "Google ra mắt Gemini Titanium cho phòng thủ mạng và Gemini Live Duplex 1 vừa nghe vừa nói",
+  "Google trả 1 tỷ USD, cho trường học từ chối chế độ AI theo dàn xếp với FTC",
+  "Ông Trump hoan nghênh các thoả thuận lớn Việt – Mỹ; lập Hội đồng điều phối vùng Thủ đô",
+  "Pháo Israel bắn trúng cơ sở LHQ ở Syria, lính gìn giữ hoà bình thiệt mạng",
+  "PSG vô địch FIFA Intercontinental Cup lần thứ hai liên tiếp; World Cup 2030 giữ 48 đội"
+ ],
+ "sections": [
+  {
+   "topic": "Công nghệ",
+   "subtitle": "AI",
+   "title": "Công nghệ · AI",
+   "tags": [
+    "tech",
+    "ai"
+   ],
+   "intro": "Google tung mô hình an ninh mạng Gemini Titanium và bộ đôi Gemini Live, chấp nhận trả 1 tỷ USD trong vụ AI ở trường học; OpenAI muốn tác tử AI đơn giản hơn.",
+   "items": [
+    {
+     "headline": "Google DeepMind ra mắt Gemini Titanium, mô hình chuyên cho phòng thủ an ninh mạng",
+     "meta": "Google DeepMind · 16/12",
+     "body": [
+      "Google giới thiệu Gemini Titanium, mô hình mà hãng gọi là 'mô hình an ninh mạng tiên phong' với hiệu năng hàng đầu cho phòng thủ. Lý do được nêu là làn sóng tấn công mạng có AI hỗ trợ, khi kẻ tấn công bắt đầu dùng tác tử để tự động hoá.",
+      "Titanium không mở đại trà: chỉ các đối tác được duyệt mới dùng được, qua bậc mới 'Fairwind Beacon' trong chương trình phòng thủ mạng Fairwind, có thẩm định bổ sung và kiểm soát bảo mật chặt nhất."
+     ],
+     "sources": [
+      {
+       "name": "Google Blog",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      },
+      {
+       "name": "Hacker News",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      }
+     ]
+    },
+    {
+     "headline": "Gemini Live 1 và Gemini Live Duplex 1: AI vừa nghe, vừa nhìn, vừa nói cùng lúc",
+     "meta": "Google DeepMind · 16/12",
+     "body": [
+      "Google công bố hai mô hình hội thoại thời gian thực bằng âm thanh và hình ảnh. Gemini Live Duplex 1 là mô hình 'song công' đầu tiên của hãng, có thể nghe, nhìn qua camera và nói cùng lúc, nên người dùng có thể ngắt lời tự nhiên thay vì chờ lượt.",
+      "Cả hai mô hình dùng thử được ngay trong Google AI Studio; Gemini Live 1 có trên ứng dụng Gemini trên điện thoại."
+     ],
+     "sources": [
+      {
+       "name": "Google DeepMind",
+       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+      }
+     ]
+    },
+    {
+     "headline": "Google trả 1 tỷ USD, cho trường học từ chối chế độ AI theo dàn xếp với FTC",
+     "meta": "Reuters / Al Jazeera / The Verge · 16/12",
+     "body": [
+      "Theo dàn xếp với Uỷ ban Thương mại Liên bang Mỹ (FTC), Google đồng ý trả 1 tỷ USD và bỏ chính sách buộc các sản phẩm dành cho trường học phải bật AI Overviews và các tính năng AI khác; trường học được quyền không dùng chế độ AI.",
+      "FTC coi đây là thắng lợi cho quyền kiểm soát của phụ huynh đối với cách trẻ em tiếp xúc công nghệ mới."
+     ],
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss"
+      },
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI: năm 2027 tác tử AI cần đơn giản hơn",
+     "meta": "The Verge · 16/12",
+     "body": [
+      "Trả lời phỏng vấn The Verge, Thibault Sottiaux, người phụ trách sản phẩm lõi và nền tảng của OpenAI, cho biết hướng đi năm tới là 'tinh gọn': gom càng nhiều khả năng của ChatGPT càng tốt vào một giao diện duy nhất để người thường dễ dùng tác tử AI.",
+      "OpenAI và các phòng lab khác hy vọng cách này mở rộng tập khách hàng, trong khi lo ngại của công chúng về AI vẫn còn."
+     ],
+     "sources": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+      }
+     ]
+    },
+    {
+     "headline": "Opensky: bản mã nguồn mở thay thế OpenAI Skydive lên đầu Hacker News",
+     "meta": "Hacker News · 16/12",
+     "body": [
+      "Repo saadkamal/opensky, giới thiệu là lựa chọn mã nguồn mở thay cho tính năng Skydive của OpenAI, đạt gần 380 điểm và hơn 100 bình luận trên trang nhất Hacker News. Đây là một trong nhiều dự án 'nhái' Skydive mọc lên tuần này."
+     ],
+     "sources": [
+      {
+       "name": "Hacker News",
+       "url": "https://github.com/saadkamal/opensky"
+      },
+      {
+       "name": "GitHub",
+       "url": "https://github.com/saadkamal/opensky"
+      }
+     ]
+    },
+    {
+     "headline": "Meta cho trò chuyện với Muse trên kính thông minh AI",
+     "meta": "The Verge · 16/12",
+     "body": [
+      "Người dùng kính thông minh AI của Meta giờ có thể nói chuyện với Muse, theo The Verge."
+     ],
+     "sources": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Công nghệ",
+   "subtitle": "GitHub repos",
+   "title": "Công nghệ · GitHub repos",
+   "tags": [
+    "tech",
+    "github"
+   ],
+   "intro": "Ba repo mới cho AI agent, chưa từng xuất hiện trên báo. Số sao lấy từ GitHub API lúc tra cứu sáng 17/12.",
+   "items": [
+    {
+     "headline": "future-agi/omega – khung tác tử tự cải tiến chạy dài hạn",
+     "meta": "GitHub · tạo 2026-12-10 · 1453 sao",
+     "body": [
+      "Khung mã nguồn mở (Apache-2.0) để xây tác tử AI và nhóm tác tử chạy trong thời gian dài, có khả năng tự cải thiện."
+     ],
+     "sources": [
+      {
+       "name": "GitHub",
+       "url": "https://github.com/future-agi/omega"
+      }
+     ]
+    },
+    {
+     "headline": "sahenjp/RustXNG – máy tìm kiếm tự host cho AI agent",
+     "meta": "GitHub · tạo 2026-12-13 · 306 sao",
+     "body": [
+      "Công cụ metasearch và 'grounding' tự host dành cho tác tử AI, dựa trên SearXNG, giúp tác tử tra cứu web mà không phụ thuộc API tìm kiếm trả phí."
+     ],
+     "sources": [
+      {
+       "name": "GitHub",
+       "url": "https://github.com/sahenjp/RustXNG"
+      }
+     ]
+    },
+    {
+     "headline": "kunchenguid/reav – Agent Skill 'mổ xẻ' video",
+     "meta": "GitHub · tạo 2026-12-12 · 298 sao",
+     "body": [
+      "Một Agent Skill phân tích ngược bất kỳ video nào: câu mở đầu, nhịp, dựng, góc máy, màu, chữ và âm thanh, kèm bằng chứng theo mốc thời gian."
+     ],
+     "sources": [
+      {
+       "name": "GitHub",
+       "url": "https://github.com/kunchenguid/reav"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Công nghệ",
+   "subtitle": "IT & công nghệ chung",
+   "title": "Công nghệ · IT & công nghệ chung",
+   "tags": [
+    "tech"
+   ],
+   "intro": "Lỗ hổng camera trên iOS, Nvidia bị điều tra hội đồng quản trị, Apple – Micron và Vision Pro khan hàng.",
+   "items": [
+    {
+     "headline": "Bấm 'Không cho phép' vẫn không chặn được ứng dụng truy cập camera trên iOS",
+     "meta": "Hacker News · 16/12",
+     "body": [
+      "Một bài phân tích lỗ hổng CVE-2026-86990 mô tả cách một ứng dụng vượt quyền camera trên iOS dù người dùng đã từ chối cấp quyền. Bài viết đạt gần 250 điểm trên Hacker News."
+     ],
+     "sources": [
+      {
+       "name": "Hacker News",
+       "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
+      },
+      {
+       "name": "dbg.re",
+       "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
+      }
+     ]
+    },
+    {
+     "headline": "Tổng chưởng lý New York điều tra hội đồng quản trị Nvidia",
+     "meta": "Al Jazeera · 16/12",
+     "body": [
+      "Tổng chưởng lý Letitia James đang điều tra xem hội đồng quản trị và ban lãnh đạo Nvidia biết gì về các mối quan hệ ngoài hôn nhân của CEO Jensen Huang."
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "headline": "Trung Quốc: ông Trump và ông Tập đồng ý 'hợp tác' về chip",
+     "meta": "Ars Technica · 16/12",
+     "body": [
+      "Theo phía Trung Quốc, hai nhà lãnh đạo đã đồng ý hợp tác về bán dẫn; Ars Technica cho biết ông Trump đề nghị xuất khẩu thêm chip bất chấp bê bối liên quan Nvidia."
+     ],
+     "sources": [
+      {
+       "name": "Ars Technica",
+       "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
+      }
+     ]
+    },
+    {
+     "headline": "Apple mở rộng hợp tác với Micron về bộ nhớ sản xuất tại Mỹ",
+     "meta": "Apple Newsroom · 16/12",
+     "body": [
+      "Apple công bố mở rộng quan hệ đối tác với Micron về chip nhớ sản xuất tại Mỹ."
+     ],
+     "sources": [
+      {
+       "name": "Apple Newsroom",
+       "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+      }
+     ]
+    },
+    {
+     "headline": "Vision Pro gần như hết hàng tại cửa hàng Apple ở Mỹ",
+     "meta": "The Verge / Bloomberg · 16/12",
+     "body": [
+      "Theo Bloomberg, Vision Pro không còn nhận tại hầu hết cửa hàng Apple ở Mỹ, dấu hiệu Apple có thể đang thu hẹp sản phẩm này."
+     ],
+     "sources": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
+      }
+     ]
+    },
+    {
+     "headline": "Nga dùng công cụ AI của Thung lũng Silicon để dụ người nước ngoài sang đánh nhau ở Ukraine",
+     "meta": "Ars Technica · 16/12",
+     "body": [
+      "Ars Technica đưa tin các chiến dịch tuyển mộ của Nga đã dùng công cụ AI từ các công ty Mỹ để lôi kéo người nước ngoài."
+     ],
+     "sources": [
+      {
+       "name": "Ars Technica",
+       "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Xây dựng",
+   "subtitle": "Hạ tầng",
+   "title": "Xây dựng · Hạ tầng",
+   "tags": [
+    "construction"
+   ],
+   "intro": "Bảy cao tốc nối sân bay Gia Bình, đường ven biển Đà Nẵng – Hội An lên 6 làn và Hội đồng điều phối vùng Thủ đô.",
+   "items": [
+    {
+     "headline": "7 tuyến cao tốc 6–10 làn sẽ kết nối sân bay Gia Bình",
+     "meta": "VnExpress · 16/12",
+     "body": [
+      "Theo quy hoạch, sân bay quốc tế Gia Bình (Bắc Ninh) sẽ nối với Hà Nội, Bắc Ninh, Hưng Yên, Hải Phòng và Quảng Ninh qua 7 tuyến cao tốc quy mô 6–10 làn xe."
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/7-tuyen-cao-toc-ket-noi-san-bay-gia-binh-5156640.html"
+      }
+     ]
+    },
+    {
+     "headline": "Đà Nẵng mở rộng đường ven biển nối Hội An lên 6 làn, gần 2.900 tỷ đồng",
+     "meta": "VnExpress · 16/12",
+     "body": [
+      "Tuyến đường biển dài hơn 28 km nối trung tâm Đà Nẵng với Hội An dự kiến được đầu tư gần 2.900 tỷ đồng để mở rộng từ 4 lên 6 làn xe."
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/da-nang-se-mo-rong-duong-ven-bien-noi-hoi-an-len-6-lan-xe-5156892.html"
+      }
+     ]
+    },
+    {
+     "headline": "Thành lập Hội đồng điều phối vùng Thủ đô",
+     "meta": "VnExpress / Tuổi Trẻ · 16/12",
+     "body": [
+      "Thủ tướng Lê Minh Hưng ký quyết định lập Hội đồng điều phối vùng Thủ đô do Phó thủ tướng Nguyễn Văn Thắng làm Chủ tịch, nhằm thúc đẩy liên kết và giải quyết các vấn đề liên tỉnh giữa Hà Nội và 5 địa phương giáp ranh, trong đó có hạ tầng giao thông."
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/thanh-lap-hoi-dong-dieu-phoi-vung-thu-do-5156928.html"
+      },
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/pho-thu-tuong-nguyen-van-thang-lam-chu-tich-hoi-dong-dieu-phoi-vung-thu-do-10026121617535797.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Newcastle United công bố kế hoạch xây sân vận động mới",
+     "meta": "BBC Sport · 16/12",
+     "body": [
+      "CLB Newcastle United thông báo kế hoạch xây một sân vận động mới."
+     ],
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Bóng đá",
+   "title": "Bóng đá",
+   "tags": [
+    "football"
+   ],
+   "intro": "PSG giữ cúp Liên lục địa, World Cup 2030 giữ 48 đội, VAR trận Arsenal – Man City được công bố.",
+   "items": [
+    {
+     "headline": "PSG lần thứ hai liên tiếp vô địch FIFA Intercontinental Cup",
+     "meta": "VnExpress · 16/12",
+     "body": [
+      "Ferran Torres và Quentin Ndjantou ghi bàn giúp PSG thắng đại diện Nam Phi Mamelodi Sundowns 2-0 ở chung kết tối 16/12."
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/psg-lan-thu-hai-lien-tiep-vo-dich-lien-luc-dia-5156987.html"
+      }
+     ]
+    },
+    {
+     "headline": "FIFA bác đề xuất 64 đội, World Cup 2030 giữ 48 đội",
+     "meta": "VnExpress / Tuổi Trẻ · 16/12",
+     "body": [
+      "FIFA giữ thể thức như kỳ 2026, phân bổ 46 suất vào thẳng vòng chung kết. Tuổi Trẻ coi đây là tin không vui với Việt Nam vì cơ hội dự World Cup không được nới thêm."
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/world-cup-2030-se-co-48-doi-5156978.html"
+      },
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/viet-nam-nhan-tin-khong-vui-khi-fifa-ra-quyet-dinh-ve-so-doi-du-world-cup-2030-100261216223854513.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Công bố hội thoại VAR gây tranh cãi trận Arsenal 2-2 Man City",
+     "meta": "VnExpress · 16/12",
+     "body": [
+      "Trọng tài VAR Darren England năm lần khẳng định tay Viktor Gyokeres ở vị trí tự nhiên trước khi quyết định không cho Man City hưởng phạt đền."
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/cong-bo-doan-hoi-thoai-var-gay-tranh-cai-o-tran-arsenal-man-city-5156817.html"
+      }
+     ]
+    },
+    {
+     "headline": "Yamal thành cầu thủ đầu tiên được định giá 250 triệu euro; Messi ba lần liên tiếp MVP MLS",
+     "meta": "Tuổi Trẻ",
+     "body": [
+      "Transfermarkt định giá Lamine Yamal (19 tuổi) 250 triệu euro, vượt Haaland. Ở tuổi 39, Lionel Messi là cầu thủ đầu tiên giành danh hiệu Cầu thủ xuất sắc nhất MLS ba mùa liên tiếp."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/yamal-tro-thanh-cau-thu-dat-gia-nhat-lich-su-bong-da-100261216085030849.htm"
+      },
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/messi-lap-ky-luc-vo-tien-khoang-hau-o-giai-my-100261216082636051.htm"
+      }
+     ]
+    },
+    {
+     "headline": "V-League: Nam Định bất bại 10 trận, sắp vô địch lượt đi",
+     "meta": "Tuổi Trẻ",
+     "body": [
+      "Nam Định kéo dài mạch 10 trận bất bại và đứng trước cơ hội vô địch lượt đi V-League 2026–2027. Ở Shopee Cup, CLB Công An TP.HCM hoà đáng tiếc đội bóng Malaysia khi trở lại sân Thống Nhất."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/nam-dinh-bat-bai-10-tran-lien-tiep-sap-sua-vo-dich-luot-di-v-league-2026-2027-100261216184608666.htm"
+      },
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/cong-an-tp-hcm-chia-diem-khi-tro-lai-thong-nhat-5156943.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Chính trị",
+   "subtitle": "Việt Nam",
+   "title": "Chính trị · Việt Nam",
+   "tags": [
+    "politics"
+   ],
+   "intro": "Ông Trump hoan nghênh các thoả thuận Việt – Mỹ, thí điểm trường học xã hội chủ nghĩa, tuyên án Shark Thủy.",
+   "items": [
+    {
+     "headline": "Tổng thống Trump hoan nghênh các thoả thuận lớn Việt – Mỹ",
+     "meta": "VnExpress / Tuổi Trẻ · 16/12",
+     "body": [
+      "Gặp Tổng Bí thư, Chủ tịch nước Tô Lâm, ông Trump đánh giá cao nỗ lực của Việt Nam thúc đẩy quan hệ kinh tế, thương mại, bày tỏ yêu mến Việt Nam và mong sớm trở lại."
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/tong-thong-trump-hoan-nghenh-cac-thoa-thuan-lon-viet-my-5156922.html"
+      },
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/tong-thong-my-donald-trump-bay-to-yeu-men-viet-nam-mong-som-tro-lai-100261216163347303.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Bang Oregon mang sáng kiến bán dẫn hơn 160 triệu USD đến TP.HCM",
+     "meta": "Tuổi Trẻ",
+     "body": [
+      "Oregon muốn kết nối trường đại học, doanh nghiệp TP.HCM để phát triển nhân lực và hệ sinh thái bán dẫn từ khoản tài trợ hơn 160 triệu USD."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/bang-oregon-my-mang-sang-kien-ban-dan-hon-160-trieu-usd-den-tphcm-10026121617235713.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Thí điểm trường học xã hội chủ nghĩa trên cả nước từ năm học 2027–2028",
+     "meta": "VnExpress · 16/12",
+     "body": [
+      "Phó thủ tướng Lê Tiến Châu yêu cầu thí điểm mô hình này; Hà Nội và TP.HCM phấn đấu mỗi nơi ít nhất 10 trường. Bộ GD-ĐT cũng cho biết đang xem xét lại việc tổ chức các môn tích hợp ở THCS khi sửa chương trình 2018."
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/thi-diem-truong-hoc-xa-hoi-chu-nghia-tren-ca-nuoc-tu-nam-2027-5156920.html"
+      },
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/bo-giao-duc-va-dao-tao-xem-xet-lai-viec-to-chuc-mon-tich-hop-khi-sua-chuong-trinh-giao-duc-pho-thong-100261216204846146.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Chiều nay tuyên án Shark Thủy cùng 28 đồng phạm",
+     "meta": "Tuổi Trẻ · 17/12",
+     "body": [
+      "Sau nhiều ngày xét xử, tòa dự kiến tuyên án chiều 17/12. Nhiều bị hại quan tâm phán quyết về nhà đất đang thế chấp ngân hàng."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/hom-nay-toa-tuyen-an-shark-thuy-nan-nhan-cho-nghe-so-phan-nha-dat-dang-trong-ngan-hang-100261216233500396.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Thủ tướng: mục tiêu xuất khẩu nông, lâm, thuỷ sản 78–80 tỷ USD năm 2027",
+     "meta": "Tuổi Trẻ",
+     "body": [
+      "Chính phủ dự kiến lấy năm 2027 là năm củng cố và phát triển doanh nghiệp nội địa."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/thu-tuong-de-nghi-nganh-nong-nghiep-dat-muc-tieu-xuat-khau-nong-lam-thuy-san-78-80-ti-usd-nam-2027-10026121612515354.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Chính trị",
+   "subtitle": "Thế giới",
+   "title": "Chính trị · Thế giới",
+   "tags": [
+    "politics"
+   ],
+   "intro": "Lính gìn giữ hoà bình LHQ thiệt mạng ở Syria, Tòa Tối cao Mỹ xem lại vụ E. Jean Carroll, Iran doạ tấn công phủ đầu.",
+   "items": [
+    {
+     "headline": "Pháo Israel bắn trúng cơ sở LHQ ở nam Syria, lính gìn giữ hoà bình thiệt mạng",
+     "meta": "BBC / VnExpress / Al Jazeera · 16/12",
+     "body": [
+      "BBC dẫn một cơ quan LHQ nói bốn lính gìn giữ hoà bình thiệt mạng; VnExpress đưa con số ba binh sĩ Nepal chết, 15 người bị thương. Israel nói đây là pháo kích nhầm."
+     ],
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/israel-phao-kich-nham-ba-linh-gin-giu-hoa-binh-lhq-thiet-mang-5156976.html"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "headline": "Tòa Tối cao Mỹ sẽ xem xét phán quyết 83,3 triệu USD trong vụ E. Jean Carroll",
+     "meta": "BBC / Al Jazeera · 16/12",
+     "body": [
+      "Tòa đồng ý nghe đề nghị của Bộ Tư pháp nhằm huỷ phán quyết năm 2024 buộc ông Trump bồi thường cho nhà văn E. Jean Carroll vì tội phỉ báng."
+     ],
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "headline": "Brazil không ký tuyên bố G20 vì bất đồng khí hậu và việc Nam Phi vắng mặt",
+     "meta": "VnExpress · 16/12",
+     "body": [
+      "Brazil không ủng hộ tuyên bố do Mỹ công bố vì bất đồng về mục tiêu khí hậu và việc đại diện Nam Phi vắng mặt tại hội nghị."
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/ly-do-brazil-khong-tan-thanh-tuyen-bo-g20-5156814.html"
+      }
+     ]
+    },
+    {
+     "headline": "Hạ viện Mỹ lần hai thất bại với dự luật quốc phòng 1.150 tỷ USD",
+     "meta": "VnExpress · 16/12",
+     "body": [
+      "Bốn nghị sĩ Cộng hoà đứng về phía đảng Dân chủ khiến dự luật không qua được."
+     ],
+     "sources": [
+      {
+       "name": "VnExpress",
+       "url": "https://vnexpress.net/moi-bat-hoa-can-tro-du-luat-quoc-phong-nghin-ty-do-cua-my-5156632.html"
+      }
+     ]
+    },
+    {
+     "headline": "Iran doạ tấn công phủ đầu tàu Mỹ ở eo biển Hormuz",
+     "meta": "Tuổi Trẻ",
+     "body": [
+      "Một tướng Iran cảnh báo Tehran có thể sớm tấn công nếu Washington tiếp tục phong toả hàng hải."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/iran-doa-tan-cong-phu-dau-my-trong-tuong-lai-rat-gan-100261216201955361.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Mỹ chấm dứt quy chế bảo vệ tạm thời cho người Sudan; căng thẳng biên giới Ethiopia – Sudan",
+     "meta": "Al Jazeera / Tuổi Trẻ · 16/12",
+     "body": [
+      "Bộ trưởng An ninh Nội địa Markwayne Mullin bảo vệ quyết định chấm dứt TPS cho Sudan bất chấp thảm hoạ nhân đạo. G7 và EU kêu gọi hạ nhiệt dọc biên giới Sudan – Ethiopia."
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss"
+      },
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/bien-gioi-ethiopia-sudan-nong-len-my-va-nhieu-nuoc-dong-loat-keu-goi-ha-nhiet-100261216223249127.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Hun Manet: Campuchia không từ bỏ cuộc chiến chống lừa đảo trực tuyến",
+     "meta": "Tuổi Trẻ",
+     "body": [
+      "Thủ tướng Campuchia khẳng định tiếp tục truy quét lừa đảo trực tuyến."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/thu-tuong-hun-manet-campuchia-se-khong-tu-bo-cuoc-chien-chong-lua-dao-truc-tuyen-100261216202135195.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Văn hoá",
+   "title": "Văn hoá",
+   "tags": [
+    "culture"
+   ],
+   "intro": "Món Việt trong bảng xếp hạng Taste Atlas, một hoạ sĩ lớn ra đi, phim về Hind Rajab vào danh sách Oscar.",
+   "items": [
+    {
+     "headline": "Phở, bún bò Nam Bộ vào top 100 món ngon nhất thế giới; Phở Bát Đàn là 'nhà hàng huyền thoại'",
+     "meta": "Tuổi Trẻ",
+     "body": [
+      "Năm món Việt có tên trong top 100 món ăn ngon nhất thế giới năm 2027 của Taste Atlas. Phở Gia truyền Bát Đàn là nhà hàng Việt duy nhất trong danh sách 100 nhà hàng huyền thoại thế giới."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/pho-bun-bo-nam-bo-vao-top-100-mon-an-ngon-nhat-the-gioi-100261216084820517.htm"
+      },
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/pho-gia-truyen-bat-dan-la-nha-hang-huyen-thoai-the-gioi-100261216182130622.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Hoạ sĩ Lương Xuân Đoàn qua đời",
+     "meta": "Tuổi Trẻ",
+     "body": [
+      "Nguyên Chủ tịch Hội Mỹ thuật Việt Nam qua đời sáng sớm 15/12."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/hoa-si-luong-xuan-doan-qua-doi-100261215083550744.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Phim về cái chết của bé Hind Rajab ở Gaza vào danh sách rút gọn Oscar",
+     "meta": "Al Jazeera · 16/12",
+     "body": [
+      "Bộ phim kể về vụ bé gái Hind Rajab thiệt mạng ở Gaza đã lọt vào danh sách rút gọn của giải Oscar."
+     ],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "headline": "Banksy nhận là tác giả tác phẩm bóng bay mặt cười màu vàng ở xứ Wales",
+     "meta": "BBC · 16/12",
+     "body": [
+      "Nghệ sĩ đường phố ẩn danh xác nhận đứng sau tác phẩm mới."
+     ],
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "headline": "Nghệ An mở cửa chiêm bái hộp xá lợi Phật bằng vàng 1.400 năm tuổi dịp Tết dương lịch",
+     "meta": "Tuổi Trẻ",
+     "body": [
+      "Từ 26/12/2026 đến 3/1/2027, người dân có thể chiêm bái bảo vật quốc gia hộp đựng xá lợi Phật tháp Nhạn (thế kỷ 7–8)."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/nghe-an-mo-cua-chiem-bai-hop-xa-loi-phat-bang-vang-1400-nam-tuoi-dip-tet-duong-lich-100261213102103998.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Đời sống",
+   "title": "Đời sống",
+   "tags": [
+    "lifestyle"
+   ],
+   "intro": "Miền Bắc rét đậm, tỉ giá kỷ lục, mức đóng BHXH tự nguyện mới và bướm chúa về Mexico.",
+   "items": [
+    {
+     "headline": "Hôm nay miền Bắc rét đậm, vùng núi có nơi rét hại",
+     "meta": "Tuổi Trẻ · 17/12",
+     "body": [
+      "Bắc Bộ đón đợt rét đậm, vùng núi có nơi rét hại, trong khi Nam Bộ vẫn nắng nóng."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/thoi-tiet-hom-nay-17-12-mien-bac-ret-dam-mien-nam-van-nang-nong-100261216183825965.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Tỉ giá trung tâm lập kỷ lục 25.707 đồng/USD",
+     "meta": "Tuổi Trẻ · 16/12",
+     "body": [
+      "Giá USD tại các ngân hàng cũng đi lên."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/ti-gia-trung-tam-lap-ky-luc-25707-dong-usd-10026121622412505.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Từ 1/1/2027, mức đóng BHXH tự nguyện thấp nhất tăng lên 484.000 đồng/tháng",
+     "meta": "Tuổi Trẻ",
+     "body": [
+      "Sau hỗ trợ của Nhà nước, người thuộc hộ nghèo chỉ phải đóng 242.000 đồng."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/muc-dong-bao-hiem-xa-hoi-tu-nguyen-moi-tu-1-1-2027-100261215170501311.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Bộ Xây dựng: giá nhiều phân khúc bất động sản giảm 5–20%",
+     "meta": "Tuổi Trẻ · 17/12",
+     "body": [
+      "Thông tin nằm trong bản tin sáng 17/12; TP.HCM cũng có hơn 12.000 vị trí hẻm sâu khó tiếp cận chữa cháy."
+     ],
+     "sources": [
+      {
+       "name": "Tuổi Trẻ",
+       "url": "https://tuoitre.vn/tin-tuc-sang-17-12-gia-nhieu-phan-khuc-bat-dong-san-giam-5-20-sot-xuat-huyet-o-phia-nam-chua-ha-nhiet-100261216223958199.htm"
+      }
+     ]
+    },
+    {
+     "headline": "Hàng triệu bướm chúa di cư về tới Mexico",
+     "meta": "BBC · 16/12",
+     "body": [
+      "Đàn bướm bắt đầu hành trình hai tháng từ Canada vào cuối tháng 8 – tháng 9 để tránh mùa đông."
+     ],
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "headline": "Anh đề xuất phí BBC 150 bảng áp cho mọi hộ gia đình",
+     "meta": "BBC · 16/12",
+     "body": [
+      "Bộ trưởng Văn hoá Anh công bố kế hoạch thu phí bản quyền mới áp cho mọi hộ gia đình; giới quan sát của BBC cho rằng mức phí này sẽ khó được chấp nhận."
+     ],
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "followups": [
+  {
+   "title": "Trao đổi tù binh Nga – Ukraine",
+   "update": "Cuộc trao đổi diễn ra ở Belarus từ 15 đến 16/12, BBC cho biết hơn 2.000 tù binh được trao đổi, lớn nhất từ đầu chiến tranh; Tuổi Trẻ dẫn đặc phái viên Mỹ Jared Kushner gọi đợt trao đổi 3.404 tù binh là 'bước đột phá lớn'. Kushner và Witkoff có mặt giám sát.",
+   "status": "đã kết thúc",
+   "first_issue": "2026-12-16",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/dac-phai-vien-my-dot-trao-doi-3404-tu-binh-nga-ukraine-la-buoc-dot-pha-lon-100261216202406712.htm"
+    },
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/dac-phai-vien-my-giam-sat-qua-trinh-trao-doi-tu-binh-nga-ukraine-5156937.html"
+    }
+   ]
+  },
+  {
+   "title": "Ông Jensen Huang và Nvidia",
+   "update": "Tổng chưởng lý New York Letitia James mở cuộc điều tra hội đồng quản trị Nvidia về việc biết gì quanh các mối quan hệ ngoài hôn nhân của CEO.",
+   "status": "đang diễn biến",
+   "first_issue": "2026-12-04",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Cháy Khu du lịch Đại Nam",
+   "update": "Công an TP.HCM thông tin vụ cháy làm một người tử vong; gia đình nạn nhân được hỗ trợ 500 triệu đồng.",
+   "status": "đang diễn biến",
+   "first_issue": "2026-12-16-chieu",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/cong-an-tphcm-thong-tin-vu-chay-trong-khu-du-lich-dai-nam-mot-nguoi-tu-vong-100261216200703828.htm"
+    },
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/ho-tro-500-trieu-dong-cho-gia-dinh-nguoi-dan-ong-tu-vong-trong-vu-chay-o-khu-du-lich-dai-nam-10026121621382137.htm"
+    }
+   ]
+  },
+  {
+   "title": "Đợt rét ở miền Bắc",
+   "update": "Sáng 17/12 Bắc Bộ rét đậm, vùng núi có nơi rét hại; đợt rét diện rộng được dự báo từ 19–22/12.",
+   "status": "đang diễn biến",
+   "first_issue": "2026-12-13",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/thoi-tiet-hom-nay-17-12-mien-bac-ret-dam-mien-nam-van-nang-nong-100261216183825965.htm"
+    }
+   ]
+  },
+  {
+   "title": "Thượng đỉnh G20 tại Miami",
+   "update": "Brazil giải thích không tán thành tuyên bố chung vì bất đồng về mục tiêu khí hậu và việc Nam Phi vắng mặt.",
+   "status": "đã kết thúc",
+   "first_issue": "2026-12-13",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/ly-do-brazil-khong-tan-thanh-tuyen-bo-g20-5156814.html"
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-17",
+   "time": "chiều",
+   "title": "Tòa tuyên án Shark Thủy và 28 đồng phạm",
+   "topic": "Chính trị",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/hom-nay-toa-tuyen-an-shark-thuy-nan-nhan-cho-nghe-so-phan-nha-dat-dang-trong-ngan-hang-100261216233500396.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "title": "80 năm Ngày Toàn quốc kháng chiến (19/12/1946)",
+   "topic": "Chính trị",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/ba-ly-do-phat-dong-toan-quoc-khang-chien-mua-dong-nam-1946-5153726.html"
+    },
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/nhung-gia-tri-cot-loi-cua-ngay-toan-quoc-khang-chien-van-ven-nguyen-gia-tri-thuc-tien-100261208141322715.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Miền Bắc rét đậm, rét hại diện rộng (19–22/12)",
+   "topic": "Đời sống",
+   "sources": [
+    {
+     "name": "Thanh Niên",
+     "url": "https://thanhnien.vn/cuoi-tuan-nay-mien-bac-ret-dam-ret-hai-dien-rong-vung-nui-co-bang-gia-185261216141348305.htm"
+    }
+   ],
+   "note": "Vùng núi có thể có băng giá, sương muối."
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Rào chắn vòng xoay Dân Chủ (TP.HCM) thi công ga metro số 2",
+   "topic": "Xây dựng",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/tu-19-12-rao-chan-vong-xoay-dan-chu-thi-cong-nha-ga-tuyen-metro-so-2-nguoi-dan-di-lai-ra-sao-100261214191043292.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "title": "V Concert miễn phí tại Quảng trường Tam Thắng, Vũng Tàu",
+   "topic": "Văn hoá",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/concert-mien-phi-quy-mo-30-000-nguoi-lan-dau-to-chuc-tai-vung-tau-5154606.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "time": "trong ngày",
+   "title": "Đại hội Hội Nhà báo Việt Nam lần thứ XII (22–23/12, Hà Nội)",
+   "topic": "Chính trị",
+   "sources": [
+    {
+     "name": "Thanh Niên",
+     "url": "https://thanhnien.vn/dai-hoi-hoi-nha-bao-viet-nam-lan-thu-xii-dien-ra-tu-22-2312-185261216151649768.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Hạn đề xuất hoàn thành 6 dự án dịch vụ sân bay Long Thành",
+   "topic": "Xây dựng",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/de-xuat-lui-han-hoan-thanh-6-du-an-tai-san-bay-long-thanh-5141701.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "time": "0h",
+   "title": "Sân bay Cà Mau khai thác trở lại",
+   "topic": "Đời sống",
+   "note": "Lùi từ 18/12.",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/khai-thac-san-bay-ca-mau-tu-0h-ngay-24-12-100261210153140154.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "time": "trong ngày",
+   "title": "Dự kiến chuyến bay Long Thành – Hà Nội đầu tiên của Vietnam Airlines, Vietjet",
+   "topic": "Đời sống",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/vietnam-airlines-vietjet-sap-mo-duong-bay-tu-long-thanh-ra-bac-5147412.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "TP.HCM dự kiến khánh thành dự án ngăn triều 10.000 tỷ đồng",
+   "topic": "Xây dựng",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/du-kien-khanh-thanh-du-an-ngan-trieu-10000-ti-vao-ngay-26-12-100261212104750302.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Hạn báo cáo Bộ Chính trị phương án giao biên chế giai đoạn 2027–2031",
+   "topic": "Chính trị",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/bao-cao-bo-chinh-tri-phuong-an-giao-bien-che-giai-doan-2027-2031-truoc-ngay-26-12-100261211195033485.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Nghệ An mở cửa chiêm bái hộp xá lợi Phật tháp Nhạn (26/12 – 3/1)",
+   "topic": "Văn hoá",
+   "sources": [
+    {
+     "name": "Tuổi Trẻ",
+     "url": "https://tuoitre.vn/nghe-an-mo-cua-chiem-bai-hop-xa-loi-phat-bang-vang-1400-nam-tuoi-dip-tet-duong-lich-100261213102103998.htm"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Kết thúc đợt thử nghiệm công khai chatbot 'AI cho mọi người' của Hàn Quốc",
+   "topic": "Công nghệ",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/han-quoc-cho-toan-dan-dung-ai-mien-phi-khong-gioi-han-5156455.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Hạn công nhận Khu kinh tế đặc biệt Long Thành",
+   "topic": "Xây dựng",
+   "sources": [
+    {
+     "name": "VnExpress",
+     "url": "https://vnexpress.net/bo-chinh-tri-dong-y-lap-khu-kinh-te-dac-biet-long-thanh-5153446.html"
+    }
+   ]
+  }
+ ],
+ "footer_note": "Báo được tổng hợp từ các nguồn công khai sáng 17/12/2026 (giờ VN). Mọi con số, trích dẫn lấy từ nguồn ghi kèm; số sao GitHub lấy từ GitHub API tại thời điểm tra cứu."
+}
