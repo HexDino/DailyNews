@@ -1,0 +1,990 @@
+{
+  "date": "2026-12-18",
+  "edition": "chieu",
+  "edition_label": "Số buổi chiều",
+  "date_vn": "Số buổi chiều · Thứ Sáu, ngày 18 tháng 12 năm 2026",
+  "masthead": "Daily News",
+  "tagline": "Số buổi chiều ngày 18/12/2026 · Thứ Sáu · Tin trong ngày · Giờ Việt Nam (UTC+7)",
+  "cover": true,
+  "topics": [
+    "Chính trị",
+    "Đời sống"
+  ],
+  "highlights": [
+    "Lãnh đạo Đảng, Nhà nước vào Lăng viếng Chủ tịch Hồ Chí Minh nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến; Chủ tịch Chính hiệp Trung Quốc Vương Hộ Ninh sắp thăm Việt Nam (20–22/12).",
+    "Ít nhất 8 tàu chở dầu bị tập kích gần eo biển Hormuz trong một ngày; BOJ tăng lãi suất lên 1,5% — cao nhất từ năm 1995; Quốc hội Mỹ bỏ phiếu áp đảo cấm xe Trung Quốc.",
+    "Đêm 18/12 không khí lạnh mạnh tràn về, miền Bắc rét đậm 19–22/12 (Hà Nội xuống 9–11°C), trong khi TP.HCM có thể nắng gần 35°C dịp Giáng sinh.",
+    "VKS đề nghị 5 án tù chung thân vụ BĐS Nhật Nam lừa 5.000 tỉ đồng; phiên tòa Shark Thủy nghị án kéo dài, dự kiến tuyên án sáng 24/12.",
+    "Bên lề & Fact: Người phụ nữ rơi vào trạng thái 'giống ngủ đông' suốt hơn 30 năm; Nhật Bản thử ủ 'bia vũ trụ' trên trạm ISS; ngày 18/12 năm 1958 phóng vệ tinh liên lạc đầu tiên của nhân loại."
+  ],
+  "followups": [
+    {
+      "title": "Phiên tòa Shark Thủy",
+      "update": "Sau khi bất ngờ quay lại xét hỏi chiều 17/12, ngày 18/12 TAND TP Hà Nội tiếp tục làm rõ sổ sách ghi thu 51.000 tỉ đồng nhưng không còn tiền trả bị hại, trong đó chi hoa hồng môi giới 2.466 tỉ và đầu tư ngoài hệ sinh thái 340 tỉ đều mất trắng. HĐXX quyết định nghị án kéo dài 7 ngày, dự kiến tuyên án sáng 24/12/2026.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-07-chieu",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/so-sach-cong-ty-shark-thuy-ghi-thu-51000-ti-dong-vi-sao-khong-con-tien-tra-bi-hai-100261218101253367.htm"
+        },
+        {
+          "name": "Báo Pháp luật",
+          "url": "https://phapluatplus.baophapluat.vn/xet-xu-vu-shark-thuy-tro-lai-xet-hoi-sau-nghi-an-du-kien-tuyen-an-ngay-24-12.html"
+        }
+      ]
+    },
+    {
+      "title": "Xung đột Mỹ – Israel – Iran tại eo biển Hormuz",
+      "update": "Iran tập kích ít nhất 8 tàu chở dầu quanh eo biển Hormuz trong một ngày — mức cao kỷ lục trong ngày — nhằm đáp trả lệnh phong tỏa của Mỹ. Ngoại trưởng Iran Abbas Araghchi tuyên bố muốn chấm dứt chiến tranh một cách đàng hoàng nhưng không lùi bước; Qatar tiếp tục nỗ lực trung gian hòa giải.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-17-chieu",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
+        },
+        {
+          "name": "Al Jazeera (Qatar)",
+          "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says"
+        }
+      ]
+    },
+    {
+      "title": "Israel không kích cơ sở LHQ tại nam Syria",
+      "update": "Liên Hợp Quốc chính thức mở cuộc điều tra vụ tấn công của Israel khiến 4 binh sĩ gìn giữ hòa bình Nepal thuộc lực lượng UNDOF thiệt mạng; phía Israel giải thích đây là sai sót trong đợt 'bắn phòng ngừa' nhắm vào các tuyến xâm nhập.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-17",
+      "sources": [
+        {
+          "name": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/middle-east/un-opens-investigation-into-israeli-attack-that-killed-4-peacekeepers-in-syria/4163126"
+        },
+        {
+          "name": "AP News",
+          "url": "https://apnews.com/article/israel-syria-united-nations-d7721e942494a73ffb3611967e407815"
+        }
+      ]
+    },
+    {
+      "title": "Chiến sự và đàm phán hòa bình Nga – Ukraine",
+      "update": "Ngày 18/12, Ukraine tiếp tục tập kích cầu Crimea khiến giao thông qua cầu phải tạm dừng (không ghi nhận thương vong), một tháng sau khi phần đường bộ bị hư hại. Nga tuyên bố áp sát ngoại ô thành phố lớn thứ 7 Ukraine, trong khi Tổng thống Zelensky gặp Thủ tướng Ấn Độ Narendra Modi tại Brussels kêu gọi hòa bình.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-16",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/nga-tuyen-bo-ap-sat-ngoai-o-thanh-pho-lon-thu-7-ukraine-5157600.html"
+        }
+      ]
+    },
+    {
+      "title": "Đợt rét đậm, rét hại ở miền Bắc",
+      "update": "Đêm 18/12, khối không khí lạnh mạnh tràn xuống Đông Bắc Bộ gây mưa và gió đông bắc cấp 3–5. Từ 19–22/12, miền Bắc rét đậm, rét hại diện rộng: Hà Nội xuống 9–11°C (đỉnh điểm 21–22/12 khoảng 9°C), vùng núi cao có nơi dưới 6°C kèm nguy cơ băng giá, sương muối.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-13",
+      "sources": [
+        {
+          "name": "VOV",
+          "url": "https://vov.vn/xa-hoi/mien-bac-ret-dam-tu-1912-vung-nui-cao-co-noi-duoi-6-do-c-post1359583.vov"
+        },
+        {
+          "name": "Báo Tin tức",
+          "url": "https://baotintuc.vn/khong-khi-lanh-tang-cuong-ha-noi-ret-dam-tu-ngay-1912-post1411988.html"
+        }
+      ]
+    },
+    {
+      "title": "Hậu phế truất Phó Tổng thống Philippines Sara Duterte",
+      "update": "Ngày 18/12, bà Sara Duterte lần đầu lên tiếng tại nhà thờ ở quê nhà Davao, tuyên bố chấp nhận phán quyết phế truất của Thượng viện và không kêu gọi biểu tình phản đối, khẳng định mình hiện là công dân bình thường.",
+      "status": "đã kết thúc",
+      "first_issue": "2026-12-17-chieu",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/sara-duterte-lan-dau-len-tieng-sau-khi-bi-phe-truat-5157623.html"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-19",
+      "title": "80 năm Ngày Toàn quốc kháng chiến (19/12/1946)",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "VOV",
+          "url": "https://vov1.vov.vn/thoi-su/thoi-su-12h/thoi-su-12h-18122026-lanh-dao-dang-nha-nuoc-vao-lang-vieng-chu-tich-ho-chi-minh-142262.vov"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Miền Bắc rét đậm, rét hại diện rộng (19–22/12)",
+      "topic": "Đời sống",
+      "note": "Hà Nội 9–11°C, đỉnh điểm rét 21–22/12; vùng núi cao dưới 6°C, đề phòng băng giá, sương muối.",
+      "sources": [
+        {
+          "name": "VOV",
+          "url": "https://vov.vn/xa-hoi/mien-bac-ret-dam-tu-1912-vung-nui-cao-co-noi-duoi-6-do-c-post1359583.vov"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Rào chắn vòng xoay Dân Chủ (TP.HCM) thi công ga metro số 2",
+      "topic": "Xây dựng",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương Hộ Ninh thăm và làm việc tại Việt Nam (20–22/12)",
+      "topic": "Chính trị",
+      "note": "Dẫn đầu đoàn đại biểu Đảng Cộng sản Trung Quốc theo lời mời của BCH Trung ương Đảng Cộng sản Việt Nam.",
+      "sources": [
+        {
+          "name": "Báo Chính phủ",
+          "url": "https://baochinhphu.vn/chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-sap-tham-viet-nam-102261218130424252.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "V Concert miễn phí tại Quảng trường Tam Thắng, Vũng Tàu",
+      "topic": "Văn hoá",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "time": "trong ngày",
+      "title": "Đại hội Hội Nhà báo Việt Nam lần thứ XII (22–23/12, Hà Nội)",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Báo Tin tức",
+          "url": "https://baotintuc.vn/chinh-tri/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "time": "sáng",
+      "title": "Dự kiến tuyên án phiên tòa xét xử Shark Thủy và 28 đồng phạm",
+      "topic": "Đời sống",
+      "note": "TAND TP Hà Nội nghị án kéo dài 7 ngày sau khi quay lại xét hỏi về dòng tiền 51.000 tỉ đồng.",
+      "sources": [
+        {
+          "name": "Báo Pháp luật",
+          "url": "https://phapluatplus.baophapluat.vn/xet-xu-vu-shark-thuy-tro-lai-xet-hoi-sau-nghi-an-du-kien-tuyen-an-ngay-24-12.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "time": "0h",
+      "title": "Sân bay Cà Mau khai thác trở lại; dự kiến chuyến bay Long Thành – Hà Nội đầu tiên",
+      "topic": "Đời sống",
+      "note": "Cũng là hạn đề xuất hoàn thành 6 dự án dịch vụ sân bay Long Thành.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Hạn báo cáo Bộ Chính trị phương án giao biên chế giai đoạn 2027–2031",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Báo Chính phủ",
+          "url": "https://baochinhphu.vn/chinh-tri.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "title": "TP.HCM dự kiến khánh thành dự án ngăn triều 10.000 tỷ đồng",
+      "topic": "Xây dựng",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Nghệ An mở cửa chiêm bái hộp xá lợi Phật tháp Nhạn (26/12 – 3/1)",
+      "topic": "Văn hoá",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Hạn công nhận Khu kinh tế đặc biệt Long Thành",
+      "topic": "Xây dựng",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/bo-chinh-tri-dong-y-lap-khu-kinh-te-dac-biet-long-thanh-5153446.html"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "title": "Chính trị Việt Nam",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Lãnh đạo Đảng, Nhà nước vào Lăng viếng Chủ tịch Hồ Chí Minh nhân 80 năm Ngày Toàn quốc kháng chiến",
+          "meta": "Đối nội · 18/12",
+          "body": [
+            "Sáng 18/12, đoàn đại biểu lãnh đạo Đảng, Nhà nước do Tổng Bí thư Tô Lâm dẫn đầu đã đặt vòng hoa, vào Lăng viếng Chủ tịch Hồ Chí Minh và dâng hương tưởng niệm các Anh hùng liệt sĩ tại Đài tưởng niệm trên đường Bắc Sơn (Hà Nội), nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến (19/12/1946 – 19/12/2026).",
+            "Cùng ngày, tỉnh An Giang tổ chức lễ truy điệu và an táng 237 hài cốt liệt sĩ hy sinh tại Campuchia và trong nước; Bộ Tham mưu Quân khu 5 đón nhận Huân chương Bảo vệ Tổ quốc hạng Nhất."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VOV1",
+              "url": "https://vov1.vov.vn/thoi-su/thoi-su-12h/thoi-su-12h-18122026-lanh-dao-dang-nha-nuoc-vao-lang-vieng-chu-tich-ho-chi-minh-142262.vov"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/an-giang-truy-dieu-237-hai-cot-liet-si-hy-sinh-tai-campuchia-va-trong-nuoc-185261218133953936.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương Hộ Ninh sắp thăm Việt Nam (20–22/12)",
+          "meta": "Đối ngoại · 18/12",
+          "body": [
+            "Bộ Ngoại giao ngày 18/12 thông báo ông Vương Hộ Ninh — Ủy viên Thường vụ Bộ Chính trị, Chủ tịch Chính hiệp toàn quốc Trung Quốc — sẽ dẫn đầu đoàn đại biểu Đảng Cộng sản Trung Quốc thăm và làm việc tại Việt Nam từ ngày 20 đến 22/12 theo lời mời của Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam.",
+            "Cũng trong hoạt động đối ngoại ngày 18/12, Tổng Bí thư Tô Lâm gửi điện mừng nhân dịp kỷ niệm 37 năm thiết lập quan hệ ngoại giao Việt Nam – Venezuela."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Báo Chính phủ",
+              "url": "https://baochinhphu.vn/chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-sap-tham-viet-nam-102261218130424252.htm"
+            },
+            {
+              "name": "Báo Tin tức",
+              "url": "https://baotintuc.vn/dong-chi-vuong-ho-ninh-se-tham-va-lam-viec-tai-viet-nam-post1411997.html"
+            }
+          ]
+        },
+        {
+          "headline": "Thủ tướng Lê Minh Hưng chủ trì Hội nghị Đảng bộ Chính phủ; thúc đẩy giải ngân vốn KH&CN",
+          "meta": "Chính phủ · 18/12",
+          "body": [
+            "Ngày 18/12, Thủ tướng Lê Minh Hưng chủ trì Hội nghị lần thứ ba Ban Chấp hành Đảng bộ Chính phủ nhằm rà soát các nhiệm vụ trọng tâm cuối năm 2026 và kế hoạch điều hành năm 2027.",
+            "Cùng ngày, Phó Thủ tướng Hồ Quốc Dũng yêu cầu các bộ, ngành làm rõ nguyên nhân giải ngân vốn khoa học công nghệ đạt mức thấp, mới đạt 53,95% kế hoạch cả năm, và khẩn trương tháo gỡ vướng mắc thủ tục."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VietnamPlus",
+              "url": "https://www.vietnamplus.vn/chinhtri/"
+            },
+            {
+              "name": "VOV1 (Bản tin 15h)",
+              "url": "https://vov1.vov.vn/thoi-su-ban-tin/ban-tin-15h/ban-tin-15h-18122026-142267.vov"
+            }
+          ]
+        },
+        {
+          "headline": "Hà Nội bỏ đề xuất chuyển vận tải đường sắt từ ga Hà Nội về Phú Xuyên; ngành đường sắt cần hơn 105.000 lao động",
+          "meta": "Quy hoạch & Hạ tầng · 18/12",
+          "body": [
+            "UBND TP Hà Nội yêu cầu dừng phương án chuyển hoạt động vận tải đường sắt về ga tạm Phú Xuyên, giữ nguyên việc đón trả khách tại ga Hà Nội và vận tải hàng hóa tại ga Giáp Bát. Thay vào đó, nhà đầu tư đề xuất xây ngay đoạn đường sắt dài 4,6 km nối tuyến Bắc – Nam hiện hữu tại Km 14+400 với ga Ngọc Hồi để phục vụ mở rộng quốc lộ 1A.",
+            "Ở cấp quốc gia, theo Đề án phát triển nguồn nhân lực đường sắt đến năm 2035, Việt Nam cần ít nhất 105.000 lao động (khoảng 35.000 người giai đoạn 2025–2030 và 70.000 người giai đoạn 2031–2035), riêng tuyến Lào Cai – Hà Nội – Hải Phòng cần hơn 3.400 nhân sự vận hành và bảo trì."
+          ],
+          "tags": [
+            "politics",
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress (Ga Hà Nội)",
+              "url": "https://vnexpress.net/ha-noi-bo-de-xuat-chuyen-van-tai-duong-sat-tu-ga-ha-noi-ve-phu-xuyen-5157606.html"
+            },
+            {
+              "name": "VnExpress (Nhân lực đường sắt)",
+              "url": "https://vnexpress.net/viet-nam-can-hon-100-000-lao-dong-cho-cac-du-an-duong-sat-5157626.html"
+            }
+          ]
+        },
+        {
+          "headline": "TP.HCM công nhận SOLISTIA trúng đấu giá 5 lô đất Thủ Thiêm hơn 18.300 tỉ đồng",
+          "meta": "Quản trị đô thị · 18/12",
+          "body": [
+            "UBND TP.HCM ban hành quyết định công nhận Công ty CP Đầu tư và Phát triển Bất động sản SOLISTIA (trụ sở tại phường Xuân Hòa) trúng đấu giá quyền sử dụng đất cùng 3.790 căn hộ trên 5 lô đất thuộc khu tái định cư Bình Khánh, Khu đô thị mới Thủ Thiêm (phường An Khánh) với tổng diện tích 78.822 m² (gần 7,9 ha), giá trị hơn 18.300 tỉ đồng.",
+            "Cùng ngày, TP.HCM họp nhận diện các điểm nghẽn khi triển khai Luật Phát triển đô thị nhằm gỡ vướng cho các dự án chỉnh trang và đầu tư công."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/tphcm-cong-nhan-solistia-trung-dau-gia-5-lo-dat-thu-thiem-hon-18300-ti-dong-18526121815215326.htm"
+            },
+            {
+              "name": "Thanh Niên (Luật PTĐT)",
+              "url": "https://thanhnien.vn/tphcm-nhan-dien-diem-nghen-khi-thuc-hien-luat-phat-trien-do-thi-18526121813314062.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Nhân sự địa phương & Thanh tra: Đắk Lắk điều động loạt cán bộ; Cà Mau chấn chỉnh dự án An Sinh III",
+          "meta": "Tổ chức & Thanh tra · 18/12",
+          "body": [
+            "Báo Tin tức ngày 18/12 đưa tin nguyên Bí thư Thành ủy Hà Nội Đinh Tiến Dũng nghỉ hưu theo chế độ. Tại Tây Nguyên, tỉnh Đắk Lắk công bố hàng loạt quyết định điều động, bổ nhiệm cán bộ chủ chốt sở, ngành.",
+            "Tại Đồng bằng sông Cửu Long, Thanh tra tỉnh Cà Mau chỉ ra dự án An Sinh III đã khởi công khi chưa được phê duyệt thiết kế, yêu cầu chấn chỉnh trách nhiệm chủ đầu tư và cơ quan quản lý."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên (Đắk Lắk)",
+              "url": "https://thanhnien.vn/dak-lak-cong-bo-hang-loat-quyet-dinh-dieu-dong-bo-nhiem-can-bo-185261218153020438.htm"
+            },
+            {
+              "name": "Thanh Niên (Cà Mau)",
+              "url": "https://thanhnien.vn/thanh-tra-ca-mau-phat-hien-du-an-an-sinh-iii-khoi-cong-khi-chua-duyet-thiet-ke-185261217173220342.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chính trị thế giới",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Iran tập kích ít nhất 8 tàu chở dầu quanh eo biển Hormuz trong một ngày; giá dầu tăng vọt",
+          "meta": "Trung Đông · 18/12",
+          "body": [
+            "Trong diễn biến leo thang mạnh nhất trên biển của xung đột Mỹ – Israel – Iran, lực lượng Iran đã tập kích ít nhất 8 tàu chở dầu qua khu vực Vịnh và phía Oman của eo biển Hormuz chỉ trong một ngày nhằm đáp trả lệnh phong tỏa của Mỹ. Diễn biến này đẩy giá dầu thế giới hướng tới mức tăng khoảng 5% trong tuần.",
+            "Ngoại trưởng Iran Abbas Araghchi tuyên bố Tehran muốn một cái kết 'đàng hoàng' cho cuộc chiến nhưng sẽ không lùi bước, mọi thỏa thuận với Washington phải bảo đảm lợi ích quốc gia và ngăn ngừa chiến tranh tái diễn. Thủ tướng Qatar xác nhận Doha vẫn tiếp tục nỗ lực trung gian hòa giải giữa Mỹ và Iran."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
+            },
+            {
+              "name": "The National",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/18/live-us-iran-war-strikes-tankers-basra-uae-fujairah-hormuz/"
+            }
+          ]
+        },
+        {
+          "headline": "Ngân hàng Trung ương Nhật Bản (BOJ) nâng lãi suất lên 1,5% — cao nhất kể từ năm 1995",
+          "meta": "Kinh tế – Chính sách · 18/12",
+          "body": [
+            "Ngày 18/12, BOJ bỏ phiếu với tỷ lệ 7–2 quyết định nâng lãi suất điều hành thêm 0,25 điểm phần trăm từ 1,25% lên 1,5% — mức cao nhất trong hơn ba thập kỷ. Đây là đợt tăng lãi suất thứ ba của BOJ trong năm 2026 (sau tháng 6 và tháng 9), đánh dấu năm có nhiều lần nâng lãi suất nhất kể từ 1989.",
+            "Quyết định nhằm kiềm chế lạm phát trong bối cảnh làn sóng đầu tư AI bùng nổ, đồng yên suy yếu và giá năng lượng leo thang do căng thẳng Trung Đông."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo"
+            }
+          ]
+        },
+        {
+          "headline": "Quốc hội Mỹ bỏ phiếu áp đảo cấm xe hơi Trung Quốc ít nhất đến năm 2042",
+          "meta": "Mỹ – Trung Quốc · 18/12",
+          "body": [
+            "Hạ viện Mỹ vừa thông qua Đạo luật An ninh Xe kết nối (Connected Vehicle Security Act) với tỷ lệ áp đảo 405–7, nối tiếp sự ủng hộ lưỡng đảng tại Thượng viện một ngày trước đó. Dự luật chỉ còn chờ Tổng thống Donald Trump ký ban hành.",
+            "Luật cấm nhập khẩu, sản xuất và kinh doanh ô tô có liên kết với Trung Quốc cùng một số phần mềm ô tô Trung Quốc tại thị trường Mỹ ít nhất trong 15 năm (đến năm 2042), đồng thời áp dụng hạn chế tương tự với phương tiện từ Nga, Iran và Triều Tiên."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/us-congress-votes-overwhelmingly-to-ban-chinese-cars/a-80260621"
+            }
+          ]
+        },
+        {
+          "headline": "Ukraine tiếp tục tập kích cầu Crimea khiến giao thông tê liệt; Nga áp sát thành phố lớn thứ 7 Ukraine",
+          "meta": "Nga – Ukraine · 18/12",
+          "body": [
+            "Giới chức do Nga bổ nhiệm tại Crimea xác nhận Ukraine ngày 18/12 tiếp tục tập kích cầu Crimea nối bán đảo này với đất liền Nga, buộc Bộ Giao thông Nga phải tạm dừng lưu thông qua cầu; không có thương vong được báo cáo. Vụ tấn công diễn ra đúng một tháng sau khi phần đường bộ của cây cầu dài 19 km này bị hư hại nặng.",
+            "Ở chiều ngược lại, phía Nga tuyên bố lực lượng nước này đã áp sát ngoại ô thành phố lớn thứ 7 của Ukraine và đồng thời hé lộ các kế hoạch nâng cấp lực lượng hạt nhân. Trong khi đó tại Brussels, Tổng thống Volodymyr Zelensky gặp Thủ tướng Ấn Độ Narendra Modi thảo luận các nỗ lực thúc đẩy hòa bình."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/nga-tuyen-bo-ap-sat-ngoai-o-thanh-pho-lon-thu-7-ukraine-5157600.html"
+            }
+          ]
+        },
+        {
+          "headline": "Nhật Bản sửa 3 văn kiện an ninh quốc phòng, bàn thảo khả năng tàu ngầm hạt nhân",
+          "meta": "Châu Á – Thái Bình Dương · 18/12",
+          "body": [
+            "Chính quyền Thủ tướng Nhật Bản Sanae Takaichi ngày 18/12 thông qua việc sửa đổi 3 văn kiện chính sách an ninh và quốc phòng trụ cột lần đầu tiên kể từ năm 2022.",
+            "Chiến lược mới đặt mục tiêu tăng mạnh chi tiêu quốc phòng, củng cố công nghiệp quân sự nội địa để ứng phó xung đột kéo dài và tác chiến thời đại AI – UAV, đồng thời mở ra cuộc thảo luận chưa từng có về phương án trang bị tàu ngầm chạy năng lượng hạt nhân."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/nhat-ban-dieu-chinh-chien-luoc-an-ninh-ban-chuyen-tau-ngam-hat-nhan-185261218160526274.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Cựu Phó Tổng thống Philippines Sara Duterte lần đầu lên tiếng, chấp nhận phán quyết phế truất",
+          "meta": "Đông Nam Á · 18/12",
+          "body": [
+            "Một ngày sau khi Thượng viện Philippines bỏ phiếu phế truất và cấm hoạt động chính trị suốt đời, bà Sara Duterte xuất hiện tại nhà thờ ở quê nhà Davao ngày 18/12. Bà tuyên bố chấp nhận phán quyết, không vận động nghị sĩ bỏ phiếu cho mình và không kêu gọi người ủng hộ biểu tình phản đối.",
+            "Con gái cựu Tổng thống Rodrigo Duterte nói bản thân giờ đây là 'một công dân bình thường' và chưa trao đổi với luật sư về các bước pháp lý tiếp theo."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/sara-duterte-lan-dau-len-tieng-sau-khi-bi-phe-truat-5157623.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no"
+            }
+          ]
+        },
+        {
+          "headline": "Đức cân nhắc cơ sở pháp lý cấm đảng cực hữu AfD; Israel bắt 11 người trong biểu tình bạo lực ở Jerusalem",
+          "meta": "Châu Âu & Trung Đông · 18/12",
+          "body": [
+            "Các bang liên bang Đức ngày 18/12 bỏ phiếu xem xét cơ sở pháp lý cho việc cấm đảng cực hữu AfD sau khi đảng này thành lập chính quyền bang tại Saxony-Anhalt tuần trước; cùng lúc, quốc hội Đức thông qua quy định huấn luyện bắt buộc với lực lượng quân dự bị.",
+            "Tại Israel, cảnh sát bắt giữ ít nhất 11 người sau khi cuộc biểu tình cánh hữu ủng hộ cựu Thủ tướng Benjamin Netanyahu tại Jerusalem biến thành bạo lực, nhắm vào nhà báo, cảnh sát và người Palestine."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/germany-news-states-weigh-legal-grounds-for-afd-ban/live-80260581"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent"
+            }
+          ]
+        },
+        {
+          "headline": "LHQ điều tra vụ 4 binh sĩ gìn giữ hòa bình thiệt mạng ở Syria; tiến trình chọn tân Tổng thư ký LHQ bế tắc",
+          "meta": "Liên Hợp Quốc · 18/12",
+          "body": [
+            "Liên Hợp Quốc mở cuộc điều tra vụ Israel không kích trúng cơ sở của lực lượng gìn giữ hòa bình UNDOF ở nam Syria khiến 4 binh sĩ Nepal thiệt mạng, sau khi Hội đồng Bảo an gia hạn nhiệm vụ UNDOF và yêu cầu truy cứu trách nhiệm. Israel cho biết đây là lỗi kỹ thuật trong đợt 'bắn phòng ngừa'.",
+            "Cùng ngày, DW phân tích tiến trình tìm kiếm người kế nhiệm Tổng thư ký LHQ đang rơi vào bế tắc sâu sắc do chia rẽ giữa các nước thường trực Hội đồng Bảo an."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Anadolu Agency",
+              "url": "https://www.aa.com.tr/en/middle-east/un-opens-investigation-into-israeli-attack-that-killed-4-peacekeepers-in-syria/4163126"
+            },
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống trong nước",
+      "tags": [
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Hai thái cực thời tiết: Miền Bắc rét đậm từ 19/12 (Hà Nội 9°C), TP.HCM có thể nắng gần 35°C dịp Giáng sinh",
+          "meta": "Thời tiết · 18/12",
+          "body": [
+            "Theo Trung tâm Dự báo Khí tượng Thủy văn Quốc gia, đêm 18/12 khối không khí lạnh mạnh tràn xuống Đông Bắc Bộ gây mưa và gió cấp 3–5. Từ 19 đến 22/12, miền Bắc bước vào đợt rét đậm, rét hại mạnh nhất từ đầu mùa: nhiệt độ phổ biến 8–11°C, Hà Nội xuống 9–11°C (đỉnh điểm ngày 21–22/12 khoảng 9°C), vùng núi cao có nơi dưới 6°C, cần đề phòng băng giá và sương muối.",
+            "Trái ngược hoàn toàn, VnExpress dẫn dự báo khí tượng cho biết TP.HCM và Nam Bộ có thể đón đợt nắng nóng trái mùa với nền nhiệt lên gần 35°C đúng dịp lễ Giáng sinh."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VOV",
+              "url": "https://vov.vn/xa-hoi/mien-bac-ret-dam-tu-1912-vung-nui-cao-co-noi-duoi-6-do-c-post1359583.vov"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/tp-hcm-va-nam-bo-co-the-nang-nong-gan-35-do-c-dip-giang-sinh-5157596.html"
+            }
+          ]
+        },
+        {
+          "headline": "VKS đề nghị 5 án tù chung thân vụ BĐS Nhật Nam lừa đảo 5.000 tỉ đồng",
+          "meta": "Pháp luật · 18/12",
+          "body": [
+            "Chiều 18/12, sau hơn 2 ngày xét hỏi, Viện Kiểm sát đánh giá Chủ tịch Công ty BĐS Nhật Nam Vũ Thị Thúy gây thiệt hại đặc biệt lớn nhưng khai báo quanh co, thiếu ăn năn và mới bồi thường 17 tỉ đồng trong tổng số 5.000 tỉ đồng chiếm đoạt.",
+            "VKS đề nghị mức án tù chung thân đối với bà Thúy (tổng hợp tội Lừa đảo chiếm đoạt tài sản và 14–15 năm tù tội Rửa tiền), đồng thời đề nghị thêm 4 án tù chung thân cho 2 cấp phó và 2 thành viên Ban chiến lược của công ty."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/vks-de-nghi-5-an-chung-than-trong-vu-bds-nhat-nam-lua-5-000-ty-dong-5157652.html"
+            }
+          ]
+        },
+        {
+          "headline": "Xét xử Shark Thủy: Sổ sách ghi thu 51.000 tỉ đồng nhưng cạn tiền trả bị hại, dự kiến tuyên án 24/12",
+          "meta": "Pháp luật · 18/12",
+          "body": [
+            "Phiên tòa xét xử Nguyễn Ngọc Thủy (Shark Thủy) và 28 đồng phạm tại TAND TP Hà Nội ngày 18/12 tiếp tục làm rõ các tình tiết mới sau khi bất ngờ quay lại phần xét hỏi. Hồ sơ cho thấy sổ sách công ty ghi thu khoảng 51.000 tỉ đồng nhưng đã chi 2.466 tỉ hoa hồng môi giới, đầu tư ngoài hệ sinh thái 340 tỉ đều mất trắng và không còn nguồn trả cho bị hại.",
+            "Hội đồng xét xử quyết định nghị án kéo dài thêm 7 ngày, dự kiến tuyên án vào sáng 24/12/2026."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/so-sach-cong-ty-shark-thuy-ghi-thu-51000-ti-dong-vi-sao-khong-con-tien-tra-bi-hai-100261218101253367.htm"
+            },
+            {
+              "name": "VietNamNet",
+              "url": "https://vietnamnet.vn/xet-xu-shark-thuy-tinh-tiet-bat-ngo-toa-chua-the-tuyen-an-2586228.html"
+            }
+          ]
+        },
+        {
+          "headline": "Tòa chia 30% di sản cố nghệ sĩ Vũ Linh cho em gái và cháu",
+          "meta": "Pháp luật & Văn hóa · 18/12",
+          "body": [
+            "Ngày 18/12, tòa án ra phán quyết giải quyết tranh chấp thừa kế di sản của cố nghệ sĩ ưu tú Vũ Linh, theo đó chia 30% giá trị di sản cho em gái và cháu của cố nghệ sĩ, khép lại vụ kiện kéo dài thu hút sự chú ý lớn của dư luận."
+          ],
+          "tags": [
+            "lifestyle",
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/toa-chia-30-di-san-cua-co-nghe-si-vu-linh-cho-em-gai-va-chau-5157609.html"
+            }
+          ]
+        },
+        {
+          "headline": "Giáo dục: Làn sóng thuê chung cư làm ký túc xá đại học; chuyên gia đề nghị xem lại cách đưa AI vào phổ thông",
+          "meta": "Giáo dục · 18/12",
+          "body": [
+            "Trước tình trạng thiếu chỗ ở nội trú tại các đô thị lớn, nhiều trường đại học đang mở rộng mô hình thuê nguyên sàn hoặc tòa chung cư thương mại làm ký túc xá cho sinh viên để đảm bảo an ninh và tiện ích.",
+            "Ở bậc phổ thông, nhiều chuyên gia giáo dục ngày 18/12 lên tiếng đề nghị nhìn lại cách đưa AI vào trường học để tránh chạy theo phong trào mà thiếu khung chuẩn đạo đức, tư duy phản biện và đánh giá năng lực thực chất."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress (Ký túc xá)",
+              "url": "https://vnexpress.net/lan-song-thue-chung-cu-lam-ky-tuc-xa-dai-hoc-5125758.html"
+            },
+            {
+              "name": "VnExpress (AI phổ thông)",
+              "url": "https://vnexpress.net/chuyen-gia-de-nghi-nhin-lai-cach-dua-ai-vao-truong-pho-thong-5157635.html"
+            }
+          ]
+        },
+        {
+          "headline": "Bắt trend quất bàn trà, nhà vườn Ninh Bình 'cháy hàng' trước Tết; cảnh giác bẫy 'vay tiền trong 5 phút'",
+          "meta": "Thị trường & Cận Tết · 18/12",
+          "body": [
+            "Tại phường Vị Khê — vựa quất cảnh lớn nhất tỉnh Ninh Bình — nhiều nhà vườn chuyển từ quất thế truyền thống sang quất bàn trà, quất chum nhỏ gọn hợp căn hộ hiện đại. Dù tăng gấp đôi sản lượng, nhiều hộ đã bán sạch từ vài tháng trước Tết với doanh thu dự kiến trên 1 tỉ đồng.",
+            "Ở chiều ngược lại, cơ quan chức năng cảnh báo chiêu lừa 'vay tiền online trong 5 phút' bùng phát dịp cận Tết, yêu cầu người dân tuyệt đối không chuyển phí mở hồ sơ hay cung cấp mã OTP."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên (Quất bàn trà)",
+              "url": "https://thanhnien.vn/bat-trend-trong-quat-ban-tra-nha-vuon-o-ninh-binh-chay-hang-truoc-tet-185261218101512506.htm"
+            },
+            {
+              "name": "Thanh Niên (Cảnh báo vay tiền)",
+              "url": "https://thanhnien.vn/canh-giac-bay-vay-tien-trong-5-phut-dip-can-tet-185261218112259585.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Nhịp sống hôm nay: CSGT TP.HCM mở đường cứu bé 3 tuổi uống nhầm thuốc; cảnh báo trẻ tự chế pháo theo YouTube",
+          "meta": "Xã hội · 18/12",
+          "body": [
+            "Chiều 18/12, lực lượng CSGT TP.HCM dùng xe đặc chủng kịp thời đưa một bé 3 tuổi uống nhầm thuốc vượt dòng xe đông đúc đến bệnh viện cấp cứu an toàn. Tại nhiều bệnh viện, các bệnh nhi cũng được đón không khí Giáng sinh sớm đầy ấm áp.",
+            "Trong khi đó, một gia đình đã kịp thời phát hiện con 13 tuổi tự mua hóa chất chế tạo pháo nổ theo hướng dẫn trên YouTube, gióng lên hồi chuông cảnh báo an toàn học sinh dịp cuối năm."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên (CSGT)",
+              "url": "https://thanhnien.vn/csgt-tphcm-dung-xe-dac-chung-dua-be-3-tuoi-uong-nham-thuoc-di-cap-cuu-185261218164841981.htm"
+            },
+            {
+              "name": "Thanh Niên (Pháo tự chế)",
+              "url": "https://thanhnien.vn/gia-dinh-kip-phat-hien-tre-13-tuoi-che-tao-phao-no-theo-huong-dan-tren-youtube-185261218152105803.htm"
+            },
+            {
+              "name": "VnExpress (Bệnh nhi)",
+              "url": "https://vnexpress.net/benh-nhi-don-giang-sinh-som-5157591.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống quốc tế",
+      "tags": [
+        "lifestyle",
+        "culture"
+      ],
+      "items": [
+        {
+          "headline": "Nổ mỏ than tại Tây Bengal (Ấn Độ): Số người thiệt mạng tăng lên 42, phơi bày lỗ hổng an toàn",
+          "meta": "An toàn lao động · 18/12",
+          "body": [
+            "Lực lượng cứu hộ Ấn Độ ngày 18/12 tìm thấy thêm 6 thi thể sau vụ nổ mỏ than nghiêm trọng tại bang Tây Bengal, nâng tổng số nạn nhân thiệt mạng lên 42 người. Ba nghi phạm liên quan đã bị bắt giữ trong khi hy vọng tìm thấy người sống sót ngày càng mong manh.",
+            "Thảm kịch một lần nữa phơi bày tình trạng lỏng lẻo về quy chuẩn an toàn lao động và giám sát tại các hầm mỏ khai thác than ở Ấn Độ."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs"
+            }
+          ]
+        },
+        {
+          "headline": "Campuchia công bố triệt phá 1.018 ổ nhóm lừa đảo trực tuyến, đóng băng hơn 300 triệu USD",
+          "meta": "Khu vực · 18/12",
+          "body": [
+            "Ủy ban Chống lừa đảo trực tuyến Campuchia (CCOS) ngày 18/12 báo cáo kết quả chiến dịch truy quét toàn quốc từ tháng 7/2025 đến tháng 11/2026: triệt phá 1.018 địa điểm tình nghi, bắt giữ 32.650 nghi phạm, hồi hương 23.921 người nước ngoài và đóng băng khối tài sản hơn 300 triệu USD.",
+            "Cơ quan chức năng nước này cũng xác định hơn 2.000 bất động sản liên quan gồm tòa nhà, sòng bạc, nhà kho cùng hàng trăm nghìn thiết bị điện tử phục vụ các đường dây lừa đảo xuyên biên giới."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/campuchia-da-triet-pha-hon-1000-o-nhom-lua-dao-truc-tuyen-185261218150635136.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Nghiên cứu mới: 100% mẫu amiđan trẻ em được kiểm tra đều chứa hạt vi nhựa",
+          "meta": "Sức khỏe · 18/12",
+          "body": [
+            "Một nghiên cứu y khoa công bố ngày 18/12 phát hiện hạt vi nhựa xuất hiện trong toàn bộ các mẫu mô amiđan của trẻ em tham gia khảo sát, làm dấy lên lo ngại về tác động lâu dài lên hệ miễn dịch đang phát triển.",
+            "Các nhà nghiên cứu gọi amiđan là 'người gác cổng của cơ thể' vì tiếp xúc trực tiếp với mọi thức ăn, nước uống và không khí đi vào đường hô hấp, biến bộ phận này thành chỉ dấu rõ nét về mức độ phơi nhiễm nhựa trong đời sống hiện đại."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/18/what-childrens-tonsils-can-reveal-about-microplastic-exposure"
+            }
+          ]
+        },
+        {
+          "headline": "Australia công bố kết quả điều tra vụ tấn công Bondi: Tăng lực lượng chống khủng bố cũng không thể ngăn chặn",
+          "meta": "Xã hội · 18/12",
+          "body": [
+            "Ủy ban điều tra về bài Do Thái tại Australia ngày 18/12 kết luận ngay cả khi bổ sung thêm nguồn lực chống khủng bố, cơ quan chức năng cũng khó có thể ngăn chặn vụ tấn công tại Bondi, đồng thời kêu gọi cải thiện công tác chia sẻ thông tin và phòng ngừa sớm trong cộng đồng."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno"
+            }
+          ]
+        },
+        {
+          "headline": "Văn hóa thế giới 18/12: Ngày Tiếng Ả Rập Thế giới và câu chuyện Giáng sinh ở đất nước đổi tên ngày lễ này",
+          "meta": "Văn hóa · 18/12",
+          "body": [
+            "Nhân Ngày Tiếng Ả Rập Thế giới (18/12), Al Jazeera ghi nhận làn sóng nỗ lực mới của giới giáo dục và truyền thông nhằm giữ gìn, quảng bá tiếng Ả Rập chuẩn hiện đại (Modern Standard Arabic) trong kỷ nguyên mạng xã hội và phương ngữ địa phương.",
+            "Cùng ngày, loạt phóng sự cuối năm nhìn lại vị trí của Nhà thờ trong đời sống xã hội hiện đại tại quốc gia từng chính thức đổi tên lễ Giáng sinh thành 'Ngày Gia đình' theo tiến trình thế tục hóa nhà nước."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera (Arabic Day)",
+              "url": "https://www.aljazeera.com/features/2026/12/18/world-arabic-language-day-the-push-to-promote-modern-standard-arabic"
+            },
+            {
+              "name": "Al Jazeera (Longform)",
+              "url": "https://www.aljazeera.com/features/longform/2026/12/18/in-the-country-that-renamed-christmas-what-place-is-left-for-the-church"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bóng đá (vắn tắt)",
+      "tags": [
+        "football"
+      ],
+      "items": [
+        {
+          "headline": "Ronald Araujo trải lòng về giai đoạn dùng thuốc ngủ tại Barcelona và hành trình hồi sinh ở Liverpool; Endrick muốn rời Real Madrid",
+          "meta": "Bóng đá châu Âu · 18/12",
+          "body": [
+            "Trung vệ Ronald Araujo — gia nhập Liverpool theo dạng cho mượn từ mùa hè và nhanh chóng chiếm cảm tình ở Anfield — lần đầu chia sẻ trên BBC Sport về quãng thời gian áp lực tâm lý đến mức phải dùng thuốc ngủ khi còn khoác áo Barcelona.",
+            "Tại Tây Ban Nha, BBC Sport đưa tin tiền đạo trẻ Brazil Endrick muốn rời Real Madrid để tìm kiếm cơ hội ra sân thường xuyên hơn. Ở Cúp Bồ Đào Nha, một tình huống hy hữu xảy ra khi đội giao bóng bị thủng lưới chỉ sau 7 giây."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "BBC Sport (Araujo)",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko"
+            },
+            {
+              "name": "BBC Sport (Endrick)",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o"
+            },
+            {
+              "name": "VnExpress (7 giây)",
+              "url": "https://vnexpress.net/doi-giao-bong-thung-luoi-sau-7-giay-o-cup-bo-dao-nha-5157679.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bên lề & Fact hôm nay",
+      "tags": [
+        "culture",
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Bí ẩn y học: Người phụ nữ rơi vào trạng thái 'giống ngủ đông' mỗi mùa đông suốt hơn 30 năm",
+          "meta": "Bên lề · Y học · 18/12",
+          "body": [
+            "The Guardian ngày 18/12 đưa tin các nhà khoa học đang nghiên cứu một ca bệnh cực hiếm: một phụ nữ suốt hơn 30 năm qua cứ đến mùa đông lại rơi vào trạng thái lờ đờ giảm chuyển hóa giống động vật ngủ đông. Có lúc thân nhiệt của bà hạ xuống tận 31°C (87,8°F) — mức thường gây hạ thân nhiệt nguy kịch ở người bình thường — nhưng bà vẫn hồi phục hoàn toàn mà không gặp biến chứng."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter"
+            }
+          ]
+        },
+        {
+          "headline": "Nhật Bản thử nghiệm ủ 'bia vũ trụ' ngay trên Trạm Vũ trụ Quốc tế (ISS)",
+          "meta": "Bên lề · Khoa học · 18/12",
+          "body": [
+            "Hai doanh nghiệp Nhật Bản (trong đó có hãng bia thủ công Isekado ở tỉnh Mie) ngày 18/12 khởi động thí nghiệm lên men bia trên quỹ đạo: phi hành gia trên ISS xoay nắp và lắc nhẹ 5 bình chứa chuyên dụng để men hòa vào dịch mạch nha trong môi trường vi trọng lực.",
+            "Nhóm kỹ thuật viên tại Cơ quan Vũ trụ Nhật Bản (JAXA) theo dõi trực tiếp từ mặt đất, hướng tới mục tiêu mang dòng men nuôi trong không gian về sản xuất loại bia đặc biệt trên Trái Đất."
+          ],
+          "tags": [
+            "culture",
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/nhat-ban-thu-u-bia-vu-tru-ngay-tren-tram-iss-185261218143412431.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Bệnh viện ở Đài Loan gây sốt với 'cây thông Noel' xếp từ hơn 3.000 viên sỏi mật",
+          "meta": "Bên lề · Kỳ lạ · 18/12",
+          "body": [
+            "Bệnh viện Baojian tại huyện Bình Đông (miền nam Đài Loan) khiến mạng xã hội châu Á xôn xao khi trưng bày một mô hình cây thông Noel hình kim tự tháp được trang trí từ hơn 3.000 viên sỏi mật lấy ra từ cơ thể các bệnh nhân sau phẫu thuật. Ý tưởng kỳ lạ này nhằm nhắc nhở người dân chú ý chế độ ăn uống và khám sức khỏe định kỳ dịp lễ hội."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Maeil Business Newspaper (MK)",
+              "url": "https://www.mk.co.kr/en/world/12237505"
+            }
+          ]
+        },
+        {
+          "headline": "Sư tử biển nặng 150 kg đi dạo trên cao tốc California; giáo sư Seattle giữ kỷ lục 12.209 chú vịt cao su",
+          "meta": "Bên lề · Thú vị · 18/12",
+          "body": [
+            "Tại hạt Contra Costa (California, Mỹ), một chú sư tử biển nặng khoảng 150 kg (330 pound) được nhìn thấy 'thản nhiên' bò dọc đường cao tốc, thậm chí còn leo lên ghế sofa nhà dân nằm nghỉ trước khi đội cứu hộ động vật biển đến đưa về an toàn.",
+            "Trong chuyên mục Odd But True ngày 18/12, 3News cũng điểm lại hai kỷ lục thú vị: một giáo sư tại Seattle sở hữu bộ sưu tập kỷ lục 12.209 chú vịt cao su, và một nghệ nhân Ấn Độ chế tác con tàu trong chai nhỏ nhất thế giới lọt thỏm trong lọ dài 2 cm."
+          ],
+          "tags": [
+            "lifestyle",
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "SFGate",
+              "url": "https://www.sfgate.com/bayarea/article/contra-costa-sea-lion-byron-22586813.php"
+            },
+            {
+              "name": "3News",
+              "url": "https://3news.com/news/odd-but-true/odd-but-true-friday-18-december-2026"
+            }
+          ]
+        },
+        {
+          "headline": "Fact ngày 18/12 — Hai cột mốc lịch sử công nghệ: Nhà máy điện hạt nhân dân sự đầu tiên của Mỹ (1957) & Vệ tinh liên lạc đầu tiên (1958)",
+          "meta": "Fact hôm nay · Lịch sử khoa học",
+          "body": [
+            "Đúng ngày 18/12/1957, nhà máy điện hạt nhân dân sự đầu tiên của Mỹ tại Shippingport (bang Pennsylvania) chính thức hòa lưới phát điện thương mại, mở ra kỷ nguyên điện hạt nhân vì mục đích hòa bình.",
+            "Tròn một năm sau, ngày 18/12/1958, vệ tinh liên lạc đầu tiên trên thế giới — Project SCORE — được phóng lên quỹ đạo và phát đi thông điệp Giáng sinh ghi âm sẵn của Tổng thống Mỹ Dwight D. Eisenhower từ không gian về Trái Đất."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Today in Science History",
+              "url": "https://www.todayinsci.com/12/12_18.htm"
+            },
+            {
+              "name": "On This Day",
+              "url": "https://www.onthisday.com/events/december/18"
+            }
+          ]
+        },
+        {
+          "headline": "Fact ngày 18/12/1912 — 'Người Piltdown', vụ lừa đảo khảo cổ nổi tiếng nhất thế kỷ 20",
+          "meta": "Fact hôm nay · Lịch sử khảo cổ",
+          "body": [
+            "Ngày 18/12/1912, nhà khảo cổ nghiệp dư Charles Dawson công bố tại Hiệp hội Địa chất London phát hiện hóa thạch 'Người Piltdown' (Piltdown Man), từng được ca ngợi là 'mắt xích còn thiếu' giữa vượn và người.",
+            "Hóa thạch này đánh lừa giới nhân chủng học suốt hơn 40 năm trước khi bị các kiểm nghiệm hóa học hiện đại vạch trần năm 1953: đó thực chất là hộp sọ người hiện đại ghép tinh vi với xương hàm dưới của một con đười ươi được mài răng và nhuộm màu."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Britannica",
+              "url": "http://kids.britannica.com/high/article/Today-in-HistoryDecember-18-Piltdown-Man-The-Missing-Link-That-Wasnt/702101/related"
+            },
+            {
+              "name": "Time and Date",
+              "url": "https://www.timeanddate.com/on-this-day/december/18"
+            }
+          ]
+        },
+        {
+          "headline": "Fact ngày 18/12 — Ngày sinh nhà vật lý J.J. Thomson (người phát hiện ra electron) & Ngày Tiếng Ả Rập Thế giới",
+          "meta": "Fact hôm nay · Khoa học & Văn hóa",
+          "body": [
+            "Ngày 18/12/1856 là ngày sinh của nhà vật lý người Anh Sir J.J. Thomson — người phát hiện ra hạt electron năm 1897 và giành giải Nobel Vật lý năm 1906, đặt nền móng cho vật lý hạt hiện đại.",
+            "18/12 cũng là Ngày Tiếng Ả Rập Thế giới do Liên Hợp Quốc chọn, kỷ niệm ngày Đại hội đồng LHQ chính thức công nhận tiếng Ả Rập là ngôn ngữ làm việc thứ 6 của tổ chức này (18/12/1973)."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Today in Science History",
+              "url": "https://www.todayinsci.com/12/12_18.htm"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/features/2026/12/18/world-arabic-language-day-the-push-to-promote-modern-standard-arabic"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer_note": "Số buổi chiều tổng hợp từ RSS các báo và tìm kiếm web lúc 17h15 ngày 18/12/2026 (giờ VN). Mọi mục đều dẫn nguồn gốc."
+}
