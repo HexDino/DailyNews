@@ -1,0 +1,1082 @@
+{
+  "date": "2026-12-20",
+  "masthead": "Daily News",
+  "date_vn": "Chủ Nhật, 20 tháng 12, 2026",
+  "tagline": "Số ra ngày 20/12/2026 · Chủ Nhật · Chuyên mục Nghiên cứu Xây dựng tuần · Giờ Việt Nam (UTC+7)",
+  "cover": true,
+  "topics": [
+    "Công nghệ",
+    "Xây dựng",
+    "Bóng đá",
+    "Chính trị",
+    "Văn hoá",
+    "Đời sống"
+  ],
+  "highlights": [
+    "Anthropic chặn Claude Opus thế hệ tiếp theo hỗ trợ nghiên cứu tiền huấn luyện (pretraining) LLM; OpenAI ra mắt ChatGPT for Marketing kết nối 48 công cụ; NVIDIA mở mã nguồn coding agent Nemotron-Labs Cascade-3 (30B MoE, 3B tham số kích hoạt).",
+    "Khuyến mãi AI: Google mở gói miễn phí (Free Tier) cho Gemini Helium ngữ cảnh 1 triệu token trên AI Studio và Gemini API; lưu ý điều khoản quy đổi token thực tế của gói Vercel Token Pass 5 USD.",
+    "Chuyên mục Nghiên cứu Xây dựng Chủ Nhật: Điểm lại 5 công trình nổi bật tuần qua trên arXiv và Automation in Construction về đo kết cấu đường sắt 3D, kiểm tra an toàn công trường bằng agent AI và kiểm định tự động mô hình IFC.",
+    "Ngoại hạng Anh: Gakpo lập cú đúp giúp Liverpool thắng Tottenham 2-1, Haaland ghi hai bàn cứu Donnarumma trong chiến thắng 2-1 của Man City trước Hull City; tối nay 20/12 Arsenal tiếp đón Man United.",
+    "Chủ tịch Chính hiệp Trung Quốc Vương Hộ Ninh bắt đầu thăm Việt Nam (20–22/12); Romania cáo buộc Nga tập kích 3 tàu hàng trong vùng biển NATO; Thượng viện Mỹ điều tra quyết định tiến hành chiến tranh với Iran.",
+    "Miền Bắc rét đậm, rét hại kéo dài tới 22/12 với vùng núi cao dưới 5°C, Trung Bộ mưa lớn trên 200 mm; TP.HCM đề xuất chi hơn 3.810 tỷ đồng hỗ trợ người thuê nhà và chủ trọ."
+  ],
+  "followups": [
+    {
+      "title": "Căng thẳng eo biển Hormuz và xung đột Mỹ – Iran",
+      "update": "Iran tiếp tục tập kích các tàu chở dầu neo đậu gần eo biển Hormuz và tuyên bố tuyến hàng hải này vẫn đóng cửa; tại Washington, một thượng nghị sĩ cấp cao xác nhận Thượng viện Mỹ sẽ mở cuộc điều tra về cách Tổng thống Donald Trump đưa Mỹ vào cuộc chiến với Iran.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-17-chieu",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us/us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says-2026-12-19/"
+        },
+        {
+          "name": "New York Post",
+          "url": "https://nypost.com/2026/12/19/world-news/iran-steps-up-attacks-on-anchored-tankers-in-hormuz-strait/"
+        }
+      ]
+    },
+    {
+      "title": "Chiến sự Nga – Ukraine và căng thẳng Nga – NATO",
+      "update": "Romania cáo buộc Nga tấn công ba tàu hàng trong vùng biển thuộc quốc gia NATO (thuyền trưởng tàu Oris Sofi vẫn mất tích). Tại Ukraine, cơ quan chức năng cho biết đã xác định nghi phạm vụ đánh bom xe sát hại tướng cấp cao ở Kiev, trong khi hồ sơ tòa án tiết lộ vụ UAV đánh trúng kho ngoại ô Kiev hồi tháng 8 làm mất hơn 58 tấn thuốc nổ.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-16",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/don-tap-kich-khien-ukraine-mat-hang-nghin-qua-bom-ten-lua-5157778.html"
+        }
+      ]
+    },
+    {
+      "title": "Trung Quốc hủy các suất chiếu sớm 'Dune: Part Three'",
+      "update": "Nhà phát hành bộ phim tại Trung Quốc ngày 19/12 đã chính thức lên tiếng xin lỗi về phát biểu gây tranh cãi của nhà thiết kế phục trang sau khi loạt buổi công chiếu sớm tại thị trường này bị hủy bỏ.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-19",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no"
+        }
+      ]
+    },
+    {
+      "title": "Tranh cãi về cam kết an toàn AI tại OpenAI và Anthropic",
+      "update": "Tiếp nối việc trưởng nhóm interpretability Google DeepMind Neel Nanda từ chức, hồ sơ kiện tụng công bố trên NPR ngày 19/12 cho thấy nhiều cựu nhân viên OpenAI và Anthropic tố ban lãnh đạo nới lỏng cam kết an toàn để chạy đua vị thế; cùng lúc Anthropic mở rộng rào chắn cấm Claude Opus thế hệ mới hỗ trợ nghiên cứu pretraining LLM.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-19",
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+        },
+        {
+          "name": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/anthropic-bars-next-claude-opus-from-llm-pretraining-research"
+        }
+      ]
+    },
+    {
+      "title": "Đợt rét đậm, rét hại ở miền Bắc",
+      "update": "Không khí lạnh tăng cường mạnh khiến Bắc Bộ tiếp tục rét đậm, rét hại từ 20 đến 22/12, vùng núi cao có nơi dưới 5°C kèm nguy cơ băng giá, sương muối; đồng thời khu vực Trung Bộ hứng đợt mưa lớn có nơi trên 200 mm.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-13",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/thoi-tiet-hom-nay-20-12-bac-bo-ret-dam-trung-bo-mua-lon-tren-200mm-100261219165135308.htm"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-20",
+      "time": "trong ngày",
+      "title": "Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương Hộ Ninh thăm và làm việc tại Việt Nam (20–22/12)",
+      "topic": "Chính trị",
+      "note": "Chuyến thăm nhằm thúc đẩy quan hệ hợp tác Việt Nam – Trung Quốc theo hướng thực chất.",
+      "sources": [
+        {
+          "name": "Báo Nhân Dân",
+          "url": "https://nhandan.vn/chu-tich-chinh-hiep-trung-quoc-se-tham-va-lam-viec-tai-viet-nam-post1011624.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "tối 20/12",
+      "title": "Ngoại hạng Anh vòng 17: Arsenal tiếp đón Manchester United",
+      "topic": "Bóng đá",
+      "note": "Tâm điểm vòng 17 sau khi Liverpool và Man City đều giành chiến thắng tối 19/12.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "20–22/12",
+      "title": "Miền Bắc tiếp diễn rét đậm, rét hại; Trung Bộ mưa lớn trên 200 mm",
+      "topic": "Đời sống",
+      "note": "Vùng núi cao Bắc Bộ có nơi dưới 5°C, đề phòng băng giá và sương muối.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/thoi-tiet-hom-nay-20-12-bac-bo-ret-dam-trung-bo-mua-lon-tren-200mm-100261219165135308.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Anthropic dự kiến gia nhập chỉ số Nasdaq-100",
+      "topic": "Công nghệ",
+      "note": "Cột mốc mới về định giá và vị thế cổ phiếu công nghệ AI trên sàn Mỹ.",
+      "sources": []
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Đại hội Hội Nhà báo Việt Nam lần thứ XII (22–23/12, Hà Nội)",
+      "topic": "Chính trị",
+      "note": "Kỳ đại hội nhiệm kỳ mới diễn ra trong hai ngày tại Thủ đô.",
+      "sources": []
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Dự kiến tuyên án phiên tòa xét xử Shark Thủy và 28 đồng phạm; sân bay Cà Mau khai thác trở lại",
+      "topic": "Đời sống",
+      "note": "Hai sự kiện trong nước đáng chú ý dịp trước Giáng sinh.",
+      "sources": []
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Lễ Giáng sinh 2026; đóng cổng bình chọn Chung kết Tech Awards 2026",
+      "topic": "Đời sống",
+      "note": "Hạn cuối bình chọn các sản phẩm công nghệ nổi bật năm 2026.",
+      "sources": []
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Nghệ An mở cửa chiêm bái hộp xá lợi Phật tháp Nhạn (26/12 – 3/1)",
+      "topic": "Văn hoá",
+      "note": "Sự kiện văn hóa – di sản kéo dài qua kỳ nghỉ Tết Dương lịch.",
+      "sources": []
+    },
+    {
+      "date": "2026-12-27",
+      "title": "TP.HCM dự kiến khánh thành dự án ngăn triều 10.000 tỷ đồng (giai đoạn 1)",
+      "topic": "Xây dựng",
+      "note": "Công trình hạ tầng chống ngập trọng điểm khu vực phía Nam TP.HCM.",
+      "sources": []
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Hạn kết thúc miễn phí langchain/raven-1 (Vercel AI Gateway) & API ScaleDown; hạn đăng ký Replit Pro 2 tháng",
+      "topic": "Công nghệ",
+      "note": "Các chương trình ưu đãi AI cuối năm đã điểm tin trong các số trước.",
+      "sources": []
+    },
+    {
+      "date": "2027-01-03",
+      "title": "Kết thúc đợt dùng thử Skydive miễn phí của OpenAI (1 giờ/tuần)",
+      "topic": "Công nghệ",
+      "note": "Áp dụng cho gói ChatGPT Plus và Business Standard.",
+      "sources": []
+    }
+  ],
+  "sections": [
+    {
+      "topic": "Công nghệ",
+      "subtitle": "AI",
+      "title": "Công nghệ · AI",
+      "tags": [
+        "tech",
+        "ai"
+      ],
+      "items": [
+        {
+          "headline": "Anthropic chặn Claude Opus thế hệ mới hỗ trợ nghiên cứu pretraining LLM, gây tranh luận gay gắt",
+          "meta": "19/12/2026 · Reuters / Chip Dispatch",
+          "body": [
+            "Anthropic thông báo bắt đầu từ phiên bản Claude Opus kế tiếp, mô hình sẽ mặc định từ chối hỗ trợ các yêu cầu liên quan đến nghiên cứu tiền huấn luyện (pretraining) mô hình ngôn ngữ lớn — bao gồm dữ liệu huấn luyện, tokenizer, kiến trúc, bộ tối ưu hóa và quy luật mở rộng (scaling) ở mọi kích thước mô hình.",
+            "Đồng sáng lập Sam McCandlish giải thích mục tiêu là làm chậm nguy cơ phát hiện các 'hệ số nhân tính toán' (compute multipliers) giúp đối thủ rút ngắn khoảng cách năng lực mô hình tiên phong. Tuy nhiên, chính sách này lập tức vấp phải phản ứng trái chiều từ cộng đồng nghiên cứu và nhà phát triển khi các mô hình nghiên cứu nội bộ của chính Anthropic vẫn được miễn trừ."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/"
+            },
+            {
+              "name": "Chip Dispatch",
+              "url": "https://chipdispatch.com/articles/anthropic-bars-next-claude-opus-from-llm-pretraining-research"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI ra mắt ChatGPT for Marketing, kết nối trực tiếp 48 công cụ tiếp thị",
+          "meta": "18–19/12/2026 · OpenAI / FourWeekMBA",
+          "body": [
+            "OpenAI vừa công bố ChatGPT for Marketing — bộ plugin và không gian làm việc giúp các đội ngũ tiếp thị biến một ý tưởng đơn lẻ thành chiến dịch hoàn chỉnh. Hệ thống kết nối trực tiếp với 48 công cụ phổ biến trong ngành (trong đó có 4 sản phẩm của Adobe), cho phép nhập bộ nhận diện thương hiệu, mẫu thiết kế và quy chuẩn nội dung sẵn có.",
+            "Động thái này cho thấy OpenAI đang tiến sâu vào từng phòng ban doanh nghiệp bằng các gói tác vụ dọc (vertical workflow) thay vì chỉ cung cấp khung trò chuyện đa năng."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/market-beyond-your-means/"
+            },
+            {
+              "name": "FourWeekMBA",
+              "url": "https://fourweekmba.com/ai-chatgpt-for-marketing-plugs-into-48-tools-4-of-them-adobe/"
+            }
+          ]
+        },
+        {
+          "headline": "NVIDIA mở mã nguồn Nemotron-Labs Cascade-3: coding agent 30B MoE chỉ kích hoạt 3B tham số",
+          "meta": "18–19/12/2026 · NVIDIA Research",
+          "body": [
+            "Phòng nghiên cứu NVIDIA Nemotron vừa công bố trọng số mở cho Nemotron-Labs Cascade-3 — mô hình lập trình hướng agent sử dụng kiến trúc hỗn hợp chuyên gia (MoE) tổng cộng 30 tỷ tham số nhưng chỉ kích hoạt 3 tỷ tham số mỗi lượt suy luận.",
+            "Nhờ được rèn luyện trên quy mô lớn các môi trường lập trình tương tác, Cascade-3 đạt tốc độ phản hồi nhanh và chi phí vận hành thấp, hướng tới các tác vụ coding agent chạy cục bộ hoặc triển khai diện rộng trong doanh nghiệp."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "NVIDIA Research",
+              "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/"
+            },
+            {
+              "name": "MLQ.ai",
+              "url": "https://mlq.ai/news/nvidia-releases-open-nemotron-cascade-3-a-3b-active-coding-agent-model"
+            }
+          ]
+        },
+        {
+          "headline": "Cựu nhân viên OpenAI và Anthropic tố ban lãnh đạo đặt mục tiêu chiến thắng lên trên an toàn",
+          "meta": "19/12/2026 · NPR",
+          "body": [
+            "Theo hồ sơ kiện tụng được NPR công bố ngày 19/12, nhiều cựu nhân viên của cả OpenAI lẫn Anthropic (gồm Mrinank Sharma, Mikita Balesni và Jeff Wu) đã trình bày chi tiết cách ban lãnh đạo hai phòng thí nghiệm AI hàng đầu từng bước nới lỏng các cam kết an toàn trước áp lực cạnh tranh thương mại.",
+            "Các tài liệu pháp lý này cũng hé lộ thêm chi tiết mới xung quanh vụ việc liên quan tới Hugging Face trước đây, làm nóng lại cuộc tranh luận về cơ chế giám sát độc lập đối với các phòng thí nghiệm AI tiên phong."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+            }
+          ]
+        },
+        {
+          "headline": "Amazon Bedrock AgentCore bổ sung theo dõi chi phí chi tiết đến từng agent và trace",
+          "meta": "19/12/2026 · AWS / BestAIagents",
+          "body": [
+            "AWS ra mắt bản xem trước tính năng theo dõi chi phí (cost visibility) trong Bedrock AgentCore Observability, cho phép kỹ sư phân bổ chi phí ước tính chi tiết xuống từng agent, từng phiên làm việc (session), trace và span.",
+            "Đội ngũ vận hành có thể gắn trực tiếp cảnh báo chi phí qua Amazon CloudWatch để tránh tình trạng vòng lặp agent tiêu tốn token ngoài kiểm soát khi triển khai hệ thống đa agent trong thực tế."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "BestAIagents",
+              "url": "https://bestaiagents.org/news/2026-12-19/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "GitHub repos",
+      "title": "Công nghệ · GitHub repos",
+      "tags": [
+        "tech",
+        "ai",
+        "github"
+      ],
+      "items": [
+        {
+          "headline": "walidboulanouar/freefall — Agent điều khiển màn hình macOS bằng giọng nói mã nguồn mở (Python, ★33.6k)",
+          "meta": "Tạo 15/12/2026 · GitHub",
+          "body": [
+            "Được định vị là bản thay thế mã nguồn mở cho OpenAI Skydive, freefall cho phép người dùng nói lệnh tự nhiên để AI nhìn màn hình và tự thao tác click/nhập liệu trên macOS.",
+            "Điểm cộng lớn là dự án không khóa chặt vào một nhà cung cấp duy nhất mà hoạt động được với bất kỳ mô hình LLM nào người dùng cấu hình, thu hút hơn 33.600 sao chỉ sau vài ngày ra mắt."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub · walidboulanouar/freefall",
+              "url": "https://github.com/walidboulanouar/freefall"
+            }
+          ]
+        },
+        {
+          "headline": "wrong-nebula/sculta — Động cơ mô hình hóa 3D B-rep thuần Rust 1,2 MB cho AI agent, có sẵn MCP (Rust, ★33.1k)",
+          "meta": "Tạo 02/12/2026 · GitHub",
+          "body": [
+            "sculta là động cơ dựng hình 3D B-rep viết hoàn toàn bằng Rust với kích thước nhị phân chỉ 1,2 MB, đóng vai trò lựa chọn gọn nhẹ thay thế Blender headless khi để AI agent tạo hoặc chỉnh sửa hình học 3D.",
+            "Dự án tích hợp sẵn giao diện dòng lệnh (CLI) và máy chủ MCP, đặc biệt đáng chú ý với các quy trình kết hợp AI agent và mô hình kỹ thuật/CAD."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub · wrong-nebula/sculta",
+              "url": "https://github.com/wrong-nebula/sculta"
+            }
+          ]
+        },
+        {
+          "headline": "future-agi/omega — Khung xây dựng nhóm AI agent tự trị chạy dài hạn và tự cải thiện (TypeScript, ★2.2k)",
+          "meta": "Tạo 10/12/2026 · GitHub · Apache-2.0",
+          "body": [
+            "omega cung cấp kiến trúc mã nguồn mở theo giấy phép Apache-2.0 dành cho các hệ thống agent và nhóm đa agent cần duy trì trạng thái dài hạn, tự đánh giá kết quả và cải tiến chiến lược thực thi qua nhiều chu kỳ.",
+            "Dự án viết bằng TypeScript, phù hợp tích hợp trực tiếp vào các hệ thống backend web hoặc quy trình tự động hóa hiện có."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub · future-agi/omega",
+              "url": "https://github.com/future-agi/omega"
+            }
+          ]
+        },
+        {
+          "headline": "nexu-io/opentv — Bộ khung mã nguồn mở dựng video ngắn và truyện động 1-click cho AI agent (TypeScript, ★1.6k)",
+          "meta": "Tạo 14/12/2026 · GitHub",
+          "body": [
+            "opentv là lựa chọn mã nguồn mở thay thế Higgsfield và LibTV, đi kèm hơn 200 mẫu quy trình dựng video ngắn và motion comic có thể tùy biến lại chỉ bằng một cú nhấp hoặc gọi tự động từ AI agent.",
+            "Phù hợp cho các nhóm sản xuất nội dung số muốn tự chủ pipeline tạo video có kịch bản lặp lại mà không phụ thuộc hoàn toàn vào dịch vụ SaaS đóng."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub · nexu-io/opentv",
+              "url": "https://github.com/nexu-io/opentv"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "IT & công nghệ chung",
+      "title": "Công nghệ · IT & công nghệ chung",
+      "tags": [
+        "tech"
+      ],
+      "items": [
+        {
+          "headline": "The Guardian: Tấn công mạng có AI hỗ trợ khiến các hãng an ninh mạng 'quá tải hoàn toàn'",
+          "meta": "19/12/2026 · The Guardian",
+          "body": [
+            "Báo cáo của The Guardian ngày 19/12 cho thấy làn sóng tấn công mạng được tự động hóa bằng AI đang đẩy nhiều công ty ứng cứu sự cố an ninh mạng vào tình trạng quá tải nhân lực và hạ tầng.",
+            "Các chuyên gia cảnh báo chi phí dò quét lỗ hổng và soạn chiến dịch xâm nhập giảm mạnh đã khiến khái niệm 'mục tiêu nhỏ được bỏ qua' không còn đúng nữa: từ doanh nghiệp vừa và nhỏ tới tổ chức công đều nằm trong tầm ngắm tự động."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out"
+            }
+          ]
+        },
+        {
+          "headline": "Cisco ra mắt bộ giải pháp bảo mật chuyên biệt cho hệ thống Agentic AI doanh nghiệp",
+          "meta": "19/12/2026 · Automation Today",
+          "body": [
+            "Đón đầu nhu cầu triển khai AI agent quy mô lớn trong doanh nghiệp, Cisco vừa công bố bộ công cụ bảo mật chuyên dụng giúp kiểm soát quyền gọi công cụ, giám sát hành vi bất thường và ngăn rò rỉ dữ liệu qua các chuỗi tác vụ tự động giữa nhiều agent.",
+            "Động thái này phản ánh xu hướng an ninh mạng chuyển dịch từ bảo vệ từng chatbot riêng lẻ sang quản trị toàn bộ hạ tầng gọi API và thực thi lệnh của agent."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "Automation Today",
+              "url": "https://automationtoday.net/news/cisco-rolls-out-security-stack-for-agentic-ai-as-enterprises-seek-scale/"
+            }
+          ]
+        },
+        {
+          "headline": "'Nút thắt cổ chai' khiến Mỹ đối mặt nguy cơ thiếu tàu vũ trụ chở phi hành gia",
+          "meta": "20/12/2026 · VnExpress",
+          "body": [
+            "Bất chấp tốc độ phóng vệ tinh thương mại tăng mạnh, chương trình đưa người lên quỹ đạo của Mỹ đang vấp phải điểm nghẽn về số lượng tàu vũ trụ chở phi hành gia đủ chuẩn an toàn và lịch bảo trì dày đặc.",
+            "Sự phụ thuộc quá lớn vào một vài nền tảng khai thác chính khiến bất kỳ trục trặc kỹ thuật nào cũng có thể kéo lùi lịch luân chuyển phi hành đoàn trên trạm không gian."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/nut-that-co-chai-khien-my-thieu-tau-cho-phi-hanh-gia-5157355.html"
+            }
+          ]
+        },
+        {
+          "headline": "Tài năng toán học tại Anthropic xin lỗi sau 'hành vi bất thường'",
+          "meta": "19/12/2026 · VnExpress",
+          "body": [
+            "Một nhà nghiên cứu toán học trẻ nổi tiếng làm việc tại Anthropic đã phải công khai xin lỗi sau loạt phát ngôn và hành vi được đánh giá là bất thường trên mạng xã hội, thu hút sự chú ý lớn trong giới nghiên cứu AI.",
+            "Vụ việc tiếp tục đặt ra câu chuyện về áp lực cường độ cao và văn hóa ứng xử công khai của đội ngũ nhân sự tại các phòng thí nghiệm AI hàng đầu."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/tai-nang-toan-hoc-cua-anthropic-xin-loi-vi-hanh-vi-bat-thuong-5158013.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "Khuyến mãi đặc biệt",
+      "title": "Công nghệ · Khuyến mãi đặc biệt",
+      "tags": [
+        "tech",
+        "ai"
+      ],
+      "items": [
+        {
+          "headline": "Google mở gói miễn phí (Free Tier) cho Gemini Helium ngữ cảnh 1 triệu token trên AI Studio và Gemini API",
+          "meta": "Đang áp dụng từ 18/12/2026 · Google AI Studio",
+          "body": [
+            "Ưu đãi: Sau khi phát hành rộng rãi Gemini Helium (bản trả phí chuẩn 1,50 USD/1M token đầu vào và 7,50 USD/1M token đầu ra, cửa sổ ngữ cảnh 1 triệu token), Google đồng thời mở gói Free Tier cho mô hình này trên cả Google AI Studio lẫn Gemini API — điểm đáng giá vì hai dòng cao hơn là Gemini Neon và Carbon không có gói miễn phí.",
+            "Đối tượng & điều kiện: Lập trình viên từ 18 tuổi trở lên tại các quốc gia/khu vực được Google hỗ trợ; áp dụng giới hạn tốc độ yêu cầu/ngày của Free Tier và cần lưu ý điều khoản sử dụng dữ liệu đối với gói miễn phí (tránh đưa dữ liệu nhạy cảm nếu không nâng lên gói trả phí). Cách nhận: đăng nhập và tạo khóa API tại aistudio.google.com. Thời hạn: chưa rõ ngày kết thúc."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Google AI Studio",
+              "url": "https://aistudio.google.com/"
+            },
+            {
+              "name": "RohitAI",
+              "url": "https://rohitai.com/blog/gemini-helium-free-access-costs"
+            }
+          ]
+        },
+        {
+          "headline": "Lưu ý điều khoản quy đổi thực tế của gói Vercel Token Pass 5 USD",
+          "meta": "Cập nhật 19/12/2026 · Vercel",
+          "body": [
+            "Ưu đãi & điều kiện cập nhật: Bên cạnh gói Holiday bundle 10 USD đã đưa tin ở số 19/12, cộng đồng lập trình viên lưu ý rõ cơ chế của gói Vercel Token Pass giá 5 USD: mức quy đổi tối đa 100 USD giá trị token cho coding agent chỉ áp dụng khi chạy trên mô hình GLM 5.3.",
+            "Nếu chuyển sang dùng Kimi hoặc Amazon Ergo, cùng mức phí 5 USD sẽ tương ứng 25 USD giá trị token. Ai định mua để gắn vào coding agent nên kiểm tra kỹ mô hình mục tiêu trên trang quản trị Vercel AI Gateway trước khi thanh toán. Thời hạn: chưa rõ ngày kết thúc (riêng gói Holiday bundle đi kèm các ưu đãi tháng 12)."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Vercel AI Gateway",
+              "url": "https://vercel.com/ai-gateway"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Xây dựng",
+      "subtitle": "BIM & openBIM",
+      "title": "Xây dựng · BIM & openBIM",
+      "tags": [
+        "construction"
+      ],
+      "items": [
+        {
+          "headline": "BIMvision 3.3.0 ra mắt với động cơ CSG mới và cải tiến mạnh khả năng xử lý mô hình IFC",
+          "meta": "17/12/2026 · BIMvision",
+          "body": [
+            "Trình xem mô hình IFC phổ biến BIMvision vừa phát hành bản 3.3.0 với loạt nâng cấp đáng chú ý về động cơ xử lý hình học CSG, giúp tăng tốc độ hiển thị và cải thiện độ ổn định khi mở các tệp IFC phức tạp.",
+            "Phiên bản mới mở rộng cách thiết lập hệ tọa độ cục bộ (chọn điểm gốc, trục X, mặt phẳng XY và hướng trục Z hoặc chọn trực tiếp một mặt phẳng), đồng thời bổ sung thêm giao diện lập trình (API) cho các đơn vị phát triển plugin kiểm tra và bóc tách dữ liệu openBIM."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "BIMvision",
+              "url": "https://bimvision.eu/bimvision-3-3-0-improved-performance-and-new-ways-to-work-with-ifc-models/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Xây dựng",
+      "subtitle": "Phần mềm",
+      "title": "Xây dựng · Phần mềm",
+      "tags": [
+        "construction"
+      ],
+      "items": [
+        {
+          "headline": "Graphisoft phát hành Archicad 30 kèm gói Archicad Max, nâng cấp ánh xạ IFC và Library Update 1",
+          "meta": "Tháng 12/2026 (công bố 08/12) · aec+tech / Graphisoft",
+          "body": [
+            "Graphisoft ra mắt Archicad 30 cùng gói thuê bao cao cấp Archicad Max và bản cập nhật thư viện Archicad 30 Library Update 1 (bổ sung cấu kiện kiến trúc và thiết bị MEP mới). Trọng tâm bản nâng cấp lần này là cấu trúc Project Info được xây dựng lại hoàn toàn, cho phép doanh nghiệp tự thiết lập lược đồ thông tin dự án và ánh xạ trực tiếp thuộc tính sang các thực thể IFC (project, site, building).",
+            "Phần mềm cũng bổ sung tính năng lưu vết kiểm toán thuộc tính (attribute audit trail) giúp truy nguyên nguồn gốc thay đổi trong mô hình, đồng thời tích hợp công cụ AI chạy trực tiếp trên mô hình thông qua nền tảng AI dùng chung của tập đoàn mẹ Nemetschek."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "aec+tech",
+              "url": "https://www.aecplustech.com/blog/graphisoft-archicad-30-archicad-max"
+            },
+            {
+              "name": "Graphisoft UK (X)",
+              "url": "https://x.com/GraphisoftUK/status/2133178361799225532"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Xây dựng",
+      "subtitle": "Nghiên cứu",
+      "title": "Xây dựng · Nghiên cứu (Điểm báo tuần Chủ Nhật)",
+      "tags": [
+        "construction"
+      ],
+      "intro": "Tổng hợp 5 công trình nghiên cứu mới công bố trong tuần qua (13–19/12/2026) trên arXiv và Automation in Construction về hạ tầng giao thông, BIM/IFC và tự động hóa kiểm tra công trường.",
+      "items": [
+        {
+          "headline": "Đo chính xác thông số kết cấu tay đỡ đường dây tiếp xúc đường sắt từ đám mây điểm 3D",
+          "meta": "arXiv:2612.28440 · Nộp 17/12/2026",
+          "body": [
+            "Nhóm nghiên cứu đề xuất quy trình tích hợp gồm phân đoạn ngữ nghĩa đám mây điểm 3D (dùng mạng siêu đồ thị) kết hợp thuật toán tinh chỉnh trục để tự động đo các thông số hình học của cụm tay đỡ đường dây tiếp xúc (catenary cantilever) trên tuyến đường sắt điện khí hóa.",
+            "Ý nghĩa thực tiễn: Hệ thống đường dây tiếp xúc đòi hỏi dung sai hình học rất chặt để tàu cao tốc vận hành an toàn; tự động hóa khâu đo đạc từ dữ liệu LiDAR giúp rút ngắn thời gian tuần kiểm đêm và phát hiện sớm độ lệch kết cấu trước khi gây sự cố."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "arXiv:2612.28440",
+              "url": "https://arxiv.org/abs/2612.28440"
+            }
+          ]
+        },
+        {
+          "headline": "Agentic AI bám chuẩn kỹ thuật để tự động kiểm tra an toàn công trường đường bộ từ dữ liệu xe kết nối",
+          "meta": "arXiv:2612.20481 · Nộp 13/12/2026",
+          "body": [
+            "Bài báo xây dựng hệ thống agent AI có khả năng đối chiếu trực tiếp quy chuẩn tổ chức giao thông công trường (work-zone) với dữ liệu hình ảnh và cảm biến thu thập từ các phương tiện kết nối lưu thông qua khu vực thi công.",
+            "Ý nghĩa thực tiễn: Thay vì chờ đoàn thanh tra đi kiểm tra định kỳ theo lịch cố định, cơ quan quản lý đường bộ có thể phát hiện liên tục biển báo sai vị trí, rào chắn đổ hoặc điểm thắt cổ chai nguy hiểm ngay trong quá trình vừa thi công vừa khai thác."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "arXiv:2612.20481",
+              "url": "https://arxiv.org/abs/2612.20481"
+            }
+          ]
+        },
+        {
+          "headline": "Khung người–máy (Human-in-the-loop) kiểm định tự động mô hình IFC và quản lý chất lượng BIM khép kín",
+          "meta": "Automation in Construction, Tập 192 (12/2026), mã 107247",
+          "body": [
+            "Nghiên cứu công bố trên tạp chí Automation in Construction thiết kế quy trình QA/QC khép kín cho mô hình IFC, kết hợp bộ quy tắc kiểm tra tự động với vòng phản hồi của kỹ sư BIM để xử lý các ngoại lệ ngữ nghĩa mà kịch bản cứng hay bỏ sót.",
+            "Ý nghĩa thực tiễn: Khi mô hình IFC trở thành hồ sơ bàn giao pháp lý trong các dự án hạ tầng và nhà cao tầng, mô hình kiểm định lai giúp giảm lỗi sai thuộc tính/hình học ngay từ giai đoạn thiết kế mà không tạo ra quá nhiều cảnh báo giả."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "Automation in Construction (Vol. 192)",
+              "url": "https://www.sciencedirect.com/journal/automation-in-construction/vol/192/suppl/C"
+            },
+            {
+              "name": "AMiner",
+              "url": "https://www.aminer.cn/academic/paper/human-in-the-loop-framework-for-automated-ifc-model-validation-and-closed/6a95b26f0a96f8c83c286479"
+            }
+          ]
+        },
+        {
+          "headline": "Dùng AI biểu tượng và bộ giải SMT kiểm chứng tương thích ngữ nghĩa dữ liệu kỹ thuật theo vòng đời",
+          "meta": "arXiv:2612.25357 · Nộp 15/12/2026",
+          "body": [
+            "Các tác giả (Thomas Paviot, Virginie Fortineau, Samir Lamouri) ứng dụng lý thuyết phạm trù (topos, bridge morphisms) kết hợp bộ giải toán học SMT để kiểm chứng hình thức xem dữ liệu danh mục vật tư/cấu kiện (BOM) có khớp ngữ nghĩa khi chuyển đổi giữa các góc nhìn thiết kế, chế tạo và vận hành hay không, đồng thời chỉ ra chính xác nguyên nhân nếu lệch pha.",
+            "Ý nghĩa thực tiễn: Bài toán thất thoát dữ liệu khi bàn giao từ thiết kế sang thi công và vận hành (tương tự nút thắt openBIM/Digital Twin) có thêm hướng tiếp cận kiểm chứng toán học chặt chẽ thay vì chỉ đối chiếu thủ công."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "arXiv:2612.25357",
+              "url": "https://arxiv.org/abs/2612.25357"
+            }
+          ]
+        },
+        {
+          "headline": "DriveMirror: Chuẩn đánh giá coding agent dựng mô phỏng giao thông 3D khả thi từ video và ngôn ngữ",
+          "meta": "arXiv:2612.29442 · Nộp 17/12/2026",
+          "body": [
+            "DriveMirror giới thiệu bộ chuẩn đầu tiên đo lường khả năng của coding agent trong việc viết mã dựng lại bối cảnh giao thông 3D động từ video thực tế và mô tả ngôn ngữ — đòi hỏi tách bạch chuyển động của xe chủ thể, phương tiện xung quanh và giữ hợp lý các tương tác giao thông.",
+            "Ý nghĩa thực tiễn: Mở đường tự động hóa khâu tái dựng kịch bản tai nạn, nút giao phức tạp và mô phỏng vi mô phục vụ thiết kế hình học đường bộ cũng như kiểm thử hạ tầng giao thông thông minh."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "arXiv:2612.29442",
+              "url": "https://arxiv.org/abs/2612.29442"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Bóng đá",
+      "title": "Bóng đá",
+      "tags": [
+        "football"
+      ],
+      "items": [
+        {
+          "headline": "Gakpo lập cú đúp giúp Liverpool hạ Tottenham 2-1, bám sát cuộc đua vô địch Ngoại hạng Anh",
+          "meta": "Rạng sáng 20/12/2026 · ESPN / The Guardian / VnExpress",
+          "body": [
+            "Cody Gakpo tỏa sáng với hai bàn thắng ở các phút 37 và 83 giúp Liverpool đánh bại Tottenham 2-1 tại vòng 17 Ngoại hạng Anh, qua đó nâng thành tích lên 29 điểm và leo lên vị trí thứ ba trên bảng xếp hạng.",
+            "James Maddison là người gỡ hòa 1-1 cho Tottenham ở phút 55. Sau trận, HLV Roberto De Zerbi tỏ ra không hài lòng khi cho rằng Spurs đã bị từ chối một quả phạt đền rõ ràng."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "ESPN",
+              "url": "https://www.espn.co.uk/football/report/_/gameId/401879200"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/gakpo-giup-liverpool-ha-tottenham-o-ngoai-hang-anh-5158061.html"
+            }
+          ]
+        },
+        {
+          "headline": "Haaland lập cú đúp cứu Donnarumma, Man City thắng Hull City 2-1",
+          "meta": "Rạng sáng 20/12/2026 · VnExpress / The Guardian",
+          "body": [
+            "Erling Haaland tiếp tục sắm vai người hùng với cú đúp bàn thắng giúp Manchester City vượt qua Hull City 2-1 ở vòng 17 Ngoại hạng Anh, duy trì sức ép lên đội đầu bảng Arsenal.",
+            "Chiến thắng phần nào giải tỏa áp lực cho thủ môn Gianluigi Donnarumma — người vừa mắc sai lầm cá nhân thứ năm trực tiếp dẫn đến bàn thua ngay trong mùa giải này."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/haaland-lap-cu-dup-cuu-donnarumma-khoi-sai-lam-5158057.html"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report"
+            }
+          ]
+        },
+        {
+          "headline": "Châu Âu cuối tuần: AC Milan hòa Como 1-1, Leverkusen lên đỉnh Bundesliga",
+          "meta": "19–20/12/2026 · FOX Sports / BBC Sport",
+          "body": [
+            "Tại Serie A, Christian Pulisic ghi bàn thứ bảy từ đầu mùa ngay trước giờ nghỉ nhưng AC Milan vẫn bị Como của HLV Cesc Fàbregas cầm hòa 1-1 sau pha lập công của Nico Paz. Ở Bundesliga, chiến thắng vòng đấu thứ Bảy đưa Bayer Leverkusen tạm vươn lên ngôi đầu bảng.",
+            "Ở các trận đấu khác tại Ngoại hạng Anh, Harvey Barnes lập cú đúp giúp Newcastle lội ngược dòng đè bẹp Brentford, còn Dominic Calvert-Lewin ghi hai bàn đưa Leeds đánh bại Fulham chỉ còn 10 người."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "FOX Sports",
+              "url": "https://www.foxsports.com/articles/soccer/pulisic-scores-as-ac-milan-draws-with-como-bayer-leverkusen-moves-atop-the-bundesliga"
+            },
+            {
+              "name": "BBC Sport",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o"
+            }
+          ]
+        },
+        {
+          "headline": "Tâm điểm tối nay 20/12: Arsenal tiếp đón Manchester United của Pochettino",
+          "meta": "20/12/2026 · The Guardian",
+          "body": [
+            "Sau khi cả Man City và Liverpool đều giành trọn 3 điểm tối 19/12, áp lực dồn lên Arsenal trong cuộc tiếp đón Manchester United tối nay. Báo The Guardian nhận định dù thế đối đầu nảy lửa năm xưa đã nguội dần, chính hành trình kiên nhẫn xây dựng lại Arsenal của Mikel Arteta lại là hình mẫu mang đến hy vọng cho HLV Mauricio Pochettino tại Old Trafford.",
+            "Man United đang ở thế khát điểm trong bối cảnh mùa giải đầy biến động, trong khi Arsenal cần chiến thắng để giữ vững lợi thế đầu bảng trước kỳ nghỉ Giáng sinh."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Chính trị",
+      "subtitle": "Việt Nam",
+      "title": "Chính trị · Việt Nam",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Hôm nay 20/12: Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương Hộ Ninh bắt đầu thăm Việt Nam",
+          "meta": "19–20/12/2026 · Báo Nhân Dân / Báo Tin tức",
+          "body": [
+            "Từ ngày 20 đến 22/12, Ủy viên Thường vụ Bộ Chính trị Trung ương Đảng Cộng sản Trung Quốc, Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương Hộ Ninh thăm và làm việc tại Việt Nam.",
+            "Chuyến thăm diễn ra trong bối cảnh hai nước tiếp tục cụ thể hóa các thỏa thuận cấp cao, thúc đẩy giao lưu kênh Đảng, Mặt trận – Chính hiệp và hợp tác kinh tế, kết nối hạ tầng song phương theo hướng thực chất."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Báo Nhân Dân",
+              "url": "https://nhandan.vn/chu-tich-chinh-hiep-trung-quoc-se-tham-va-lam-viec-tai-viet-nam-post1011624.html"
+            },
+            {
+              "name": "Báo Tin tức",
+              "url": "https://baotintuc.vn/thuc-day-quan-he-trung-quoc-viet-nam-theo-huong-thiet-thuc-hoa-post1412337.html"
+            }
+          ]
+        },
+        {
+          "headline": "TP.HCM đề xuất chi hơn 3.810 tỷ đồng hỗ trợ người thuê nhà và chủ trọ trong 5 năm",
+          "meta": "19/12/2026 · VnExpress",
+          "body": [
+            "TP.HCM đang đề xuất gói ngân sách dự kiến 3.810 tỷ đồng triển khai trong vòng 5 năm nhằm hỗ trợ trực tiếp tiền thuê nhà cho một số nhóm đối tượng khó khăn, đồng thời hỗ trợ chủ nhà trọ cải tạo phòng ở đạt tiêu chuẩn an toàn phòng cháy và điều kiện sinh hoạt tối thiểu.",
+            "Chính sách hướng tới giải quyết bài toán an sinh cho lực lượng lao động nhập cư đông đảo tại đô thị lớn nhất nước trong bối cảnh chi phí nhà ở ngày càng tăng."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/tp-hcm-de-xuat-chi-hon-3-800-ty-dong-ho-tro-nguoi-thue-nha-chu-tro-5157994.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Chính trị",
+      "subtitle": "Thế giới",
+      "title": "Chính trị · Thế giới",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Romania cáo buộc Nga tấn công ba tàu hàng trong vùng biển quốc gia thành viên NATO",
+          "meta": "19/12/2026 · BBC News",
+          "body": [
+            "Chính phủ Romania ngày 19/12 cáo buộc Nga đứng sau vụ tập kích nhằm vào ba tàu chở hàng hoạt động trong vùng biển của quốc gia thành viên NATO này trên Biển Đen.",
+            "Tàu bị hư hại nặng nhất là Oris Sofi; theo các báo cáo ban đầu, thuyền trưởng người Thổ Nhĩ Kỳ của con tàu vẫn đang mất tích, làm dấy lên lo ngại mới về an toàn hành lang hàng hải Biển Đen."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
+            }
+          ]
+        },
+        {
+          "headline": "Thượng viện Mỹ mở điều tra cách ông Trump đưa Mỹ vào cuộc chiến với Iran; eo biển Hormuz tiếp tục nóng",
+          "meta": "19/12/2026 · Reuters / New York Post",
+          "body": [
+            "Một thượng nghị sĩ cấp cao của Mỹ xác nhận Thượng viện sẽ tiến hành điều tra quy trình và cơ sở pháp lý mà Tổng thống Donald Trump sử dụng khi đưa Mỹ tham chiến với Iran, trong bối cảnh nhiều nghị sĩ Dân chủ cũng bày tỏ phẫn nộ trước kế hoạch chuyển giao thêm hàng tỷ USD vũ khí cho Israel.",
+            "Trên thực địa, Iran gia tăng các đòn tấn công vào tàu chở dầu đang neo đậu gần eo biển Hormuz và tuyên bố tuyến vận tải dầu mỏ huyết mạch này vẫn tiếp tục đóng cửa."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us/us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says-2026-12-19/"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o"
+            }
+          ]
+        },
+        {
+          "headline": "Hồ sơ tòa án tiết lộ Ukraine mất hàng nghìn quả bom, tên lửa trong vụ tập kích kho ngoại ô Kiev",
+          "meta": "19–20/12/2026 · VnExpress / BBC News",
+          "body": [
+            "Hãng truyền thông điều tra Slidstvo dẫn hồ sơ tòa án Ukraine cho biết vụ UAV Nga đánh trúng một kho vũ khí ở ngoại ô Kiev hồi tháng 8 đã thiêu rụi hơn 58 tấn thuốc nổ nguyên chất (gồm hơn 44 tấn thuốc nổ dẻo, 6 tấn TNT và 6 tấn RDX) cùng hàng nghìn quả bom, tên lửa.",
+            "Trong một diễn biến liên quan ngày 19/12, nhà chức trách Ukraine thông báo đã xác định được nghi phạm vụ đánh bom xe tại thủ đô Kiev khiến một tướng lĩnh cấp cao thiệt mạng."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/don-tap-kich-khien-ukraine-mat-hang-nghin-qua-bom-ten-lua-5157778.html"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo"
+            }
+          ]
+        },
+        {
+          "headline": "Thủ tướng Anh muốn xóa bỏ quy chế 'quý tộc trọn đời' tại Thượng viện",
+          "meta": "20/12/2026 · VnExpress / BBC News",
+          "body": [
+            "Thủ tướng Anh đang thúc đẩy kế hoạch cải tổ sâu rộng Thượng viện nhằm chấm dứt quy chế thành viên bổ nhiệm trọn đời kéo dài hàng thế kỷ, hướng tới một cơ quan lập pháp tinh gọn và có trách nhiệm giải trình rõ ràng hơn.",
+            "Ở bờ kia Đại Tây Dương, Đệ nhất phu nhân Mỹ Melania Trump ngày 19/12 bác bỏ các cáo buộc liên quan tới hồ sơ Epstein do một nghị sĩ Cộng hòa phản đối ông Trump nêu ra, gọi đây là 'những lời dối trá'."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/thuong-vien-quy-toc-tron-doi-ma-thu-tuong-anh-muon-xoa-bo-5157807.html"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Văn hoá",
+      "title": "Văn hoá",
+      "tags": [
+        "culture"
+      ],
+      "items": [
+        {
+          "headline": "Nhà phát hành 'Dune: Part Three' tại Trung Quốc xin lỗi sau khi loạt suất chiếu sớm bị hủy",
+          "meta": "19/12/2026 · BBC News",
+          "body": [
+            "Đơn vị phát hành bộ phim bom tấn 'Dune: Part Three' tại Trung Quốc ngày 19/12 đã chính thức phát đi lời xin lỗi về các phát ngôn liên quan đến Đạt Lai Lạt Ma của nhà thiết kế phục trang bộ phim.",
+            "Động thái hạ nhiệt được đưa ra ngay sau khi các buổi công chiếu sớm tại thị trường điện ảnh lớn thứ hai thế giới bị hủy bỏ đột ngột, đe dọa doanh thu phòng vé toàn cầu của tác phẩm."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no"
+            }
+          ]
+        },
+        {
+          "headline": "The Face Vietnam 2026 lần đầu trao hai giải quán quân",
+          "meta": "20/12/2026 · VnExpress",
+          "body": [
+            "Trong đêm chung kết mùa thứ năm diễn ra tối 19/12 tại TP.HCM, ban tổ chức và giám khảo The Face Vietnam 2026 lần đầu tiên quyết định trao đồng giải quán quân cho hai thí sinh mang hai sắc vóc đối lập: Thư Thor (cao 1,48 m) và Hương Nguyên (cao 1,82 m).",
+            "Kết quả gây chú ý trên mạng xã hội vì phá vỡ chuẩn mực chiều cao truyền thống của các cuộc thi người mẫu thương mại trong nước."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/the-face-vietnam-2026-trao-hai-giai-quan-quan-5158039.html"
+            }
+          ]
+        },
+        {
+          "headline": "Khai mạc Tuần phim kỷ niệm 80 năm Ngày Toàn quốc kháng chiến và Ngày thành lập QĐND Việt Nam",
+          "meta": "19/12/2026 · Thể thao & Văn hóa / Báo Tin tức",
+          "body": [
+            "Tuần phim kỷ niệm 80 năm Ngày Toàn quốc kháng chiến (19/12/1946 – 19/12/2026) và Ngày thành lập Quân đội nhân dân Việt Nam đã khai mạc ngày 19/12, trình chiếu miễn phí nhiều tác phẩm điện ảnh và phim tài liệu lịch sử.",
+            "Chuỗi hoạt động hướng tới lan tỏa ký ức lịch sử và giá trị di sản điện ảnh cách mạng tới đông đảo khán giả trẻ dịp cuối năm."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Thể thao & Văn hóa",
+              "url": "https://thethaovanhoa.vn/tuan-phim-ky-niem-ngay-toan-quoc-khang-chien-va-ngay-thanh-lap-quan-doi-nhan-dan-viet-nam-20261219114046732.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Opera North đưa 'A Christmas Carol' lên sân khấu nhạc kịch; Guardian nhìn lại âm nhạc 2026",
+          "meta": "19/12/2026 · The Guardian",
+          "body": [
+            "Dịp Giáng sinh năm nay, nhà hát Opera North (Anh) ra mắt vở nhạc kịch chuyển thể từ kiệt tác 'A Christmas Carol' của Charles Dickens, nhận nhiều lời khen về cách dàn dựng giàu sức sống.",
+            "Cùng ngày, cây bút âm nhạc Alexis Petridis của The Guardian nhận định những tác phẩm táo bạo và đáng nhớ nhất của làng nhạc năm 2026 hầu hết lại xuất hiện bên ngoài các bảng xếp hạng chính thống vốn ngày càng chậm nhịp."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian (Opera)",
+              "url": "https://www.theguardian.com/music/2026/dec/19/bonnets-bells-and-bah-humbugs-as-opera-north-sets-christmas-carol-to-music"
+            },
+            {
+              "name": "The Guardian (Music 2026)",
+              "url": "https://www.theguardian.com/music/2026/dec/19/most-thrilling-music-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Đời sống",
+      "title": "Đời sống",
+      "tags": [
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Thời tiết 20/12: Bắc Bộ rét đậm, rét hại dưới 5°C ở vùng núi cao; Trung Bộ mưa lớn trên 200 mm",
+          "meta": "20/12/2026 · Tuổi Trẻ",
+          "body": [
+            "Theo Trung tâm Dự báo khí tượng thủy văn quốc gia, không khí lạnh mạnh tiếp tục bao trùm khiến Bắc Bộ rét đậm, rét hại kéo dài từ đêm 19 đến hết ngày 22/12; vùng núi cao có nơi dưới 5°C, cần đề phòng băng giá và sương muối ảnh hưởng đến sức khỏe và sản xuất nông nghiệp.",
+            "Trong khi đó, khu vực Trung Bộ xuất hiện đợt mưa lớn cục bộ trên 200 mm, còn Nam Bộ vẫn duy trì trạng thái nắng nóng oi bức ban ngày."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/thoi-tiet-hom-nay-20-12-bac-bo-ret-dam-trung-bo-mua-lon-tren-200mm-100261219165135308.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Ngày hội 'Sống khỏe mỗi ngày 2026' tặng 2.000 suất khám miễn phí tại Phú Thọ; vé Tết chênh lệch kỷ lục",
+          "meta": "19–20/12/2026 · Dân trí / VnExpress",
+          "body": [
+            "Chương trình 'Sống khỏe mỗi ngày 2026' ngày 19/12 đã mang thêm 2.000 suất khám, tư vấn sức khỏe và cấp phát thuốc miễn phí đến người dân tỉnh Phú Thọ, tiếp nối chuỗi hoạt động chăm sóc sức khỏe cộng đồng cuối năm.",
+            "Về đi lại dịp Tết Đinh Mùi 2027, thị trường vé máy bay ghi nhận độ vênh lớn theo chiều bay: các chặng cao điểm từ Nam ra Bắc/miền Trung lên tới 3,5 triệu đồng và gần kín chỗ, trong khi chiều bay lệch đầu ngược lại có vé chỉ từ 49.000 đồng (chưa thuế phí)."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Dân trí",
+              "url": "https://dantri.com.vn/doi-song/ngay-hoi-song-khoe-moi-ngay-2026-them-2000-suat-kham-suc-khoe-mien-phi-den-phu-tho-20261219210805441.htm"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/ve-may-bay-tet-cao-nhat-3-5-trieu-thap-nhat-49-000-dong-5158009.html"
+            }
+          ]
+        },
+        {
+          "headline": "Mưa lũ El Niño làm ít nhất 12 người chết tại Ecuador; Chile đình chỉ mỏ đồng Anglo American sau sự cố tràn thải",
+          "meta": "19/12/2026 · The Guardian / BBC News",
+          "body": [
+            "Các trận mưa lớn kéo dài do hiện tượng El Niño thúc đẩy đã gây lũ quét và sạt lở nghiêm trọng tại Ecuador, làm ít nhất 12 người thiệt mạng và chia cắt nhiều khu dân cư ở tỉnh Santa Elena.",
+            "Tại nước láng giềng Chile, cơ quan quản lý môi trường ngày 19/12 đã yêu cầu tập đoàn Anglo American tạm dừng hoạt động một mỏ đồng lớn sau sự cố rò rỉ chất thải."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo"
+            }
+          ]
+        },
+        {
+          "headline": "Xuất hiện cụm bệnh ung thư hiếm gặp tại Quận Cam (Mỹ); du khách Hàn Quốc gặp nạn ở Lầu Ông Hoàng",
+          "meta": "19/12/2026 · VnExpress",
+          "body": [
+            "Cơ quan y tế địa phương tại Quận Cam (bang California, Mỹ) đang theo dõi một cụm ca mắc ung thư hiếm gặp xuất hiện tập trung, làm dấy lên yêu cầu điều tra các yếu tố môi trường quanh khu dân cư.",
+            "Trong nước, tối 19/12 lực lượng chức năng đã tổ chức cứu hộ sau vụ một du khách quốc tịch Hàn Quốc trượt chân ngã xuống vực tại khu vực di tích Lầu Ông Hoàng (Phan Thiết)."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress (Y tế)",
+              "url": "https://vnexpress.net/cum-benh-ung-thu-hiem-gap-xuat-hien-tai-quan-cam-5157854.html"
+            },
+            {
+              "name": "VnExpress (Du lịch)",
+              "url": "https://vnexpress.net/du-khach-han-quoc-nga-xuong-vuc-o-lau-ong-hoang-5158016.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer_note": "Daily News · Tổng hợp & biên tập sáng Chủ Nhật 20/12/2026 (UTC+7). Chuyên mục Nghiên cứu Xây dựng xuất bản định kỳ mỗi sáng Chủ Nhật."
+}
