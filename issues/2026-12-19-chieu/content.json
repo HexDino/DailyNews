@@ -1,0 +1,756 @@
+{
+  "date": "2026-12-19",
+  "edition": "chieu",
+  "edition_label": "Số buổi chiều",
+  "date_vn": "Thứ Bảy, 19 tháng 12, 2026 · Số buổi chiều",
+  "masthead": "Daily News",
+  "tagline": "Số buổi chiều · Chính trị, đời sống & câu chuyện bên lề",
+  "cover": true,
+  "topics": [
+    "Chính trị Việt Nam",
+    "Chính trị thế giới",
+    "Đời sống trong nước",
+    "Đời sống quốc tế",
+    "Bên lề & Fact hôm nay"
+  ],
+  "highlights": [
+    "Tổng Bí thư, Chủ tịch nước Tô Lâm đọc diễn văn tại Lễ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến; Ban Bí thư ban hành Hướng dẫn 03-HD/TW cho phép Ủy ban Kiểm tra truy cập dữ liệu cơ quan Nhà nước.",
+    "Phó Thủ tướng Thường trực Phạm Gia Túc ký công điện chỉ đạo khẩn trương điều tra vụ cháy làm 5 người thiệt mạng tại Cần Thơ.",
+    "Ông Trump cảnh báo có thể rút quân Mỹ khỏi Hàn Quốc nếu không đạt thỏa thuận thương mại và chi phí quốc phòng; Mỹ thúc đẩy gói vũ khí tấn công gần 7 tỷ USD cho Israel.",
+    "Nhật Bản ban bố cảnh báo nguy cơ siêu động đất tại 182 đô thị ven biển trong vòng một tuần sau trận động đất ngoài khơi Hokkaido.",
+    "Trong nước: Công đoàn đề xuất nâng tiền ăn ca tối đa 35.000 đồng/suất từ năm 2027; Cục CSGT nghiên cứu giảm tuổi thi bằng lái xe.",
+    "Bên lề & Fact: Lính đặc nhiệm Mỹ bị kết tội gian lận vì cá cược 400.000 USD trên Polymarket; lần đầu phát hiện phân tử tiền sinh học methanimine trên mặt trăng Titan của sao Thổ."
+  ],
+  "followups": [
+    {
+      "title": "Căng thẳng eo biển Hormuz và xung đột Mỹ – Israel – Iran",
+      "update": "CNN ngày 19/12 ghi nhận Iran đang mở rộng phạm vi và cường độ tập kích bằng UAV, tên lửa ra ngoài vùng vịnh Ba Tư, đe dọa đảo ngược đà phục hồi lưu lượng dầu thô qua eo biển Hormuz. Cùng ngày, chính quyền Tổng thống Donald Trump thúc đẩy chuyển giao gần 7 tỷ USD vũ khí tấn công cho Israel bất chấp sự phản đối từ một số nghị sĩ Dân chủ tại Quốc hội.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-17-chieu",
+      "sources": [
+        {
+          "name": "CNN Business",
+          "url": "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices"
+        },
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/my-thuc-day-chuyen-giao-gan-7-ti-usd-vu-khi-tan-cong-cho-israel-185261219162813343.htm"
+        }
+      ]
+    },
+    {
+      "title": "Israel không kích cơ sở LHQ tại nam Syria",
+      "update": "Tại Kathmandu, thân nhân 4 binh sĩ gìn giữ hòa bình Nepal thiệt mạng trong vụ Israel không kích chốt của Liên Hợp Quốc ở nam Syria tiếp tục lên tiếng đòi điều tra và quy trách nhiệm, nối tiếp các cuộc biểu tình phản đối tại thủ đô Nepal trong tuần này.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-17",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria"
+        }
+      ]
+    },
+    {
+      "title": "Đợt rét đậm, rét hại ở miền Bắc",
+      "update": "Không khí lạnh mạnh tiếp tục tràn sâu xuống Đông Bắc Bộ, Tây Bắc Bộ và mở rộng vào Bắc – Trung Trung Bộ trong ngày 19/12. Hà Nội bước vào rét đậm với nền nhiệt thấp nhất dự báo khoảng 9°C, kèm gió Đông Bắc cấp 3 và vùng ven biển cấp 4–5.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-13",
+      "sources": [
+        {
+          "name": "VTC News",
+          "url": "https://vtcnews.vn/du-bao-thoi-tiet-ha-noi-hom-nay-19-12-troi-ret-dam-thap-nhat-9-c-ar1058456.html"
+        }
+      ]
+    },
+    {
+      "title": "Phân luồng vòng xoay Dân Chủ (TP.HCM) thi công ga metro số 2",
+      "update": "Từ 9h sáng 19/12, CSGT bắt đầu điều tiết phương tiện theo phương án tổ chức giao thông mới và nhà thầu di dời rào chắn phục vụ thi công nhà ga tuyến metro số 2 (Bến Thành – Tham Lương). Ghi nhận thực tế cho thấy một số hướng lưu thông quanh vòng xoay đã xảy ra ùn ứ ngay trong ngày cuối tuần.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-19",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/vong-xoay-dan-chu-o-tphcm-ngay-dau-phan-luong-duong-nao-un-u-185261219114132342.htm"
+        }
+      ]
+    },
+    {
+      "title": "Chiến sự Nga – Ukraine và căng thẳng Nga – phương Tây",
+      "update": "Trong bối cảnh giao tranh leo thang sau vụ tập kích cầu Crimea, Thứ trưởng Ngoại giao Nga Mikhail Galuzin ngày 19/12 cảnh báo Moscow đang theo dõi sát các động thái từ phương Tây và sẽ không chấp nhận bất kỳ hành vi nào cản trở nguồn cung thiết yếu tới vùng lãnh thổ hải ngoại Kaliningrad ở biển Baltic.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-16",
+      "sources": [
+        {
+          "name": "Dân trí",
+          "url": "https://dantri.com.vn/the-gioi/nga-vach-lan-ranh-do-lien-quan-den-kaliningrad-20261219135339403.htm"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-19",
+      "time": "19–22/12",
+      "title": "Miền Bắc trong đợt rét đậm, rét hại diện rộng; Hà Nội có nơi xuống 9°C",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "VTC News",
+          "url": "https://vtcnews.vn/du-bao-thoi-tiet-ha-noi-hom-nay-19-12-troi-ret-dam-thap-nhat-9-c-ar1058456.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "19–26/12",
+      "title": "Nhật Bản duy trì cảnh báo nguy cơ siêu động đất trong 1 tuần tại 182 đô thị ven biển",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/nhat-ban-canh-bao-nguy-co-sieu-dong-dat-khuyen-cao-nguoi-dan-de-phong-trong-mot-tuan-toi-100261219145634883.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "20–22/12",
+      "title": "Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương Hộ Ninh thăm Việt Nam",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Daily News (số sáng 19/12)",
+          "url": "https://hexdino.github.io/DailyNews/index.html?date=2026-12-19"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Ngoại hạng Anh cuối tuần: Arsenal tiếp Manchester United",
+      "topic": "Bóng đá",
+      "sources": [
+        {
+          "name": "Daily News (số sáng 19/12)",
+          "url": "https://hexdino.github.io/DailyNews/index.html?date=2026-12-19"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "time": "22–23/12",
+      "title": "Đại hội Hội Nhà báo Việt Nam lần thứ XII tại Hà Nội",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Daily News (số sáng 19/12)",
+          "url": "https://hexdino.github.io/DailyNews/index.html?date=2026-12-19"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Dự kiến tuyên án phiên tòa xét xử Shark Thủy và 28 đồng phạm",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Daily News (số sáng 19/12)",
+          "url": "https://hexdino.github.io/DailyNews/index.html?date=2026-12-19"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Lễ Giáng sinh 2026",
+      "topic": "Đời sống",
+      "note": "Các giáo xứ và điểm du lịch mùa Noel trên cả nước bước vào cao điểm đón khách."
+    },
+    {
+      "date": "2026-12-26",
+      "time": "26/12 – 03/01",
+      "title": "Nghệ An mở cửa chiêm bái hộp xá lợi Phật tháp Nhạn",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "Daily News (số sáng 19/12)",
+          "url": "https://hexdino.github.io/DailyNews/index.html?date=2026-12-19"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "title": "TP.HCM dự kiến khánh thành dự án ngăn triều 10.000 tỷ đồng (giai đoạn 1)",
+      "topic": "Đời sống",
+      "sources": [
+        {
+          "name": "Daily News (số sáng 19/12)",
+          "url": "https://hexdino.github.io/DailyNews/index.html?date=2026-12-19"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Tết Dương lịch 2027; Campuchia dự kiến mở loạt phiên tòa xét xử đường dây lừa đảo trực tuyến quy mô hàng tỷ USD trong tháng 1",
+      "topic": "Chính trị",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/campuchia-sap-tich-thu-hang-ti-usd-lien-quan-cac-duong-day-lua-dao-truc-tuyen-185261219164527253.htm"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "title": "Chính trị Việt Nam",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Tổng Bí thư, Chủ tịch nước Tô Lâm đọc diễn văn tại Lễ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
+          "meta": "Đối nội · 19/12",
+          "body": [
+            "Sáng 19/12 tại Hà Nội, Ban Chấp hành Trung ương Đảng, Quốc hội, Chủ tịch nước, Chính phủ, Ủy ban Trung ương MTTQ Việt Nam và TP Hà Nội trọng thể tổ chức Lễ kỷ niệm cấp quốc gia 80 năm Ngày Toàn quốc kháng chiến (19/12/1946 – 19/12/2026).",
+            "Đọc diễn văn tại buổi lễ, Tổng Bí thư, Chủ tịch nước Tô Lâm ôn lại dấu mốc lịch sử tám mươi năm trước, khẳng định tinh thần Toàn quốc kháng chiến tiếp tục là động lực để toàn Đảng, toàn dân và toàn quân quyết tâm làm chủ tương lai, xây dựng đất nước hùng cường."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VOV",
+              "url": "https://vov.vn/chinh-tri/dien-van-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-post1359826.vov"
+            }
+          ]
+        },
+        {
+          "headline": "Ủy ban Kiểm tra được kết nối, truy cập dữ liệu cơ quan Nhà nước để kiểm tra, giám sát",
+          "meta": "Xây dựng Đảng · 19/12",
+          "body": [
+            "Thay mặt Ban Bí thư, Ủy viên Bộ Chính trị, Thường trực Ban Bí thư Trần Cẩm Tú ký ban hành Hướng dẫn số 03-HD/TW thực hiện một số nội dung Quy định số 225-QĐ/TW ngày 14/10/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng.",
+            "Điểm đáng chú ý là ủy ban kiểm tra các cấp được quyền kết nối, truy cập, khai thác cơ sở dữ liệu của các cơ quan Nhà nước theo quy định để phục vụ kiểm tra, giám sát. Hướng dẫn cũng yêu cầu công bố quyết định, kế hoạch kiểm tra trong vòng 5 ngày kể từ ngày ký và không cho phép đối tượng được kiểm tra ghi âm, ghi hình, thu phát sóng khi làm việc với đoàn kiểm tra."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VOV",
+              "url": "https://vov.vn/chinh-tri/uy-ban-kiem-tra-duoc-truy-cap-du-lieu-co-quan-nha-nuoc-phuc-vu-kiem-tra-giam-sat-post1359852.vov"
+            }
+          ]
+        },
+        {
+          "headline": "Ban Bí thư: Đến năm 2030, 100% thôn, tổ dân phố triển khai mô hình tự quản chung",
+          "meta": "Chính sách cơ sở · 19/12",
+          "body": [
+            "Thường trực Ban Bí thư Trần Cẩm Tú vừa ký ban hành Kết luận số 144-KL/TW về phát huy vai trò tự quản của cộng đồng dân cư trong tình hình mới.",
+            "Ban Bí thư cơ bản thống nhất với đề án của Đảng ủy Chính phủ về mô hình tự quản ở cộng đồng dân cư phù hợp với việc sắp xếp thôn, tổ dân phố: mỗi thôn, tổ dân phố xây dựng một mô hình tự quản chung, phát huy các chủ thể và tổ tự quản hiện có, hướng tới độ phủ 100% vào năm 2030."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VOV",
+              "url": "https://vov.vn/chinh-tri/ban-bi-thu-den-nam-2030-100-thon-to-dan-pho-trien-khai-mo-hinh-tu-quan-chung-post1359840.vov"
+            }
+          ]
+        },
+        {
+          "headline": "Thủ tướng ra công điện yêu cầu khẩn trương điều tra vụ cháy làm 5 người chết ở Cần Thơ",
+          "meta": "Chỉ đạo điều hành · 19/12",
+          "body": [
+            "Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc vừa ký Công điện số 80/CĐ-TTg ngày 19/12 của Thủ tướng Chính phủ về vụ cháy nhà dân gây hậu quả đặc biệt nghiêm trọng khiến 5 người thiệt mạng tại TP Cần Thơ.",
+            "Công điện yêu cầu các lực lượng khẩn trương tìm kiếm, hỗ trợ gia đình nạn nhân, điều tra làm rõ nguyên nhân vụ cháy, xác định trách nhiệm của các tổ chức, cá nhân liên quan và xử lý nghiêm vi phạm (nếu có)."
+          ],
+          "tags": [
+            "politics",
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/thu-tuong-yeu-cau-khan-truong-dieu-tra-nguyen-nhan-vu-chay-lam-5-nguoi-chet-o-can-tho-10026121915520836.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Chủ tịch UBND TP.HCM giao phường, xã chủ động tháo gỡ và xử lý dứt điểm dự án tồn đọng",
+          "meta": "Địa phương · 19/12",
+          "body": [
+            "Sáng 19/12, Chủ tịch UBND TP.HCM Lê Quốc Phong cùng các Phó chủ tịch UBND thành phố làm việc với lãnh đạo các phường, xã khu vực ngoại thành về thực trạng dự án treo kéo dài hàng chục năm và quản lý trật tự xây dựng.",
+            "Ông Lê Quốc Phong yêu cầu các phường, xã rà soát kỹ, chủ động tháo gỡ vướng mắc để đẩy nhanh tiến độ các dự án đủ điều kiện; những dự án không đủ điều kiện phải kiên quyết thu hồi nhằm tránh lãng phí nguồn lực đất đai."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/chu-tich-ubnd-tphcm-giao-phuong-xa-xu-ly-du-an-ton-dong-185261219131245661.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chính trị thế giới",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Ông Trump cảnh báo có thể rút quân Mỹ khỏi Hàn Quốc nếu không đạt thỏa thuận thương mại và chi phí quân sự",
+          "meta": "Mỹ – Hàn Quốc · 19/12",
+          "body": [
+            "Phát biểu trước báo giới cùng Tổng thống Hàn Quốc Lee Jae Myung tại khu nghỉ dưỡng Mar-a-Lago, Tổng thống Mỹ Donald Trump cảnh báo ông có thể rút binh sĩ Mỹ khỏi bán đảo Triều Tiên nếu Seoul không đạt được thỏa thuận với Washington về thâm hụt thương mại và chia sẻ chi phí quốc phòng.",
+            "Tuyên bố được đưa ra ngay trong cuộc gặp song phương ngày 18/12 (giờ Mỹ), tiếp tục tạo sức ép trực diện lên đồng minh Đông Bắc Á vốn đang gánh nhiều yêu cầu đàm phán thương mại từ Nhà Trắng."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+            }
+          ]
+        },
+        {
+          "headline": "Mỹ thúc đẩy chuyển giao gần 7 tỷ USD vũ khí tấn công cho Israel, vượt qua phản đối tại Quốc hội",
+          "meta": "Trung Đông · 19/12",
+          "body": [
+            "Theo tài liệu Bộ Ngoại giao Mỹ mà The New York Times dẫn lại ngày 19/12, chính quyền Tổng thống Donald Trump đang thúc đẩy gói chuyển giao gần 7 tỷ USD vũ khí tấn công cho Israel mà không chờ sự đồng thuận từ Quốc hội, bất chấp phản đối của nhiều nghị sĩ cấp cao đảng Dân chủ.",
+            "Động thái diễn ra ngay trước thời điểm ông Trump dự kiến tiếp tân Thủ tướng Israel Gadi Eisenkot tại Florida vào tuần tới."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/my-thuc-day-chuyen-giao-gan-7-ti-usd-vu-khi-tan-cong-cho-israel-185261219162813343.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/nha-trang-phe-duyet-ban-vu-khi-6-ti-usd-cho-israel-khong-qua-quoc-hoi-100261219140630946.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Iran mở rộng tập kích UAV và tên lửa ra ngoài vịnh Ba Tư, đe dọa nghẽn nguồn cung dầu",
+          "meta": "An ninh năng lượng · 19/12",
+          "body": [
+            "CNN ngày 19/12 nhận định Iran đang mở rộng cả tầm bắn lẫn cường độ các cuộc tấn công bằng thiết bị bay không người lái và tên lửa vượt ra ngoài vùng vịnh Ba Tư, trực tiếp đe dọa đảo ngược nỗ lực tăng lưu lượng dầu thô qua eo biển Hormuz thời gian gần đây.",
+            "Trong vài tháng qua, các tàu chở dầu đã áp dụng nhiều phương án đi vòng với sự hỗ trợ của quân đội Mỹ để duy trì nguồn cung dầu thô và khí hóa lỏng, song làn sóng tập kích mới làm dấy lên lo ngại giá năng lượng toàn cầu biến động mạnh trở lại."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "CNN Business",
+              "url": "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices"
+            }
+          ]
+        },
+        {
+          "headline": "Nga vạch 'lằn ranh đỏ' liên quan đến vùng lãnh thổ hải ngoại Kaliningrad",
+          "meta": "Nga – châu Âu · 19/12",
+          "body": [
+            "Trả lời phỏng vấn hãng tin TASS, Thứ trưởng Ngoại giao Nga Mikhail Galuzin nhấn mạnh Moscow đang theo dõi chặt chẽ mọi động thái của các nước phương Tây nhằm cản trở nguồn cung thiết yếu tới vùng lãnh thổ hải ngoại Kaliningrad nằm bên biển Baltic.",
+            "Ông Galuzin tuyên bố Nga sẽ không cho phép bất kỳ hành động hay sự thao túng nào ảnh hưởng tới hoạt động bảo đảm đời sống tại Kaliningrad, đồng thời cảnh báo hậu quả nếu tuyến tiếp vận bị phong tỏa."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Dân trí",
+              "url": "https://dantri.com.vn/the-gioi/nga-vach-lan-ranh-do-lien-quan-den-kaliningrad-20261219135339403.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Quốc hội Mỹ thông qua Đạo luật An ninh phương tiện kết nối, cấm ô tô Trung Quốc ít nhất 15 năm",
+          "meta": "Thương mại – công nghệ · 19/12",
+          "body": [
+            "Lưỡng viện Quốc hội Mỹ đã thông qua dự luật mang tên Đạo luật An ninh phương tiện kết nối (Connected Vehicle Security Act) với sự ủng hộ lưỡng đảng — Thượng viện bỏ phiếu tối 16/12 và Hạ viện thông qua sáng 17/12 — trước khi trình Tổng thống Donald Trump ký ban hành.",
+            "Đạo luật cấm nhập khẩu, sản xuất và kinh doanh ô tô cùng nhiều hệ thống phương tiện kết nối có nguồn gốc từ Trung Quốc tại thị trường Mỹ trong thời hạn tối thiểu 15 năm với lý do an ninh quốc gia."
+          ],
+          "tags": [
+            "politics",
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/quoc-hoi-my-thong-qua-luat-cam-o-to-trung-quoc-18526121909171056.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Campuchia chuẩn bị tịch thu hàng tỷ USD tài sản từ các đường dây lừa đảo trực tuyến",
+          "meta": "Đông Nam Á · 19/12",
+          "body": [
+            "Dẫn lời quan chức cấp cao Campuchia trên tờ Khmer Times ngày 19/12, Phnom Penh đang đẩy nhanh tiến trình xét xử nhiều đường dây lừa đảo trực tuyến quy mô lớn đã bị triệt phá tại các khu phức hợp như tỉnh Kandal.",
+            "Các phiên tòa dự kiến mở từ tháng 1/2027, mở đường cho việc tịch thu khối tài sản trị giá hàng tỷ USD có liên quan tới mạng lưới tội phạm mạng xuyên biên giới này."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/campuchia-sap-tich-thu-hang-ti-usd-lien-quan-cac-duong-day-lua-dao-truc-tuyen-185261219164527253.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Lockheed Martin xuất xưởng chiếc tiêm kích tàng hình F-35B đầu tiên dành cho Singapore",
+          "meta": "Quốc phòng khu vực · 19/12",
+          "body": [
+            "Theo The Straits Times ngày 19/12, tập đoàn Lockheed Martin (Mỹ) vừa xuất xưởng chiếc tiêm kích tàng hình F-35B đầu tiên trong đơn hàng 20 chiếc F-35 của Singapore, đánh dấu cột mốc quan trọng của Không quân Singapore (RSAF).",
+            "Chiếc máy bay dự kiến được chuyển tới một căn cứ không quân tại Mỹ để phục vụ công tác huấn luyện và kiểm định trước khi biên chế."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/lockheed-martin-ra-lo-chiec-tiem-kich-f-35b-dau-tien-danh-cho-singapore-185261219145622015.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống trong nước",
+      "tags": [
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Công đoàn đề xuất nâng mức tiền ăn ca lên 25.000 – 35.000 đồng/suất từ năm 2027",
+          "meta": "Lao động – phúc lợi · 19/12",
+          "body": [
+            "Theo khảo sát của tổ chức Công đoàn trong báo cáo tổng kết 10 năm thực hiện Nghị quyết 7c, gần 38% người lao động được hỏi cho biết bị đói, mệt trở lại trước khi kết thúc ca làm việc và hơn 24% từng gặp thực phẩm có dấu hiệu không tươi.",
+            "Từ thực tế này, Công đoàn đề xuất áp dụng khung tiền ăn ca mới từ 25.000 đến 35.000 đồng/suất tùy vùng, dự kiến triển khai từ năm 2027 nhằm bảo đảm dinh dưỡng và sức khỏe cho công nhân."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/de-xuat-muc-tien-an-ca-moi-cao-nhat-35000-dong-suat-10026121912592625.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Cục CSGT nghiên cứu đề xuất giảm tuổi thi bằng lái xe, nâng tuổi hành nghề tài xế xe khách",
+          "meta": "Giao thông · 19/12",
+          "body": [
+            "Ngày 19/12, Cục Cảnh sát giao thông cho biết đang nghiên cứu điều chỉnh giảm độ tuổi được thi sát hạch cấp giấy phép lái xe và nâng độ tuổi hành nghề đối với tài xế xe khách.",
+            "Cơ quan này đánh giá trong bối cảnh dân số Việt Nam già hóa và tuổi thọ trung bình tăng, việc điều chỉnh độ tuổi sẽ mở cơ hội việc làm sớm hơn cho lao động trẻ đồng thời bổ sung nhân lực đang thiếu hụt cho ngành vận tải."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/de-xuat-giam-tuoi-duoc-thi-lay-bang-lai-xe-tai-xe-xe-khach-duoc-lam-lau-hon-100261219120433051.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Vé máy bay Tết Đinh Mùi 2027: Chặng từ TP.HCM đi miền Trung kín 98–100%, chiều ngược lại chỉ 49.000 đồng",
+          "meta": "Đi lại – Tết 2027 · 19/12",
+          "body": [
+            "Số liệu ngày 19/12 của Cục Hàng không Việt Nam cho thấy giai đoạn 30/1 – 4/2/2027 (23 đến 28 tháng Chạp), tỷ lệ đặt chỗ từ TP.HCM đi Huế, Pleiku, Quy Nhơn, Chu Lai và Đồng Hới đều vượt 90%; riêng chặng TP.HCM – Chu Lai đạt 98% đến gần 100% nhiều ngày liền.",
+            "Do lệch đầu cung – cầu rõ rệt trước và sau Tết, giá vé hai chiều trong cùng ngày bay có nơi chênh nhau hơn 50 lần (chưa gồm thuế, phí), khi chiều bay rỗng ghi nhận mức giá thấp tới 49.000 đồng."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/ve-may-bay-tet-vi-sao-co-chang-dat-kin-100-co-chieu-chi-49000-dong-100261219134448651.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Ngày đầu phân luồng vòng xoay Dân Chủ (TP.HCM): Đã xuất hiện ùn ứ cục bộ dù là cuối tuần",
+          "meta": "Đô thị TP.HCM · 19/12",
+          "body": [
+            "Từ 9h sáng 19/12, lực lượng CSGT triển khai hướng dẫn người dân lưu thông qua vòng xoay Dân Chủ theo phương án phân luồng mới, trong lúc nhà thầu di chuyển rào chắn chuẩn bị thi công nhà ga tuyến metro số 2 (Bến Thành – Tham Lương).",
+            "Dù rơi vào sáng thứ Bảy với mật độ xe thấp hơn ngày thường, nhiều người dân vẫn còn bỡ ngỡ với lộ trình mới khiến một số nhánh đường dẫn vào vòng xoay xảy ra ùn ứ."
+          ],
+          "tags": [
+            "lifestyle",
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/vong-xoay-dan-chu-o-tphcm-ngay-dau-phan-luong-duong-nao-un-u-185261219114132342.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Sơn La khởi tố 3 người buôn lậu gần 2 kg vàng 9999 từ Lào về Việt Nam, trị giá hơn 6,2 tỷ đồng",
+          "meta": "Pháp luật · 19/12",
+          "body": [
+            "Ngày 19/12, Phòng Cảnh sát kinh tế Công an tỉnh Sơn La đã khởi tố, bắt tạm giam 3 bị can trong đường dây buôn lậu vàng 9999 từ Lào về Việt Nam nhằm hưởng chênh lệch giá trong nước.",
+            "Tang vật thu giữ gồm gần 2 kg vàng 9999 với tổng trị giá hơn 6,2 tỷ đồng; cơ quan điều tra đang tiếp tục mở rộng làm rõ các mắt xích liên quan."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/bat-3-nguoi-buon-lau-gan-2-kg-vang-9999-tu-lao-ve-viet-nam-de-huong-chenh-lech-gia-100261219152807761.htm"
+            }
+          ]
+        },
+        {
+          "headline": "TP Huế tính di dời biệt thự Pháp cổ 26 Lê Lợi sang gần sông Hương để làm trung tâm mỹ thuật",
+          "meta": "Di sản – kiến trúc · 19/12",
+          "body": [
+            "Thay vì tháo dỡ theo phương án cũ, TP Huế đang tìm nguồn xã hội hóa để thuê 'thần đèn' di dời nguyên khối căn biệt thự Pháp cổ tại số 26 Lê Lợi (phường Thuận Hóa) sang vị trí đối diện, gần bờ sông Hương.",
+            "Sau khi di dời, công trình dự kiến được cải tạo thành trung tâm mỹ thuật và triển lãm, vừa giữ lại dấu ấn kiến trúc cổ vừa tạo thêm không gian văn hóa ven sông."
+          ],
+          "tags": [
+            "culture",
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/hue-muon-doi-biet-thu-phap-co-26-le-loi-de-lam-trung-tam-my-thuat-100261219103233073.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống quốc tế",
+      "tags": [
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Nhật Bản ban bố cảnh báo nguy cơ siêu động đất tại 182 đô thị ven biển trong vòng một tuần",
+          "meta": "Thiên tai · 19/12",
+          "body": [
+            "Sau trận động đất mạnh ngoài khơi bờ biển phía đông đảo Hokkaido tối 18/12 (giờ địa phương), Cơ quan Khí tượng và Cơ quan Quản lý thảm họa Nhật Bản đã phát đi cảnh báo 'địa chấn hậu phát', lưu ý nguy cơ xảy ra siêu động đất trong vòng một tuần tới tại 182 đô thị ven biển.",
+            "Giới chức khuyến cáo người dân rà soát ngay lộ trình sơ tán, chuẩn bị đồ dùng khẩn cấp và theo dõi sát các bản tin cảnh báo sóng thần, song nhấn mạnh đây là biện pháp phòng ngừa xác suất tăng cao chứ không phải dự báo chắc chắn."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/nhat-ban-canh-bao-nguy-co-sieu-dong-dat-khuyen-cao-nguoi-dan-de-phong-trong-mot-tuan-toi-100261219145634883.htm"
+            },
+            {
+              "name": "VOV",
+              "url": "https://vov.vn/the-gioi/nhat-ban-ban-bo-canh-bao-dia-chan-hau-phat-tren-dien-rong-post1359827.vov"
+            }
+          ]
+        },
+        {
+          "headline": "Vỡ đường ống nước 50 cm tạo 'hố tử thần' khổng lồ giữa quận Brooklyn (New York)",
+          "meta": "Mỹ · 19/12",
+          "body": [
+            "Một đường ống cấp nước đường kính khoảng 50 cm tại quận Brooklyn (TP New York, Mỹ) bất ngờ bị vỡ vào sáng 18/12 (giờ địa phương), khoét thành một hố sụt lớn ngay giữa mặt đường.",
+            "Sự cố khiến một tòa nhà kế cận bị xô lệch kết cấu và khoảng 30 cư dân phải sơ tán khẩn cấp để bảo đảm an toàn trong lúc lực lượng chức năng cô lập nguồn nước và kiểm tra hạ tầng ngầm."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/ho-tu-than-khong-lo-xuat-hien-giua-long-new-york-100261219153215111.htm"
+            },
+            {
+              "name": "Dân trí",
+              "url": "https://dantri.com.vn/the-gioi/ho-tu-than-xuat-hien-tren-duong-pho-new-york-20261219144558815.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Bộ Ngoại giao Mỹ mở đường trục xuất hàng nghìn người tị nạn Somalia chưa có thẻ xanh",
+          "meta": "Di trú · 19/12",
+          "body": [
+            "Ngoại trưởng Mỹ Marco Rubio vừa ký sắc lệnh mở đường trục xuất hàng nghìn người tị nạn gốc Somalia đang sinh sống tại Mỹ theo diện nhân đạo đặc biệt nhưng chưa có quy chế thường trú nhân (thẻ xanh).",
+            "Bộ Ngoại giao Mỹ lập luận nhóm đối tượng này có thể gây ra 'hệ quả bất lợi nghiêm trọng về chính sách đối ngoại' trong bối cảnh Washington coi Somalia là mối đe dọa khủng bố dai dẳng."
+          ],
+          "tags": [
+            "politics",
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo"
+            }
+          ]
+        },
+        {
+          "headline": "Người đàn ông Mỹ được trả tự do sau gần 30 năm ngồi tù và 9 lần thoát án tử hình",
+          "meta": "Tư pháp · 19/12",
+          "body": [
+            "Ông Richard Glossip (63 tuổi, bang Oklahoma, Mỹ) cuối cùng đã được trả tự do sau gần ba thập kỷ thụ án tù trong một vụ án giết người gây tranh cãi kéo dài.",
+            "Trong suốt thời gian bị giam giữ, ông Glossip từng có tới 9 lần bị ấn định ngày thi hành án tử hình trước khi được tạm hoãn vào phút chót và nay khép lại hành trình pháp lý kéo dài gần 30 năm."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/nguoi-dan-ong-duoc-tra-tu-do-sau-9-lan-thoat-an-tu-hinh-o-my-10026121913243173.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bên lề & Fact hôm nay",
+      "tags": [
+        "culture",
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Binh sĩ đặc nhiệm Mỹ bị kết tội gian lận vì đặt cược hơn 400.000 USD trên Polymarket vào vụ lật đổ ông Maduro",
+          "meta": "Bên lề · 19/12",
+          "body": [
+            "Gannon Ken Van Dyke (38 tuổi), binh sĩ lực lượng đặc nhiệm Mỹ, vừa bị tòa án liên bang tại New York kết tội gian lận chuyển tiền (wire fraud) sau khi thu về hơn 400.000 USD từ các kèo cược trên nền tảng thị trường dự đoán Polymarket.",
+            "Các công tố viên cáo buộc Van Dyke đã tận dụng thông tin nội bộ nắm được khi tham gia chiến dịch đột kích tháng 1 nhắm vào khu nhà của cựu Tổng thống Venezuela Nicolás Maduro để đặt cược vào kết quả sự kiện ngoài đời thực."
+          ],
+          "tags": [
+            "culture",
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o"
+            }
+          ]
+        },
+        {
+          "headline": "Giữa đổ nát ở Khan Younis, 'vàng đỏ' dâu tây Gaza lần đầu đơm trái trở lại",
+          "meta": "Nhân sinh · 19/12",
+          "body": [
+            "Trên mảnh vườn nhỏ giữa vùng đổ nát ở Khan Younis, nông dân Hashem Khudair đã trồng thành công lứa dâu tây đầu tiên kể từ khi chiến sự bùng phát tại Dải Gaza.",
+            "Người dân địa phương từ lâu gọi dâu tây là 'vàng đỏ' — loại nông sản từng là niềm tự hào xuất khẩu của Gaza — và những chùm quả đỏ đầu mùa đang thắp lại hy vọng hồi sinh sản xuất nông nghiệp tại đây."
+          ],
+          "tags": [
+            "culture",
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again"
+            }
+          ]
+        },
+        {
+          "headline": "80.000 vỏ bao và 3.200 cây luồng dựng 8 hang đá Noel khổng lồ ở Ninh Bình",
+          "meta": "Mùa Giáng sinh · 19/12",
+          "body": [
+            "Giáo dân Giáo xứ Xương Điền (xã Hải Tiến, tỉnh Ninh Bình — cách nhà thờ đổ Hải Lý khoảng 500 m) đã huy động tới 80.000 vỏ bao, 3.200 cây luồng cùng hàng trăm bộ giàn giáo để dựng 8 hang đá khổng lồ cao hàng chục mét đón Giáng sinh 2026.",
+            "Công trình thủ công quy mô lớn này đang thu hút đông đảo du khách từ khắp nơi tìm đến tham quan, chụp ảnh dịp cuối tuần sát lễ Noel."
+          ],
+          "tags": [
+            "culture",
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/80000-vo-bao-3200-cay-luong-dung-hang-da-don-noel-o-nha-tho-noi-tieng-ninh-binh-185261219161930742.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Huyền thoại 'Vệ út': Những thiếu nhi làm liên lạc trong 60 ngày đêm bảo vệ Hà Nội mùa đông 1946",
+          "meta": "Ký ức 19/12 · 19/12",
+          "body": [
+            "Nhân dịp tròn 80 năm Ngày Toàn quốc kháng chiến, báo Tuổi Trẻ kể lại câu chuyện về những 'vệ út' — các em thiếu nhi nhỏ tuổi tình nguyện làm liên lạc cho Vệ quốc đoàn trong 60 ngày đêm giữ từng góc phố Hà Nội mùa đông 1946.",
+            "Ở tuổi 93, cựu vệ út Phùng Đệ vẫn thuộc làu Lời kêu gọi Toàn quốc kháng chiến của Chủ tịch Hồ Chí Minh và đọc lại bài thơ dài ông tự sáng tác để tưởng nhớ những đồng đội tuổi thơ năm xưa."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/huyen-thoai-ve-ut-nhung-thieu-nhi-quyet-tu-de-to-quoc-quyet-sinh-100261219140630493.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Fact khoa học hôm nay: Lần đầu phát hiện phân tử tiền sinh học methanimine trên mặt trăng sao Thổ",
+          "meta": "Fact khoa học · 19/12",
+          "body": [
+            "Các nhà khoa học lần đầu tiên xác nhận sự hiện diện của methanimine — một phân tử hữu cơ tiền sinh học đóng vai trò mắt xích quan trọng trong quá trình hình thành axit amin — trong bầu khí quyển dày đặc của Titan, mặt trăng lớn nhất của sao Thổ.",
+            "Phát hiện mới củng cố thêm lý do giới vật lý thiên văn coi Titan là một trong những 'phòng thí nghiệm tự nhiên' hấp dẫn nhất Hệ Mặt Trời để tìm hiểu cách các thành phần cơ bản của sự sống có thể nảy sinh."
+          ],
+          "tags": [
+            "culture",
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/lan-dau-phat-hien-yeu-to-lien-quan-su-song-tren-mat-trang-sao-tho-185261219081348041.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Fact lịch sử ngày 19/12: Từ Lời kêu gọi Toàn quốc kháng chiến (1946) đến Titanic (1997) và tàu vũ trụ Gaia (2013)",
+          "meta": "Ngày này năm xưa · 19/12",
+          "body": [
+            "• 19/12/1946: Chủ tịch Hồ Chí Minh ra Lời kêu gọi Toàn quốc kháng chiến, mở đầu cuộc kháng chiến trường kỳ chống thực dân Pháp — năm 2026 đánh dấu tròn 80 năm sự kiện này.",
+            "• 19/12/1984: Trung Quốc và Vương quốc Anh ký Tuyên bố chung Trung – Anh, xác lập lộ trình trao trả chủ quyền Hồng Kông vào ngày 1/7/1997.",
+            "• 19/12/1997: Bộ phim Titanic chính thức công chiếu tại Mỹ, sau này đạt doanh thu toàn cầu hơn 2,2 tỷ USD. Cùng ngày năm 2013, Cơ quan Vũ trụ châu Âu (ESA) phóng tàu vũ trụ Gaia để lập bản đồ 3D chính xác nhất lịch sử về hàng tỷ ngôi sao trong dải Ngân Hà."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "VOV",
+              "url": "https://vov.vn/chinh-tri/dien-van-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-post1359826.vov"
+            },
+            {
+              "name": "Wikipedia (December 19)",
+              "url": "https://en.wikipedia.org/wiki/December_19"
+            },
+            {
+              "name": "Wikipedia (Titanic 1997)",
+              "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)"
+            },
+            {
+              "name": "Wikipedia (ESA Gaia)",
+              "url": "https://en.wikipedia.org/wiki/European_Space_Agency"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer_note": "Số buổi chiều tổng hợp từ RSS các báo, nguồn quốc tế và tìm kiếm web lúc 17h15 ngày 19/12/2026 (giờ VN). Mọi mục đều dẫn nguồn gốc."
+}
