@@ -1,0 +1,706 @@
+{
+  "date": "2026-12-20",
+  "edition": "chieu",
+  "edition_label": "Số buổi chiều",
+  "date_vn": "Chủ Nhật, ngày 20 tháng 12 năm 2026",
+  "masthead": "Daily News",
+  "tagline": "Số buổi chiều · Chính trị, đời sống & câu chuyện bên lề",
+  "cover": true,
+  "topics": [
+    "Chính trị Việt Nam",
+    "Chính trị thế giới",
+    "Đời sống trong nước",
+    "Đời sống quốc tế",
+    "Bên lề & Fact hôm nay"
+  ],
+  "highlights": [
+    "Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương Hộ Ninh trưa 20/12 đến Hà Nội, bắt đầu chuyến thăm Việt Nam; sáng cùng ngày khởi công cao tốc Bắc Kạn – Cao Bằng vốn 29.300 tỷ đồng.",
+    "Hà Nội lấy ý kiến quy hoạch không gian ngầm tầm nhìn 100 năm, đề xuất dùng ga metro và bãi đỗ xe ngầm làm nơi trú ẩn khi xảy ra thảm họa.",
+    "Biểu tình cánh hữu ủng hộ ông Netanyahu bùng phát bạo lực ở Tel Aviv làm 29 cảnh sát bị thương; UAV Houthi đánh trúng cơ sở khí đốt tại Jeddah (Saudi Arabia).",
+    "Bộ Nội vụ Australia cùng loạt doanh nghiệp bán lẻ bị tấn công mạng; NATO làm việc với Microsoft, Palo Alto Networks để chuẩn bị cho kịch bản chiến tranh.",
+    "Đỉnh Fansipan sáng 20/12 rét xuống -3°C, thấp nhất từ đầu mùa đông; Công an An Giang khởi tố thêm giám đốc công ty du lịch trong vụ lật ca nô ở Phú Quốc.",
+    "Bên lề & Fact: Bóng bay chở 3.000 gói thuốc lá lậu va vào máy bay ở Lithuania; siêu trăng gần Trái Đất nhất kể từ 2018 sắp xuất hiện; ngày 20/12/1812 ra mắt Truyện cổ Grimm."
+  ],
+  "followups": [
+    {
+      "title": "Chuyến thăm Việt Nam của Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương Hộ Ninh",
+      "update": "Trưa 20/12, ông Vương Hộ Ninh dẫn đầu đoàn đại biểu Đảng Cộng sản Trung Quốc đã tới Hà Nội, bắt đầu chuyến thăm và làm việc từ ngày 20 đến 22/12. Ra sân bay đón đoàn có Bộ trưởng Ngoại giao Lê Hoài Trung, Phó Chủ tịch – Tổng Thư ký Ủy ban Trung ương MTTQ Việt Nam Hà Thị Nga và Chủ tịch UBND TP Hà Nội Vũ Đại Thắng.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-20",
+      "sources": [
+        {
+          "name": "VietNamNet",
+          "url": "https://vietnamnet.vn/chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-den-ha-noi-2586871.html"
+        }
+      ]
+    },
+    {
+      "title": "Đợt rét đậm, rét hại ở miền Bắc",
+      "update": "Sáng 20/12, nhiệt độ trên đỉnh Fansipan (Lào Cai) giảm xuống mức -3°C, thấp nhất kể từ đầu mùa đông năm nay, khiến đông đảo du khách đổ lên đỉnh núi săn băng tuyết; không khí lạnh mạnh tiếp tục duy trì rét hại vùng núi cao đến ngày 22/12.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-13",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/3-do-c-du-khach-do-ve-fansipan-san-bang-tuyet-100261219235519966.htm"
+        }
+      ]
+    },
+    {
+      "title": "Xung đột Trung Đông và căng thẳng Biển Đỏ",
+      "update": "Sau khi liên quân do Saudi Arabia dẫn đầu tập kích ba tàu bị cáo buộc buôn lậu hàng tiếp tế tới cảng Ras Isa (Yemen) ngày 19/12, lực lượng Houthi ngày 20/12 phóng UAV đánh trúng cơ sở khí hóa lỏng của công ty Khazeen tại thành phố cảng Jeddah.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-17-chieu",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+        }
+      ]
+    },
+    {
+      "title": "Căng thẳng Nga – phương Tây và an ninh châu Âu",
+      "update": "Phó trợ lý Tổng Thư ký NATO James Appathurai ngày 20/12 cho biết liên minh đang trao đổi với các tập đoàn công nghệ lớn như Microsoft, Palo Alto Networks và ESET để chuẩn bị cho kịch bản chiến tranh. Cùng ngày, Serbia đề nghị quốc tế hỗ trợ điều tra vụ nổ nhà máy Prva Iskra khiến 16 người chết gần Belgrade.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-16",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/nato-keu-goi-cac-tap-doan-cong-nghe-lon-chuan-bi-cho-chien-tranh-100261220161647963.htm"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-20",
+      "time": "20–22/12",
+      "timezone": "giờ VN",
+      "title": "Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương Hộ Ninh thăm Việt Nam",
+      "topic": "Chính trị",
+      "note": "Đoàn đã đến Hà Nội trưa 20/12, bắt đầu chương trình làm việc ba ngày.",
+      "sources": [
+        {
+          "name": "VietNamNet",
+          "url": "https://vietnamnet.vn/chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-den-ha-noi-2586871.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "tối 20/12",
+      "timezone": "giờ VN",
+      "title": "Ngoại hạng Anh vòng 17: Arsenal tiếp đón Manchester United",
+      "topic": "Bóng đá",
+      "note": "Trận cầu tâm điểm vòng 17 cuối tuần này."
+    },
+    {
+      "date": "2026-12-20",
+      "time": "20–22/12",
+      "timezone": "giờ VN",
+      "title": "Miền Bắc tiếp diễn rét đậm, rét hại; Trung Bộ mưa lớn",
+      "topic": "Đời sống",
+      "note": "Đỉnh Fansipan sáng 20/12 đã xuống -3°C, vùng núi cao đề phòng băng giá và sương muối.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/3-do-c-du-khach-do-ve-fansipan-san-bang-tuyet-100261219235519966.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "time": "22–23/12",
+      "timezone": "giờ VN",
+      "title": "Đại hội Hội Nhà báo Việt Nam lần thứ XII tại Hà Nội",
+      "topic": "Chính trị",
+      "note": "Kỳ đại hội nhiệm kỳ mới diễn ra trong hai ngày tại Thủ đô."
+    },
+    {
+      "date": "2026-12-24",
+      "time": "08:28",
+      "timezone": "giờ VN",
+      "title": "'Siêu trăng lạnh' lớn nhất năm 2026 đạt độ sáng cực đại",
+      "topic": "Đời sống",
+      "note": "Mặt Trăng tiến gần Trái Đất nhất kể từ 2018 (356.725 km); cực đại rơi vào 20:28 ngày 23/12 giờ miền Đông Mỹ.",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/sieu-trang-dac-biet-ngay-truoc-giang-sinh-185261220102723755.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Dự kiến tuyên án phiên tòa xét xử Shark Thủy và 28 đồng phạm; sân bay Cà Mau khai thác trở lại",
+      "topic": "Chính trị",
+      "note": "Hai sự kiện trong nước đáng chú ý dịp trước Giáng sinh."
+    },
+    {
+      "date": "2026-12-25",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Lễ Giáng sinh 2026",
+      "topic": "Đời sống",
+      "note": "Bờ Đông Mỹ đối mặt bão mùa đông lớn còn Australia ghi nhận hủy chuyến bay QantasLink dịp lễ.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "time": "26/12 – 03/01",
+      "timezone": "giờ VN",
+      "title": "Nghệ An mở cửa chiêm bái hộp xá lợi Phật tháp Nhạn",
+      "topic": "Văn hoá",
+      "note": "Sự kiện văn hóa – di sản kéo dài qua kỳ nghỉ Tết Dương lịch."
+    },
+    {
+      "date": "2026-12-27",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "TP.HCM dự kiến khánh thành dự án ngăn triều 10.000 tỷ đồng (giai đoạn 1)",
+      "topic": "Đời sống",
+      "note": "Công trình hạ tầng chống ngập trọng điểm khu vực phía Nam TP.HCM."
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Tết Dương lịch 2027",
+      "topic": "Đời sống",
+      "note": "Kỳ nghỉ đầu năm mới trên cả nước."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Chính trị Việt Nam",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương Hộ Ninh đến Hà Nội, bắt đầu thăm Việt Nam",
+          "meta": "Đối ngoại · 20/12/2026",
+          "tags": [
+            "politics"
+          ],
+          "body": [
+            "Trưa 20/12, Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương Hộ Ninh dẫn đầu đoàn đại biểu Đảng Cộng sản Trung Quốc đã tới Hà Nội, chính thức bắt đầu chuyến thăm và làm việc tại Việt Nam từ ngày 20 đến 22/12.",
+            "Ra sân bay đón đoàn có Bộ trưởng Ngoại giao Lê Hoài Trung, Phó Chủ tịch – Tổng Thư ký Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam Hà Thị Nga, Chủ tịch UBND TP Hà Nội Vũ Đại Thắng và Đại sứ Việt Nam tại Trung Quốc Phạm Thanh Bình."
+          ],
+          "sources": [
+            {
+              "name": "VietNamNet",
+              "url": "https://vietnamnet.vn/chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-den-ha-noi-2586871.html"
+            }
+          ]
+        },
+        {
+          "headline": "Khởi công cao tốc Bắc Kạn – Cao Bằng hơn 29.300 tỷ đồng, rút ngắn đường đi Cao Bằng còn gần 4 giờ",
+          "meta": "Hạ tầng · 20/12/2026",
+          "tags": [
+            "politics"
+          ],
+          "body": [
+            "Sáng 20/12, dự án cao tốc Bắc Kạn – Cao Bằng dài 82 km với tổng mức đầu tư 29.300 tỷ đồng chính thức được khởi công, dự kiến hoàn thành vào năm 2029. Tuyến đi qua tỉnh Thái Nguyên (60 km) và tỉnh Cao Bằng (22 km), kết nối cao tốc Chợ Mới – Bắc Kạn tới phường Tân Giang (Cao Bằng), kèm nhánh dài 7,24 km vào trung tâm Cao Bằng.",
+            "Công trình được thiết kế 4 làn xe, nền đường rộng 22 m, tốc độ 80 km/h, bao gồm 93 cầu dài tổng cộng 20,9 km, ba hầm xuyên núi dài hơn 2,1 km và hệ thống thu phí không dừng. Khi hoàn thành, thời gian di chuyển từ Hà Nội đến Cao Bằng sẽ rút từ khoảng 6 tiếng xuống gần 4 tiếng."
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/khoi-cong-cao-toc-bac-kan-cao-bang-5158125.html"
+            }
+          ]
+        },
+        {
+          "headline": "Ban Bí thư ban hành Hướng dẫn 03, làm rõ 4 trường hợp miễn hoặc không xử lý kỷ luật Đảng",
+          "meta": "Xây dựng Đảng · 20/12/2026",
+          "tags": [
+            "politics"
+          ],
+          "body": [
+            "Thay mặt Ban Bí thư, Thường trực Ban Bí thư Trần Cẩm Tú vừa ký ban hành Hướng dẫn số 03 thực hiện một số nội dung của Quy định số 225 về công tác kiểm tra, giám sát và kỷ luật của Đảng, làm rõ bốn trường hợp được miễn, không xử lý hoặc chưa xem xét xử lý kỷ luật.",
+            "Đáng chú ý, đảng viên chấp hành quyết định của cấp trên nhưng đã kịp thời báo cáo bằng văn bản hoặc bảo lưu ý kiến trước tổ chức đảng có thẩm quyền về quyết định trái quy định sẽ được xem xét miễn hoặc giảm nhẹ trách nhiệm. Các trường hợp hết thời hiệu xử lý kỷ luật (kèm thông báo văn bản về sai phạm) hoặc đảng viên được xác nhận mất năng lực hành vi dân sự khi xảy ra vi phạm cũng không bị xử lý kỷ luật."
+          ],
+          "sources": [
+            {
+              "name": "VietNamNet",
+              "url": "https://vietnamnet.vn/ban-bi-thu-huong-dan-ve-truong-hop-duoc-mien-khong-xu-ly-ky-luat-2586729.html"
+            }
+          ]
+        },
+        {
+          "headline": "Hà Nội tính sử dụng ga metro, bãi đỗ xe ngầm làm nơi trú ẩn khi xảy ra thảm họa",
+          "meta": "Quy hoạch đô thị · 20/12/2026",
+          "tags": [
+            "politics"
+          ],
+          "body": [
+            "Hà Nội đang lấy ý kiến người dân về đồ án Quy hoạch không gian ngầm Thủ đô tầm nhìn 100 năm do Trung tâm Quản lý hạ tầng kỹ thuật TP Hà Nội (Sở Xây dựng) tổ chức lập quy hoạch.",
+            "Trong thuyết minh tóm tắt, đơn vị lập quy hoạch đề xuất phát triển hệ thống hạ tầng kỹ thuật dùng chung dưới lòng đất và các công trình ngầm lưỡng dụng — bao gồm nhà ga metro, tầng ngầm trung tâm thương mại và bãi đỗ xe ngầm — vừa phục vụ dân sinh hằng ngày vừa làm nơi trú ẩn an toàn khi xảy ra thảm họa."
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/ha-noi-tinh-su-dung-ga-metro-bai-do-xe-ngam-lam-noi-tru-an-neu-xay-ra-tham-hoa-100261220115656112.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Phó Tổng Thư ký Liên Hợp Quốc gửi thư khen thành tích xuất sắc của Đội công binh số 4 Việt Nam",
+          "meta": "Gìn giữ hòa bình · 20/12/2026",
+          "tags": [
+            "politics"
+          ],
+          "body": [
+            "Gần 3 tháng sau khi hoàn thành nhiệm kỳ tại Phái bộ An ninh lâm thời Liên Hợp Quốc ở Abyei (UNISFA), Đội công binh số 4 Việt Nam đã vinh dự nhận Thư khen từ Phó Tổng Thư ký Liên Hợp Quốc Jean-Pierre Lacroix gửi qua Phái đoàn Thường trực Việt Nam tại LHQ.",
+            "Đội công binh số 4 được Hội đồng Thi đua – Khen thưởng UNISFA chọn là đơn vị tiêu biểu nhất trong số 10 đơn vị của các quốc gia cùng làm nhiệm vụ tại phái bộ. Đây cũng là lần đầu tiên một tập thể đơn vị Việt Nam đón nhận sự biểu dương ở cấp độ đặc biệt này sau hơn 12 năm tham gia lực lượng Mũ nồi xanh."
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/pho-tong-thu-ky-lien-hop-quoc-gui-thu-khen-thanh-tich-xuat-sac-cua-doi-cong-binh-so-4-viet-nam-100261220132653985.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chính trị thế giới",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Israel: Biểu tình ủng hộ ông Netanyahu bùng phát bạo lực làm 29 cảnh sát bị thương, Thủ tướng Eisenkot tuyên bố không nhượng bộ",
+          "meta": "Trung Đông · 20/12/2026",
+          "tags": [
+            "politics"
+          ],
+          "body": [
+            "Thủ tướng Israel Gadi Eisenkot ngày 20/12 lên án mạnh mẽ làn sóng bạo lực trong cuộc biểu tình cánh hữu quy mô lớn tối 19/12 tại Tel Aviv, nơi những người ủng hộ cựu Thủ tướng Benjamin Netanyahu chặn đường, đốt lửa và đụng độ với lực lượng an ninh khiến 29 cảnh sát bị thương.",
+            "Phát biểu tại phiên họp nội các, ông Eisenkot khẳng định chính phủ \"sẽ không đầu hàng trước bạo lực\" và kêu gọi phe đối lập hành xử có trách nhiệm sau khi ông Netanyahu tuyên bố sẽ chống lại chính phủ mới \"trên đường phố và ở mọi nơi\"."
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news"
+            }
+          ]
+        },
+        {
+          "headline": "UAV Houthi đánh trúng cơ sở khí đốt tại Jeddah vài giờ sau đòn tập kích của liên quân Saudi Arabia",
+          "meta": "Biển Đỏ · 20/12/2026",
+          "tags": [
+            "politics"
+          ],
+          "body": [
+            "Liên quân do Saudi Arabia dẫn đầu ngày 20/12 xác nhận lực lượng Houthi tại Yemen đã dùng máy bay không người lái tấn công cơ sở khí hóa lỏng của công ty Khazeen ở thành phố cảng Jeddah bên bờ Biển Đỏ.",
+            "Đòn đánh diễn ra chỉ vài giờ sau khi Houthi cảnh báo sẽ nhắm vào các cảng Biển Đỏ của Saudi Arabia để trả đũa việc liên quân tập kích ba tàu hôm 19/12 bị cáo buộc buôn lậu hàng tiếp tế vào cảng Ras Isa — cửa ngõ nhập nhiên liệu chính tại khu vực Houthi kiểm soát."
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+            }
+          ]
+        },
+        {
+          "headline": "NATO kêu gọi các tập đoàn công nghệ lớn chuẩn bị cho kịch bản chiến tranh",
+          "meta": "An ninh châu Âu · 20/12/2026",
+          "tags": [
+            "politics",
+            "tech"
+          ],
+          "body": [
+            "Phó trợ lý Tổng Thư ký NATO phụ trách đổi mới sáng tạo, các mối đe dọa hỗn hợp và an ninh mạng James Appathurai cho biết liên minh đang thường xuyên làm việc với nhiều tập đoàn công nghệ lớn như Microsoft, Palo Alto Networks và ESET để bàn phương án duy trì hạ tầng số nếu chiến tranh nổ ra.",
+            "Động thái này phản ánh mức độ phụ thuộc ngày càng lớn của năng lực chỉ huy, liên lạc và phòng thủ mạng của NATO vào các nhà cung cấp đám mây và an ninh mạng tư nhân trong bối cảnh căng thẳng với Nga chưa hạ nhiệt."
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/nato-keu-goi-cac-tap-doan-cong-nghe-lon-chuan-bi-cho-chien-tranh-100261220161647963.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Bộ Nội vụ Australia cùng loạt doanh nghiệp lớn bị tấn công mạng giữa làn sóng xâm nhập diện rộng",
+          "meta": "An ninh mạng · 20/12/2026",
+          "tags": [
+            "politics",
+            "tech"
+          ],
+          "body": [
+            "Bộ Nội vụ Australia — cơ quan trực tiếp phụ trách an ninh mạng quốc gia — ngày 20/12 thông báo đang ứng phó với một sự cố tấn công mạng ảnh hưởng đến một số dịch vụ trực tuyến không cốt lõi, buộc cơ quan này phải tạm đóng một số biểu mẫu và cổng điện tử để điều tra.",
+            "Vụ việc nối dài làn sóng tấn công mạng nhắm vào hàng loạt tổ chức lớn tại Australia những tuần gần đây, bao gồm các chuỗi bán lẻ Woolworths, Coles, Kmart, Aldi, Bưu điện Australia, ngân hàng NAB cùng nhiều cơ quan chính quyền liên bang và bang."
+          ],
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o"
+            }
+          ]
+        },
+        {
+          "headline": "Serbia đề nghị quốc tế hỗ trợ điều tra vụ nổ nhà máy làm 16 người chết gần Belgrade",
+          "meta": "Châu Âu · 20/12/2026",
+          "tags": [
+            "politics"
+          ],
+          "body": [
+            "Quyền Tổng thống Serbia Aleksandar Čupić cho biết nước này đang tìm kiếm sự hỗ trợ quốc tế để điều tra vụ nổ kinh hoàng hôm 12/12 tại nhà máy Prva Iskra ở thị trấn Barič (cách Belgrade khoảng 30 km), khiến 16 người thiệt mạng và hơn 1.700 người bị thương.",
+            "Các công tố viên Serbia mới lần đầu tiếp cận hiện trường bị san phẳng hôm 17/12 và tuyên bố không loại trừ bất kỳ giả thuyết nào. Trước đó, truyền thông Mỹ dẫn nguồn tình báo cáo buộc cơ quan tình báo quân đội Nga (GRU) đứng sau vụ nổ, điều mà phía Moscow bác bỏ gay gắt."
+          ],
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
+            }
+          ]
+        },
+        {
+          "headline": "Đặc nhiệm Mỹ bị kết tội gian lận qua mạng vì đặt cược hơn 400.000 USD vụ bắt ông Maduro",
+          "meta": "Hoa Kỳ · 20/12/2026",
+          "tags": [
+            "politics"
+          ],
+          "body": [
+            "Bồi thẩm đoàn tòa án liên bang tại Manhattan (New York) đã kết luận lính đặc nhiệm Mỹ Gannon Ken Van Dyke (38 tuổi) phạm tội gian lận qua mạng sau khi thắng cược hơn 400.000 USD trên sàn dự đoán trực tuyến Polymarket liên quan đến chiến dịch bắt giữ cựu Tổng thống Venezuela Nicolás Maduro.",
+            "Dù được tuyên trắng án đối với 4 cáo buộc khác do tranh cãi về thẩm quyền xét xử tại New York, Van Dyke vẫn đối mặt mức án nhiều năm tù khi tòa tuyên án vào ngày 25/6/2027."
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/dac-nhiem-my-bi-ket-toi-vi-ca-cuoc-vu-bat-ong-maduro-5157882.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống trong nước",
+      "tags": [
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Đỉnh Fansipan sáng 20/12 rét xuống -3°C, du khách đổ về săn băng tuyết",
+          "meta": "Thời tiết · 20/12/2026",
+          "tags": [
+            "lifestyle"
+          ],
+          "body": [
+            "Lúc 8h sáng 20/12, nhiệt độ trên đỉnh Fansipan (Sa Pa, Lào Cai) giảm xuống còn -3°C — mức thấp nhất kể từ đầu mùa đông năm nay. Đông đảo du khách trong nước và quốc tế đã có mặt từ sớm để đón chuyến cáp treo đầu tiên lên đỉnh núi săn băng giá và biển mây.",
+            "Đợt không khí lạnh tăng cường mạnh tiếp tục duy trì trạng thái rét đậm, rét hại trên diện rộng ở Bắc Bộ đến ngày 22/12; người dân vùng núi cao được khuyến cáo chủ động bảo vệ sức khỏe và vật nuôi trước nguy cơ băng giá, sương muối."
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/3-do-c-du-khach-do-ve-fansipan-san-bang-tuyet-100261219235519966.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Cháy buồng điện tầng hầm chung cư Samsora Riverside (TP.HCM), hàng trăm cư dân sơ tán",
+          "meta": "Đô thị · 20/12/2026",
+          "tags": [
+            "lifestyle"
+          ],
+          "body": [
+            "Khoảng 8h sáng 20/12, lửa bất ngờ bùng phát từ buồng điện tại tầng hầm block A chung cư Samsora Riverside (phường Đông Hòa, cách cầu Đồng Nai khoảng 500 m), tỏa khói đen dày đặc ra lối lên xuống hầm.",
+            "Chuông báo cháy vang lên khiến hàng trăm cư dân, trong đó có nhiều gia đình bế theo trẻ nhỏ, khẩn trương chạy theo cầu thang bộ xuống mặt đất. Lực lượng bảo vệ cùng cư dân đã sử dụng bình chữa cháy cầm tay và vòi nước tại chỗ dập lửa kịp thời."
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/chay-tang-ham-chung-cu-o-tp-hcm-hang-tram-cu-dan-so-tan-5158103.html"
+            }
+          ]
+        },
+        {
+          "headline": "Vụ lật ca nô 15 người chết ở Phú Quốc: Khởi tố thêm giám đốc công ty du lịch Minh Huy PQ",
+          "meta": "Pháp luật · 20/12/2026",
+          "tags": [
+            "lifestyle"
+          ],
+          "body": [
+            "Ngày 20/12, Công an tỉnh An Giang ra quyết định bổ sung khởi tố vụ án hình sự, khởi tố bị can và áp dụng biện pháp cấm đi khỏi nơi cư trú đối với ông Diệp Nguyên Quốc (56 tuổi), Giám đốc Công ty TNHH Du lịch Minh Huy PQ.",
+            "Kết quả điều tra xác định bị can Quốc đã giao phương tiện ca nô AG-26751 cho người không đủ điều kiện điều khiển là Nguyễn Hồng Hải (57 tuổi), dẫn tới vụ tai nạn lật ca nô đặc biệt nghiêm trọng khiến 15 người thiệt mạng tại vùng biển Phú Quốc."
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/vu-lat-ca-no-15-nguoi-chet-o-phu-quoc-khoi-to-them-giam-doc-cong-ty-du-lich-100261220133045962.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Xót xa người đàn ông 38 tuổi ở Quảng Ngãi qua đời vì lao vào cứu nữ đồng nghiệp mang thai bị ong đốt",
+          "meta": "Câu chuyện đời sống · 20/12/2026",
+          "tags": [
+            "lifestyle"
+          ],
+          "body": [
+            "Chiều 20/12, đông đảo bà con, bạn bè và đồng nghiệp đã đến chia buồn cùng gia đình anh Nguyễn Duy Hận (38 tuổi, xã Trà Giang, tỉnh Quảng Ngãi) — người không qua khỏi sau khi dũng cảm lao vào giải cứu một nữ đồng nghiệp đang mang thai bị đàn ong tấn công.",
+            "Trước căn nhà cấp bốn đã xuống cấp phải căng bạt chống dột, đống gạch anh Hận mua sẵn để chờ ra Tết xây nhà mới cho mẹ già, vợ và hai con nhỏ vẫn còn nguyên. Chính quyền địa phương đang xem xét đề xuất khen thưởng hành động quả cảm của anh."
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/cuu-dong-nghiep-mang-thai-bi-ong-dot-nguoi-cha-ra-di-khi-can-nha-mo-uoc-chua-kip-xay-100261220150934385.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Bắc Ninh khởi tố, bắt tạm giam 3 bị can tàng trữ kho thuốc lá điện tử trị giá hơn 64,3 tỷ đồng",
+          "meta": "Pháp luật · 20/12/2026",
+          "tags": [
+            "lifestyle"
+          ],
+          "body": [
+            "Viện Kiểm sát nhân dân TP Bắc Ninh đã phê chuẩn quyết định khởi tố bị can, lệnh bắt tạm giam ba người trong vụ án tàng trữ trái phép kho thuốc lá điện tử cùng linh kiện, phụ kiện có tổng giá trị hơn 64,3 tỷ đồng.",
+            "Ba bị can bị bắt gồm Nguyễn Hữu Thắng (41 tuổi), Nguyễn Văn Chung (56 tuổi, cùng trú tại Bắc Ninh) và một công dân Trung Quốc. Vụ án đang được Công an TP Bắc Ninh tiếp tục mở rộng điều tra."
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/bat-3-nguoi-trong-vu-tang-tru-kho-thuoc-la-dien-tu-hon-64-ti-dong-100261220105359508.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Lớp học dương cầm 0 đồng cho người cao tuổi ở TP.HCM; Bí thư phường livestream bán tôm hùm giúp dân",
+          "meta": "Nhịp sống · 20/12/2026",
+          "tags": [
+            "lifestyle",
+            "culture"
+          ],
+          "body": [
+            "Tại phường Tam Bình (TP.HCM), một lớp học dương cầm hoàn toàn miễn phí đang trở thành điểm hẹn ấm áp của nhiều học viên tóc bạc: có người đi xe buýt hàng chục cây số tới lớp, có cụ ngoài 90 tuổi được con cháu dìu đi học để tìm niềm vui bên phím đàn.",
+            "Trong khi đó tại phường Xuân Đài (Đắk Lắk), Bí thư Đảng ủy kiêm Chủ tịch HĐND phường Hồ Hồng Nam trực tiếp tham gia phiên livestream cùng các hộ kinh doanh để quảng bá tôm hùm tươi sống, nước mắm, chả cá OCOP, đồng thời tập huấn cho người dân ứng dụng AI mở rộng kênh tiêu thụ."
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/lop-hoc-duong-cam-0-dong-cho-nhung-mai-dau-da-bac-100261219151034837.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/bi-thu-phuong-livestream-ban-tom-hum-dua-dac-san-dia-phuong-len-song-10026122014011305.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống quốc tế",
+      "tags": [
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Bão mùa đông đe dọa hành trình Giáng sinh tại Mỹ; phi công QantasLink đình công làm hủy chuyến bay ở Australia",
+          "meta": "Đi lại dịp lễ · 20/12/2026",
+          "tags": [
+            "lifestyle"
+          ],
+          "body": [
+            "Một cơn bão mùa đông quy mô lớn trải dài từ miền Trung sang Bờ Đông nước Mỹ đang đe dọa kế hoạch đi lại dịp Giáng sinh của hàng triệu người dân, với cảnh báo tuyết rơi dày, dông lốc, mất điện và chậm hủy hàng loạt chuyến bay.",
+            "Ở bên kia bán cầu, hàng loạt chuyến bay nội địa dịp Giáng sinh của QantasLink (Australia) cũng bị hủy do tranh chấp kéo dài về lương và điều kiện làm việc với các phi công vận hành đội bay 18 chiếc Airbus A220 — chiếm khoảng 12% số chuyến bay nội địa của hãng."
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute"
+            }
+          ]
+        },
+        {
+          "headline": "Thợ lặn quân đội Ấn Độ gia nhập chiến dịch tìm kiếm thợ mỏ mắc kẹt sâu 400 m tại Tây Bengal",
+          "meta": "Ấn Độ · 20/12/2026",
+          "tags": [
+            "lifestyle"
+          ],
+          "body": [
+            "Các thợ lặn quân đội Ấn Độ ngày 20/12 đã tham gia giai đoạn tìm kiếm cuối cùng tại mỏ than Chinakuri số 3 ở Asansol (bang Tây Bengal), nơi vụ nổ nghi do tích tụ khí methane hôm 13/12 khiến khoảng 60 thợ mỏ mắc kẹt ở độ sâu 400 m và ít nhất 50 người thiệt mạng.",
+            "Đến nay lực lượng cứu hộ đã đưa được 34 thi thể lên mặt đất và định vị thêm một số nạn nhân khác, song cơ hội tìm thấy người sống sót gần như không còn do thời gian kéo dài và nồng độ khí độc cao dưới hầm."
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/tho-lan-quan-doi-an-do-gia-nhap-chien-dich-giai-cuu-tho-mo-duoi-ham-sau-185261220145041314.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Iran cấm bán và phát hành GTA 6 vì lý do bạo lực và nội dung nhạy cảm",
+          "meta": "Văn hóa số · 20/12/2026",
+          "tags": [
+            "lifestyle",
+            "culture"
+          ],
+          "body": [
+            "Cơ quan quản lý trò chơi điện tử Iran ngày 20/12 thông báo cấm bán và phân phối tựa game bom tấn Grand Theft Auto VI (GTA 6) vì chứa yếu tố bạo lực, khỏa thân, sử dụng chất kích thích và các mối quan hệ \"không phù hợp với trẻ em\".",
+            "Ra mắt toàn cầu hồi tháng 11, GTA 6 đã lập kỷ lục doanh thu ngày đầu đạt 3,8 tỷ USD — màn ra mắt lớn nhất lịch sử ngành giải trí. Trước Iran, Iraq cũng đã cấm tựa game này hồi đầu tháng 12, trong khi Jordan được cho là đang cân nhắc biện pháp tương tự."
+          ],
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o"
+            }
+          ]
+        },
+        {
+          "headline": "Thể thao nhanh: Stan Wawrinka chia tay quần vợt bằng trận đánh đôi giàu cảm xúc cùng Roger Federer",
+          "meta": "Thể thao · 20/12/2026",
+          "tags": [
+            "lifestyle",
+            "culture"
+          ],
+          "body": [
+            "Tay vợt từng giành ba danh hiệu Grand Slam Stan Wawrinka đã khép lại sự nghiệp quần vợt bằng đêm thi đấu biểu diễn mang tên \"One Last Backhand\" tại Thụy Sĩ để gây quỹ từ thiện.",
+            "Wawrinka tái hợp người đồng đội cũ Roger Federer — cặp đôi từng giành HCV Olympic Bắc Kinh 2008 — để đối đầu bộ đôi danh thủ đã giải nghệ Andy Murray và Gaël Monfils trong hai set đấu đầy ắp tiếng cười và những pha lên lưới đẹp mắt."
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bên lề & Fact hôm nay",
+      "tags": [
+        "culture",
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Hy hữu: Hai quả bóng bay chở 3.000 gói thuốc lá lậu từ Belarus va vào máy bay Ryanair ở Lithuania",
+          "meta": "Chuyện lạ · 20/12/2026",
+          "tags": [
+            "lifestyle"
+          ],
+          "body": [
+            "Cơ quan An ninh công cộng Lithuania xác nhận sự cố hy hữu xảy ra lúc 2h10 sáng 19/12 tại sân bay Kaunas, khi hai quả bóng bay buôn lậu bay từ hướng Belarus bất ngờ va vào một máy bay của hãng Ryanair đang đỗ trên sân.",
+            "Kiểm tra tại hiện trường cho thấy hai thùng hàng treo dưới bóng bay chứa tổng cộng 3.000 gói thuốc lá lậu. Hình thức dùng bóng bay thả theo chiều gió qua biên giới đã trở thành chiêu buôn lậu quen thuộc nhưng hiếm khi gây va chạm trực tiếp với tàu bay như lần này."
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/hy-huu-bong-bay-cho-3000-goi-thuoc-la-lau-va-vao-may-bay-dang-do-tai-san-bay-lithuania-100261220131500143.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Concert 'chó xấu Việt Nam' ở TP.HCM: Chú chó cứu hộ kẻ chân mày, đánh má hồng bất ngờ đăng quang",
+          "meta": "Bên lề · 20/12/2026",
+          "tags": [
+            "culture",
+            "lifestyle"
+          ],
+          "body": [
+            "Vượt qua khoảng 400 lượt đăng ký để vào top 20 bước lên sân khấu tại Centre Mall Võ Văn Kiệt (phường Bình Tiên, TP.HCM), chú chó tên Mơ — vừa được cứu hộ cách đây một tháng — đã giành giải quán quân \"Concert chó xấu Việt Nam\" trong khuôn khổ Lễ hội Giáng sinh thú cưng 2026.",
+            "Không tìm kiếm chú chó đẹp nhất, cuộc thi chấm điểm theo độ ngộ nghĩnh và \"xấu độc lạ\". Màn hóa trang kẻ chân mày, đánh má hồng và chấm nốt đỏ giữa trán của Mơ đã mang lại nhiều tiếng cười cho hàng trăm khán giả có mặt."
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/concert-cho-xau-o-tphcm-ke-chan-may-danh-ma-hong-di-thi-xau-185261219235534585.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Người bản địa Ogiek ở Kenya cáo buộc giới khoa học 'đánh cắp tri thức' từ nghiên cứu voi tự tìm cây thuốc",
+          "meta": "Khoa học & Xã hội · 20/12/2026",
+          "tags": [
+            "culture",
+            "lifestyle"
+          ],
+          "body": [
+            "Một bài báo khoa học từng gây chú ý quốc tế hồi tháng 9 về việc đàn voi trên núi Elgon (Kenya) tự ăn các loài thực vật dược liệu để chữa bệnh đang vấp phải làn sóng phản đối từ cộng đồng bản địa Ogiek.",
+            "Đại diện người Ogiek cáo buộc các nhà nghiên cứu đã công bố tri thức y học truyền thống của cộng đồng mà không xin phép hay chia sẻ quyền lợi, dấy lên tranh luận rộng hơn về đạo đức nghiên cứu sinh học và quyền sở hữu tri thức bản địa."
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research"
+            }
+          ]
+        },
+        {
+          "headline": "Thiên văn: 'Siêu trăng lạnh' lớn nhất năm 2026 sắp tiến gần Trái Đất nhất kể từ năm 2018",
+          "meta": "Khoa học · 20/12/2026",
+          "tags": [
+            "culture"
+          ],
+          "body": [
+            "Lần trăng rằm cuối cùng của năm 2026 — gọi là \"siêu trăng lạnh\" — sẽ tiến gần Trái Đất hơn bất kỳ kỳ trăng tròn nào kể từ năm 2018, khi khoảng cách giữa Trái Đất và Mặt Trăng thu hẹp chỉ còn 356.725 km.",
+            "Theo National Geographic, Mặt Trăng đạt độ sáng cực đại vào 20h28 ngày 23/12 giờ miền Đông Mỹ (tức 8h28 sáng 24/12 giờ Việt Nam). Dù người quan sát tại Việt Nam lỡ khoảnh khắc cực đại vào ban ngày, bầu trời tối 23/12 và tối 24/12 vẫn là dịp đẹp để ngắm siêu trăng lớn nhất năm."
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/sieu-trang-dac-biet-ngay-truoc-giang-sinh-185261220102723755.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Fact lịch sử (20/12): Hoàn tất Thương vụ Louisiana (1803) và ngày ra đời Truyện cổ Grimm (1812)",
+          "meta": "Ngày này năm xưa · 20/12",
+          "tags": [
+            "culture"
+          ],
+          "body": [
+            "Ngày 20/12/1803, đại diện Hoa Kỳ tiến vào quảng trường Place d'Armes ở New Orleans để chính thức tiếp nhận lãnh thổ từ Pháp, hoàn tất Thương vụ Louisiana. Vùng đất rộng 828.000 dặm vuông này về sau hình thành toàn bộ hoặc một phần của 13 bang mới của nước Mỹ.",
+            "Chín năm sau, đúng ngày 20/12/1812, hai anh em người Đức Jacob và Wilhelm Grimm xuất bản tập đầu tiên tuyển tập truyện cổ tích nổi tiếng thế giới — nơi lưu giữ khoảng 200 câu chuyện kinh điển như Bạch Tuyết, Cô bé quàng khăn đỏ, Hansel và Gretel hay Công chúa ngủ trong rừng."
+          ],
+          "sources": [
+            {
+              "name": "Encyclopædia Britannica",
+              "url": "https://www.britannica.com/on-this-day/December-20"
+            }
+          ]
+        },
+        {
+          "headline": "Fact lịch sử (20/12): Bồ Đào Nha trao trả Ma Cao (1999) và Mỹ lập Lực lượng Vũ trụ (2019)",
+          "meta": "Ngày này năm xưa · 20/12",
+          "tags": [
+            "culture"
+          ],
+          "body": [
+            "Ngày 20/12/1999, hàng thế kỷ cai trị của Bồ Đào Nha tại Ma Cao chính thức khép lại khi vùng lãnh thổ này trở thành Đặc khu hành chính thuộc chủ quyền Trung Quốc — 12 năm sau khi Bắc Kinh và Lisbon đạt thỏa thuận song phương.",
+            "Hai mươi năm sau, ngày 20/12/2019, Tổng thống Mỹ Donald Trump ký Đạo luật Ủy quyền Quốc phòng, chính thức thành lập Lực lượng Vũ trụ Hoa Kỳ (U.S. Space Force) — quân chủng mới của quân đội Mỹ với khẩu hiệu tiếng Latin \"Semper Supra\" (Luôn ở trên cao)."
+          ],
+          "sources": [
+            {
+              "name": "Encyclopædia Britannica",
+              "url": "https://www.britannica.com/on-this-day/December-20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer_note": "Daily News · Số buổi chiều 20/12/2026 · Tổng hợp từ báo chí trong nước và quốc tế · Nguồn kiểm chứng trực tiếp."
+}
