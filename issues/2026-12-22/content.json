@@ -1,0 +1,1312 @@
+{
+  "date": "2026-12-22",
+  "masthead": "Daily News",
+  "date_vn": "Thứ Ba, 22 tháng 12, 2026",
+  "tagline": "Bản tin buổi sáng · Công nghệ · Xây dựng · Bóng đá · Chính trị · Văn hoá · Đời sống",
+  "cover": true,
+  "topics": [
+    "Công nghệ",
+    "Xây dựng",
+    "Bóng đá",
+    "Chính trị",
+    "Văn hoá",
+    "Đời sống"
+  ],
+  "highlights": [
+    "Anthropic ra mắt Claude Opus 5.6 và Sonnet 5.6 giữ nguyên giá; Opus 5.6 dẫn đầu Artificial Analysis Index (65 điểm) dù cổ phiếu ANT giảm 4,2% trong phiên đầu tiên vào Nasdaq-100.",
+    "OpenAI công bố chương trình Voyager cùng mô hình GPT-Ada và GPT-6.2 Cyber; Google ra mắt ứng dụng Antigravity cho Android và iPhone.",
+    "Khuyến mãi AI nổi bật: Anthropic nhân đôi (2×) hạn mức sử dụng Claude và Claude Code cho mọi gói trả phí đến 07:00 ngày 4/1/2027 giờ VN, tặng thêm 1 lần reset hạn mức trước 15:59 ngày 25/12.",
+    "Cộng đồng OSArch tranh luận sôi nổi khi hơn 1.000 PR sửa lỗi bằng AI agent đổ vào IfcOpenShell; Bonsai ra bản dựng alpha sửa lỗi chồng lấn bố cục bản vẽ.",
+    "Bóng đá & Thế giới: Aston Villa hạ Chelsea 2-0 ngay tại Stamford Bridge; Nam Định thắng ngược Hà Nội FC 3-1 giữ đỉnh V-League; khủng hoảng Malaysia leo thang khi UMNO bác bỏ toàn bộ ghế nội các."
+  ],
+  "followups": [
+    {
+      "title": "Xung đột Mỹ – Iran, eo biển Hormuz và Biển Đỏ",
+      "update": "BBC Verify ghi nhận ít nhất 13 tàu bị tập kích tại và quanh eo biển Hormuz trong tuần 14–20/12, mức cao nhất theo tuần từ đầu xung đột, đẩy giá dầu Brent chạm 90,53 USD/thùng ngày 21/12. Phó Tư lệnh IRGC Mostafa Izadi tuyên bố Iran đang chuẩn bị phương án phá vỡ lệnh phong tỏa 'vào thời điểm thích hợp', trong khi toàn bộ cơ quan công sở Iran đóng cửa ngày 22/12 để tiết kiệm năng lượng. Tại Iraq, một vụ không kích bằng UAV tối 21/12 ở tỉnh Dhi Qar làm thiệt mạng chỉ huy Kataeb Hezbollah cùng 3 người Iran. Ở Mỹ, sau khi Thượng viện bác dự luật quốc phòng NDAA (56–42), Tổng thống Trump chỉ trích phe Dân chủ đã trao cho Iran 'giấy chứng nhận hy vọng'.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-17-chieu",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o"
+        },
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/tehran-quyet-pha-vo-lenh-phong-toa-cua-washington-185261221212200335.htm"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails"
+        },
+        {
+          "name": "FMT / AFP",
+          "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/22/drone-strike-in-iraq-kills-kataeb-hezbollah-commander-3-iranians"
+        }
+      ]
+    },
+    {
+      "title": "Khủng hoảng chính trị Malaysia sau khi Barisan Nasional rút khỏi chính phủ",
+      "update": "Dù Thủ tướng Anwar Ibrahim chiều 21/12 tuyên bố vẫn giữ 'đa số thoải mái' và cải tổ nội các — bổ nhiệm Phó Chủ tịch UMNO Khaled Nordin làm Phó Thủ tướng thay ông Ahmad Zahid Hamidi — nhưng tối cùng ngày, Hội đồng tối cao UMNO đã nhất trí bác bỏ toàn bộ chức vụ trong nội các, khẳng định các bộ trưởng UMNO đã nộp đơn từ chức và kêu gọi giải tán Quốc hội. Hai liên minh GPS và GRS tiếp tục ủng hộ chính phủ đoàn kết duy trì đến khi giải tán Quốc hội. Lễ tuyên thệ của các bộ trưởng mới dự kiến diễn ra trong ngày 22/12 tại Hoàng cung Istana Negara.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-21-chieu",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/asia/malaysia-umno-barisan-nasional-ahmad-zahid-hamidi-anwar-ibrahim-6730011"
+        },
+        {
+          "name": "The Rakyat Post",
+          "url": "https://www.therakyatpost.com/news/2026/12/22/umno-says-no-to-dpm-post-for-khaled-firm-on-leaving-madani/"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/21/unity-govt-should-continue-until-parliament-is-dissolved-says-gps"
+        }
+      ]
+    },
+    {
+      "title": "Chiến sự Nga – Ukraine và các đợt ngừng bắn dịp lễ",
+      "update": "Hơn 24 giờ sau đòn tập kích vào cầu Crimea (Kerch), Nga mới nối lại một phần tàu ngoại ô theo lịch đặc biệt và phải bố trí phà chở khách qua eo biển cho tới khi hoàn tất sửa chữa. Tổng thống Volodymyr Zelensky cho biết các đợt không kích của Nga vào Zaporizhzhia tăng 'gấp nhiều lần', nhắm vào hệ thống cầu trong thành phố. Ở hướng Donbas, chỉ huy Quân đoàn 3 Ukraine tuyên bố chiến dịch phản công Vivaldi đã giành lại khoảng 400 km², trong đó có 100 km² ở Donetsk và Luhansk ở giai đoạn cuối (thông tin chưa được kiểm chứng độc lập). Hai bên cũng đã đạt thỏa thuận cho ba đợt ngừng bắn ngắn dịp lễ (24–26/12, 31/12–2/1 và 6–8/1/2027).",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-16",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ (Cầu Crimea)",
+          "url": "https://tuoitre.vn/nga-noi-lai-mot-phan-hoat-dong-duong-sat-qua-cau-crimea-bo-tri-pha-cho-khach-100261221172548545.htm"
+        },
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/world/ukraine-russia-zelenskyy-zaporizhzhia-strikes-6730606"
+        },
+        {
+          "name": "Tuổi Trẻ (Donbas)",
+          "url": "https://tuoitre.vn/ukraine-tuyen-bo-gianh-lai-quyen-kiem-soat-them-100-km-o-donetsk-va-lugansk-100261221204909098.htm"
+        }
+      ]
+    },
+    {
+      "title": "Chuyến thăm Việt Nam của Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương Hộ Ninh",
+      "update": "Chiều 21/12, Tổng Bí thư, Chủ tịch nước Tô Lâm và Thường trực Ban Bí thư Trần Cẩm Tú đã tiếp ông Vương Hộ Ninh. Tổng Bí thư Tô Lâm đề nghị Trung Quốc tiếp tục tạo thuận lợi cho thương mại, đặc biệt là nông sản Việt Nam, đẩy nhanh các dự án kết nối hạ tầng lớn và ủng hộ Việt Nam đăng cai APEC 2027. Trước đó sáng 21/12, Chủ tịch Quốc hội Trần Thanh Mẫn cũng đã hội kiến ông Vương Hộ Ninh. Chuyến thăm kéo dài đến hết ngày 22/12.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-20",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-chu-tich-chinh-hiep-toan-quoc-trung-quoc-100261221192806173.htm"
+        },
+        {
+          "name": "TTXVN",
+          "url": "https://nvsk.vnanet.vn/chu-tich-quoc-hoi-tran-thanh-man-tiep-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-8-193981.vna"
+        }
+      ]
+    },
+    {
+      "title": "Đợt rét đậm, rét hại ở miền Bắc và mưa lớn miền Trung",
+      "update": "Đợt rét đậm hiện tại tại Bắc Bộ kéo dài hết hôm nay 22/12 (Hà Nội 15–19°C, vùng núi cao đề phòng băng giá và sương muối), trong khi Trung Bộ giảm mưa. Dự báo ngày 23–24/12 miền Bắc ấm nhẹ lên 20–23°C trước khi đón đợt không khí lạnh tăng cường mạnh từ 25/12, gây rét đậm, rét hại diện rộng từ 26 đến 28/12 và mưa trở lại ở miền Trung.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-13",
+      "sources": [
+        {
+          "name": "Dân trí",
+          "url": "https://dantri.com.vn/thoi-tiet/ret-buot-o-mien-bac-keo-dai-den-bao-gio-20261221210521553.htm"
+        },
+        {
+          "name": "VietNamNet",
+          "url": "https://vietnamnet.vn/du-bao-thoi-tiet-22-12-2026-khong-khi-lanh-on-dinh-mien-bac-van-ret-dam-2582470.html"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/thoi-tiet-dip-giang-sinh-bac-bo-ret-nam-bo-it-mua-ngay-nang-oi-100261221194726599.htm"
+        }
+      ]
+    },
+    {
+      "title": "Trung Quốc hủy các suất chiếu sớm 'Dune: Part Three'",
+      "update": "Chưa có diễn biến mới trong ngày 21–22/12; theo ghi nhận của AFP ngày 21/12, lịch khởi chiếu chính thức 31/12 tại Trung Quốc vẫn được giữ và vé các suất sau ngày này vẫn đang được mở bán.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-19",
+      "sources": [
+        {
+          "name": "CNA / AFP",
+          "url": "https://www.channelnewsasia.com/east-asia/china-dune-screenings-reported-dalai-lama-furore-6728921"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-22",
+      "time": "11:59",
+      "timezone": "giờ VN",
+      "title": "Hết hạn dùng miễn phí không giới hạn DeepSeek V4.1 Flash 1214 trên Perch AI",
+      "topic": "Công nghệ",
+      "note": "Kết thúc lúc 23:59 ngày 21/12 giờ miền Đông Mỹ (ET).",
+      "sources": [
+        {
+          "name": "Perch AI",
+          "url": "https://perch.ai"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "time": "22–23/12",
+      "title": "Đại hội Hội Nhà báo Việt Nam lần thứ XII tại Hà Nội",
+      "topic": "Chính trị",
+      "note": "Quy tụ 540 đại biểu chính thức trong hai ngày làm việc.",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/dai-hoi-hoi-nha-bao-viet-nam-lan-thu-xii-dien-ra-tu-22-2312-185261216151649768.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "time": "18:00",
+      "timezone": "giờ VN",
+      "title": "V-League vòng 13: Ninh Bình vs Thể Công Viettel",
+      "topic": "Bóng đá",
+      "note": "Hoàng Đức, Đức Chiến và Tiến Anh tái ngộ đội bóng cũ.",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/lich-thi-dau-v-league-dang-xem-hom-nay-the-cong-viettel-doi-dau-co-nhan-185261221203701628.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "time": "21:00",
+      "timezone": "giờ VN",
+      "title": "Nintendo Direct giới thiệu phim điện ảnh The Legend of Zelda",
+      "topic": "Văn hoá",
+      "note": "Phát sóng lúc 06:00 giờ Thái Bình Dương (PT).",
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-this-week-22nd-december"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "time": "trong ngày",
+      "title": "OpenAI ngừng GPT-5.6 Sol/Terra trên Codex",
+      "topic": "Công nghệ",
+      "note": "Các luồng Codex tự động chuyển sang GPT-6.2 Sol / GPT-6.1 Terra."
+    },
+    {
+      "date": "2026-12-24",
+      "time": "00:00",
+      "timezone": "giờ VN",
+      "title": "Sân bay Cà Mau khai thác trở lại; dự kiến tuyên án vụ Shark Thủy và 28 đồng phạm",
+      "topic": "Chính trị",
+      "note": "Cùng ngày 24/12 là thời điểm 'Siêu trăng lạnh' lớn nhất năm 2026 và bắt đầu đợt ngừng bắn Giáng sinh Nga – Ukraine (24–26/12).",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/khai-thac-san-bay-ca-mau-tu-0h-ngay-24-12-100261210153140154.htm"
+        },
+        {
+          "name": "Tiền Phong",
+          "url": "https://tienphong.vn/hdxx-tiep-tuc-xet-hoi-shark-thuy-lui-ngay-tuyen-an-post1903946.tpo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "time": "15:59",
+      "timezone": "giờ VN",
+      "title": "Hạn chót dùng lượt reset hạn mức miễn phí của chương trình Anthropic Holiday 2026",
+      "topic": "Công nghệ",
+      "note": "Áp dụng cho tài khoản/tổ chức trả phí tạo trước 01:00 ngày 22/12 giờ VN (23:59 ngày 24/12 giờ PT).",
+      "sources": [
+        {
+          "name": "Claude Help Center",
+          "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "time": "25–26/12",
+      "title": "Liên hoan âm nhạc quốc tế Hozo 2026 tại TP.HCM; miền Bắc đón đợt rét đậm Giáng sinh (25–28/12)",
+      "topic": "Văn hoá",
+      "note": "Hoàng Thùy Linh biểu diễn tối 25/12; Mỹ Tâm, Trúc Nhân, Hanbin diễn đêm bế mạc 26/12.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/my-tam-va-dan-sao-se-trinh-dien-tai-lien-hoan-am-nhac-hozo-5158460.html"
+        },
+        {
+          "name": "Dân trí",
+          "url": "https://dantri.com.vn/thoi-tiet/ret-buot-o-mien-bac-keo-dai-den-bao-gio-20261221210521553.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "time": "từ 19:30",
+      "timezone": "giờ VN",
+      "title": "Ngoại hạng Anh vòng đấu Boxing Day (26–28/12)",
+      "topic": "Bóng đá",
+      "note": "Aston Villa – Leeds (19:30), rạng sáng 27/12: Hull – Liverpool (00:30), Newcastle – Man City (03:00); tối 27/12: MU – Forest (23:30); rạng sáng 28/12: Palace – Arsenal (02:00)."
+    },
+    {
+      "date": "2026-12-27",
+      "time": "27–30/12",
+      "title": "Hội nghị an ninh mạng 40th Chaos Communication Congress (40C3); TP.HCM dự kiến khánh thành dự án ngăn triều giai đoạn 1",
+      "topic": "Công nghệ",
+      "note": "40C3 mang chủ đề 'Model Citizens' với hơn 200 phiên trình bày."
+    },
+    {
+      "date": "2026-12-31",
+      "time": "trong ngày",
+      "title": "Hạn kết thúc loạt ưu đãi AI cuối năm; lịch khởi chiếu 'Dune: Part Three' tại Trung Quốc",
+      "topic": "Công nghệ",
+      "note": "Khép lại miễn phí langchain/raven-1 (Vercel AI Gateway), API ScaleDown, Junie Lite và đăng ký Replit Pro 2 tháng."
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "title": "Tết Dương lịch 2027; tăng lương tối thiểu vùng 7,8%; mở cửa kỳ chuyển nhượng mùa đông châu Âu",
+      "topic": "Chính trị",
+      "note": "Bà Catherine Pollard dự kiến bắt đầu nhiệm kỳ Tổng thư ký LHQ lâm thời (1/1–28/2/2027) nếu được Đại hội đồng phê chuẩn.",
+      "sources": [
+        {
+          "name": "FMT / AFP",
+          "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/22/security-council-picks-top-official-pollard-as-interim-un-chief"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "07:00",
+      "timezone": "giờ VN",
+      "title": "Kết thúc chương trình nhân đôi hạn mức Anthropic Holiday 2026; khai mạc ngày truyền thông CES 2027 (4–5/1)",
+      "topic": "Công nghệ",
+      "note": "Khuyến mãi Claude kết thúc lúc 16:00 ngày 3/1 giờ PT. Triển lãm chính CES 2027 diễn ra 6–9/1 tại Las Vegas.",
+      "sources": [
+        {
+          "name": "Claude Help Center",
+          "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "trong ngày",
+      "title": "Đợt mở khóa cổ phiếu (lock-up) đầu tiên của Anthropic sau IPO",
+      "topic": "Công nghệ",
+      "note": "Một trong ba đợt mở bán lớn trong tháng 1–2/2027 sau khi cổ phiếu ANT gia nhập Nasdaq-100.",
+      "sources": [
+        {
+          "name": "TECHi",
+          "url": "https://www.techi.com/anthropic-stock-nasdaq-100-entry-premarket-volume/"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "topic": "Công nghệ",
+      "subtitle": "AI",
+      "title": "Công nghệ · AI",
+      "tags": [
+        "tech",
+        "ai"
+      ],
+      "items": [
+        {
+          "headline": "Anthropic ra mắt Claude Opus 5.6 và Sonnet 5.6 giữ nguyên giá; Opus 5.6 dẫn đầu bảng xếp hạng và thêm tính năng '3D Builds'",
+          "meta": "22/12/2026 · 02:37 giờ VN · Anthropic / The Decoder / The Verge",
+          "body": [
+            "Rạng sáng 22/12 giờ Việt Nam, Anthropic chính thức phát hành bộ đôi mô hình mới Claude Opus 5.6 và Sonnet 5.6 với mức giá API không đổi: Opus 5.6 giá 4 USD/triệu token đầu vào và 20 USD/triệu token đầu ra; Sonnet 5.6 giá 2 USD/10 USD và đồng thời trở thành mô hình mặc định cho gói miễn phí. Cả hai mô hình cũng đã có mặt chính thức trên GitHub Copilot.",
+            "Trên bảng xếp hạng Artificial Analysis Intelligence Index v5.1, Opus 5.6 đạt 65 điểm — vượt Fable 5.2 (62) và GPT-6.3 Astra (61), còn Sonnet 5.6 đạt 59 điểm. The Decoder dẫn số liệu cho thấy Opus 5.6 ở chế độ 'xhigh' đạt chất lượng ngang Fable 5.2 chế độ 'max' nhưng chi phí mỗi tác vụ chỉ bằng khoảng 10% (3,35 USD so với 32,63 USD). Opus 5.6 cũng cải thiện rõ rệt khả năng điều khiển máy tính (computer use), suy luận không gian và giảm tỷ lệ ảo giác trên AA-Omniscience từ 50% (Opus 5.5) xuống 31%, dù cả hai mô hình có điểm thấp hơn thế hệ trước trên bài kiểm tra tác vụ tri thức tự trị AA-Briefcase.",
+            "Cùng đợt, Anthropic ra mắt tính năng thử nghiệm '3D Builds' (dành cho gói Pro, Max, Ultra) cho phép tạo và tinh chỉnh mô hình 3D trực tiếp. Tuy nhiên, tâm điểm tranh luận vẫn xoay quanh các rào chắn an toàn mới nghiêm ngặt hơn về sinh học, an ninh mạng, phá mã và nghiên cứu tiền huấn luyện LLM (riêng Opus 5.6) — các yêu cầu bị gắn cờ sẽ bị chuyển hướng về mô hình cũ hơn, điều chính Anthropic thừa nhận là 'sẽ gây nhiều phản ứng trái chiều'. Trên GitHub Copilot, các tổ chức không bật chế độ không lưu dữ liệu (zero data retention) cũng cần lưu ý Anthropic giữ lại prompt và đầu ra của Opus 5.6 để sàng lọc an toàn."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Anthropic",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+            },
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+            },
+            {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50995718"
+            }
+          ]
+        },
+        {
+          "headline": "Cổ phiếu Anthropic (ANT) giảm 4,2% ngay phiên đầu tiên gia nhập Nasdaq-100",
+          "meta": "22/12/2026 · TECHi / Reuters / WSJ",
+          "body": [
+            "Trái ngược với màn ra mắt mô hình mới, cổ phiếu Anthropic (ANT) khép lại phiên giao dịch đầu tiên trong rổ chỉ số Nasdaq-100 (21/12 giờ Mỹ) ở mức 148,50 USD, giảm 4,2% dù chỉ số Nasdaq-100 chung tăng 0,3%. Có thời điểm trong phiên, mã này rơi sâu tới 11,9% xuống đáy 136,66 USD.",
+            "Thanh khoản phiên đạt khoảng 228 triệu cổ phiếu, gấp 1,7 lần mức bình quân gần đây. Diễn biến này lấy lại 37% đà tăng bứt phá của phiên thứ Sáu tuần trước — thời điểm các quỹ chỉ số đã gom mua trước hạn. Giới đầu tư hiện hướng sự chú ý tới đợt mở khóa cổ phiếu (lock-up) kế tiếp vào ngày 5/1/2027."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "TECHi",
+              "url": "https://www.techi.com/anthropic-stock-nasdaq-100-entry-premarket-volume/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/"
+            },
+            {
+              "name": "WSJ",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026/card/uh-oh-anthropic-is-having-its-worst-day-ever-after-joining-nasdaq-100-XwR52lW7KsUBWsvyMF3j"
+            }
+          ]
+        },
+        {
+          "headline": "Google ra mắt ứng dụng Antigravity cho Android và iPhone để điều khiển AI agent từ xa",
+          "meta": "22/12/2026 · 00:58 giờ VN · Google Antigravity / 9to5Google / Android Authority",
+          "body": [
+            "Đúng như gợi ý trước đó, lãnh đạo dự án Varun Mohan rạng sáng 22/12 công bố ứng dụng di động gốc Antigravity cho cả Android lẫn iPhone, thay thế giao diện web antigravity.google.com/remote.",
+            "Ứng dụng cung cấp bảng điều khiển phân tách rõ các agent đang chờ người dùng xác nhận, đang chạy và đã hoàn thành, đồng thời chỉ gửi thông báo đẩy khi agent bị chặn hoặc làm xong việc. Tính năng Remote Control cho phép điều khiển ứng dụng desktop hoặc CLI Antigravity qua kết nối mã hóa.",
+            "Theo Android Authority, người dùng iPhone hiện chỉ đăng nhập được bằng tài khoản Google cá nhân và cần gói AI Pro hoặc Ultra để dùng Remote Agents; các tài khoản Gemini Enterprise chưa thuộc diện hỗ trợ."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Antigravity Blog",
+              "url": "https://antigravity.google/blog/antigravity-mobile/"
+            },
+            {
+              "name": "9to5Google",
+              "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/"
+            },
+            {
+              "name": "Android Authority",
+              "url": "https://www.androidauthority.com/google-antigravity-mobile-app-3748845/"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI công bố chương trình Voyager cùng mô hình GPT-Ada; rộ tin OpenAI và Anthropic chào bán quyền truy cập sớm mô hình trị giá hàng trăm triệu USD",
+          "meta": "21–22/12/2026 · OpenAI / The Decoder / Reuters",
+          "body": [
+            "Tối 21/12 giờ Việt Nam, OpenAI ra mắt chương trình chỉ dành cho khách mời mang tên Voyager với mô hình đầu tiên là GPT-Ada, cung cấp cho doanh nghiệp và đối tác nghiên cứu qua Codex, API và bản thử nghiệm kín trên GitHub Copilot. OpenAI tuyên bố 90% thiết kế nhân CPU RISC-V 64-bit out-of-order do GPT-Ada tạo ra đạt cả ba tiêu chí đánh giá, với thông lượng trung bình gấp 5,0 lần nhân tham chiếu (so với 2,1 lần ở GPT-6.3 Astra). Một kỹ sư cũng đã dùng mô hình này dựng trọn một engine JavaScript mã nguồn mở (jillclimb) trong hai ngày.",
+            "Nhà nghiên cứu Noam Brown tiết lộ thêm GPT-Ada đã xây dựng một bot poker đối kháng đỉnh cao trong 48 giờ và giải được bài toán định cỡ cược mà ông từng bỏ dở sau 6 năm nghiên cứu tiến sĩ. Cùng thời điểm, Axios và Reuters đưa tin cả OpenAI lẫn Anthropic đang chào mời một số tập đoàn các thỏa thuận trị giá chín chữ số (hàng trăm triệu USD) để đổi lấy quyền tiếp cận độc quyền những mô hình chưa công bố — động thái bị một số công ty được tiếp cận nhìn nhận như sức ép buộc phải xuống tiền."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/voyager"
+            },
+            {
+              "name": "The Decoder (GPT-Ada)",
+              "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/"
+            },
+            {
+              "name": "The Decoder (Deals)",
+              "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/openai-anthropic-float-selling-access-unreleased-models-multi-million-dollar-2026-12-21/"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI tung GPT-6.2 Cyber cho đội ngũ phòng thủ an ninh mạng qua chương trình Daybreak",
+          "meta": "21–22/12/2026 · OpenAI / The Register",
+          "body": [
+            "OpenAI giới thiệu mô hình chuyên biệt an ninh mạng GPT-6.2 Cyber cho một số khách hàng phòng thủ được phê duyệt thông qua chương trình Daybreak, bao gồm triển khai trên Amazon Bedrock. Trên một bài kiểm tra chuỗi khai thác lỗ hổng, GPT-6.2 Cyber đạt khả năng thực thi mã tùy ý (arbitrary code execution) trong 82,7% tình huống, vượt xa Gemini Titanium (63,5%) và Mythos 5.2 (36,5%).",
+            "Khách hàng nhóm Daybreak Red được cấp quyền dùng GPT-6.3 Astra với tỷ lệ từ chối thấp hơn cho mục đích kiểm thử tấn công có kiểm soát, còn Daybreak Blue đang mở rộng. Trên OpenRouter, GPT-6.2 Cyber hiện được niêm yết ở mức giá cao: 40 USD/triệu token đầu vào và 200 USD/triệu token đầu ra."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+            },
+            {
+              "name": "The Register",
+              "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
+            }
+          ]
+        },
+        {
+          "headline": "Pi Roam mở bản alpha trên trình duyệt, thu hút hơn 600 điểm trên Hacker News",
+          "meta": "22/12/2026 · pi.dev",
+          "body": [
+            "Pi Roam vừa ra mắt bản alpha và nhanh chóng đạt 607 điểm trên Hacker News rạng sáng 22/12. Công cụ này chạy như một ứng dụng desktop hoặc máy chủ tự host, cho phép người dùng quản lý và điều phối AI agent từ bất kỳ trình duyệt nào.",
+            "Dịch vụ relay lưu trữ sẵn mang tên Roaming on Radius (do Earendil phát triển) là tùy chọn trả phí, còn người dùng hoàn toàn có thể chạy Pi Roam miễn phí trên hạ tầng riêng của mình."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Pi Roam",
+              "url": "https://pi.dev/roam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "GitHub repos",
+      "title": "Công nghệ · GitHub repos",
+      "tags": [
+        "tech",
+        "github",
+        "ai"
+      ],
+      "intro": "5 kho mã nguồn mở mới nổi (19–21/12) phục vụ nghiên cứu và vận hành AI agent, số sao kiểm tra sáng 22/12.",
+      "items": [
+        {
+          "headline": "Sudhendra/pretrain-index — Kho tri thức về kỹ thuật tiền huấn luyện LLM thiết kế riêng cho AI agent (TypeScript, ★1.631)",
+          "meta": "20/12/2026 · CC0-1.0 · TypeScript",
+          "body": [
+            "Tổng hợp có cấu trúc 354 đặc tả kỹ thuật pre-training, 1.450 liên kết đồ thị, hồ sơ 24 phòng thí nghiệm hàng đầu và 1.104 nguồn tài liệu gốc. Dự án cung cấp sẵn REST API và máy chủ MCP từ xa (pretrain-index.pages.dev/mcp) để AI agent tra cứu và tổng hợp nghiên cứu trực tiếp."
+          ],
+          "tags": [
+            "tech",
+            "github",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/Sudhendra/pretrain-index"
+            }
+          ]
+        },
+        {
+          "headline": "qybaihe/skyphone — CLI viết bằng Rust điều khiển điện thoại Android và iPhone qua AI agent (Rust, ★352)",
+          "meta": "20/12/2026 · MIT / Apache-2.0 · Rust",
+          "body": [
+            "Một tệp thực thi duy nhất truyền phát màn hình điện thoại qua WebRTC sang động cơ computer-use Skydive của ChatGPT để thực thi lệnh bằng giọng nói hoặc văn bản, đi kèm thiết lập MCP và Agent Skill trong một bước. Việc điều khiển trực tiếp qua Skydive cần gói ChatGPT trả phí, nhưng các công cụ MCP cơ bản (chụp màn hình, chạm, vuốt) hoạt động độc lập không cần gói này."
+          ],
+          "tags": [
+            "tech",
+            "github",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/qybaihe/skyphone"
+            }
+          ]
+        },
+        {
+          "headline": "tt-a1i/html-canvas — Bảng so sánh nguyên mẫu HTML cục bộ có vòng phản hồi cho coding agent (JavaScript, ★226)",
+          "meta": "19/12/2026 · MIT · JavaScript",
+          "body": [
+            "Chạy ngoại tuyến bằng npx trên Node.js 22+, cho phép đặt nhiều phương án giao diện HTML cạnh nhau để chọn, loại hoặc ghim ghi chú vào đúng vị trí trên trang. Coding agent sau đó đọc tệp .html-canvas/feedback.md để sinh phiên bản kế tiếp mà không ghi đè tệp gốc."
+          ],
+          "tags": [
+            "tech",
+            "github",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/tt-a1i/html-canvas"
+            }
+          ]
+        },
+        {
+          "headline": "deegolol/echo — Desktop agent điều khiển Windows 11 bằng giọng nói, tự nhường quyền khi người dùng di chuột (Python, ★124)",
+          "meta": "21/12/2026 · MIT · Python",
+          "body": [
+            "Ưu tiên tương tác qua Windows UI Automation và dự phòng bằng mô hình thị giác chạy cục bộ Echo Vision 1 (cần GPU 8–12 GB), kết hợp nhận diện giọng nói Parakeet v3 và tổng hợp tiếng nói Kokoro hoàn toàn cục bộ. Người dùng chỉ cần cung cấp API key cho tầng lập kế hoạch (mặc định Claude Haiku 5.5, hỗ trợ GPT-6 Luna và DeepSeek V4.1 Flash)."
+          ],
+          "tags": [
+            "tech",
+            "github",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/deegolol/echo"
+            }
+          ]
+        },
+        {
+          "headline": "bizbox-asia/box-adb — Viết lại ADB bằng Rust, hỗ trợ cây UI, gõ tiếng Việt UTF-8 và 30 công cụ MCP (Rust, ★93)",
+          "meta": "20/12/2026 · Apache-2.0 · Rust",
+          "body": [
+            "Tương thích ngược với ADB server hiện có nhưng tác giả công bố tốc độ nhanh hơn tới 823 lần trong kịch bản tối ưu. Dự án cung cấp cây giao diện có cấu trúc để AI agent bấm đúng phần tử thay vì đoán tọa độ, hỗ trợ nhập liệu UTF-8 đầy đủ dấu tiếng Việt, chụp màn hình nhanh, ghép nối Wi-Fi và 30 công cụ MCP đi kèm tài liệu tiếng Việt."
+          ],
+          "tags": [
+            "tech",
+            "github",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/bizbox-asia/box-adb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "IT & công nghệ chung",
+      "title": "Công nghệ · IT & công nghệ chung",
+      "tags": [
+        "tech"
+      ],
+      "items": [
+        {
+          "headline": "Hơn 8.000 agent skill giả mạo trên skills.sh phát tán mã độc đánh cắp thông tin Windows",
+          "meta": "21–22/12/2026 · JFrog / The Hacker News",
+          "body": [
+            "Nhóm nghiên cứu bảo mật JFrog phát hiện chiến dịch quy mô lớn bơm hơn 8.000 skill độc hại (tổng cộng khoảng 9.100 mẫu qua hai đợt) lên kho skills.sh nhằm phát tán phần mềm đánh cắp thông tin (infostealer) trên Windows.",
+            "Kẻ tấn công sao chép tên các skill phổ biến và bơm lượt cài đặt ảo để đẩy lên nhóm dẫn đầu bảng 'Hot' — riêng skill đứng đầu từng hiển thị tới 216.379 lượt cài. Chuyên gia khuyến cáo lập trình viên chỉ cài agent skill từ tác giả và kho nguồn đáng tin cậy."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "JFrog Security Research",
+              "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+            },
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+            }
+          ]
+        },
+        {
+          "headline": "Cảnh báo bảo mật: Ba IDE lập trình AI gồm Cursor, Google Antigravity IDE và Positron vẫn dính lỗ hổng thực thi mã khi mở thư mục",
+          "meta": "21/12/2026 · Pluto Security / HOL Blog",
+          "body": [
+            "Pluto Security công bố lỗ hổng thực thi mã từ xa không cần tương tác (zero-click RCE) mang mã CVE-2026-70094 — vốn đã được Microsoft vá trên VS Code 1.145.3 từ ngày 10/11 — nhưng vẫn chưa được vá trên một số nhánh phát triển IDE AI phổ biến gồm Cursor (Anysphere), Google Antigravity IDE và Positron (Posit).",
+            "Kẻ tấn công có thể kích hoạt mã độc ngay khi người dùng mở một thư mục dự án độc hại. Kiro phiên bản 1.7.25 đã cập nhật thành phần sửa lỗi nhưng chưa được Pluto kiểm chứng độc lập. Trong lúc chờ các hãng tung bản vá, người dùng được khuyến nghị xem trước kho mã lạ trên trình duyệt hoặc máy ảo dùng một lần."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "Pluto Security",
+              "url": "https://pluto.security/blog/ai-ides-zero-click-rce/"
+            },
+            {
+              "name": "HOL Blog",
+              "url": "https://hol.org/blog/ai-ide-forks-70094-zero-click-rce"
+            }
+          ]
+        },
+        {
+          "headline": "Ivanti đóng dịch vụ ITSM đám mây sau khi tin tặc đánh cắp khóa tích hợp Microsoft 365",
+          "meta": "22/12/2026 · 01:53 giờ VN · The Hacker News",
+          "body": [
+            "Ivanti buộc phải đưa dịch vụ quản trị CNTT đám mây (cloud ITSM) về trạng thái ngoại tuyến sau khi phát hiện tin tặc đánh cắp thông tin xác thực tích hợp và dùng chúng để đăng nhập vào hệ thống Microsoft 365 của một số khách hàng. Công ty an ninh mạng Nomios UK ghi nhận hoạt động bất thường từ sáng 20/12.",
+            "Ivanti cho biết hiện mới xác định một số ít khách hàng có nguy cơ bị ảnh hưởng nhưng chưa công bố thời điểm khôi phục dịch vụ."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+            }
+          ]
+        },
+        {
+          "headline": "Ngân hàng nhà nước Bồ Đào Nha CGD bị tấn công mạng, gián đoạn kênh số của hơn 2,6 triệu khách hàng",
+          "meta": "21/12/2026 · Jornal Económico / Euronews",
+          "body": [
+            "Caixa Geral de Depósitos (CGD) — ngân hàng lớn nhất thuộc sở hữu nhà nước của Bồ Đào Nha — xác nhận bị tấn công mạng ngày 21/12 và phải tạm ngắt cả ứng dụng lẫn trang web ngân hàng số phục vụ hơn 2,6 triệu khách hàng.",
+            "Ngân hàng khẳng định chưa có dấu hiệu dữ liệu hay tài khoản khách hàng bị xâm phạm và thẻ thanh toán vẫn hoạt động bình thường tại hệ thống ATM Multibanco, song chưa ấn định giờ mở lại kênh trực tuyến."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "Jornal Económico",
+              "url": "https://jornaleconomico.sapo.pt/noticias/caixa-foi-alvo-de-ciberataque"
+            },
+            {
+              "name": "Euronews PT",
+              "url": "https://pt.euronews.com/2026/12/21/caixa-geral-de-depositos-confirma-que-foi-alvo-de-um-ciberataque"
+            }
+          ]
+        },
+        {
+          "headline": "Công nghệ Việt Nam: FPT hợp tác Pasqal triển khai máy tính lượng tử 140 qubit; Hà Nội khởi công tổ hợp AI gần 7.600 tỷ đồng",
+          "meta": "21/12/2026 · VnExpress / Thanh Niên",
+          "body": [
+            "Tối 21/12, FPT và hãng điện toán lượng tử Pasqal (Pháp) ký thỏa thuận hợp tác 7 năm nhằm triển khai hệ thống máy tính lượng tử Pasqal Orion Gamma công suất 140 qubit tại FPT AI Factory vào năm 2027. Đây sẽ là máy tính lượng tử vượt mốc 100 qubit đầu tiên tại Việt Nam và là hệ thống thương mại đầu tiên của Pasqal tại châu Á.",
+            "Cùng ngày, tại Khu công nghệ cao Hòa Lạc, Hà Nội khởi công tổ hợp nghiên cứu AI và trung tâm dữ liệu G-Campus với tổng vốn đầu tư gần 7.600 tỷ đồng."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/fpt-bat-tay-hang-phap-trien-khai-may-tinh-luong-tu-hon-100-qubit-5158626.html"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/ha-noi-khoi-cong-to-hop-cong-nghe-ai-gan-7600-ti-dong-tai-hoa-lac-185261221163523438.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "Khuyến mãi đặc biệt",
+      "title": "Công nghệ · Khuyến mãi đặc biệt",
+      "tags": [
+        "tech",
+        "ai"
+      ],
+      "items": [
+        {
+          "headline": "Anthropic 'Holiday 2026 usage promotion': nhân đôi (2×) hạn mức sử dụng Claude & Claude Code đến 07:00 ngày 4/1/2027",
+          "meta": "22/12/2026 · 02:00 giờ VN · Anthropic Help Center / @claudeai",
+          "body": [
+            "Ưu đãi: Toàn bộ mức sử dụng Claude trên web, desktop, di động và Claude Code chỉ bị tính bằng một nửa vào hạn mức 5 giờ và hạn mức tuần — tương đương gấp đôi (2×) dung lượng sử dụng. Ngoài ra, các tài khoản/tổ chức tạo trước 01:00 ngày 22/12 giờ VN (10:00 PT ngày 21/12) được tặng thêm 1 lần đặt lại (reset) hạn mức miễn phí, phải dùng trước 15:59 ngày 25/12 giờ VN (23:59 PT ngày 24/12). Người dùng gói Max (1 thẻ) và Ultra (2 thẻ) đăng ký trực tiếp trên web từ 31 ngày trở lên còn nhận thêm thẻ mời (guest pass) 7 ngày dùng thử Pro cho bạn bè chưa từng trả phí.",
+            "Đối tượng & cách nhận: Tự động áp dụng cho mọi thuê bao gói Pro, Max, Ultra, Team và Enterprise tính theo ghế (kể cả đăng ký qua App Store hoặc Google Play), không cần nhập mã hay thêm thẻ mới. Thời gian chương trình: từ 02:00 ngày 22/12/2026 đến 07:00 ngày 04/01/2027 giờ VN (11:00 PT ngày 21/12 đến 16:00 PT ngày 3/1/2027). Xem chi tiết và điều kiện tại trang hỗ trợ chính thức của Anthropic.",
+            "Giới hạn & lưu ý: Không áp dụng cho gói Free, API, usage credits, gói Enterprise trả theo mức dùng/HIPAA/chính phủ/trường công, hoặc Claude/Claude Code chạy qua Bedrock, AWS, Google Cloud và Microsoft Foundry; mô hình Fable trên Pro/Team vẫn tính bằng usage credits. Thẻ mời 7 ngày tự động gia hạn gói Pro tính phí nếu không hủy và loại trừ nhiều thị trường (EU, Anh, Hàn Quốc, Ấn Độ, Indonesia...). Anthropic bảo lưu quyền kết thúc sớm hoặc loại tài khoản vi phạm, và việc chuyển đổi sang/rời gói Team có thể làm mất ưu đãi."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Claude Help Center",
+              "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+            },
+            {
+              "name": "X (@claudeai)",
+              "url": "https://x.com/claudeai/status/2135101202266481127"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Xây dựng",
+      "subtitle": "BIM & openBIM",
+      "title": "Xây dựng · BIM & openBIM",
+      "tags": [
+        "construction"
+      ],
+      "items": [
+        {
+          "headline": "Bonsai phát hành bản dựng bonsai-0.9.1-alpha2612211105: sửa lỗi chồng lấn bảng thống kê và tham chiếu trong bố cục bản vẽ",
+          "meta": "21/12/2026 · 18:05 giờ VN · IfcOpenShell GitHub",
+          "body": [
+            "Đây là bản dựng alpha mới duy nhất của Bonsai sau loạt 7 bản dựng ngày 19–20/12. Bản cập nhật gộp commit #10623 (xử lý lỗi #10578) chỉnh sửa hàm SheetBuilder.next_drawing_location trong tệp sheeter.py kèm bộ kiểm thử tự động test_sheeter.py mới.",
+            "Trước đây, cơ chế dàn trang bản vẽ chỉ tính các nhóm phần tử có thuộc tính data-type='drawing' mà bỏ qua bảng thống kê (schedule) và tài liệu tham chiếu (reference) thêm qua add_document, khiến các bản vẽ chèn sau dễ đè lên chúng. Bản mới đã tự động né và xuống dòng hợp lý quanh cả ba loại nhóm phần tử."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "GitHub Release",
+              "url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/tag/bonsai-0.9.1-alpha2612211105"
+            },
+            {
+              "name": "Commit 3951e29a",
+              "url": "https://github.com/IfcOpenShell/IfcOpenShell/commit/3951e29a"
+            }
+          ]
+        },
+        {
+          "headline": "FreeCAD mở chuỗi họp trực tuyến BIM định kỳ trên Jitsi cho cộng đồng và nhà phát triển",
+          "meta": "21/12/2026 · OSArch",
+          "body": [
+            "Cộng đồng FreeCAD công bố chuỗi buổi họp mở trực tuyến trên Jitsi do thành viên marcuspollio khởi xướng, nhằm đưa các thảo luận về lộ trình và phát triển phân hệ BIM Workbench tới gần hơn với người dùng tích cực.",
+            "Các phiên trước đó đã tập trung vào mốc đóng băng tính năng FreeCAD 26.3, mục tiêu chung cho bản vẽ 2D/mặt bằng và cải tiến công cụ cửa đi – cửa sổ, với biên bản và chương trình nghị sự công khai. Lưu ý lịch họp hiện có độ lệch giữa thông báo (thứ Ba hằng tuần lúc 23:00 giờ VN) và lịch FreeCAD (hai tuần một lần vào 00:00 thứ Tư giờ VN)."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "OSArch",
+              "url": "https://osarch.org/2026/12/21/freecad-bim-meetups/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Xây dựng",
+      "subtitle": "Thảo luận cộng đồng",
+      "title": "Xây dựng · Thảo luận cộng đồng",
+      "tags": [
+        "construction"
+      ],
+      "items": [
+        {
+          "headline": "OSArch tranh luận lớn về 'thế giới AI agent': hơn 1.000 PR sửa lỗi đổ vào IfcOpenShell làm lộ nút thắt kiểm thử thực tế",
+          "meta": "19–21/12/2026 · OSArch Community Forum",
+          "body": [
+            "Chủ đề 'OSArch in an agent world' do brunopostle mở đang thu hút nhiều trao đổi chuyên sâu về cách dự án mã nguồn mở ngành xây dựng thích nghi khi AI viết mã hàng loạt. Dẫn chứng được nêu: một đợt chạy có AI hỗ trợ đã gửi tới 1.038 pull request sửa lỗi vào IfcOpenShell, nhưng chỉ 130 PR (13%) được gộp và 613 PR vẫn tồn đọng; trong khi 20 giờ kiểm thử giao diện mà OSArch chi trả trong tháng 12 cũng tồn nhiều báo cáo chưa kịp xác minh.",
+            "Một kỹ sư kết cấu chia sẻ ví dụ cho thấy khi kiểm thử chuẩn ISM với RFEM 6, trình nhập của RFEM đã âm thầm làm rơi 480 tải trọng đường và đảo dấu 117 độ lệch tâm — những lỗi chỉ chuyên gia miền mới phát hiện ra. Nhiều thành viên đề xuất bắt buộc gắn nhãn đóng góp từ AI, chuyển ngân sách tài trợ từ viết mã sang kiểm thử UI có ảnh/GIF xác thực và xây dựng lộ trình ưu tiên gắn với thao tác nghề nghiệp thực tế (như bắt điểm và xoay hướng khi đặt cửa vào tường trong Bonsai)."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "OSArch Forum",
+              "url": "https://community.osarch.org/thread/3937/p1"
+            }
+          ]
+        },
+        {
+          "headline": "Trình biên tập CAD/BIM mã mở trên trình duyệt Rodeo tung 51 cập nhật trong tháng 12; cộng đồng giới thiệu SAM Scheduler cho tệp Primavera XER",
+          "meta": "20–21/12/2026 · OSArch Community Forum / GitHub",
+          "body": [
+            "Tác giả dự án Rodeo (giấy phép AGPL) cho biết đã đẩy 51 bản cập nhật kể từ 1/12, nâng số định dạng nhập từ 30 lên 60, hỗ trợ nhập dự án Archicad (từ bản 17 trở lên) giữ nguyên cửa, cầu thang và vật liệu, cho chọn phiên bản khi xuất tệp và bổ sung kết nối trực tiếp (live link) với Blender. Thành viên zoomer ngày 21/12 đã gửi tệp PLN cũ để thử nghiệm và đặt câu hỏi về cơ chế chuyển đổi giao diện/hành vi 'Work Like'.",
+            "Ở một chủ đề khác ngày 20/12, thành viên FarajAl giới thiệu SAM Scheduler (mã nguồn mở GPL-3.0 cho Windows và Mac Apple Silicon) — công cụ miễn phí mở, chỉnh sửa và lưu tệp tiến độ Primavera XER, hỗ trợ đường găng (critical path), dự trữ thời gian (float), lịch làm việc và phân tích khung thời gian (Window Analysis)."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "OSArch Forum (Rodeo)",
+              "url": "https://community.osarch.org/thread/3869/p1"
+            },
+            {
+              "name": "OSArch Forum (SAM Scheduler)",
+              "url": "https://community.osarch.org/thread/3938/p1"
+            },
+            {
+              "name": "GitHub (sam-scheduler)",
+              "url": "https://github.com/SamandSain/sam-scheduler"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Xây dựng",
+      "subtitle": "Hạ tầng giao thông Việt Nam",
+      "title": "Xây dựng · Hạ tầng giao thông Việt Nam",
+      "tags": [
+        "construction"
+      ],
+      "items": [
+        {
+          "headline": "Hai đoạn cao tốc Đông Bắc dự kiến mở tạm miễn phí dịp Tết; tuyến cao tốc 10 làn xe TP.HCM – Long Thành bước vào hoàn thiện",
+          "meta": "21–22/12/2026 · VnExpress / Báo Xây dựng",
+          "body": [
+            "Hai đoạn tuyến cao tốc khu vực Đông Bắc gồm 27 km cao tốc Hữu Nghị – Chi Lăng và 62 km cao tốc Đồng Đăng – Trà Lĩnh (đoạn Tân Thanh – Đông Khê) dự kiến được đưa vào khai thác tạm và miễn phí trong 30 ngày dịp Tết, bắt đầu từ 27/1/2027. Ngày 21/12, lực lượng chức năng đã tổ chức diễn tập bảo đảm an toàn giao thông và cứu nạn cứu hộ; riêng dự án Hữu Nghị – Chi Lăng đã thảm 48 km bê tông nhựa, đạt sản lượng 7.020 tỷ đồng (82% giá trị hợp đồng).",
+            "Tại phía Nam, tuyến cao tốc 10 làn xe kết nối TP.HCM – sân bay Long Thành đang đẩy nhanh các hạng mục hoàn thiện gồm thảm mặt đường, sửa chữa mặt đường cũ và lắp đặt biển báo trên khu vực cầu Long Thành, cầu cạn và nút giao Quốc lộ 51. Gói thầu XL02 (gần 10 km) — đoạn cao tốc 10 làn xe đầu tiên của cả nước — đã cơ bản hoàn thành từ cuối tháng 11/2026."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/hai-doan-cao-toc-dong-bac-du-kien-mo-mien-phi-dip-tet-5158644.html"
+            },
+            {
+              "name": "Báo Xây dựng (Đông Bắc)",
+              "url": "https://baoxaydung.vn/dien-tap-bao-dam-an-toan-chuan-bi-khai-thac-tam-cao-toc-tu-lang-son-den-dong-khe-192261221153604472.htm"
+            },
+            {
+              "name": "Báo Xây dựng (Long Thành)",
+              "url": "https://baoxaydung.vn/tuyen-cao-toc-10-lan-xe-ket-noi-tphcm-san-bay-long-thanh-dan-hoan-thien-192261221175456806.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Bóng đá",
+      "title": "Bóng đá",
+      "tags": [
+        "football"
+      ],
+      "items": [
+        {
+          "headline": "Ngoại hạng Anh: Aston Villa hạ Chelsea 2-0 ngay tại Stamford Bridge dù chơi thiếu người từ phút 55",
+          "meta": "22/12/2026 · 05:00 giờ VN · The Guardian / Sky Sports / BBC Sport",
+          "body": [
+            "Trong trận đấu muộn vòng 17 Ngoại hạng Anh rạng sáng 22/12 giờ Việt Nam, Aston Villa giành chiến thắng 2-0 trước Chelsea nhờ cú đúp trong hiệp một của Alysson, cả hai bàn đều do Johan Manzambi kiến tạo. Kết quả này đưa Villa vươn lên vị trí thứ 7 trên bảng xếp hạng.",
+            "Trận đấu có nhiều tình huống VAR đáng chú ý: João Gomes nhận thẻ vàng thứ hai rời sân phút 55 khiến Villa phải chơi với 10 người, nhưng thẻ đỏ trực tiếp ban đầu của Alysson được xóa sau khi trọng tài xem lại màn hình. Phía Chelsea hai lần bị từ chối bàn thắng vì lỗi việt vị của Danny Welbeck và João Pedro."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report"
+            },
+            {
+              "name": "Sky Sports",
+              "url": "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598"
+            }
+          ]
+        },
+        {
+          "headline": "La Liga vòng 17: Athletic Bilbao ngược dòng hạ Real Betis 2-1 trong thế thiếu người",
+          "meta": "22/12/2026 · 05:43 giờ VN · El País / Cadena SER",
+          "body": [
+            "Ở trận đấu duy nhất của La Liga đêm thứ Hai (rạng sáng 22/12 giờ VN), Athletic Bilbao bị Real Betis dẫn trước từ phút thứ 9 (bàn của Deossa) và còn chịu bất lợi thẻ đỏ của Iñaki Williams, nhưng vẫn xuất sắc ngược dòng thắng 2-1 nhờ hai pha lập công của Robert Navarro (48') và Nico Williams (65'). Đội bóng xứ Basque thậm chí phải kết thúc trận đấu với 9 người sau khi Prados dính chấn thương phút 85."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "El País",
+              "url": "https://elpais.com/deportes/futbol/2026-12-21/el-athletic-remonta-agarrado-a-la-epica-ante-un-betis-sin-ideas.html"
+            },
+            {
+              "name": "Cadena SER",
+              "url": "https://cadenaser.com/nacional/2026/12/21/athletic-club-2-1-real-betis-resumen-resultado-y-goles-del-partido-de-la-jornada-17-de-laliga-ea-sports-cadena-ser/"
+            }
+          ]
+        },
+        {
+          "headline": "V-League vòng 13: Thép Xanh Nam Định thắng ngược Hà Nội FC 3-1 giữ đỉnh bảng; Quang Hải lập công cho CAHN",
+          "meta": "21–22/12/2026 · VnExpress / Thanh Niên",
+          "body": [
+            "Khép lại lượt đi V-League tối 21/12, Hà Nội FC mở tỷ số ngay phút thứ 3 nhờ công Faurand-Tournaire tại Hàng Đẫy, nhưng Thép Xanh Nam Định chỉ mất hai phút để gỡ hòa (Eboa) trước khi Caio Cesar nâng tỷ số phút 66 và đội khách ấn định chiến thắng 3-1. Hà Nội FC kết thúc trận chỉ còn 9 người do Adriel Silva (90') và Nguyễn Thành Chung nhận thẻ vàng thứ hai.",
+            "Ở các trận cùng vòng, CAHN vượt qua Đà Nẵng 3-2 với bàn thắng đầu tiên của Quang Hải tại V-League mùa này; CA TP.HCM thắng Hải Phòng 3-1 và Thanh Hóa thắng Bắc Ninh 1-0. Sau vòng 13, Nam Định vững ngôi đầu với 30 điểm (bất bại 10 trận), xếp trên CAHN (27 điểm) và Hà Nội FC (24 điểm). Lúc 18:00 hôm nay 22/12 diễn ra trận Ninh Bình gặp Thể Công Viettel."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/ha-ha-noi-fc-nam-dinh-giu-chac-dinh-bang-v-league-5158651.html"
+            },
+            {
+              "name": "Thanh Niên (BXH)",
+              "url": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-nam-dinh-sung-sung-top-1-clb-ca-tphcm-o-vi-tri-bat-ngo-185261221212144638.htm"
+            },
+            {
+              "name": "Thanh Niên (Lịch 22/12)",
+              "url": "https://thanhnien.vn/lich-thi-dau-v-league-dang-xem-hom-nay-the-cong-viettel-doi-dau-co-nhan-185261221203701628.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Khép lại phiên điều trần kháng cáo 115 cáo buộc của Manchester City; Roberto Martínez dẫn dắt tuyển Mỹ",
+          "meta": "21–22/12/2026 · BBC Sport / The Guardian",
+          "body": [
+            "Phiên điều trần kháng cáo của Manchester City đối với phán quyết có tội ở hầu hết 115 cáo buộc vi phạm tài chính đã chính thức kết thúc ngày 21/12. Hội đồng kháng cáo có thời hạn 30 ngày để ban hành phán quyết cuối cùng, dự kiến chậm nhất vào cuối tháng 1/2027.",
+            "Trên băng ghế huấn luyện và thị trường chuyển nhượng: Liên đoàn Bóng đá Mỹ xác nhận bổ nhiệm ông Roberto Martínez làm HLV trưởng tuyển nam thay Mauricio Pochettino theo hợp đồng đến World Cup 2030 (trận ra mắt gặp Mexico ngày 25/3). Tottenham đồng ý bán tiền đạo Richarlison cho Trabzonspor với giá khoảng 10 triệu bảng (chờ thỏa thuận cá nhân), còn Burnley bị EFL áp lệnh cấm chuyển nhượng do chậm nộp báo cáo tài chính."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "BBC Sport (Man City)",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo"
+            },
+            {
+              "name": "BBC Sport (Roberto Martínez)",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo"
+            },
+            {
+              "name": "BBC Sport (Richarlison)",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o"
+            },
+            {
+              "name": "BBC Sport (Burnley)",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Chính trị",
+      "subtitle": "Thế giới",
+      "title": "Chính trị · Thế giới",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Khủng hoảng chính trị Malaysia leo thang: UMNO bác bỏ toàn bộ ghế nội các, đòi giải tán Quốc hội",
+          "meta": "21–22/12/2026 · CNA / The Rakyat Post / FMT",
+          "body": [
+            "Căng thẳng trên chính trường Malaysia tiếp tục đẩy cao sau khi Thủ tướng Anwar Ibrahim chiều 21/12 cải tổ nội các — bổ nhiệm Phó Chủ tịch UMNO Khaled Nordin làm Phó Thủ tướng thay Chủ tịch UMNO Ahmad Zahid Hamidi, đồng thời tự đảm nhiệm Bộ Nội vụ và giao Bộ Tài chính cho Tổng thư ký Kho bạc Johan Mahmood Merican.",
+            "Ngay tối 21/12, Hội đồng tối cao UMNO họp khẩn và nhất trí từ chối mọi chức vụ trong nội các, kể cả vị trí Phó Thủ tướng dành cho ông Khaled, gọi đợt cải tổ là 'chiêu bài chia rẽ UMNO'. Ông Zahid cho biết tất cả bộ trưởng UMNO đã nộp đơn từ chức và kêu gọi giải tán Quốc hội. Trong khi đó, hai liên minh GPS và GRS tái khẳng định ủng hộ chính phủ đoàn kết tiếp tục điều hành cho đến khi giải tán Quốc hội; lễ tuyên thệ nội các mới dự kiến diễn ra trong ngày 22/12."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "CNA",
+              "url": "https://www.channelnewsasia.com/asia/malaysia-umno-barisan-nasional-ahmad-zahid-hamidi-anwar-ibrahim-6730011"
+            },
+            {
+              "name": "The Rakyat Post",
+              "url": "https://www.therakyatpost.com/news/2026/12/22/umno-says-no-to-dpm-post-for-khaled-firm-on-leaving-madani/"
+            },
+            {
+              "name": "Free Malaysia Today",
+              "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/21/unity-govt-should-continue-until-parliament-is-dissolved-says-gps"
+            }
+          ]
+        },
+        {
+          "headline": "Eo biển Hormuz ghi nhận kỷ lục 13 tàu bị tập kích trong một tuần; không kích bằng UAV tại Iraq làm thiệt mạng chỉ huy Kataeb Hezbollah",
+          "meta": "21–22/12/2026 · BBC News / Thanh Niên / FMT / Al Jazeera",
+          "body": [
+            "Theo kiểm chứng của BBC Verify, ít nhất 13 tàu đã bị tấn công tại và quanh eo biển Hormuz trong tuần 14–20/12 — con số cao nhất theo tuần được báo cáo tới UKMTO kể từ khi xung đột nổ ra, đẩy giá dầu Brent lên 90,53 USD/thùng ngày 21/12. Phó Tư lệnh IRGC Mostafa Izadi tuyên bố Tehran đang chuẩn bị các biện pháp phá vỡ lệnh phong tỏa của Washington. Trong nước, Iran phải đóng cửa toàn bộ cơ quan công sở ngày 22/12 để tiết kiệm năng lượng.",
+            "Cùng tối 21/12, một vụ không kích bằng máy bay không người lái trên tuyến cao tốc thuộc tỉnh Dhi Qar (Iraq) làm thiệt mạng một chỉ huy lực lượng Kataeb Hezbollah cùng 3 công dân Iran. Truyền thông địa phương nghi ngờ Mỹ đứng sau vụ việc (chưa được xác nhận); Thủ tướng Iraq Ali al-Zaidi đã ra lệnh điều tra khẩn và lên án hành động vi phạm chủ quyền."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/tehran-quyet-pha-vo-lenh-phong-toa-cua-washington-185261221212200335.htm"
+            },
+            {
+              "name": "FMT / AFP",
+              "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/22/drone-strike-in-iraq-kills-kataeb-hezbollah-commander-3-iranians"
+            }
+          ]
+        },
+        {
+          "headline": "Hội đồng Bảo an LHQ chọn bà Catherine Pollard làm Tổng thư ký lâm thời sau 11 vòng bỏ phiếu bế tắc",
+          "meta": "22/12/2026 · The Guardian / FMT",
+          "body": [
+            "Do không thể đạt đồng thuận về người kế nhiệm chính thức ông António Guterres sau 11 vòng bỏ phiếu — Anh phản đối ứng viên Lana Nusseibeh (UAE), còn Mỹ và Nga phản đối bà Rebeca Grynspan — Hội đồng Bảo an Liên Hợp Quốc ngày 21/12 đã chọn bà Catherine Pollard (quốc tịch Guyana) giữ cương vị Tổng thư ký lâm thời.",
+            "Nếu được Đại hội đồng phê chuẩn, bà Pollard sẽ điều hành Liên Hợp Quốc trong hai tháng từ ngày 1/1 đến 28/2/2027 trong lúc các cường quốc tiếp tục đàm phán."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
+            },
+            {
+              "name": "FMT / AFP",
+              "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/22/security-council-picks-top-official-pollard-as-interim-un-chief"
+            }
+          ]
+        },
+        {
+          "headline": "Hạ viện Mỹ thông qua tuyệt đối 331–0 dự luật siết xuất khẩu chip AI, vấp phản ứng từ cả Trung Quốc lẫn EU",
+          "meta": "22/12/2026 · 05:52 giờ VN · BBC News / The Guardian",
+          "body": [
+            "Một ngày sau khi Thượng viện nhất trí thông qua, Hạ viện Mỹ ngày 21/12 bỏ phiếu với tỷ lệ tuyệt đối 331–0 thông qua dự luật tăng cường kiểm soát xuất khẩu chip AI sang Trung Quốc. Bắc Kinh tuyên bố sẽ có 'biện pháp kiên quyết' để đáp trả.",
+            "Đáng chú ý, cả Ủy ban châu Âu và Hội đồng châu Âu đều lên tiếng phản đối các điều khoản áp dụng ngoài lãnh thổ Mỹ (Đạo luật MATCH) vì tác động trực tiếp tới tập đoàn thiết bị quang khắc ASML của Hà Lan. Tổng thống Trump hiện chưa cho biết có ký ban hành đạo luật hay không."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Chính trị",
+      "subtitle": "Việt Nam",
+      "title": "Chính trị · Việt Nam",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương Hộ Ninh",
+          "meta": "21/12/2026 · Tuổi Trẻ / TTXVN",
+          "body": [
+            "Chiều 21/12, tại buổi tiếp Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương Hộ Ninh, Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh chuyến thăm này đánh dấu việc toàn bộ lãnh đạo chủ chốt khóa XX của Trung Quốc đều đã sang thăm Việt Nam. Tổng Bí thư đề nghị phía Trung Quốc tạo thuận lợi hơn nữa cho thương mại song phương, đặc biệt là mở cửa cho nông sản Việt Nam, đẩy nhanh tiến độ các dự án kết nối hạ tầng trọng điểm và ủng hộ Việt Nam đăng cai APEC 2027.",
+            "Cùng ngày, Thường trực Ban Bí thư Trần Cẩm Tú đã tiếp ông Vương Hộ Ninh tại Trụ sở Trung ương Đảng; trước đó buổi sáng, Chủ tịch Quốc hội Trần Thanh Mẫn cũng đã có cuộc hội kiến với lãnh đạo Chính hiệp Trung Quốc."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-chu-tich-chinh-hiep-toan-quoc-trung-quoc-100261221192806173.htm"
+            },
+            {
+              "name": "TTXVN",
+              "url": "https://nvsk.vnanet.vn/chu-tich-quoc-hoi-tran-thanh-man-tiep-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-8-193981.vna"
+            }
+          ]
+        },
+        {
+          "headline": "Thủ tướng Lê Minh Hưng chỉ đạo sớm xúc tiến ký Hiệp định thương mại đối ứng (ART) với Mỹ",
+          "meta": "21/12/2026 · Tuổi Trẻ",
+          "body": [
+            "Phát biểu tại hội nghị tổng kết năm của Bộ Công Thương chiều 21/12, Thủ tướng Lê Minh Hưng yêu cầu ngành công thương tiếp tục chủ động đàm phán, xúc tiến để sớm ký kết Hiệp định thương mại đối ứng, công bằng và cân bằng (ART) với Mỹ, giữ vững đà xuất khẩu và ổn định thị trường trong năm 2027."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/thu-tuong-le-minh-hung-tiep-tuc-xuc-tien-de-som-ky-ket-hiep-dinh-thuong-mai-doi-ung-cong-bang-100261221172244881.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Quy tập 1.305 bộ hài cốt liệt sĩ tại công viên Lê Thị Riêng; khai mạc Đại hội Hội Nhà báo Việt Nam lần thứ XII",
+          "meta": "21–22/12/2026 · Tuổi Trẻ / Thanh Niên",
+          "body": [
+            "Sau gần 6 tháng tìm kiếm tại khu vực công viên Lê Thị Riêng (TP.HCM), lực lượng chức năng đã quy tập được tổng cộng 1.305 bộ hài cốt liệt sĩ, trong đó tìm thấy thêm 6 bộ trong ngày 21/12.",
+            "Tại Hà Nội, Đại hội đại biểu toàn quốc Hội Nhà báo Việt Nam lần thứ XII chính thức diễn ra trong hai ngày 22–23/12 với sự tham dự của 540 đại biểu chính thức."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/1305-bo-hai-cot-liet-si-duoc-quy-tap-sau-gan-6-thang-tim-kiem-o-cong-vien-le-thi-rieng-100261221201917165.htm"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/dai-hoi-hoi-nha-bao-viet-nam-lan-thu-xii-dien-ra-tu-22-2312-185261216151649768.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Văn hoá",
+      "title": "Văn hoá",
+      "tags": [
+        "culture"
+      ],
+      "items": [
+        {
+          "headline": "Lễ hội văn hóa thổ cẩm Việt Nam khai mạc tại Đà Lạt với hơn 300 nghệ nhân",
+          "meta": "22/12/2026 · Thanh Niên",
+          "body": [
+            "Tối 21/12, Lễ hội văn hóa thổ cẩm Việt Nam trong khuôn khổ Festival Hoa Đà Lạt lần thứ XI đã khai mạc, quy tụ hoa hậu H'Hen Niê cùng hơn 300 nghệ nhân đến từ 6 tỉnh, thành phố trình diễn kỹ nghệ dệt và sắc màu trang phục truyền thống."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/hhen-nie-cung-300-nghe-nhan-khoe-sac-trong-le-hoi-tho-cam-o-da-lat-185261221230605232.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Triển lãm 'Mỹ thuật Việt Nam: 40 năm Đổi mới (1986–2026)' khai mạc tại Singapore",
+          "meta": "21/12/2026 · Tuổi Trẻ",
+          "body": [
+            "Triển lãm trưng bày 40 tác phẩm của 20 họa sĩ Việt Nam vừa khai mạc ngày 21/12 tại Học viện Mỹ thuật Nanyang (NAFA, Singapore), với sự tham dự của Phu nhân Ngô Phương Ly và Đệ nhất Phu nhân Singapore Jane Yumiko Ittogi."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/phu-nhan-ngo-phuong-ly-va-cuoc-hen-cua-my-thuat-viet-nam-tai-singapore-100261221182426678.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Mỹ Tâm, Hoàng Thùy Linh, Trúc Nhân và Hanbin (TEMPEST) hội tụ tại Hozo 2026 ở TP.HCM",
+          "meta": "22/12/2026 · VnExpress",
+          "body": [
+            "Liên hoan âm nhạc quốc tế TP.HCM — Hozo 2026 diễn ra trong hai đêm 25–26/12 vừa công bố đội hình nghệ sĩ tâm điểm: Hoàng Thùy Linh trình diễn đêm mở màn 25/12, trong khi Mỹ Tâm, Trúc Nhân và nam ca sĩ Hanbin (nhóm TEMPEST) góp mặt ở đêm bế mạc 26/12."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/my-tam-va-dan-sao-se-trinh-dien-tai-lien-hoan-am-nhac-hozo-5158460.html"
+            }
+          ]
+        },
+        {
+          "headline": "Jump Festa 2027: Masashi Kishimoto tung trailer mới cho manga Naruto 'Shadow Rising'; One Piece hé lộ phim 'God Valley'",
+          "meta": "21/12/2026 · BBC News",
+          "body": [
+            "Tại sự kiện truyện tranh và anime lớn nhất năm Jump Festa 2027, tác giả Masashi Kishimoto đã công bố trailer thứ hai cho loạt manga Naruto mới mang tên 'Shadow Rising', còn thương hiệu One Piece hé lộ thêm chi tiết về dự án phim điện ảnh chuyển thể sự kiện 'God Valley'."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Đời sống",
+      "title": "Đời sống",
+      "tags": [
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Miền Bắc rét đậm hết hôm nay 22/12, ấm nhẹ 23–24/12 trước khi đón đợt rét đậm, rét hại dịp Giáng sinh",
+          "meta": "21–22/12/2026 · VietNamNet / Dân trí / Tuổi Trẻ",
+          "body": [
+            "Hôm nay 22/12, không khí lạnh tiếp tục duy trì ổn định khiến miền Bắc trời rét, vùng núi cao rét hại kèm nguy cơ băng giá và sương muối; Hà Nội dao động 15–19°C, trong khi miền Trung giảm mưa.",
+            "Dự báo ngày 23–24/12 nhiệt độ Bắc Bộ nhích nhẹ lên 20–23°C, trước khi một đợt không khí lạnh tăng cường mạnh tràn về từ sáng và trưa 25/12 gây mưa nhỏ rồi chuyển rét đậm, rét hại diện rộng suốt các ngày 26–28/12; Trung Bộ có mưa trở lại trong hai ngày 25–26/12."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VietNamNet",
+              "url": "https://vietnamnet.vn/du-bao-thoi-tiet-22-12-2026-khong-khi-lanh-on-dinh-mien-bac-van-ret-dam-2582470.html"
+            },
+            {
+              "name": "Dân trí",
+              "url": "https://dantri.com.vn/thoi-tiet/ret-buot-o-mien-bac-keo-dai-den-bao-gio-20261221210521553.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/thoi-tiet-dip-giang-sinh-bac-bo-ret-nam-bo-it-mua-ngay-nang-oi-100261221194726599.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Giá vàng sáng 22/12: vàng miếng SJC đi ngang ở 131,5–135,5 triệu đồng/lượng",
+          "meta": "22/12/2026 · 05:30 giờ VN · Báo Quân đội Nhân dân",
+          "body": [
+            "Mở cửa sáng 22/12, giá vàng miếng SJC trong nước giữ nguyên ở ngưỡng 131,5 triệu đồng/lượng (mua vào) và 135,5 triệu đồng/lượng (bán ra). Trên thị trường quốc tế, vàng giao ngay đứng quanh 3.619,2 USD/ounce, quy đổi khoảng 114,9 triệu đồng/lượng."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Quân đội Nhân dân",
+              "url": "https://www.qdnd.vn/kinh-te/tin-tuc/gia-vang-hom-nay-22-12-gia-vang-the-gioi-giam-1070128"
+            }
+          ]
+        },
+        {
+          "headline": "Hà Tĩnh: 56 người nghi ngộ độc sau khi ăn bánh mì, bánh bao; tạm đình chỉ cơ sở Tứ Quý 2",
+          "meta": "22/12/2026 · 04:06 giờ VN · VnExpress",
+          "body": [
+            "Số người phải nhập viện theo dõi sau khi ăn bánh mì, bánh bao mua từ tiệm Tứ Quý 2 tại Hà Tĩnh đã tăng lên 56 trường hợp, phần lớn là học sinh và phụ huynh. Đa số bệnh nhân hiện đã ổn định sức khỏe; cơ quan chức năng đã tạm đình chỉ hoạt động cơ sở từ ngày 21/12 và lấy mẫu thực phẩm kiểm nghiệm."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/so-nguoi-ngo-doc-sau-an-banh-mi-banh-bao-o-ha-tinh-tang-len-56-5158649.html"
+            }
+          ]
+        },
+        {
+          "headline": "WHO cập nhật 3 ca MERS tại Tân Cương: chưa phát hiện ca lây nhiễm thứ phát sau truy vết 367 người",
+          "meta": "21/12/2026 · WHO",
+          "body": [
+            "Tổ chức Y tế Thế giới (WHO) ngày 21/12 cập nhật về ba ca nhiễm Hội chứng hô hấp Trung Đông (MERS) tại Urumqi, Tân Cương (Trung Quốc): nhà chức trách đã truy vết 367 người tiếp xúc gần và chưa ghi nhận ca lây nhiễm thứ phát nào. Tuy nhiên, cả ba bệnh nhân đều không đi nước ngoài, không tiếp xúc với lạc đà và chưa rõ mối liên hệ dịch tễ với nhau; công tác điều tra nguồn lây vẫn đang tiếp tục."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "WHO",
+              "url": "https://www.who.int/hongkongchina/news/detail/21-12-2026-who-update-on-three-cases-of-middle-east-respiratory-syndrome-(mers)-reported-in-urumqi"
+            }
+          ]
+        },
+        {
+          "headline": "Từ 1/7/2027, người chưa đủ khả năng mua nhà được thuê dài hạn từ Quỹ nhà ở địa phương; bão mùa đông làm gần 400.000 hộ mất điện tại Mỹ",
+          "meta": "21–22/12/2026 · Thanh Niên / BBC News",
+          "body": [
+            "Theo quy định mới dự kiến có hiệu lực từ ngày 1/7/2027, người dân chưa đủ khả năng tài chính mua nhà sẽ được tiếp cận chính sách thuê nhà dài hạn từ các quỹ nhà ở cấp tỉnh nhằm giảm áp lực an cư tại đô thị.",
+            "Tại Mỹ, một cơn bão mùa đông mạnh quét qua bang Washington ngày 21/12 đã khiến gần 400.000 hộ gia đình và cơ sở kinh doanh rơi vào cảnh mất điện ngay sát dịp Giáng sinh."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/nguoi-chua-du-kha-nang-mua-nha-se-duoc-thue-dai-han-185261221222337337.htm"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer_note": "Daily News · Số sáng thứ Ba 22/12/2026 · Tổng hợp từ các nguồn báo chí và công bố chính thức."
+}
