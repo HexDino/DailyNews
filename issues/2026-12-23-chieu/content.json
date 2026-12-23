@@ -1,0 +1,686 @@
+{
+  "date": "2026-12-23",
+  "masthead": "Daily News",
+  "date_vn": "Thứ Tư, 23 tháng 12, 2026",
+  "tagline": "Số buổi chiều · Chính trị · Đời sống · Bên lề & Fact hôm nay",
+  "edition": "chieu",
+  "edition_label": "Số buổi chiều",
+  "cover": true,
+  "topics": [
+    "Chính trị Việt Nam",
+    "Chính trị thế giới",
+    "Đời sống trong nước",
+    "Đời sống quốc tế",
+    "Bên lề & Fact hôm nay"
+  ],
+  "highlights": [
+    "Thủ tướng Lê Minh Hưng khẳng định kiên quyết thay thế cán bộ yếu kém, không hoàn thành nhiệm vụ; Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh phong trào Bình dân học vụ số giúp hàng triệu người lao động khai thác công nghệ.",
+    "Bộ Tài chính đề xuất áp lại thuế VAT 10% với xăng dầu từ đầu năm 2027, đồng thời giữ thuế bảo vệ môi trường 0 đồng đến hết quý I/2027.",
+    "Quốc tế: Ông Trump tuyên bố chưa có kế hoạch quân sự mới ngay lập tức tại Iran dù IRGC nói 2 tàu dầu trúng thủy lôi ở eo biển Hormuz; Nga không kích làm ít nhất 10 người chết tại Ukraine ngay trước đợt ngừng bắn Giáng sinh.",
+    "Đời sống trong nước: Cao tốc Cao Bồ – Mai Sơn cho chạy tối đa 100 km/h từ hôm nay; đường sắt giảm giá vé chiều Bắc – Nam tới 80% dịp Tết 2027; Thái Lan tặng Việt Nam 12 con sếu đầu đỏ đưa về Tràm Chim.",
+    "Đời sống quốc tế: Kenya chính thức tuyên bố hết dịch Ebola sau 42 ngày không có ca mới; đồng hồ nội địa 108 USD của Đệ nhất phu nhân Hàn Quốc cháy hàng.",
+    "Bên lề & Fact 23/12: Cô gái New York cho thuê trán quảng cáo trả tiền nhà; cô gái 12 lần mượn hộ chiếu chị sinh đôi lĩnh án tù; kỷ niệm ca ghép thận thành công đầu tiên trên người (1954) và chuyến bay Apollo 8 quanh Mặt Trăng (1968)."
+  ],
+  "followups": [
+    {
+      "title": "Xung đột Mỹ – Iran, eo biển Hormuz và Biển Đỏ",
+      "update": "Sau cuộc gặp tân Thủ tướng Israel Gadi Eisenkot, Tổng thống Mỹ Donald Trump cho biết Washington chưa có kế hoạch tiến hành thêm hành động quân sự ngay lập tức tại Iran. Tuy nhiên trên thực địa ngày 23/12, Hải quân Vệ binh Cách mạng Hồi giáo Iran (IRGC) tuyên bố hai tàu chở dầu do máy bay chiến đấu Mỹ hộ tống đã bốc cháy sau khi trúng thủy lôi khi đi qua eo biển Hormuz theo tuyến bị Tehran coi là trái phép. Cùng ngày, báo Mỹ tiết lộ tình báo Washington phát hiện chip Nvidia bên trong các UAV Iran bị đánh chặn ở Trung Đông.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-17-chieu",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/chip-nvidia-xuat-hien-trong-uav-iran-tap-kich-can-cu-my-5159206.html"
+        }
+      ]
+    },
+    {
+      "title": "Khủng hoảng chính trị Malaysia sau khi Barisan Nasional rút khỏi chính phủ",
+      "update": "Ngày 23/12, Thủ tướng Malaysia Anwar Ibrahim cho biết dù liên minh Barisan Nasional (BN) tuyên bố toàn bộ bộ trưởng và thứ trưởng của khối đã từ bỏ chức vụ, chính phủ đến nay vẫn chưa nhận được đơn từ chức chính thức nào. Theo ông Anwar, một số lãnh đạo BN đã thông báo với Quốc vương Sultan Ibrahim về nguyện vọng tiếp tục phục vụ chính phủ; Quốc vương khuyên ông chờ văn bản từ chức chính thức nên kế hoạch cải tổ nội các tạm thời được hoãn lại.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-21-chieu",
+      "sources": [
+        {
+          "name": "The Star",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/23/pm-no-resignation-letters-yet"
+        }
+      ]
+    },
+    {
+      "title": "Chiến sự Nga – Ukraine trước đợt ngừng bắn Giáng sinh",
+      "update": "Giới chức Ukraine ngày 23/12 cho biết các đợt không kích của Nga nhằm vào Kyiv, Zaporizhzhia và Dnipro đã làm ít nhất 10 người thiệt mạng và khoảng 24 người bị thương, chỉ ngay trước thời điểm bắt đầu đợt ngừng bắn 48 giờ đầu tiên trong ba đợt dự kiến dịp Giáng sinh. Ở chiều ngược lại, Tổng thống Volodymyr Zelensky tuyên bố Ukraine vừa lần đầu sử dụng tên lửa đạn đạo nội địa FP-7 tập kích thành công một mục tiêu quân sự của Nga.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-16",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/ukraine-khoe-ten-lua-dan-dao-noi-dia-danh-trung-vi-tri-nga-5159251.html"
+        }
+      ]
+    },
+    {
+      "title": "Vụ nghi ngộ độc thực phẩm sau khi ăn bánh mì ở Hà Tĩnh",
+      "update": "Ngày 23/12, Cục An toàn thực phẩm (Bộ Y tế) yêu cầu ngành y tế Hà Tĩnh truy xuất nguồn gốc thực phẩm liên quan tiệm bánh mì Tứ Quý 2. Theo báo cáo cập nhật của Sở Y tế Hà Tĩnh đến tối 22/12, tổng số ca nghi ngộ độc đã tăng lên 196 trường hợp, trong đó 139 bệnh nhân đang điều trị tại Bệnh viện Đa khoa Hồng Lĩnh (cơ sở 2, xã Đức Thọ) và 20 ca phải chuyển lên tuyến trên.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-22",
+      "sources": [
+        {
+          "name": "Dân trí",
+          "url": "https://dantri.com.vn/suc-khoe/bo-y-te-yeu-cau-truy-nguon-goc-thuc-pham-vu-nghi-ngo-doc-banh-mi-o-ha-tinh-20261223123056347.htm"
+        }
+      ]
+    },
+    {
+      "title": "Diễn biến giá vàng cuối năm và không khí lạnh miền Bắc",
+      "update": "Mở phiên sáng 23/12, giá vàng miếng SJC giảm 1 triệu đồng mỗi chiều về 130,5–134,5 triệu đồng/lượng sau khi giá vàng thế giới thủng mốc 3.600 USD/ounce (có lúc chạm 3.567,71 USD); vàng nhẫn PNJ giảm 1,5 triệu đồng về 124,5–129 triệu đồng/lượng. Về thời tiết, miền Bắc tạm ấm nhẹ trước Giáng sinh nhưng cơ quan khí tượng dự báo từ ngày 25/12 sẽ đón đợt không khí lạnh cường độ mạnh khiến nhiều nơi chuyển rét đậm.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-13",
+      "sources": [
+        {
+          "name": "Chợ giá",
+          "url": "https://chogia.vn/gia-vang-hom-nay-23-12-2026-sjc-giam-1-trieu-the-gioi-thung-3600-usd-79215/"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-24",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Sân bay Cà Mau khai thác trở lại; dự kiến tuyên án vụ Shark Thủy và 28 đồng phạm",
+      "topic": "Đời sống",
+      "note": "Cảng hàng không Cà Mau mở cửa lại sau thời gian tạm đóng nâng cấp; TAND TP Hà Nội dự kiến tuyên án vụ án liên quan Tập đoàn Egroup.",
+      "sources": [
+        {
+          "name": "Báo Tin tức",
+          "url": "https://baotintuc.vn/san-bay-ca-mau-du-kien-khai-thac-tro-lai-tu-ngay-2412-post1410144.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Lễ Giáng sinh 2026; miền Bắc đón đợt không khí lạnh mạnh; khai mạc Hozo 2026 & Hội sách đêm TP.HCM",
+      "topic": "Đời sống",
+      "note": "Không khí lạnh tăng cường từ 25/12 khiến nhiều tỉnh miền Bắc chuyển rét đậm; tại TP.HCM diễn ra Liên hoan âm nhạc quốc tế Hozo và Hội sách đêm lần thứ 12 (25–27/12)."
+    },
+    {
+      "date": "2026-12-25",
+      "time": "25–27/12",
+      "timezone": "giờ địa phương",
+      "title": "Cựu Thủ tướng Bangladesh Sheikh Hasina tuyên bố kế hoạch trở về nước từ Ấn Độ",
+      "topic": "Chính trị",
+      "note": "Động thái làm dấy lên lo ngại bất ổn nội bộ tại Bangladesh và căng thẳng ngoại giao mới với New Delhi.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Ngoại hạng Anh vòng Boxing Day (26–28/12) & TP.HCM dự kiến khánh thành dự án chống ngập do triều 10.000 tỷ đồng",
+      "topic": "Đời sống",
+      "note": "Song song lịch thi đấu Boxing Day và trận đá bù V-League (Đồng Nai vs CA TP.HCM), dự án ngăn triều giai đoạn 1 tại TP.HCM dự kiến hoàn tất nghiệm thu để khánh thành.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/de-nghi-giam-tieng-coi-o-cac-cong-ngan-trieu-10-000-ty-dong-5159300.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "TP.HCM dự kiến khởi công dự án đường trên cao Nguyễn Hữu Thọ",
+      "topic": "Đời sống",
+      "note": "Công trình hạ tầng trọng điểm kết nối cửa ngõ phía Nam TP.HCM."
+    },
+    {
+      "date": "2027-01-01",
+      "time": "00:00",
+      "timezone": "giờ VN",
+      "title": "Tết Dương lịch 2027: tăng lương tối thiểu vùng 7,8%, Hà Nội mở rộng vùng phát thải thấp & mốc thuế VAT xăng dầu mới",
+      "topic": "Chính trị",
+      "note": "Bộ Tài chính đang lấy ý kiến dự thảo áp lại thuế VAT 10% với xăng dầu từ đầu năm 2027 trong khi giữ thuế bảo vệ môi trường 0 đồng hết quý I.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/de-xuat-thu-lai-thue-vat-10-voi-xang-dau-tu-dau-2027-5159291.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Bà Catherine Pollard dự kiến bắt đầu nhiệm kỳ Tổng thư ký Liên Hợp Quốc lâm thời",
+      "topic": "Chính trị",
+      "note": "Mốc chuyển giao lãnh đạo điều hành tại trụ sở Liên Hợp Quốc đầu năm 2027."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Chính trị Việt Nam",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Thủ tướng Lê Minh Hưng: Kiên quyết thay thế cán bộ yếu kém, không hoàn thành nhiệm vụ",
+          "meta": "Hà Nội · sáng 23/12/2026",
+          "body": [
+            "Trao đổi với các Ủy viên dự khuyết Trung ương Đảng khóa XIV tại lớp bồi dưỡng, cập nhật kiến thức sáng 23/12, Thủ tướng Lê Minh Hưng cho biết một trong những trọng tâm điều hành thời gian tới là nâng cao năng lực tổ chức thực thi chính sách và tăng cường điều phối nhịp nhàng giữa các bộ, ngành, trung ương với địa phương.",
+            "Chính phủ sẽ tiếp tục cắt giảm các văn bản, cuộc họp không cần thiết và đổi mới công tác quản lý, phát triển đội ngũ cán bộ. Thủ tướng nhấn mạnh tinh thần kiên quyết, kịp thời thay thế cán bộ yếu kém, không hoàn thành nhiệm vụ, đi kèm cơ chế đột phá nhằm bảo vệ người dám nghĩ, dám làm vì lợi ích chung."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/thu-tuong-kien-quyet-thay-can-bo-khong-hoan-thanh-nhiem-vu-5159301.html"
+            }
+          ]
+        },
+        {
+          "headline": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Đất nước cần hàng triệu người lao động biết khai thác công nghệ",
+          "meta": "Hà Nội · sáng 23/12/2026",
+          "body": [
+            "Phát biểu tại Hội nghị toàn quốc nhân rộng mô hình Bình dân học vụ số sáng 23/12 tại Nhà Quốc hội, Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu chuyển mạnh phong trào này từ phổ cập tri thức cơ bản sang nâng cao năng lực làm chủ công nghệ, cải thiện năng suất lao động và mở rộng cơ hội phát triển cho người dân.",
+            "Nhắc lại tinh thần phong trào Bình dân học vụ do Chủ tịch Hồ Chí Minh phát động hơn 80 năm trước, ông nhấn mạnh đất nước không chỉ cần các nhà khoa học xuất sắc hay doanh nghiệp công nghệ mạnh, mà còn cần hàng triệu người lao động biết khai thác công nghệ để làm việc hiệu quả hơn và cải thiện đời sống hằng ngày."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-dat-nuoc-can-hang-trieu-nguoi-lao-dong-biet-khai-thac-cong-nghe-5159171.html"
+            },
+            {
+              "name": "Báo Chính phủ",
+              "url": "https://baochinhphu.vn/chinh-tri.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Trưởng ban Tuyên giáo Trung ương: Báo chí phải chuyển trọng tâm từ quản lý thông tin sang dẫn dắt nhận thức",
+          "meta": "Hà Nội · Đại hội Hội Nhà báo VN lần XII",
+          "body": [
+            "Phát biểu tại phiên trọng thể Đại hội đại biểu toàn quốc Hội Nhà báo Việt Nam lần thứ XII (nhiệm kỳ 2026–2031) sáng 23/12, Trưởng ban Tuyên giáo Trung ương Trịnh Văn Quyết nhận định cạnh tranh giữa các nước lớn đã lan mạnh sang lĩnh vực thông tin, dữ liệu và công nghệ.",
+            "Trong bối cảnh trí tuệ nhân tạo khiến lượng thông tin bùng nổ nhưng sự thật lại khó nhận diện hơn, ông đề nghị báo chí chuyển trọng tâm từ quản lý thông tin đơn thuần sang dẫn dắt nhận thức, giúp công chúng không chỉ biết sự việc mà còn hiểu, tin tưởng và đồng hành thực hiện các mục tiêu phát triển."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/bao-chi-khong-chi-dua-tin-ma-phai-dan-dat-nhan-thuc-5159257.html"
+            }
+          ]
+        },
+        {
+          "headline": "Đề xuất thu lại thuế VAT 10% với xăng dầu từ đầu năm 2027, giữ thuế môi trường 0 đồng hết quý I",
+          "meta": "Chính sách tài khóa · 23/12/2026",
+          "body": [
+            "Sau 9 tháng áp dụng thuế suất 0%, Bộ Tài chính đang lấy ý kiến dự thảo Nghị quyết đề xuất áp dụng trở lại mức thuế giá trị gia tăng (VAT) 10% đối với xăng dầu và nhiên liệu bay kể từ đầu năm 2027.",
+            "Để giảm áp lực lên giá bán lẻ trong giai đoạn cao điểm đầu năm, dự thảo vẫn đề xuất tiếp tục duy trì thuế nhập khẩu ưu đãi 0%, thuế tiêu thụ đặc biệt 0% đối với xăng và thuế bảo vệ môi trường ở mức 0 đồng đến hết ngày 31/3/2027. Cùng ngày, Ngân hàng Nhà nước thông tin dư nợ tín dụng toàn nền kinh tế tới 21/12 đạt khoảng 21,49 triệu tỷ đồng (tăng 15,5% so với cuối 2025), trong đó 176.000 tỷ đồng đã giải ngân cho 18 dự án trọng điểm quốc gia."
+          ],
+          "tags": [
+            "politics",
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress (VAT xăng dầu)",
+              "url": "https://vnexpress.net/de-xuat-thu-lai-thue-vat-10-voi-xang-dau-tu-dau-2027-5159291.html"
+            },
+            {
+              "name": "VnExpress (tín dụng 18 dự án)",
+              "url": "https://vnexpress.net/176-000-ty-dong-da-giai-ngan-cho-18-du-an-lon-5159316.html"
+            }
+          ]
+        },
+        {
+          "headline": "Khuyến khích 'mỗi nhà một ngọn nến tri ân' vào 20h tối 27/7 hàng năm",
+          "meta": "Văn hóa – Chính trị · 23/12/2026",
+          "body": [
+            "Thực hiện kết luận của Bộ Chính trị về tổ chức Ngày Tổ quốc tri ân và Ngày Thương binh, liệt sĩ (27/7) hàng năm, Ban Tuyên giáo Trung ương đã ban hành hướng dẫn vận động mỗi gia đình dành một thời khắc tưởng nhớ các thế hệ đã hy sinh, cống hiến cho đất nước.",
+            "Theo đó, vào 20h ngày 27/7 hàng năm, các địa phương khuyến khích mỗi hộ gia đình thắp một ngọn nến trước hiên nhà để bày tỏ lòng biết ơn và lan tỏa truyền thống uống nước nhớ nguồn trong cộng đồng."
+          ],
+          "tags": [
+            "politics",
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/moi-nha-mot-ngon-nen-tri-an-toi-27-7-5159143.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chính trị thế giới",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Ông Trump nói chưa có kế hoạch quân sự mới tại Iran; IRGC tố 2 tàu dầu trúng thủy lôi ở eo biển Hormuz",
+          "meta": "Trung Đông – Mỹ · 23/12/2026",
+          "body": [
+            "Sau cuộc hội đàm đầu tiên với tân Thủ tướng Israel Gadi Eisenkot, Tổng thống Mỹ Donald Trump cho biết Washington hiện chưa có kế hoạch tiến hành thêm hành động quân sự ngay lập tức nhằm vào Iran, dù khẳng định vẫn ủng hộ Israel xử lý lực lượng Hamas nếu nhóm này không giải giáp.",
+            "Tuy vậy, tình hình trên biển tiếp tục nóng khi Hải quân Vệ binh Cách mạng Hồi giáo Iran (IRGC) ngày 23/12 tuyên bố hai tàu chở dầu được máy bay chiến đấu Mỹ hộ tống đã bốc cháy do trúng thủy lôi khi đi qua tuyến bị Tehran coi là trái phép tại eo biển Hormuz. Trong diễn biến liên quan, New York Times dẫn nguồn quốc phòng Mỹ cho biết tình báo nước này đã phát hiện chip Nvidia trong các UAV Iran tập kích căn cứ Mỹ ở Trung Đông, nghi đi qua mạng lưới trung gian tại Đông Nam Á và Trung Quốc bất chấp lệnh cấm vận chip của Mỹ từ năm 1995."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/chip-nvidia-xuat-hien-trong-uav-iran-tap-kich-can-cu-my-5159206.html"
+            }
+          ]
+        },
+        {
+          "headline": "Nga không kích Ukraine khiến ít nhất 10 người chết trước giờ ngừng bắn Giáng sinh; Kyiv tuyên bố phóng tên lửa đạn đạo nội địa FP-7",
+          "meta": "Châu Âu · 23/12/2026",
+          "body": [
+            "Giới chức Ukraine ngày 23/12 thông báo ít nhất 10 người đã thiệt mạng và khoảng 24 người bị thương trong các đợt không kích bằng UAV và tên lửa của Nga nhằm vào Kyiv, Zaporizhzhia và Dnipro. Các cuộc tấn công xảy ra ngay trước khi đợt ngừng bắn kéo dài 48 giờ đầu tiên (trong chuỗi ba đợt dịp lễ) dự kiến có hiệu lực.",
+            "Ở chiều ngược lại, Tổng thống Volodymyr Zelensky tuyên bố quân đội Ukraine vừa lần đầu sử dụng tên lửa đạn đạo nội địa FP-7 tập kích thành công một mục tiêu quân sự của Nga, kèm đoạn video ghi lại vụ nổ lớn ở khu vực ven biển nhưng không tiết lộ địa điểm cụ thể."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/ukraine-khoe-ten-lua-dan-dao-noi-dia-danh-trung-vi-tri-nga-5159251.html"
+            }
+          ]
+        },
+        {
+          "headline": "Phong trào sinh viên Serbia chọn cựu Thống đốc Ngân hàng Trung ương làm Thủ tướng chỉ định; báo Mỹ nghi Nga liên quan vụ nổ nhà máy quốc phòng",
+          "meta": "Serbia · 23/12/2026",
+          "body": [
+            "Hai tháng sau khi giành chiến thắng trong cuộc bầu cử quốc hội và lật đổ Tổng thống dân tộc chủ nghĩa Aleksandar Vučić cùng đảng SNS, phong trào do sinh viên dẫn dắt tại Serbia đã bỏ phiếu chọn nhà kinh tế 59 tuổi Dejan Šoškić — cựu Thống đốc Ngân hàng Trung ương Serbia — làm Thủ tướng chỉ định.",
+            "Cũng liên quan tới Serbia, tờ New York Times dẫn lời các quan chức phương Tây am hiểu cuộc điều tra cho biết những bằng chứng sơ bộ gợi mở khả năng Tổng cục Tình báo Quốc phòng Nga (GRU) đứng sau vụ UAV tự sát nhắm vào nhà máy quốc phòng Prva Iskra ở thị trấn Baric hồi giữa tháng, khiến 20 người thiệt mạng."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/bao-my-nga-bi-nghi-dung-sau-vu-no-nhu-bom-nguyen-tu-o-serbia-5159278.html"
+            }
+          ]
+        },
+        {
+          "headline": "Căng thẳng Ấn Độ – Bangladesh nóng lên khi cựu Thủ tướng Sheikh Hasina tuyên bố trở về nước",
+          "meta": "Nam Á · 23/12/2026",
+          "body": [
+            "Cựu Thủ tướng Bangladesh Sheikh Hasina — người bị lật đổ sau cuộc biểu tình lớn năm 2024 và sang Ấn Độ tị nạn — vừa thông báo kế hoạch trở về nước trong khoảng ngày 25–27/12.",
+            "Tuyên bố này lập tức làm dấy lên lo ngại về nguy cơ bất ổn nội bộ mới tại Dhaka, đồng thời có thể đẩy quan hệ ngoại giao vốn nhiều trắc trở giữa Bangladesh và Ấn Độ vào một cuộc đối đầu căng thẳng."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo"
+            }
+          ]
+        },
+        {
+          "headline": "Tân Phó tổng thống Indonesia gây chú ý khi đề xuất công chức làm việc 15–20 tiếng mỗi ngày",
+          "meta": "Đông Nam Á · 23/12/2026",
+          "body": [
+            "Tân Phó tổng thống Indonesia Andi Amran Sulaiman (58 tuổi) mở màn ngày làm việc đầu tiên tại văn phòng phó tổng thống bằng cuộc họp với các quan chức lúc 5 giờ sáng và kêu gọi đội ngũ công chức thay đổi cường độ làm việc.",
+            "Theo SCMP, ông cho rằng để thay đổi đất nước, nhân viên các bộ ngành lý tưởng nhất nên làm việc 15 tiếng, thậm chí 20 tiếng mỗi ngày — phát biểu lập tức tạo ra nhiều tranh luận về văn hóa công sở và hiệu suất thực chất trong bộ máy hành chính Indonesia."
+          ],
+          "tags": [
+            "politics",
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/pho-tong-thong-indonesia-neu-y-tuong-cong-chuc-lam-viec-20-tieng-moi-ngay-5159222.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống trong nước",
+      "tags": [
+        "lifestyle",
+        "culture"
+      ],
+      "items": [
+        {
+          "headline": "Cao tốc Cao Bồ – Mai Sơn cho chạy tối đa 100 km/h từ hôm nay 23/12 sau mở rộng",
+          "meta": "Giao thông · 16:20 giờ VN",
+          "body": [
+            "Theo phương án tổ chức giao thông mới được Cục Đường bộ Việt Nam phê duyệt, từ ngày 23/12, phương tiện lưu thông trên tuyến cao tốc Cao Bồ – Mai Sơn sau khi mở rộng được phép chạy tối đa 100 km/h, tốc độ tối thiểu từ 60 đến 80 km/h tùy làn xe (trừ một số đoạn đặc thù).",
+            "Mỗi chiều cao tốc nay có ba làn xe chạy phân loại phương tiện rõ ràng: làn số 1 sát dải phân cách giữa cho phép chạy tối đa 100 km/h, tối thiểu 80 km/h nhưng cấm xe tải, xe khách trên 29 chỗ và xe khách giường nằm nhằm giảm ùn ứ và tăng độ an toàn dịp cao điểm cuối năm."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/cao-toc-cao-bo-mai-son-cho-chay-toi-da-100-km-h-5159378.html"
+            }
+          ]
+        },
+        {
+          "headline": "Đường sắt giảm giá vé 'sốc' tới 80% chiều Bắc – Nam dịp Tết Đinh Mùi 2027",
+          "meta": "Giao thông – Tết 2027 · 23/12/2026",
+          "body": [
+            "Do nhu cầu đi lại dịp Tết Nguyên đán lệch chiều rất lớn — trước Tết khách tập trung từ Nam ra Bắc còn sau Tết chủ yếu đi chiều ngược lại — ngành đường sắt tung chính sách giảm giá sâu tới 80% cho chiều vắng khách để tăng hiệu quả khai thác.",
+            "Cụ thể, vé tàu chiều Bắc – Nam trước Tết và Nam – Bắc sau Tết Đinh Mùi 2027 trên chặng Hà Nội – TP.HCM có mức khởi điểm chỉ từ 494.000 đồng, mở ra lựa chọn tiết kiệm đáng kể cho người đi du lịch hoặc công tác ngược chiều cao điểm."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/duong-sat-giam-gia-ve-soc-chieu-bac-nam-dip-tet-5159128.html"
+            }
+          ]
+        },
+        {
+          "headline": "Bộ Y tế yêu cầu truy nguồn gốc thực phẩm vụ nghi ngộ độc bánh mì ở Hà Tĩnh khi số ca tăng lên 196",
+          "meta": "Y tế · 23/12/2026",
+          "body": [
+            "Ngày 23/12, Cục An toàn thực phẩm (Bộ Y tế) đề nghị Sở Y tế Hà Tĩnh khẩn trương điều tra, truy xuất nguồn gốc nguyên liệu và xử lý nghiêm nếu phát hiện vi phạm liên quan đến vụ nghi ngộ độc thực phẩm sau khi ăn bánh mì tại tiệm bánh mì Tứ Quý 2.",
+            "Theo báo cáo cập nhật đến chiều tối 22/12, toàn tỉnh đã ghi nhận 196 người có biểu hiện nghi ngộ độc, trong đó 139 bệnh nhân đang được theo dõi, điều trị tại Bệnh viện Đa khoa Hồng Lĩnh (cơ sở 2, xã Đức Thọ) và 20 ca phải chuyển lên tuyến trên."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Dân trí",
+              "url": "https://dantri.com.vn/suc-khoe/bo-y-te-yeu-cau-truy-nguon-goc-thuc-pham-vu-nghi-ngo-doc-banh-mi-o-ha-tinh-20261223123056347.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Đề nghị giảm tiếng còi cảnh báo ban đêm tại các cống ngăn triều 10.000 tỷ đồng ở TP.HCM",
+          "meta": "Đô thị TP.HCM · 23/12/2026",
+          "body": [
+            "Trong thông báo kết quả kiểm tra công tác nghiệm thu gửi Công ty Trung Nam An Triều (nhà đầu tư dự án chống ngập do triều gần 10.000 tỷ đồng), Hội đồng kiểm tra nghiệm thu thuộc Bộ Nông nghiệp và Môi trường đề nghị nghiên cứu giảm tiếng còi cảnh báo phát ra hàng giờ mỗi khi đóng, mở cống, đặc biệt vào ban đêm.",
+            "Hội đồng cũng yêu cầu doanh nghiệp phối hợp các đơn vị liên quan tinh chỉnh quy trình vận hành cho sát thực tế, vừa bảo đảm hiệu quả ngăn triều vừa hạn chế ảnh hưởng đến giấc ngủ và sinh hoạt của cư dân sống quanh các trạm cống."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/de-nghi-giam-tieng-coi-o-cac-cong-ngan-trieu-10-000-ty-dong-5159300.html"
+            }
+          ]
+        },
+        {
+          "headline": "Thái Lan tặng Việt Nam 12 con sếu đầu đỏ đưa về Vườn quốc gia Tràm Chim",
+          "meta": "Môi trường – Ngoại giao · 23/12/2026",
+          "body": [
+            "Trưa 23/12, đàn 12 con sếu đầu đỏ (gồm 6 con trống và 6 con mái) do Thái Lan trao tặng Việt Nam nhân kỷ niệm 50 năm thiết lập quan hệ ngoại giao đã đáp xuống sân bay quốc tế Tân Sơn Nhất (TP.HCM).",
+            "Sau khi hoàn tất thủ tục nhập khẩu, kiểm dịch và được chuyên gia Thái Lan cùng phía Việt Nam kiểm tra sức khỏe từng cá thể, đàn sếu được chuyển ngay trong chiều cùng ngày về chăm sóc và thích nghi tại Vườn quốc gia Tràm Chim (Đồng Tháp), góp phần vào nỗ lực phục hồi loài chim quý hiếm này ở Đồng bằng sông Cửu Long."
+          ],
+          "tags": [
+            "lifestyle",
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/thai-lan-tang-viet-nam-12-seu-dau-do-5159302.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống quốc tế",
+      "tags": [
+        "lifestyle",
+        "culture"
+      ],
+      "items": [
+        {
+          "headline": "Kenya tuyên bố hết dịch Ebola sau 42 ngày không ghi nhận ca nhiễm mới",
+          "meta": "Y tế toàn cầu · 23/12/2026",
+          "body": [
+            "Bộ Y tế Kenya ngày 23/12 chính thức tuyên bố quốc gia Đông Phi này đã sạch bóng dịch Ebola sau khi hoàn tất trọn vẹn chu kỳ giám sát 42 ngày bắt buộc mà không xuất hiện thêm ca lây nhiễm nào, gọi đây là một cột mốc y tế quan trọng.",
+            "Kenya ghi nhận ca nhiễm đầu tiên hôm 6/10 khi một doanh nhân trở về thủ đô Nairobi từ Cộng hòa Dân chủ Congo — nơi đợt bùng phát Ebola kéo dài đã cướp đi sinh mạng của ít nhất 6.800 người — và qua đời chỉ vài ngày sau đó."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o"
+            }
+          ]
+        },
+        {
+          "headline": "Bộ lạc Awá sống biệt lập xuất hiện khỏi rừng Amazon tại Brazil, đặt ra bài toán bảo vệ nhạy cảm",
+          "meta": "Brazil – Văn hóa · 23/12/2026",
+          "body": [
+            "Sự xuất hiện của các thành viên thuộc bộ lạc Awá — nhóm người săn bắn hái lượm tự gọi mình là 'Awa te' (người thực thụ) và luôn giữ một ngọn đuốc cháy mỗi khi di chuyển — từ vùng rừng Amazon ở phía đông Brazil đang buộc giới chức và chuyên gia nhân học phải cân nhắc kỹ cách ứng xử.",
+            "Awá là một trong 29 cộng đồng bản địa sống biệt lập được cơ quan phụ trách người bản địa Brazil (Funai) chính thức công nhận, bên cạnh 86 nhóm tiềm năng khác chưa xác minh. Mọi tiếp xúc thiếu kiểm soát đều tiềm ẩn rủi ro dịch bệnh nghiêm trọng và đe dọa trực tiếp tới không gian sinh tồn của họ."
+          ],
+          "tags": [
+            "culture",
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo"
+            }
+          ]
+        },
+        {
+          "headline": "Chiếc đồng hồ nội địa 108 USD của Đệ nhất phu nhân Hàn Quốc 'cháy hàng' sau chuyến công du Mỹ",
+          "meta": "Hàn Quốc · 23/12/2026",
+          "body": [
+            "Một mẫu đồng hồ đeo tay mặt bầu dục viền đá, dây da đen do Hàn Quốc sản xuất với giá chỉ 108 USD đã bất ngờ cháy hàng sau khi Đệ nhất phu nhân Kim Hea Kyung đeo trong chương trình dành cho phu nhân, phu quân các lãnh đạo G20 tại Bảo tàng và Vườn Vizcaya (Miami, Mỹ).",
+            "Ban đầu, khi ảnh bà Kim đi cạnh Đệ nhất phu nhân Mỹ Melania Trump lan truyền, nhiều người dùng mạng đoán đây là mẫu đồng hồ xa xỉ của thương hiệu quốc tế. Khi giá bán bình dân và xuất xứ nội địa được tiết lộ, mẫu đồng hồ này lập tức tạo cơn sốt mua sắm tại Hàn Quốc."
+          ],
+          "tags": [
+            "lifestyle",
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/dong-ho-108-usd-cua-de-nhat-phu-nhan-han-quoc-chay-hang-5159289.html"
+            }
+          ]
+        },
+        {
+          "headline": "Khoa học: Biến vi khuẩn đường ruột thông thường thành 'trợ thủ' kéo dài tuổi thọ trên ruồi giấm",
+          "meta": "Khoa học – Sinh học · PLOS Biology",
+          "body": [
+            "Một nghiên cứu mới công bố trên tạp chí PLOS Biology cho thấy các nhà khoa học đã cải biến vi khuẩn đường ruột thông thường để chúng làm giảm rõ rệt các dấu hiệu lão hóa trong đường ruột vật chủ ở mô hình ruồi giấm (Drosophila).",
+            "Kết quả mở ra hướng tiếp cận mới trong nghiên cứu lão hóa: thay vì chỉ can thiệp trực tiếp vào tế bào cơ thể, việc điều chỉnh hệ vi sinh vật có lợi sẵn có trong đường ruột có thể giúp hỗ trợ miễn dịch và cải thiện tuổi thọ khỏe mạnh."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-scientists-ordinary-gut-bacteria-longevity.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bên lề & Fact hôm nay",
+      "tags": [
+        "culture",
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Cô gái New York cho thuê trán làm biển quảng cáo để trả tiền thuê căn hộ 1.450 USD/tháng",
+          "meta": "Bên lề · Mỹ",
+          "body": [
+            "Không kham nổi chi phí sinh hoạt đắt đỏ tại New York dù đã chọn căn hộ studio giá 1.450 USD/tháng ở quận Queens, cô gái tên Olivia đăng video trên TikTok hỏi xem có thương hiệu nào muốn thuê trán của cô để viết tên quảng cáo hay không.",
+            "Ý tưởng tưởng như nói đùa lại nhanh chóng thu hút sự chú ý và mang về khách hàng đầu tiên chỉ sau vài tuần, khi tài khoản TikTok của Olivia đã có hơn 54.300 người theo dõi."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/cho-thue-tran-lam-bien-quang-cao-5158861.html"
+            }
+          ]
+        },
+        {
+          "headline": "Ngôi làng ở Ấn Độ duy trì bếp ăn chung cho cả làng để người già bớt cô đơn",
+          "meta": "Bên lề · Ấn Độ",
+          "body": [
+            "Tại làng Chandanki (huyện Mehsana, bang Gujarat, Ấn Độ) — nơi phần lớn người trẻ trong số khoảng 1.100 cư dân gốc đã rời quê đi học và làm việc xa — những người cao tuổi ở lại cùng duy trì một nhà ăn tập thể hoạt động đều đặn mỗi ngày.",
+            "Khoảng 13h30 hằng ngày, những cụ ông, cụ bà như ông Ramesh Bhai Somnath Patel (76 tuổi, có con định cư ở Australia và thành phố khác) lại đi bộ đến ăn bữa trưa nóng hổi 'ngon như cơm nhà', vừa đỡ vất vả bếp núc vừa có hàng xóm trạc tuổi chuyện trò."
+          ],
+          "tags": [
+            "culture",
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/ca-lang-an-com-chung-de-bot-co-don-5159083.html"
+            }
+          ]
+        },
+        {
+          "headline": "Mất hộ chiếu, cô gái 22 tuổi 12 lần mượn hộ chiếu chị song sinh qua biên giới và lĩnh hơn 2 năm tù",
+          "meta": "Bên lề · Singapore",
+          "body": [
+            "Một tòa án tại Singapore vừa tuyên phạt Arwen Ooi (22 tuổi) mức án 2 năm, 2 tháng và 4 tuần tù giam vì hành vi gian lận xuất nhập cảnh.",
+            "Theo hồ sơ vụ án, sau khi làm mất hộ chiếu vào tháng 12/2025, Ooi đã lén lấy hộ chiếu của người chị song sinh sống cùng phòng và trót lọt dùng nó 12 lần trong vòng hai tháng để đi lại giữa Singapore và Malaysia trước khi bị phát hiện."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/mat-ho-chieu-co-gai-12-lan-muon-cua-chi-sinh-doi-de-qua-bien-gioi-5159263.html"
+            }
+          ]
+        },
+        {
+          "headline": "UAV hơn 30 triệu USD của Anh phát mã khẩn nguy 7700 và 'hạ độ cao có kiểm soát' xuống Địa Trung Hải",
+          "meta": "Bên lề · Hàng không",
+          "body": [
+            "Một máy bay không người lái Protector RG1 (biến thể MQ-9B) trị giá hơn 30 triệu USD của Không quân Hoàng gia Anh đã bật mã phát đáp 7700 — tín hiệu báo tình huống khẩn nguy trên không — khi làm nhiệm vụ ở khu vực Trung Đông.",
+            "Theo Daily Express, sau khi thông báo với đài kiểm soát không lưu, chiếc UAV này đã thực hiện quy trình 'hạ độ cao có kiểm soát' và đáp thẳng xuống mặt biển Địa Trung Hải thay vì rơi mất kiểm soát."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/uav-hon-30-trieu-usd-cua-anh-ha-do-cao-co-kiem-soat-xuong-bien-5159359.html"
+            }
+          ]
+        },
+        {
+          "headline": "Fact ngày 23/12 (Y học): Ca ghép thận thành công đầu tiên trên người (1954)",
+          "meta": "Ngày này năm xưa · 23/12/1954",
+          "body": [
+            "Đúng ngày 23/12/1954, tại Bệnh viện Peter Bent Brigham ở Boston (Massachusetts, Mỹ), bác sĩ phẫu thuật Joseph E. Murray đã thực hiện thành công ca ghép thận đầu tiên trên người — mở ra kỷ nguyên ghép tạng hiện đại cho y học thế giới.",
+            "Thành tựu đột phá này về sau mang lại cho bác sĩ Joseph E. Murray giải Nobel Sinh lý học hoặc Y học năm 1990 nhờ đặt nền móng cho kỹ thuật cấy ghép cơ quan và tế bào trong điều trị bệnh hiểm nghèo."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Wikipedia – History of Science",
+              "url": "https://en.wikipedia.org/wiki/Portal:History_of_science/Selected_anniversaries/December_23"
+            },
+            {
+              "name": "On This Day",
+              "url": "https://www.onthisday.com/day/december/23"
+            }
+          ]
+        },
+        {
+          "headline": "Fact ngày 23/12 (Lịch sử & Không gian): Từ Đạo luật lập Fed (1913) đến chuyến bay Apollo 8 quanh Mặt Trăng (1968)",
+          "meta": "Ngày này năm xưa · 23/12",
+          "body": [
+            "Ngày 23/12 ghi dấu nhiều cột mốc lớn của lịch sử cận – hiện đại: năm 1888, danh họa Vincent van Gogh tự cắt một phần tai trái sau cuộc tranh cãi với họa sĩ Paul Gauguin; năm 1913, Tổng thống Mỹ Woodrow Wilson ký Đạo luật Cục Dự trữ Liên bang (Federal Reserve Act), khai sinh ngân hàng trung ương Mỹ (Fed) ngày nay.",
+            "Đến ngày 23/12/1968, ba phi hành gia Frank Borman, Jim Lovell và William Anders trên tàu Apollo 8 trở thành những con người đầu tiên trong lịch sử bay vào quỹ đạo Mặt Trăng, mở đường cho sứ mệnh đổ bộ năm 1969."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "On This Day",
+              "url": "https://www.onthisday.com/day/december/23"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer_note": "Daily News · Số buổi chiều thứ Tư 23/12/2026 · Tổng hợp từ các nguồn báo chí công khai, cập nhật đến khoảng 17:30 giờ Việt Nam."
+}
