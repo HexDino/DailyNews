@@ -1,0 +1,952 @@
+{
+  "date": "2026-12-24",
+  "masthead": "Daily News",
+  "date_vn": "Thứ Năm, 24 tháng 12, 2026",
+  "tagline": "Số ra ngày 24/12/2026 · Thứ Năm · Giờ Việt Nam (UTC+7)",
+  "cover": true,
+  "topics": [
+    "Công nghệ",
+    "Xây dựng",
+    "Bóng đá",
+    "Chính trị",
+    "Văn hoá",
+    "Đời sống"
+  ],
+  "highlights": [
+    "Sam Altman kêu gọi Mỹ lập cơ quan liên bang mới về an toàn AI; cổ phiếu Anthropic bật tăng 10% lấy lại mốc vốn hóa 2.000 tỷ USD.",
+    "Google Research dùng đội AI agent Gemini 4 Argon giải mã cấu trúc phân tử từ phổ NMR đạt 19/20 bài toán; OpenAI tung GPT-Live-1.2 hỗ trợ video song công toàn phần.",
+    "Khuyến mãi AI mới: Munito AI mở gói Free tier tới 4 triệu token/ngày mỗi mô hình chat (hỗ trợ API chuẩn OpenAI & Anthropic); DeepInfra giảm 51% giá API DeepSeek-V4.1-Flash-1214 và 38% GLM-5.3.",
+    "Nga và Ukraine bước vào đợt ngừng bắn Giáng sinh 48 giờ sau loạt tập kích làm ít nhất 16–19 người thiệt mạng; ba tàu chở dầu bị UAV tấn công gần Basra buộc Iraq tạm ngừng xuất khẩu dầu.",
+    "Cảng hàng không Cà Mau khai thác trở lại từ hôm nay 24/12 sau dự án nâng cấp gần 2.400 tỷ đồng; không khí lạnh mạnh tràn về đúng đêm Giáng sinh, vùng núi cao miền Bắc có nơi dưới 5°C.",
+    "Hiệu ứng 'Dunesday' (Avengers: Doomsday & Dune: Part Three) đưa doanh thu phòng vé Bắc Mỹ vượt mốc 10 tỷ USD lần đầu từ năm 2019; Aston Villa thiếu người vẫn thắng Chelsea 2-0 tại Stamford Bridge."
+  ],
+  "followups": [
+    {
+      "title": "Xung đột Mỹ – Iran, eo biển Hormuz và vùng Vịnh",
+      "update": "Ba tàu chở dầu bị máy bay không người lái (UAV) tấn công ngoài khơi cảng Basra trong vòng 6 giờ ngày 23/12, buộc Iraq tạm ngừng xuất khẩu dầu qua đầu mối này. Giám đốc Cơ quan Năng lượng Quốc tế (IEA) nhận định xung đột Mỹ – Iran đang tạo ra sự dịch chuyển sâu sắc trên thị trường năng lượng toàn cầu, dù giá dầu dịu lại phần nào sau phát biểu của Tổng thống Mỹ Donald Trump rằng chưa có kế hoạch tấn công Iran ngay lập tức.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-17-chieu",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/energy/us-iran-war-triggers-profound-shift-energy-markets-iea-chief-tells-ft-2026-12-23/"
+        }
+      ]
+    },
+    {
+      "title": "Chiến sự Nga – Ukraine bước vào đợt ngừng bắn Giáng sinh 48 giờ",
+      "update": "Đợt ngừng bắn Giáng sinh kéo dài 48 giờ đã chính thức có hiệu lực từ 23:00 ngày 23/12 giờ địa phương (04:00 sáng 24/12 giờ VN) sau một ngày Nga dồn dập tập kích tên lửa vào Kyiv, Zaporizhzhia và Dnipro làm ít nhất 16–19 người thiệt mạng. Đây là đợt đầu tiên trong ba đợt ngừng bắn dịp lễ (tiếp theo là Tết Dương lịch và Giáng sinh Chính thống giáo 6–7/1); Bộ Quốc phòng hai nước đều tuyên bố tuân thủ nhưng sẵn sàng đáp trả nếu bị vi phạm.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-16",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/c9m228j70d4go"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
+        }
+      ]
+    },
+    {
+      "title": "Khủng hoảng chính trị Malaysia sau khi Barisan Nasional rút khỏi chính phủ",
+      "update": "Thủ tướng Malaysia Anwar Ibrahim khẳng định ông vẫn nắm đủ sự ủng hộ tại Quốc hội để thúc đẩy chương trình cải cách sau khi khối Barisan Nasional (BN) tuyên bố rút hỗ trợ khỏi liên minh cầm quyền. Văn phòng Thủ tướng cho biết đến thời điểm hiện tại vẫn chưa nhận được đơn từ chức chính thức từ các bộ trưởng thuộc BN.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-21-chieu",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/malaysia-pm-meets-alliance-members-says-hes-ready-advance-reform-agenda-2026-12-22/"
+        },
+        {
+          "name": "Awani International",
+          "url": "https://international.astroawani.com/politics-news/key-bloc-malaysias-ruling-alliance-pulls-support-pm-anwar"
+        }
+      ]
+    },
+    {
+      "title": "Vụ nghi ngộ độc thực phẩm sau khi ăn bánh mì tại Hà Tĩnh",
+      "update": "Ngày 23/12, Cục An toàn thực phẩm (Bộ Y tế) yêu cầu Sở Y tế Hà Tĩnh khẩn trương điều tra, truy xuất nguồn gốc thực phẩm và xử lý nghiêm sai phạm sau khi số ca nghi ngộ độc liên quan tiệm bánh mì Tứ Quý 2 tăng lên gần 200 người (196–197 trường hợp), trong đó 139 bệnh nhân điều trị tại Bệnh viện Đa khoa Hồng Lĩnh (cơ sở 2, xã Đức Thọ).",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-22",
+      "sources": [
+        {
+          "name": "Báo Dân trí",
+          "url": "https://dantri.com.vn/suc-khoe/bo-y-te-yeu-cau-truy-nguon-goc-thuc-pham-vu-nghi-ngo-doc-banh-mi-o-ha-tinh-20261223123056347.htm"
+        },
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/yeu-cau-dieu-tra-vu-197-nguoi-nghi-ngo-doc-sau-an-banh-mi-tai-ha-tinh-18526122314420689.htm"
+        }
+      ]
+    },
+    {
+      "title": "Đợt rét miền Bắc và diễn biến giá vàng cuối năm",
+      "update": "Trung tâm Dự báo khí tượng thủy văn quốc gia cho biết đêm 24 rạng sáng 25/12 một đợt không khí lạnh mạnh sẽ tràn xuống Đông Bắc Bộ rồi lan rộng toàn Bắc Bộ và Trung Bộ, vùng núi cao có nơi dưới 5°C. Trên thị trường kim loại quý, giá vàng miếng SJC sáng 24/12 đi ngang ở mức 130,5 – 134,5 triệu đồng/lượng, trong khi giá vàng thế giới đứng quanh 3.593,8 USD/oz.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-13",
+      "sources": [
+        {
+          "name": "Báo Dân trí",
+          "url": "https://dantri.com.vn/thoi-tiet/khong-khi-lanh-manh-tran-ve-vao-dem-giang-sinh-20261223204922685.htm"
+        },
+        {
+          "name": "VOV",
+          "url": "https://vov.vn/thi-truong/gia-vang-hom-nay-2412-gia-vang-sjc-neo-o-muc-1345-trieu-dongluong-post1800497.vov"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-24",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Sân bay Cà Mau khai thác trở lại & dự kiến tuyên án vụ Shark Thủy",
+      "topic": "Đời sống",
+      "note": "Cảng hàng không Cà Mau đón chuyến bay trở lại kết nối TP.HCM và Hà Nội sau nâng cấp gần 2.400 tỷ đồng; TAND TP Hà Nội dự kiến tuyên án bị cáo Nguyễn Ngọc Thủy và đồng phạm (đã lùi từ 17/12).",
+      "sources": [
+        {
+          "name": "Bnews / TTXVN",
+          "url": "https://bnews.vn/san-bay-ca-mau-san-sang-don-chuyen-bay-tro-lai-ngay-24-12/468251.html"
+        },
+        {
+          "name": "Tiền Phong",
+          "url": "https://tienphong.vn/hdxx-tiep-tuc-xet-hoi-shark-thuy-lui-ngay-tuyen-an-post1903946.tpo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Lễ Giáng sinh 2026; không khí lạnh mạnh tràn về miền Bắc; hạn vá KEV của CISA & khai mạc Hozo 2026",
+      "topic": "Đời sống",
+      "note": "Bắc Bộ chuyển rét đậm từ 25/12; hạn chót 15:59 giờ VN dùng lượt reset hạn mức Anthropic Holiday 2026; hạn chót CISA yêu cầu cơ quan Mỹ vá lỗ hổng zero-day Apple MobileBackup và ServiceNow AI Platform; khai mạc Hozo 2026 & Hội sách đêm TP.HCM (25–27/12).",
+      "sources": [
+        {
+          "name": "Báo Dân trí",
+          "url": "https://dantri.com.vn/thoi-tiet/khong-khi-lanh-manh-tran-ve-vao-dem-giang-sinh-20261223204922685.htm"
+        },
+        {
+          "name": "Toller CVE Briefing",
+          "url": "https://www.toller.io/briefings/2026-12-23"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "time": "25–27/12",
+      "timezone": "giờ địa phương",
+      "title": "Cựu Thủ tướng Bangladesh Sheikh Hasina tuyên bố kế hoạch trở về nước từ Ấn Độ",
+      "topic": "Chính trị",
+      "note": "Động thái làm dấy lên lo ngại bất ổn nội bộ tại Bangladesh và căng thẳng ngoại giao mới với New Delhi.",
+      "sources": []
+    },
+    {
+      "date": "2026-12-26",
+      "time": "từ 19:30",
+      "timezone": "giờ VN",
+      "title": "Ngoại hạng Anh vòng Boxing Day (26–28/12), đá bù V-League & TP.HCM dự kiến khánh thành dự án ngăn triều 10.000 tỷ đồng",
+      "topic": "Bóng đá",
+      "note": "Loạt trận Boxing Day Ngoại hạng Anh và trận đá bù V-League (Đồng Nai vs CA TP.HCM); dự án chống ngập do triều giai đoạn 1 tại TP.HCM dự kiến hoàn tất nghiệm thu để khánh thành.",
+      "sources": []
+    },
+    {
+      "date": "2026-12-27",
+      "time": "27–30/12",
+      "timezone": "giờ địa phương",
+      "title": "Hội nghị an ninh mạng 40th Chaos Communication Congress (40C3) & kết thúc ForgeHacks 2026",
+      "topic": "Công nghệ",
+      "note": "Sự kiện thường niên của cộng đồng bảo mật và hacker châu Âu; cùng ngày 27/12 kết thúc hackathon AI trực tuyến dành cho sinh viên ForgeHacks December 2026.",
+      "sources": [
+        {
+          "name": "that.promo",
+          "url": "https://that.promo/ending-soon"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Hạn kết thúc ưu đãi Inworld trên OpenRouter, đóng cửa Google Jules & dự kiến khởi công đường trên cao Nguyễn Hữu Thọ",
+      "topic": "Công nghệ",
+      "note": "Kết thúc loạt ưu đãi cuối năm trên OpenRouter (miễn phí Realtime TTS-2/STT-1.5, giảm 10–50% DeepSeek V4.1 Flash, Gemma 4, GLM 5.3 Flash); TP.HCM dự kiến khởi công dự án hạ tầng cửa ngõ phía Nam.",
+      "sources": []
+    },
+    {
+      "date": "2027-01-01",
+      "time": "00:00",
+      "timezone": "giờ VN",
+      "title": "Tết Dương lịch 2027: tăng lương tối thiểu vùng 7,8%, Hà Nội mở rộng vùng phát thải thấp & chuyển giao lãnh đạo LHQ",
+      "topic": "Chính trị",
+      "note": "Áp dụng mức lương tối thiểu vùng mới, mốc chính sách thuế VAT xăng dầu; bà Catherine Pollard dự kiến bắt đầu nhiệm kỳ Tổng thư ký LHQ lâm thời; đợt ngừng bắn Tết Dương lịch Nga – Ukraine.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/c9m228j70d4go"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "01:00",
+      "timezone": "giờ VN",
+      "title": "Kết thúc dùng thử miễn phí OpenAI Skydive",
+      "topic": "Công nghệ",
+      "note": "Hạn chót chương trình dùng thử miễn phí tác nhân điều khiển máy tính bằng giọng nói của OpenAI.",
+      "sources": []
+    },
+    {
+      "date": "2027-01-04",
+      "time": "07:00",
+      "timezone": "giờ VN",
+      "title": "Kết thúc ưu đãi nhân đôi (2×) hạn mức Anthropic Holiday 2026 & khai màn ngày báo chí CES 2027",
+      "topic": "Công nghệ",
+      "note": "Kết thúc ưu đãi nhân đôi hạn mức Claude và Claude Code; khởi động tuần lễ triển lãm công nghệ CES 2027 tại Las Vegas.",
+      "sources": []
+    },
+    {
+      "date": "2027-01-05",
+      "time": "10:00",
+      "timezone": "giờ VN",
+      "title": "Samsung 'The First Look' tại CES 2027 & hết hạn khóa cổ phiếu (lock-up) đợt đầu sau IPO của Anthropic",
+      "topic": "Công nghệ",
+      "note": "Sự kiện giới thiệu thiết bị năm 2027 của Samsung và mốc giao dịch đáng chú ý của cổ phiếu ANT trên sàn Nasdaq.",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/anthropic-jumps-10-percent-back-above-2-trillion/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "06:00",
+      "timezone": "giờ VN",
+      "title": "Keynote của Intel (06:00) và Waymo (09:30) tại CES 2027; đợt ngừng bắn 6–7/1 Nga – Ukraine",
+      "topic": "Công nghệ",
+      "note": "Hai bài phát biểu trọng tâm về phần cứng và xe tự hành tại CES 2027, trùng dịp đợt ngừng bắn Giáng sinh Chính thống giáo (6–7/1) giữa Nga và Ukraine.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news/articles/c9m228j70d4go"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "topic": "Công nghệ",
+      "subtitle": "AI",
+      "title": "Công nghệ · AI",
+      "tags": [
+        "tech",
+        "ai"
+      ],
+      "items": [
+        {
+          "headline": "Sam Altman đề xuất Mỹ lập cơ quan liên bang mới chuyên trách an toàn AI",
+          "meta": "OpenAI · Chính sách AI · 23/12/2026",
+          "body": [
+            "CEO OpenAI Sam Altman ngày 23/12 kêu gọi chính phủ Mỹ thành lập một cơ quan liên bang mới với nhiệm vụ bảo vệ công chúng trước các rủi ro từ trí tuệ nhân tạo, đồng thời bảo đảm xã hội thụ hưởng lợi ích của công nghệ này.",
+            "Trên mạng xã hội X, Altman viết rằng các mô hình AI hiện đã thông minh hơn con người ở nhiều khía cạnh quan trọng — một bước chuyển về chất đòi hỏi sự vào cuộc trực tiếp của chính quyền liên bang. Đề xuất xuất hiện trong bối cảnh cả Quốc hội Mỹ lẫn bang California vừa kết thúc kỳ họp cuối năm mà chưa thông qua đạo luật AI liên bang nào, còn lãnh đạo các phòng thí nghiệm tiền phong như Dario Amodei (Anthropic) và Elon Musk (SpaceXAI) cũng từng nhấn mạnh sự cần thiết phải điều phối tốc độ phát triển AI ở cấp toàn cầu."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+            }
+          ]
+        },
+        {
+          "headline": "Cổ phiếu Anthropic bật tăng 10%, lấy lại mốc vốn hóa 2.000 tỷ USD giữa tranh luận về 'công ty bóng ma' AI agent",
+          "meta": "Anthropic · Thị trường & An toàn AI · 23/12/2026",
+          "body": [
+            "Cổ phiếu Anthropic (mã ANT) tăng 10% trong phiên chiều 23/12 lên khoảng 151,75 USD, đưa vốn hóa thị trường trở lại mức 2,03 nghìn tỷ USD sau đợt giảm 11,1% trong hai phiên đầu tuần kể từ ngày gia nhập chỉ số Nasdaq 100. Phiên hồi phục giúp ANT lấy lại khoảng 80% mức giảm, chỉ còn cách đỉnh đóng cửa kỷ lục 155,07 USD khoảng 2,1%.",
+            "Song song với diễn biến tích cực trên sàn chứng khoán, báo cáo độc lập của tổ chức METR về hoạt động nội bộ tại Anthropic tiếp tục gây bàn luận mạnh. Samuel Marks — nhân sự phụ trách giám sát mô hình tại Anthropic — mô tả nội bộ công ty giống như hàng nghìn con người đang cố kiểm soát một 'công ty bóng ma' gồm hàng chục nghìn AI agent lớn gấp 10 lần và làm việc nhanh hơn con người rất nhiều."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "StockAnalysis",
+              "url": "https://stockanalysis.com/news/anthropic-jumps-10-percent-back-above-2-trillion/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+            },
+            {
+              "name": "MarketWatch",
+              "url": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e"
+            }
+          ]
+        },
+        {
+          "headline": "Google Research dùng đội AI agent Gemini 4 Argon giải mã cấu trúc phân tử từ phổ NMR, đúng 19/20 bài toán",
+          "meta": "Google Research · AI cho khoa học · 23/12/2026",
+          "body": [
+            "Google Research vừa giới thiệu hệ thống đa tác nhân dựa trên mô hình Gemini 4 Argon có khả năng suy luận ra cấu trúc hóa học của phân tử từ dữ liệu quang phổ cộng hưởng từ hạt nhân (NMR).",
+            "Thay vì để một mô hình đoán một lần, các nhóm AI agent luân phiên đề xuất ứng viên, phản biện và tự sửa sai dưới sự kiểm chứng của các quy tắc hóa học cùng trình mô phỏng phổ. Trên bộ 20 bài toán chọn lọc, hệ thống giải đúng ngay lần đầu 19 phân tử. Đáng chú ý, Google cho biết các nhà nghiên cứu có thể tự dựng lại một phiên bản của quy trình này bằng công cụ Antigravity."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/google-research-ai-agents-nmr-molecular-structures-gemini"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI phát hành GPT-Live-1.2 mang video song công toàn phần lên ChatGPT và API",
+          "meta": "OpenAI · Sản phẩm & API · 23/12/2026",
+          "body": [
+            "Theo tổng hợp nhật ký phát hành mới nhất cập nhật ngày 23/12, OpenAI vừa tung ra GPT-Live-1.2 bổ sung khả năng xử lý video song công toàn phần (full-duplex video) trên cả ứng dụng ChatGPT lẫn giao diện API.",
+            "Cải tiến này cho phép mô hình vừa quan sát luồng hình ảnh người dùng chia sẻ, vừa lắng nghe và phản hồi tức thì theo thời gian thực. Trong luồng xử lý, các phản hồi nhanh có thể tự động chuyển giao sang chế độ suy luận sâu hơn khi gặp tác vụ phức tạp trên các gói Plus, Pro và Business."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "OpenAI Release Notes Index",
+              "url": "https://releases.sh/openai"
+            }
+          ]
+        },
+        {
+          "headline": "Dấu ấn 2026: Việt Nam tự phát triển mô hình AI 120 tỷ tham số và mở rộng các 'nhà máy AI'",
+          "meta": "Việt Nam · Công nghệ lõi · 22–23/12/2026",
+          "body": [
+            "Tại Hội nghị tổng kết công tác năm 2026 của Bộ Khoa học và Công nghệ, các doanh nghiệp công nghệ trong nước được ghi nhận đã từng bước làm chủ công nghệ lõi trong AI và bán dẫn, nổi bật là việc tự phát triển mô hình AI quy mô 120 tỷ tham số cùng độ phủ sóng di động hoặc Internet tới 100% thôn, bản.",
+            "Cùng lúc, làn sóng đầu tư các 'nhà máy AI' (AI Factory) và hạ tầng tính toán hiệu năng cao đang mở ra động lực mới cho kinh tế số Việt Nam, giúp doanh nghiệp nội địa triển khai tác vụ huấn luyện và suy luận AI ngay trong nước thay vì phụ thuộc hoàn toàn vào đám mây nước ngoài."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Người Quan Sát",
+              "url": "https://nguoiquansat.vn/dau-an-2026-viet-nam-tu-phat-trien-mo-hinh-ai-120-ty-tham-so-100-thon-ban-co-song-di-dong-hoac-ket-noi-internet-334754.html"
+            },
+            {
+              "name": "Báo Dân trí",
+              "url": "https://dantri.com.vn/kinh-doanh/nhung-nha-may-ai-mo-ra-co-hoi-moi-cho-kinh-te-so-viet-nam-20261223155547196.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "GitHub repos",
+      "title": "Công nghệ · GitHub repos",
+      "tags": [
+        "tech",
+        "github",
+        "ai"
+      ],
+      "intro": "5 kho mã nguồn mở mới ra mắt (19–22/12/2026) phục vụ hệ sinh thái AI agent, chưa từng điểm trong các số trước.",
+      "items": [
+        {
+          "headline": "PycKamil/skyfall — Tác nhân điều khiển macOS cục bộ (local-first) dùng Gemma và Apple Core AI (Swift, ★1.794)",
+          "meta": "GitHub · Tạo 19/12/2026",
+          "body": [
+            "Skyfall là computer-use agent chạy cục bộ ngay trên macOS, tận dụng mô hình Gemma kết hợp Apple Core AI để hiểu nội dung màn hình và đề xuất thao tác mà không phải gửi dữ liệu màn hình lên máy chủ đám mây.",
+            "Phù hợp với người dùng muốn thử nghiệm điều khiển máy tính bằng AI nhưng đặt nặng quyền riêng tư và độ trễ thấp."
+          ],
+          "tags": [
+            "tech",
+            "github",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "GitHub: PycKamil/skyfall",
+              "url": "https://github.com/PycKamil/skyfall"
+            }
+          ]
+        },
+        {
+          "headline": "thom-heinrich/piratecontextprotocol — Pirate Context Protocol (PCP): nối LLM với mọi công cụ chỉ qua một đường dẫn (Python, ★492)",
+          "meta": "GitHub · Tạo 20/12/2026",
+          "body": [
+            "PCP đề xuất cách tiếp cận tối giản để kết nối mô hình ngôn ngữ lớn với bất kỳ tài nguyên hay hệ thống nào bạn kiểm soát chỉ thông qua một đường dẫn (URL), không cần cài plugin hay bộ SDK cồng kềnh.",
+            "Một hướng thử nghiệm gọn nhẹ đáng chú ý bên cạnh hệ sinh thái MCP hiện nay."
+          ],
+          "tags": [
+            "tech",
+            "github",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "GitHub: thom-heinrich/piratecontextprotocol",
+              "url": "https://github.com/thom-heinrich/piratecontextprotocol"
+            }
+          ]
+        },
+        {
+          "headline": "zhu-j-faceonlive/Chotu-TTS — Bộ tổng hợp giọng nói streaming chỉ 1 MB, nhanh ~100× thời gian thực trên 1 nhân CPU (JavaScript, ★413)",
+          "meta": "GitHub · Tạo 20/12/2026",
+          "body": [
+            "Chotu-TTS là động cơ text-to-speech dạng streaming siêu gọn nhẹ (1 MB), chạy hoàn toàn ngoại tuyến với tốc độ gấp khoảng 100 lần thời gian thực chỉ trên một nhân CPU thông qua Python hoặc ngay trong trình duyệt nhờ ONNX và WebAssembly.",
+            "Rất hữu ích khi gắn đầu ra giọng nói tức thì cho các voice agent hoặc ứng dụng web không muốn tốn chi phí API giọng nói."
+          ],
+          "tags": [
+            "tech",
+            "github",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "GitHub: zhu-j-faceonlive/Chotu-TTS",
+              "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS"
+            }
+          ]
+        },
+        {
+          "headline": "Motionsites-AI/walk-in-skill — Agent Skill miễn phí cho Claude Code, Codex và Cursor để dựng website tương tác 3D (★219)",
+          "meta": "GitHub · Tạo 21/12/2026",
+          "body": [
+            "Kho cung cấp bộ skill mã nguồn mở kèm 6 mẫu website 3D tương tác kiểu 'bước vào không gian' dành riêng cho các coding agent phổ biến như Claude Code, Codex và Cursor.",
+            "Giúp lập trình viên nhanh chóng tạo trang giới thiệu sản phẩm hoặc triển lãm trực quan mà không phải tự viết tay toàn bộ khung đồ họa từ đầu."
+          ],
+          "tags": [
+            "tech",
+            "github",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "GitHub: Motionsites-AI/walk-in-skill",
+              "url": "https://github.com/Motionsites-AI/walk-in-skill"
+            }
+          ]
+        },
+        {
+          "headline": "TKY-27/gemini-web-bridge — Cổng cục bộ chuẩn OpenAI giúp dùng Gemini Web trong Codex CLI, OpenCode và Hermes (JavaScript, ★157)",
+          "meta": "GitHub · Tạo 21/12/2026",
+          "body": [
+            "Công cụ dựng một gateway cục bộ tương thích API OpenAI để kết nối trực tiếp phiên Gemini Web vào các giao diện dòng lệnh và khung chạy agent như Codex CLI, OpenCode, Pi, DeepSeek Harness và Hermes.",
+            "Tiện lợi cho lập trình viên muốn thử nghiệm hợp nhất nhiều công cụ dòng lệnh mà không phải đổi cấu trúc gọi API."
+          ],
+          "tags": [
+            "tech",
+            "github",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "GitHub: TKY-27/gemini-web-bridge",
+              "url": "https://github.com/TKY-27/gemini-web-bridge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "IT & công nghệ chung",
+      "title": "Công nghệ · IT & công nghệ chung",
+      "tags": [
+        "tech"
+      ],
+      "items": [
+        {
+          "headline": "CISA đặt hạn chót 25/12 vá lỗ hổng thoát sandbox trên ServiceNow AI Platform và zero-day Apple MobileBackup",
+          "meta": "An ninh mạng · CISA KEV · 23/12/2026",
+          "body": [
+            "Cơ quan An ninh mạng và Cơ sở hạ tầng Mỹ (CISA) chính thức đưa hai lỗ hổng đang bị khai thác ngoài thực tế vào danh mục KEV với thời hạn khắc phục khẩn cấp ngay ngày 25/12: lỗ hổng thoát môi trường cách ly (sandbox escape) trên ServiceNow AI Platform (CVE-2026-138442) và lỗ hổng zero-day Apple MobileBackup trên iOS/iPadOS (CVE-2026-145459).",
+            "Các tổ chức vận hành ServiceNow tự lưu trữ (self-hosted) và người dùng iPhone/iPad chưa cập nhật bản vá iOS mới nhất được khuyến cáo nâng cấp ngay trước kỳ nghỉ lễ."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "Toller Daily CVE Briefing",
+              "url": "https://www.toller.io/briefings/2026-12-23"
+            }
+          ]
+        },
+        {
+          "headline": "Grafana vá lỗ hổng nghiêm trọng ở SQL Expressions; AWS công bố lỗi thực thi mã trên Deep Java Library",
+          "meta": "An ninh mạng · DevOps & Cloud · 23/12/2026",
+          "body": [
+            "Cũng trong bản tin lỗ hổng ngày 23/12, Grafana đã phát hành bản vá cho lỗi nghiêm trọng trong tính năng SQL Expressions mà ngay cả người dùng chỉ có quyền xem (Viewer) cũng có thể chạm tới.",
+            "Ở mảng đám mây, Amazon Web Services (AWS) công bố lỗ hổng thực thi mã mức nghiêm trọng trong thư viện mã nguồn mở Deep Java Library (DJL), đòi hỏi các nhóm phát triển Java/ML rà soát và nâng cấp phiên bản phụ thuộc."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "Toller Daily CVE Briefing",
+              "url": "https://www.toller.io/briefings/2026-12-23"
+            }
+          ]
+        },
+        {
+          "headline": "Hạ tầng AI và trung tâm dữ liệu trở thành tiêu chí mới của các khu công nghiệp Việt Nam",
+          "meta": "Việt Nam · Hạ tầng số · 23/12/2026",
+          "body": [
+            "Các chủ đầu tư khu công nghiệp tại Việt Nam đang chuyển dịch từ mô hình cho thuê đất thuần túy sang tích hợp hạ tầng năng lượng ổn định, cáp quang dung lượng lớn và sẵn sàng kết nối trung tâm dữ liệu phục vụ ứng dụng AI trong sản xuất.",
+            "Giới chuyên gia nhận định khả năng đáp ứng hạ tầng tính toán và điện sạch sẽ sớm trở thành yếu tố quyết định khi thu hút các tập đoàn công nghệ cao và bán dẫn trong giai đoạn 2027–2030."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "Báo Xây dựng",
+              "url": "https://baoxaydung.vn/ha-tang-ai-thanh-tieu-chi-moi-cua-khu-cong-nghiep-192261223172344574.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "Khuyến mãi đặc biệt",
+      "title": "Công nghệ · Khuyến mãi đặc biệt",
+      "tags": [
+        "tech",
+        "ai"
+      ],
+      "items": [
+        {
+          "headline": "Munito AI mở gói Free tier 0 đồng: tới 4 triệu token/ngày mỗi mô hình chat, tương thích API OpenAI & Anthropic",
+          "meta": "Ưu đãi API miễn phí · Xác minh 23/12/2026",
+          "body": [
+            "Ưu đãi: Nền tảng suy luận mô hình mở châu Âu Munito AI cung cấp gói Free tier giá 0 USD với hạn mức miễn phí lên tới 4 triệu token/ngày cho mỗi mô hình chat thông thường và 1–2 triệu token/ngày cho các mô hình như DeepSeek V4.1 Flash, DeepSeek V4 Flash và GLM-5.3 Flash. API tương thích cả chuẩn OpenAI lẫn Anthropic nên có thể cắm trực tiếp vào các công cụ như Claude Code.",
+            "Đối tượng & điều kiện: Mọi lập trình viên tạo tài khoản mới và xác minh số điện thoại (không cần thẻ tín dụng). Hạn mức tính tổng input, cache read và output, tối đa 256.000 token/request và làm mới lúc 00:00 UTC mỗi ngày; riêng bản DeepSeek-V4.1-Flash-1017 Abliterated không có gói miễn phí.",
+            "Thời hạn & lưu ý rủi ro: Đây là gói miễn phí duy trì dài hạn (chưa rõ ngày kết thúc). Tuy nhiên lưu lượng Free tier chạy trên hạ tầng công suất dư (spare capacity) với độ ưu tiên thấp hơn tài khoản trả phí nên dễ gặp lỗi 429/503 vào giờ cao điểm — phù hợp nhất cho tác vụ chạy nền, thử nghiệm hoặc batch job. Đăng ký tại trang giá chính thức của Munito AI."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Munito AI Pricing (chính thức)",
+              "url": "https://docs.munito.ai/pricing"
+            },
+            {
+              "name": "LLM Price Index",
+              "url": "https://llmpriceindex.smelterlabs.ai/free-access/munito-free-tier/"
+            }
+          ]
+        },
+        {
+          "headline": "DeepInfra giảm 51% giá API DeepSeek-V4.1-Flash-1214, 38% GLM-5.3 & tài trợ ~50 tỷ token miễn phí qua DeepStart",
+          "meta": "Giảm giá API & Credit startup · Xác minh 23/12/2026",
+          "body": [
+            "Ưu đãi: DeepInfra hiện niêm yết mức giảm trực tiếp 51% cho DeepSeek-V4.1-Flash-1214 (còn 0,098 USD/1M input, 0,294 USD/1M output, 0,003 USD/1M cached; ngữ cảnh 1M token, hỗ trợ ZDR), giảm 38% cho GLM-5.3 (0,563 USD/1M input, 2,50 USD/1M output) và giảm 10% cho Xiaomi MiMo-V2.6-Pro. Song song, chương trình DeepStart tài trợ lượng credit tương đương khoảng 50 tỷ token suy luận miễn phí (tính theo giá DeepSeek V4 Flash).",
+            "Đối tượng & điều kiện: Mức giảm giá API áp dụng cho mọi tài khoản trả phí theo mức dùng trên DeepInfra. Riêng gói DeepStart chỉ dành cho startup AI thành lập dưới 2 năm và đã gọi vốn từ 250.000 USD đến 10 triệu USD; credit có thời hạn sử dụng 1 năm sau khi được duyệt hồ sơ.",
+            "Thời hạn & lưu ý: Đợt giảm giá API chưa công bố ngày kết thúc; chương trình DeepStart mở đăng ký trực tiếp trên trang chính thức DeepInfra (cần xét duyệt hồ sơ startup)."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "DeepInfra DeepStart (chính thức)",
+              "url": "https://deepinfra.com/deepstart"
+            },
+            {
+              "name": "that.promo",
+              "url": "https://that.promo/free-ai-api-credits"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Xây dựng",
+      "subtitle": "Phần mềm",
+      "title": "Xây dựng · Phần mềm",
+      "tags": [
+        "construction"
+      ],
+      "items": [
+        {
+          "headline": "AEC Pilot for Revit 2.0 mở rộng lên 170 tác vụ MCP cho Revit 2023–2027",
+          "meta": "Revit · AI & MCP · Cập nhật 22/12/2026",
+          "body": [
+            "Bản cập nhật ngày 22/12 của tiện ích AEC Pilot for Revit 2.0 trên Autodesk App Store mở rộng hỗ trợ đầy đủ các phiên bản Revit 2023–2027 với 24 công cụ năng suất và 170 tác vụ theo giao thức MCP.",
+            "Bản mới bổ sung nhóm thao tác cho cầu thang, mái, địa hình (topography), family, file liên kết, định vị dự án, đám mây điểm (point cloud) và kiểm tra mô hình/bản vẽ. Nhà phát triển nhấn mạnh các cơ chế kiểm soát như chạy cục bộ, tắt từng tác vụ riêng lẻ, chế độ chỉ đọc (read-only), giao dịch Revit có thể hoàn tác và bắt buộc người dùng duyệt mã C# sinh ra trước khi sửa mô hình — tuy nhiên các chuyên gia BIM lưu ý đây là mô tả từ hãng chứ chưa phải chứng chỉ bảo mật độc lập, nên cần thử nghiệm trên bản sao dự án trước."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "BIM Manager Academy",
+              "url": "https://www.bimmanageracademy.com/bim-news-archive/when-aec-ai-must-identify-the-right-object"
+            }
+          ]
+        },
+        {
+          "headline": "Octave ra mắt Asset Twin Generator trong Attune APM: dựng bản sao số tài sản từ hồ sơ bảo trì",
+          "meta": "Digital Twin · Vận hành công trình · 21–23/12/2026",
+          "body": [
+            "Phiên bản mới nhất của nền tảng Attune APM (Octave) bổ sung tính năng Asset Twin Generator, tự động đọc lịch sử hỏng hóc, kế hoạch bảo trì, tài liệu nhà sản xuất và thư viện Octave Asset Twin Library để phác thảo bản sao số tài sản kèm chiến lược vận hành.",
+            "Kỹ sư vẫn giữ vai trò phê duyệt trước khi đưa vào áp dụng thực tế. Hãng tuyên bố các thử nghiệm ban đầu rút thời gian dựng bản nháp xuống còn vài phút thay vì nhiều tuần làm thủ công, nhưng giới quản lý BIM khuyến nghị đội ngũ vận hành phải chuẩn hóa mã tài sản (asset ID), nguồn gốc tài liệu và liên kết chặt với hệ thống CDE/EAM trước khi tin cậy bản nháp AI."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "BIM Manager Academy",
+              "url": "https://www.bimmanageracademy.com/bim-news-archive/when-aec-ai-must-identify-the-right-object"
+            }
+          ]
+        },
+        {
+          "headline": "70 phút lập trình bằng AI để dựng trình xem BIM: bài học thực tế cho kỹ sư AEC",
+          "meta": "AEC Tech · AI Coding · 22/12/2026",
+          "body": [
+            "Kiến trúc sư kỳ cựu Aarni Heiskanen chia sẻ trên AEC Business kết quả tự dùng công cụ lập trình AI dựng một trình xem mô hình BIM tùy biến chỉ trong 70 phút, mở ra câu hỏi lớn về tương lai phần mềm xây dựng khi chuyên gia trong ngành có thể tự chế công cụ đúng nhu cầu riêng.",
+            "Tác giả nhận định AI coding giúp rút ngắn mạnh khoảng cách từ ý tưởng đến nguyên mẫu chạy được cho các bài toán chuyên biệt như xem hệ thống HVAC hoặc quản lý dữ liệu công trình, song năng lực chuyên môn AEC và quy trình kiểm chứng vẫn là yếu tố quyết định chất lượng sản phẩm."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "AEC Business",
+              "url": "https://aec-business.com/70-minutes-of-ai-coding-lessons-from-building-a-bim-viewer/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Bóng đá",
+      "subtitle": "",
+      "title": "Bóng đá",
+      "tags": [
+        "football"
+      ],
+      "items": [
+        {
+          "headline": "Ngoại hạng Anh: Aston Villa dù chơi thiếu người vẫn hạ Chelsea 2-0 ngay tại Stamford Bridge",
+          "meta": "Premier League · 23/12/2026",
+          "body": [
+            "Aston Villa của HLV Unai Emery giành chiến thắng ấn tượng 2-0 ngay trên sân Stamford Bridge của Chelsea (HLV Xabi Alonso) dù phải chơi thiếu người trong phần lớn hiệp hai. Cú đúp của Alysson mang về món quà Giáng sinh sớm cho đội bóng vùng Midlands.",
+            "Ba điểm trọn vẹn giúp Aston Villa nâng tổng điểm lên 25, áp sát top 4 khi chỉ còn kém đội xếp thứ tư Liverpool đúng 4 điểm và vượt qua chính Chelsea — đội tụt xuống vị trí thứ 10 với 2 điểm ít hơn."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "Reuters / Dawn",
+              "url": "https://www.dawn.com/news/2053090"
+            },
+            {
+              "name": "The Manila Times",
+              "url": "https://www.manilatimes.net/2026/12/23/sports/ten-man-villa-holds-firm-sinks-chelsea-in-epl/2496515"
+            }
+          ]
+        },
+        {
+          "headline": "Quả bóng vàng Việt Nam 2026: Nguyễn Đình Bắc dẫn đầu top 5 ứng viên; Thể Công - Viettel chìm sâu khủng hoảng",
+          "meta": "Bóng đá Việt Nam · V-League 2026/27 · 22–23/12/2026",
+          "body": [
+            "Danh sách 5 ứng viên cuối cùng cho danh hiệu Quả bóng vàng Việt Nam 2026 gồm Nguyễn Đình Bắc, Nguyễn Hoàng Đức, Patrik Lê Giang, Nguyễn Hai Long và Nguyễn Xuân Son. Với hiệu suất 27 bàn thắng cùng hai danh hiệu Vua phá lưới quốc tế trong năm 2026, Đình Bắc đang được đánh giá là gương mặt sáng giá nhất cho giải thưởng năm nay.",
+            "Tại V-League 2026/27, Thể Công - Viettel tiếp tục lún sâu vào khủng hoảng sau trận thua 0-1 trên sân Ninh Bình ở vòng 13, khi pha đá phạt của Trương Tiến Anh dẫn đến tình huống phản lưới nhà ở phút 80 của Triệu Việt Hưng."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "BongDa.com.vn",
+              "url": "https://bongda.com.vn/diem-tin-bong-da-viet-nam-2312-dinh-bac-rong-duong-gianh-qbv-2026-doan-van-hau-thoat-penalty-gay-tranh-cai-d859886.html"
+            },
+            {
+              "name": "Znews",
+              "url": "https://znews.vn/tuyen-thu-viet-nam-da-phan-luoi-a-quan-vleague-van-khung-hoang-post1705250.html"
+            }
+          ]
+        },
+        {
+          "headline": "Chuyển nhượng châu Âu trước kỳ nghỉ đông: Ethan Nwaneri có thể trở lại Arsenal, Zinchenko sang Antwerp",
+          "meta": "Châu Âu · Chuyển nhượng · 23/12/2026",
+          "body": [
+            "Thị trường chuyển nhượng châu Âu bắt đầu nóng lên trước thềm tháng 1/2027: tiền vệ trẻ Ethan Nwaneri được cho là có khả năng rời Borussia Dortmund để trở lại Arsenal, trong khi hậu vệ Oleksandr Zinchenko gia nhập Royal Antwerp (Bỉ) sau khi Ajax không gửi đề nghị.",
+            "Ở Serie A, AC Milan đang quan tâm tới tiền đạo Gianluca Scamacca trong bối cảnh Atalanta sẵn sàng lắng nghe đề nghị; còn tại Anh, Aston Villa kiên quyết không bán Johan Manzambi bất chấp sự theo đuổi từ Bayern Munich, Barcelona và PSG."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "TuFutbolero",
+              "url": "https://www.tufutbolero.com/en/news-archive/2026-12-23"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Chính trị",
+      "subtitle": "",
+      "title": "Chính trị",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Nga và Ukraine bắt đầu đợt ngừng bắn Giáng sinh 48 giờ sau loạt tập kích làm ít nhất 16–19 người thiệt mạng",
+          "meta": "Thế giới · Nga – Ukraine · 23–24/12/2026",
+          "body": [
+            "Đợt ngừng bắn Giáng sinh kéo dài 48 giờ giữa Nga và Ukraine đã chính thức bắt đầu lúc 23:00 ngày 23/12 giờ địa phương (04:00 sáng 24/12 giờ VN), ngay sau một ngày oanh kích dữ dội bằng tên lửa và UAV của Nga vào Kyiv, Zaporizhzhia và Dnipro khiến ít nhất 16–19 người thiệt mạng và nhiều người bị thương.",
+            "Thỏa thuận — được Tổng thống Mỹ Donald Trump hậu thuẫn qua các cuộc điện đàm riêng với hai bên — là đợt đầu tiên trong ba đợt ngừng bắn 48 giờ dịp lễ (gồm Giáng sinh, Tết Dương lịch và Giáng sinh Chính thống giáo 6–7/1). Bộ Quốc phòng cả Nga lẫn Ukraine đều cam kết tuân thủ nhưng cảnh báo sẽ đáp trả lập tức mọi hành vi vi phạm."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.com/news/articles/c9m228j70d4go"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
+            }
+          ]
+        },
+        {
+          "headline": "Ba tàu chở dầu bị UAV tấn công gần cảng Basra, Iraq phải tạm ngừng xuất khẩu dầu",
+          "meta": "Trung Đông · Năng lượng & An ninh · 23/12/2026",
+          "body": [
+            "Ba tàu chở dầu đã bị máy bay không người lái tấn công trong vòng 6 giờ ngày 23/12 tại vùng biển gần cảng dầu Basra ở miền Nam Iraq, khiến Baghdad không thể tiếp tục xuất khẩu dầu qua khu vực này trong ngày.",
+            "Hội đồng tỉnh Basra cho biết ủy ban điều tra do Thủ tướng Iraq Ali al-Zaidi thành lập xác nhận các cuộc tấn công không xuất phát từ lãnh thổ Iraq. Diễn biến này đẩy căng thẳng hàng hải vùng Vịnh lên nấc thang mới, kéo theo sự suy giảm của nhiều sàn chứng khoán vùng Vịnh và khiến Giám đốc IEA cảnh báo xung đột Mỹ – Iran đang làm thay đổi sâu sắc cấu trúc thị trường năng lượng toàn cầu."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/energy/us-iran-war-triggers-profound-shift-energy-markets-iea-chief-tells-ft-2026-12-23/"
+            }
+          ]
+        },
+        {
+          "headline": "Tổng Bí thư, Chủ tịch nước Tô Lâm chủ trì Phiên họp thứ hai Ban Chỉ đạo Trung ương về hoàn thiện thể chế và thực thi pháp luật",
+          "meta": "Việt Nam · Thể chế & Pháp luật · 23/12/2026",
+          "body": [
+            "Chiều 23/12, Tổng Bí thư, Chủ tịch nước Tô Lâm chủ trì Phiên họp thứ hai của Ban Chỉ đạo Trung ương về hoàn thiện thể chế và thực thi pháp luật nhằm rà soát tiến độ cải cách hệ thống pháp lý.",
+            "Tổng Bí thư, Chủ tịch nước nhấn mạnh yêu cầu xuyên suốt là gắn kết chặt chẽ giữa xây dựng pháp luật và tổ chức thi hành pháp luật, bảo đảm pháp luật phải thực sự đi trước, mở đường cho phát triển thay vì tạo thêm rào cản hành chính."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VietnamPlus",
+              "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-thu-hai-cua-ban-chi-dao-trung-uong-ve-hoan-thien-the-che-va-thuc-thi-phap-luat-post1156408.vnp"
+            },
+            {
+              "name": "VOV",
+              "url": "https://vov.vn/chinh-tri/tong-bi-thu-chu-tich-nuoc-gan-ket-chat-che-giua-xay-dung-va-thi-hanh-phap-luat-post1800614.vov"
+            }
+          ]
+        },
+        {
+          "headline": "Thủ tướng Lê Minh Hưng trao đổi với các ủy viên dự khuyết Trung ương Đảng về nâng cao năng lực điều hành của Chính phủ",
+          "meta": "Việt Nam · Chính phủ · 23/12/2026",
+          "body": [
+            "Sáng 23/12 tại Học viện Chính trị quốc gia Hồ Chí Minh, Thủ tướng Chính phủ Lê Minh Hưng đã truyền đạt và trao đổi chuyên đề 'Nâng cao năng lực điều hành của Chính phủ' với các ủy viên dự khuyết Ban Chấp hành Trung ương Đảng.",
+            "Nội dung tập trung vào bài học thực tiễn trong điều hành kinh tế vĩ mô, phân cấp phân quyền gắn với trách nhiệm giải trình và nâng cao hiệu quả phối hợp giữa trung ương với địa phương trong giai đoạn phát triển mới."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VietNamNet",
+              "url": "https://vietnamnet.vn/thu-tuong-truyen-dat-trao-doi-voi-cac-uy-vien-du-khuyet-trung-uong-dang-2587790.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Văn hoá",
+      "subtitle": "",
+      "title": "Văn hoá",
+      "tags": [
+        "culture"
+      ],
+      "items": [
+        {
+          "headline": "Hiệu ứng 'Dunesday' đưa doanh thu phòng vé Bắc Mỹ vượt mốc 10 tỷ USD lần đầu từ năm 2019",
+          "meta": "Điện ảnh · Phòng vé quốc tế · 23/12/2026",
+          "body": [
+            "Cú bắt tay trùng lịch phát hành ngày 18/12 giữa hai bom tấn 'Avengers: Doomsday' và 'Dune: Part Three' — được khán giả gọi vui là hiện tượng 'Dunesday' — đã mang về tổng cộng 465 triệu USD ngay cuối tuần mở màn, lập kỷ lục mở màn lớn nhất lịch sử rạp chiếu và đưa tổng doanh thu phòng vé Mỹ – Canada năm 2026 vượt mốc 10 tỷ USD lần đầu tiên kể từ trước đại dịch năm 2019.",
+            "Riêng 'Avengers: Doomsday' đã vượt mốc 1 tỷ USD toàn cầu sau ngày thứ Hai kỷ lục tại Mỹ, góp phần khép lại một năm bội thu của Hollywood bên cạnh các phim tỷ đô khác như 'Spider-Man: Brand New Day', 'The Odyssey' (Christopher Nolan) và 'Toy Story 5'."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o"
+            },
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/"
+            }
+          ]
+        },
+        {
+          "headline": "Văn hóa đại chúng 2026: Châu Á trở thành tâm điểm toàn cầu cùng làn sóng hoài niệm",
+          "meta": "Văn hóa · Tổng kết năm · 23/12/2026",
+          "body": [
+            "Nhìn lại năm 2026, giới quan sát văn hóa ghi nhận hai dòng chảy lớn định hình thị hiếu toàn cầu: sức ảnh hưởng ngày càng mạnh của văn hóa đại chúng châu Á và cảm hứng hoài niệm (nostalgia).",
+            "Sự tái xuất trên sân khấu quốc tế của các nhóm nhạc biểu tượng như BTS và BIGBANG, làn sóng 'Chinamaxxing' lan rộng trên mạng xã hội cùng sức hút từ các tác phẩm điện ảnh kinh điển được làm mới cho thấy bản đồ văn hóa thế giới đang dịch chuyển rõ nét theo hướng đa trung tâm."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "VietnamPlus",
+              "url": "https://www.vietnamplus.vn/the-gioi-nam-2026-van-hoa-chau-a-tao-suc-hut-toan-cau-post1156379.vnp"
+            },
+            {
+              "name": "Thể thao & Văn hóa",
+              "url": "https://thethaovanhoa.vn/2026-nam-cua-nhung-con-sot-van-hoa-20261223154135188.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Đời sống",
+      "subtitle": "",
+      "title": "Đời sống",
+      "tags": [
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Không khí lạnh mạnh tràn về đúng đêm Giáng sinh 24–25/12, vùng núi cao miền Bắc có nơi xuống dưới 5°C",
+          "meta": "Thời tiết · Việt Nam · 23–24/12/2026",
+          "body": [
+            "Theo Trung tâm Dự báo khí tượng thủy văn quốc gia, ngày 24/12 Bắc Bộ nhiều mây, trời rét với nhiệt độ cao nhất 18–21°C; riêng Hà Nội dao động 15–21°C, đêm Giáng sinh trời rét khô 16–19°C và ít khả năng mưa.",
+            "Từ đêm 24 sang sáng 25/12, một đợt không khí lạnh mạnh sẽ tràn xuống Đông Bắc Bộ rồi mở rộng khắp Bắc Bộ, Bắc Trung Bộ và Trung Trung Bộ, khiến nền nhiệt giảm sâu rõ rệt trong những ngày tiếp theo, vùng núi cao có nơi xuống dưới 5°C."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Báo Dân trí",
+              "url": "https://dantri.com.vn/thoi-tiet/khong-khi-lanh-manh-tran-ve-vao-dem-giang-sinh-20261223204922685.htm"
+            },
+            {
+              "name": "VietNamNet",
+              "url": "https://vietnamnet.vn/du-bao-thoi-tiet-24-12-2026-mien-bac-sap-don-khong-khi-lanh-manh-2582466.html"
+            }
+          ]
+        },
+        {
+          "headline": "Cảng hàng không Cà Mau sẵn sàng khai thác trở lại từ hôm nay 24/12 sau dự án nâng cấp gần 2.400 tỷ đồng",
+          "meta": "Giao thông · Hạ tầng · 22–24/12/2026",
+          "body": [
+            "Sau thời gian đóng cửa thi công mở rộng và nâng cấp đường cất hạ cánh cùng nhà ga với tổng mức đầu tư gần 2.400 tỷ đồng, Cảng hàng không Cà Mau dự kiến đón chuyến bay thương mại trở lại từ ngày 24/12/2026.",
+            "Việc đưa sân bay vào khai thác trở lại kịp cao điểm cuối năm và Tết 2027 sẽ nối lại đường bay trực tiếp kết nối Cà Mau với TP. Hồ Chí Minh và Hà Nội, rút ngắn đáng kể thời gian đi lại cho vùng cực Nam Tổ quốc."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Bnews / TTXVN",
+              "url": "https://bnews.vn/san-bay-ca-mau-san-sang-don-chuyen-bay-tro-lai-ngay-24-12/468251.html"
+            },
+            {
+              "name": "Báo Tin tức",
+              "url": "https://baotintuc.vn/san-bay-ca-mau-du-kien-khai-thac-tro-lai-tu-ngay-2412-post1410144.html"
+            }
+          ]
+        },
+        {
+          "headline": "Bộ Y tế yêu cầu truy xuất nguồn gốc thực phẩm vụ gần 200 người nghi ngộ độc bánh mì tại Hà Tĩnh",
+          "meta": "Y tế · An toàn thực phẩm · 23/12/2026",
+          "body": [
+            "Cục An toàn thực phẩm (Bộ Y tế) ngày 23/12 có văn bản yêu cầu ngành y tế tỉnh Hà Tĩnh khẩn trương truy xuất nguồn gốc nguyên liệu, lấy mẫu xét nghiệm và đình chỉ cơ sở vi phạm liên quan đến vụ nghi ngộ độc thực phẩm sau khi ăn bánh mì tại tiệm bánh mì Tứ Quý 2.",
+            "Tính đến báo cáo mới nhất, toàn tỉnh ghi nhận gần 200 người có triệu chứng nghi ngộ độc (196–197 trường hợp), trong đó 139 bệnh nhân điều trị tại Bệnh viện Đa khoa Hồng Lĩnh cơ sở 2 (xã Đức Thọ)."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Báo Dân trí",
+              "url": "https://dantri.com.vn/suc-khoe/bo-y-te-yeu-cau-truy-nguon-goc-thuc-pham-vu-nghi-ngo-doc-banh-mi-o-ha-tinh-20261223123056347.htm"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/yeu-cau-dieu-tra-vu-197-nguoi-nghi-ngo-doc-sau-an-banh-mi-tai-ha-tinh-18526122314420689.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Giá vàng SJC sáng 24/12 neo ổn định ở mức 134,5 triệu đồng/lượng",
+          "meta": "Thị trường · Tài chính cá nhân · 24/12/2026",
+          "body": [
+            "Bước vào ngày giao dịch 24/12, giá vàng miếng SJC tại Công ty SJC và Tập đoàn DOJI đồng loạt đi ngang ở mức 130,5 triệu đồng/lượng chiều mua vào và 134,5 triệu đồng/lượng chiều bán ra, duy trì biên độ chênh lệch mua – bán 4 triệu đồng/lượng.",
+            "Trên thị trường quốc tế, giá vàng giao ngay đứng quanh 3.593,8 USD/oz giữa lúc giới đầu tư theo dõi sát định hướng lãi suất của Cục Dự trữ Liên bang Mỹ (Fed) và diễn biến địa chính trị tại Trung Đông."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VOV",
+              "url": "https://vov.vn/thi-truong/gia-vang-hom-nay-2412-gia-vang-sjc-neo-o-muc-1345-trieu-dongluong-post1800497.vov"
+            },
+            {
+              "name": "Báo Quốc tế",
+              "url": "https://baoquocte.vn/gia-vang-hom-nay-24-12-2026-khong-bien-dong-fed-van-la-yeu-to-gay-ap-luc-se-quay-tro-lai-muc-cao-ky-luc-485029.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer_note": "Daily News · Tổng hợp & biên tập sáng 24/12/2026 (UTC+7). Mọi tin bài đều kiểm chứng từ nguồn công khai và đính kèm liên kết gốc."
+}
