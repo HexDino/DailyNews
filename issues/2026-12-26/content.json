@@ -1,0 +1,1114 @@
+{
+  "date": "2026-12-26",
+  "masthead": "Daily News",
+  "date_vn": "Thứ Bảy, 26 tháng 12, 2026",
+  "tagline": "Điểm tin sáng · Công nghệ, Xây dựng, Bóng đá, Chính trị, Văn hoá & Đời sống",
+  "cover": true,
+  "topics": [
+    "Công nghệ",
+    "Xây dựng",
+    "Bóng đá",
+    "Chính trị",
+    "Văn hoá",
+    "Đời sống"
+  ],
+  "highlights": [
+    "Ngừng bắn Giáng sinh 48 giờ Nga – Ukraine kết thúc lúc 4h01 sáng nay (giờ VN) không được gia hạn; khoảng một giờ sau, Nga phóng tên lửa đạn đạo vào Kyiv khiến hạ tầng thiết yếu bị ảnh hưởng.",
+    "Căng thẳng Mỹ – Iran tiếp tục nóng: UKMTO xác nhận một tàu chở dầu bị tập kích ngoài khơi Saudi Arabia, trong khi IRGC cảnh báo có thể nhắm vào hạ tầng AI của Mỹ nếu chiến sự tái bùng phát.",
+    "AI & Công nghệ: Ant Group mở mã nguồn Ling-3.3-flash (MIT, 560B/25B active); Google DeepMind công bố Gemini 4 dẫn đầu 10/12 bộ benchmark y khoa; Hải quan Hàn Quốc cảnh báo vụ hack nghi dùng AI lộ dữ liệu 860.000 hành khách.",
+    "Khuyến mãi AI mới: ZCode tặng 100 triệu token GLM-5.4 miễn phí mỗi tài khoản — đợt 2 mở nhận lúc 23h00 tối nay 26/12 (giờ VN), token hết hạn 8h00 sáng 28/12.",
+    "Việt Nam: Chính phủ ban hành Nghị quyết 51/2026/NQ-CP tạm dừng tạm hoãn xuất cảnh vì nợ thuế đến 30/6/2028; Quốc hội lên kế hoạch tổng kết Hiến pháp 2013 và nghiên cứu sửa đổi tổng thể trong năm 2027.",
+    "Thể thao & Đời sống: Ngoại hạng Anh vào guồng Boxing Day từ 19h30 tối nay; Nam Định vô địch lượt đi V-League; miền Bắc rét đậm, Hà Nội dự báo xuống dưới 10°C cuối tuần; giá vàng SJC đi ngang ở 135,5 triệu đồng/lượng."
+  ],
+  "followups": [
+    {
+      "title": "Chiến sự Nga – Ukraine: ngừng bắn Giáng sinh 48 giờ kết thúc, Nga phóng tên lửa vào Kyiv",
+      "update": "Lệnh ngừng bắn Giáng sinh 48 giờ chính thức hết hạn lúc 4h01 sáng 26/12 (giờ VN) sau khi Moscow từ chối gia hạn. Khoảng một giờ sau (5h05 giờ VN), nhiều tiếng nổ vang lên tại Kyiv trong đợt tập kích tên lửa đạn đạo của Nga; Thị trưởng Vitali Klitschko cho biết hạ tầng thiết yếu bị đánh trúng, gây mất điện và nước cục bộ, chưa có thống kê thương vong. Trong hai ngày ngừng bắn, hai bên cáo buộc nhau hàng nghìn vụ vi phạm bằng UAV và pháo kích.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-16",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+        }
+      ]
+    },
+    {
+      "title": "Xung đột Mỹ – Iran, eo biển Hormuz và vùng Vịnh",
+      "update": "Không ghi nhận thêm tuyên bố mới nào của Iran về tàu trúng thủy lôi sau con số 14 tàu trong 72 giờ (chưa được kiểm chứng độc lập, với số liệu vênh nhau giữa các nhánh quân đội Iran). Tuy nhiên, cơ quan hàng hải Anh UKMTO xác nhận một tàu chở dầu bị vật thể chưa rõ danh tính bắn trúng cách Al Jubail (Saudi Arabia) khoảng 66 hải lý về phía đông bắc ngày 25/12; đám cháy đã được khống chế và thủy thủ đoàn an toàn. Cùng ngày, người phát ngôn IRGC đe dọa sẽ nhắm vào hạ tầng AI của Mỹ nếu chiến sự tái bùng phát, còn nhóm vũ trang Kataib Hezbollah tại Iraq nhận trách nhiệm vụ UAV tấn công căn cứ Mỹ ở Kuwait.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-17-chieu",
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece"
+        }
+      ]
+    },
+    {
+      "title": "Cựu Thủ tướng Bangladesh Sheikh Hasina dời kế hoạch trở về nước sang sáng 28/12",
+      "update": "Ngày 25/12, đảng Awami League chính thức thông báo bà Sheikh Hasina (79 tuổi) sẽ trở về Bangladesh vào sáng thứ Hai 28/12 qua cửa khẩu đường bộ Benapole, thay cho khung thời gian 25–27/12 trước đó. Phía Bangladesh gọi đây là 'màn đánh lừa trắng trợn', khẳng định bà không có hộ chiếu hợp lệ và tuyên bố sẽ thi hành án tử hình vắng mặt, đồng thời triển khai khoảng 10.000 binh sĩ và lực lượng biên phòng tại Dhaka cùng các cửa khẩu.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-23",
+      "sources": [
+        {
+          "name": "CNN",
+          "url": "https://www.cnn.com/2026/12/25/asia/ousted-bangladesh-pm-sheikh-hasina-to-return-intl-latam"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece"
+        },
+        {
+          "name": "The Wire",
+          "url": "https://thewire.in/south-asia/awami-league-sets-december-28-for-hasina-return-dhaka-brands-it-deception"
+        }
+      ]
+    },
+    {
+      "title": "Đợt rét đậm miền Bắc và giá vàng sáng 26/12",
+      "update": "Ngày 26/12, miền Bắc duy trì rét đậm, vùng núi rét hại với nhiệt độ thấp nhất ở Hà Nội 11–13°C, vùng núi cao dưới 5°C có nguy cơ sương muối; dự báo ngày 27–28/12 Hà Nội có thể xuống dưới 10°C về đêm và sáng sớm. Trung Bộ từ Quảng Trị đến Đà Nẵng mưa vừa đến rất to, cục bộ trên 160 mm. Trên thị trường vàng sáng 26/12, giá vàng miếng SJC đi ngang ở mức 131,5–135,5 triệu đồng/lượng (mua vào – bán ra), vàng thế giới tạm lắng ở mức 3.637,8 USD/ounce sau kỳ nghỉ Giáng sinh.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-13",
+      "sources": [
+        {
+          "name": "VOV",
+          "url": "https://vov.gov.vn/thoi-tiet-ngay-2612-mien-bac-ret-dam-ret-hai-mien-trung-mua-lon-dtnew-1179760"
+        },
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/cuoi-tuan-ha-noi-ret-duoi-10-do-c-185261225185040098.htm"
+        },
+        {
+          "name": "Quân đội nhân dân",
+          "url": "https://www.qdnd.vn/kinh-te/tin-tuc/gia-vang-hom-nay-26-12-tam-lang-sau-ky-nghi-giang-sinh-1070705"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-26",
+      "time": "19:30",
+      "timezone": "giờ VN",
+      "title": "Ngoại hạng Anh vòng 17 Boxing Day (26–27/12), pháo hoa Say Hi 2027 TP.HCM & ZCode mở nhận đợt 2 lúc 23:00",
+      "topic": "Bóng đá",
+      "note": "19:30 Aston Villa – Leeds; 00:30 (27/12) Hull – Liverpool; 03:00 (27/12) Newcastle – Man City. TP.HCM bắn pháo hoa gần 10 phút tối 26/12; đêm bế mạc HOZO 2026; ZCode mở nhận đợt 2 gói 100M token GLM-5.4 lúc 23:00.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/lich-truc-tiep-vong-17-premier-league-man-united-dau-nottingham-man-city-gap-newcastle-100261225201053497.htm"
+        },
+        {
+          "name": "DigiAlps",
+          "url": "https://digialps.com/zcode-glm-5-4-token-gift/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "trong ngày",
+      "timezone": "CET",
+      "title": "Khai mạc Hội nghị an ninh mạng 40th Chaos Communication Congress (40C3)",
+      "topic": "Công nghệ",
+      "note": "Hội nghị thường niên của cộng đồng hacker và bảo mật châu Âu, diễn ra từ 27 đến 30/12.",
+      "sources": [
+        {
+          "name": "PromoClock",
+          "url": "https://promoclock.co/en/calendar/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "time": "08:00",
+      "timezone": "giờ VN",
+      "title": "Hết hạn token GLM-5.4 của ZCode (08:00), thông xe 17 km cầu cạn Vành đai 3 TP.HCM (09:00) & bà Hasina dự kiến về Bangladesh",
+      "topic": "Đời sống",
+      "note": "Gói 100 triệu token GLM-5.4 miễn phí của ZCode hết hạn lúc 08:00; 17 km cầu cạn Vành đai 3 TP.HCM mở xe lúc 09:00; đảng Awami League ấn định sáng 28/12 bà Hasina qua cửa khẩu Benapole.",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/17-km-cau-can-vanh-dai-3-san-sang-don-nhung-chuyen-xe-dau-tien-185261225163812151.htm"
+        },
+        {
+          "name": "CNN",
+          "url": "https://www.cnn.com/2026/12/25/asia/ousted-bangladesh-pm-sheikh-hasina-to-return-intl-latam"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Dự kiến đợt ngừng bắn 48 giờ dịp Năm mới Nga – Ukraine (30/12–1/1) & vòng 18 Ngoại hạng Anh (29–30/12)",
+      "topic": "Chính trị",
+      "note": "Đợt ngừng bắn thứ hai trong chuỗi ba đợt ngừng bắn dịp lễ theo ghi nhận của Kyiv Independent; vòng 18 Ngoại hạng Anh có trận Aston Villa – Liverpool lúc 03:15 ngày 31/12 (giờ VN).",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+        },
+        {
+          "name": "Pundit Feed",
+          "url": "https://punditfeed.com/sports-news/football/premier-league-festive-fixtures-2026-27-boxing-day-kick-off-times-tv/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Hạn chót ưu đãi 2 tháng Replit Pro miễn phí, giá giới thiệu Gemini 3.8 Flash & khởi công đường trên cao Nguyễn Hữu Thọ",
+      "topic": "Công nghệ",
+      "note": "Replit Holiday Promo đóng lúc 23:59 PST ngày 31/12; Google AI Studio kết thúc giá ưu đãi Gemini 3.8 Flash và gói sinh viên Google AI Pro/Plus.",
+      "sources": [
+        {
+          "name": "Replit",
+          "url": "https://replit.com/holiday-promo-2026"
+        },
+        {
+          "name": "PromoClock",
+          "url": "https://promoclock.co/en/calendar/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "00:00",
+      "timezone": "giờ VN",
+      "title": "Tết Dương lịch 2027: thuế VAT trở lại 10%, tăng lương tối thiểu vùng, Hà Nội mở rộng vùng phát thải thấp & miễn phí xe buýt, tàu điện (1–3/1)",
+      "topic": "Chính trị",
+      "note": "Cùng ngày: bà Catherine Pollard bắt đầu nhiệm kỳ Tổng thư ký LHQ lâm thời; Sybil kết thúc đợt miễn phí 30+ mô hình mở (00:00 ngày 2/1 giờ VN).",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/thue-vat-voi-nhieu-hang-hoa-dich-vu-tro-lai-muc-10-tu-dau-2027-5160306.html"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/ha-noi-mien-phi-xe-buyt-tau-dien-23-ngay-nam-2027-5160345.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "trong ngày",
+      "timezone": "PT",
+      "title": "Kết thúc dùng thử miễn phí OpenAI Skydive & đợt nhân đôi (2×) hạn mức Anthropic Holiday 2026",
+      "topic": "Công nghệ",
+      "note": "Hai chương trình ưu đãi AI lớn dịp cuối năm cùng khép lại trước thềm CES 2027.",
+      "sources": [
+        {
+          "name": "PromoClock",
+          "url": "https://promoclock.co/en/calendar/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "TP.HCM dự kiến khởi công cùng lúc 3 tuyến metro (1, 2, 6) & ngày truyền thông CES 2027",
+      "topic": "Đời sống",
+      "note": "Ba dự án gồm Metro số 1 (thành phố mới Bình Dương – Suối Tiên), Metro số 2 (Thủ Dầu Một – TP.HCM) và Metro số 6 giai đoạn 1 (Tân Sơn Nhất – Phú Hữu).",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/tphcm-du-kien-khoi-cong-cung-luc-3-tuyen-metro-vao-ngay-412027-185261225170317939.htm"
+        },
+        {
+          "name": "Freshcalendars",
+          "url": "https://freshcalendars.com/news/ces-2027-dates-keynotes-las-vegas/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "09:30",
+      "timezone": "giờ VN",
+      "title": "Khai mạc CES 2027 tại Las Vegas (6–9/1, keynote Waymo 09:30 giờ VN) & đợt ngừng bắn dịp Giáng sinh Chính thống giáo",
+      "topic": "Công nghệ",
+      "note": "Keynote State of the Industry diễn ra lúc 23:30 ngày 6/1 (giờ VN); đợt ngừng bắn lễ hội thứ ba giữa Nga và Ukraine dự kiến vào 5–7/1.",
+      "sources": [
+        {
+          "name": "Freshcalendars",
+          "url": "https://freshcalendars.com/news/ces-2027-dates-keynotes-las-vegas/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Khởi tranh lượt về (vòng 14) V-League 2026/27",
+      "topic": "Bóng đá",
+      "note": "Nam Định bước vào giai đoạn lượt về với vị trí nhất bảng sau khi khép lại lượt đi trước CAHN.",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-nam-dinh-vo-dich-luot-di-clb-cahn-ngam-ngui-top-2-hagl-thoat-day-185261225211647875.htm"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "topic": "Công nghệ",
+      "subtitle": "AI",
+      "title": "Công nghệ · AI",
+      "tags": [
+        "tech",
+        "ai"
+      ],
+      "items": [
+        {
+          "headline": "Ant Group mở mã nguồn Ling-3.3-flash theo giấy phép MIT: 560 tỷ tham số, 25 tỷ kích hoạt, ngữ cảnh 1 triệu token",
+          "meta": "Mô hình mã nguồn mở · inclusionAI · 25/12",
+          "body": [
+            "Nhóm inclusionAI thuộc Ant Group vừa phát hành trọng số mở cho Ling-3.3-flash theo giấy phép MIT (không kèm ngưỡng doanh thu). Đây là mô hình MoE đa phương thức gốc hỗ trợ văn bản, hình ảnh và video với cửa sổ ngữ cảnh 1 triệu token, kiến trúc hybrid-linear MoE gồm 560 tỷ tham số tổng (bảng kiến trúc ghi 564B) nhưng chỉ kích hoạt 25 tỷ tham số mỗi token — giữ nguyên quy mô vận hành của Ling-3.2-flash.",
+            "Theo số liệu tự công bố, Ling-3.3-flash đạt 41 điểm trên Artificial Analysis Intelligence Index v5.1.1 (tăng 11 điểm so với bản 3.2-flash), giảm 40% tỉ lệ ảo giác trên AA-Omniscience (từ 34,7% xuống 20,8%) và tăng mạnh ở Terminal-Bench-Science (39,0%) lẫn HLE Diamond (37,1). Tuy vậy, các điểm số này chưa được Artificial Analysis kiểm chứng độc lập, Ant Group chưa phát hành báo cáo kỹ thuật và model card thừa nhận nhóm đã chỉnh sửa 32/87 tác vụ SkillsBench cùng 28/108 tác vụ Toolathlon trước khi chấm điểm."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Hugging Face",
+              "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+            },
+            {
+              "name": "hol.org",
+              "url": "https://hol.org/blog/inclusionai-ling-3-3-flash"
+            },
+            {
+              "name": "i10X",
+              "url": "https://i10x.ai/news/ling-3-3-flash-open-weights-benchmarks-pricing-verbosity"
+            }
+          ]
+        },
+        {
+          "headline": "Google DeepMind công bố 'Capabilities of Gemini 4 in Medicine': dẫn đầu 10/12 bộ benchmark y khoa",
+          "meta": "Google DeepMind · AI Y tế",
+          "body": [
+            "Trong bài báo mới đăng trên arXiv (mã arXiv:2612.38225), Google DeepMind đánh giá dòng mô hình Gemini 4 trên 12 bộ benchmark y khoa với tổng cộng 11.359 tác vụ, đặt lên bàn cân cùng Claude Opus 5.5 và GPT-6 Astra.",
+            "Ở mức suy luận cao nhất, họ Gemini 4 dẫn đầu 10/12 bộ bài kiểm tra; trung bình macro không trọng số gọi tên Gemini Neon ở vị trí số 1 (67,0%) và Gemini Helium xếp thứ hai (65,1%). Ở hai bộ còn lại, GPT-6 Astra dẫn đầu HealthBench Professional (64,8%) và AMIE Multimodal (94,7%)."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "arXiv",
+              "url": "https://arxiv.org/html/2612.38225"
+            },
+            {
+              "name": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/google-gemini-4-medical-benchmarks-claude-gpt-6/"
+            },
+            {
+              "name": "MLQ.ai",
+              "url": "https://mlq.ai/news/google-gemini-4-leads-10-of-12-medical-benchmarks-at-up-to-61x-lower-cost/"
+            }
+          ]
+        },
+        {
+          "headline": "Google mở Gemini Helium for cyber cho các nhóm phòng thủ Fairwind: vá lỗ hổng sát Neon với chi phí giảm một nửa",
+          "meta": "Google · An ninh mạng AI",
+          "body": [
+            "Google bắt đầu cấp quyền truy cập API cho phiên bản chuyên biệt an ninh mạng Gemini Helium for cyber đối với các tài khoản phòng thủ đã được thẩm định trong chương trình Fairwind (tích hợp qua CodeMender và Wiz Red Agent được ghi chú sắp ra mắt).",
+            "Theo kết quả do Google công bố, Helium for cyber đạt 70,5% trên bộ chuẩn vá lỗ hổng CWE-bench v2 — gần như ngang bằng mức 70,7% của mô hình lớn hơn là Gemini Neon for cyber, nhưng chi phí vận hành chỉ bằng khoảng một nửa, giúp các đội ngũ bảo mật dễ triển khai rà soát ở quy mô rộng hơn."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Google DeepMind",
+              "url": "https://deepmind.google/fairwind-program/"
+            },
+            {
+              "name": "Google Blog",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/fairwind-program/"
+            },
+            {
+              "name": "i10X",
+              "url": "https://i10x.ai/news/google-gemini-helium-for-cyber-fairwind-benchmarks-pricing"
+            }
+          ]
+        },
+        {
+          "headline": "Codex bị phản ánh từ chối viết file MIDI chỉnh sửa được sau bản cập nhật Sound; người dùng báo đã chạy lại",
+          "meta": "OpenAI · Codex CLI · 25/12",
+          "body": [
+            "Ngay sau khi OpenAI ra mắt tính năng Sound (tạo bản thu âm stereo nhiều lớp từ prompt) trên ChatGPT và Codex ngày 24/12, nhiều lập trình viên phát hiện Codex (codex-cli 0.179.0 chạy mô hình Astra-6.3) đột ngột từ chối viết trực tiếp file MIDI, ký âm hoặc mã tạo nhạc chỉnh sửa được — làm dấy lên tranh luận trên GitHub issue openai/codex#70477.",
+            "Từ chiều 25/12 (giờ VN), nhiều người dùng trong thread xác nhận tính năng sáng tác MIDI nhiều track bằng code đã hoạt động trở lại bình thường, dù issue vẫn mở và OpenAI chưa đăng giải thích chính thức."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "GitHub (openai/codex)",
+              "url": "https://github.com/openai/codex/issues/70477"
+            },
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/"
+            }
+          ]
+        },
+        {
+          "headline": "Baidu ra mắt trợ lý công việc chủ động Xiaoda, nền tảng agent doanh nghiệp Dazi vượt mốc 7.000 công ty",
+          "meta": "AI Agents · Trung Quốc · 25/12",
+          "body": [
+            "Tại hội nghị AI agent ở Thượng Hải, Baidu trình làng Xiaoda — trợ lý công việc theo hướng chủ động, có thể tự theo dõi tiến độ, thúc đẩy nhiều đầu việc song song và giám sát biến động nghiệp vụ 24/7; hãng đã mở đăng ký beta bản desktop.",
+            "Cùng dịp này, Baidu công bố nền tảng agent doanh nghiệp Baidu Dazi hiện phục vụ hơn 7.000 công ty trên hơn 70 kịch bản theo ngành, đồng thời tung ra bản tích hợp trực tiếp giữa Dazi và công cụ tạo ứng dụng không cần mã Miaoda."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "TechNode",
+              "url": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/"
+            },
+            {
+              "name": "AIBase",
+              "url": "https://news.aibase.com/news/33088"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "GitHub repos",
+      "title": "Công nghệ · GitHub repos",
+      "tags": [
+        "tech",
+        "ai",
+        "github"
+      ],
+      "intro": "Năm kho mã nguồn đáng chú ý cho hệ sinh thái AI agent cập nhật đến sáng 26/12 (không trùng các repo đã điểm ở số trước).",
+      "items": [
+        {
+          "headline": "NVlabs/nanolize — Thêm nano-code2video: harness giúp coding agent dựng và render cảnh 3D Blender chỉnh sửa được từ code (Python, ★3.023)",
+          "meta": "Python · Apache-2.0 · 220 fork · Push mới nhất 26/12",
+          "body": [
+            "Nvidia vừa bổ sung research preview v0.1.0 của nano-code2video vào kho nanolize: bộ skill và harness để các coding agent tự viết mã dựng hình, đặt ánh sáng và render cảnh 3D có thể chỉnh sửa trực tiếp trong Blender.",
+            "Bản demo tiêu biểu là đoạn phim đua xe rally dài 40 giây ở độ phân giải 4K (960 khung hình, 24 fps), được dàn 515 agent thực hiện trong 33 giờ với 6,28 tỷ token (chi phí 4.518,60 USD) — cho thấy giới hạn lẫn tiềm năng của quy trình đồ họa 3D điều khiển bằng agent."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/NVlabs/nanolize"
+            },
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
+            }
+          ]
+        },
+        {
+          "headline": "google-gemini/demolab — Thư viện agent skill, prompt và script dựng demo sáng tạo, frontend của nhóm Gemini (JavaScript, ★10.155)",
+          "meta": "JavaScript · Apache-2.0 · 635 fork · Cập nhật 24/12",
+          "body": [
+            "Kho chính thức từ nhóm Gemini tập hợp các agent skill, prompt mẫu và script thực thi dùng để dựng và tái tạo các bản demo tương tác, giao diện frontend và thử nghiệm sáng tạo bằng mô hình Gemini — rất tiện tham khảo cách viết skill gọn gàng cho agent."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/google-gemini/demolab"
+            }
+          ]
+        },
+        {
+          "headline": "adaptyteam/paywall-expert — Agent skill cho Claude Code tối ưu paywall, giá thuê bao và phân tích doanh thu app (Python, ★1.200)",
+          "meta": "Python · MIT · 71 fork · Tạo 24/12",
+          "body": [
+            "Chỉ sau hai ngày phát hành, paywall-expert đã vượt mốc 1.200 sao. Bộ skill dành cho Claude Code này hỗ trợ đội ngũ làm ứng dụng thuê bao phân tích chỉ số doanh thu và ra quyết định thử nghiệm paywall (nên phát hành, giữ nguyên hay hoàn tác) ngay trong luồng làm việc với agent."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/adaptyteam/paywall-expert"
+            }
+          ]
+        },
+        {
+          "headline": "pingdotgg/t3os — Hệ điều hành headless dựa trên Ubuntu 26.04 thiết kế riêng cho máy chạy AI agent (Python, ★599)",
+          "meta": "Python · MIT · 39 fork · Push mới nhất 26/12",
+          "body": [
+            "Được định vị là 'An OS for your agents', t3os đóng gói một bản hệ điều hành không giao diện (headless) trên nền Ubuntu 26.04 tối ưu cho máy chủ hoặc VM chuyên nuôi AI agent chạy tự chủ. Dự án đang ở giai đoạn early alpha nhưng được cộng đồng phát triển cập nhật liên tục."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/pingdotgg/t3os"
+            }
+          ]
+        },
+        {
+          "headline": "Pranjal2041/FlashCUA — Tác nhân computer-use thời gian thực của Carnegie Mellon dùng VLM mở, ~100 ms mỗi bước (Python, ★373)",
+          "meta": "Python · Apache-2.0 · 27 fork · Đại học Carnegie Mellon",
+          "body": [
+            "Nhóm nghiên cứu tại Đại học Carnegie Mellon công bố FlashCUA cho phép điều khiển giao diện máy tính gần như thời gian thực bằng mô hình thị giác–ngôn ngữ (VLM) mã nguồn mở. Chạy Qwen4-35B-A3B trên một GPU B300, FlashCUA chỉ tốn khoảng 100 ms mỗi bước — nhanh gấp đôi OpenAI Skydive; ở bài kiểm tra Aim Trainer, độ trễ trung bình đạt 219 ms mỗi mục tiêu so với 504 ms của Skydive."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/Pranjal2041/FlashCUA"
+            },
+            {
+              "name": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/carnegie-mellon-flashcua-openai-skydive/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "IT & công nghệ chung",
+      "title": "Công nghệ · IT & công nghệ chung",
+      "tags": [
+        "tech"
+      ],
+      "items": [
+        {
+          "headline": "Hải quan Hàn Quốc cảnh báo vụ tấn công bị nghi dùng AI có thể làm lộ dữ liệu khoảng 860.000 hành khách",
+          "meta": "An ninh mạng · Hàn Quốc · 25/12",
+          "body": [
+            "Cơ quan Hải quan Hàn Quốc ngày 25/12 thông báo hệ thống khai báo hải quan trực tuyến dành cho hành khách đã bị xâm nhập trong một cuộc tấn công bị nghi có sự hỗ trợ của AI. Dữ liệu có nguy cơ bị lộ gồm họ tên, ngày sinh và một phần số hộ chiếu của khoảng 860.000 người.",
+            "Cơ quan chức năng đang phối hợp điều tra phạm vi rò rỉ và rà soát lỗ hổng, giữa lúc nhiều cơ quan an ninh mạng cảnh báo các tác nhân AI đang giúp tin tặc tự động hóa dò quét và khai thác cổng dịch vụ công nhanh hơn."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/"
+            },
+            {
+              "name": "Yonhap",
+              "url": "https://en.yna.co.kr/view/AEN20261225002551320"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
+            }
+          ]
+        },
+        {
+          "headline": "Coinbase xác nhận tiền công ty bị rút qua lỗi nền tảng; báo cáo ước tính gần 80 triệu USD nhưng tài sản khách hàng an toàn",
+          "meta": "Bảo mật · Tiền mã hóa · 25/12",
+          "body": [
+            "Coinbase xác nhận một phần tiền của chính công ty đã bị rút trái phép do lỗi kỹ thuật trên nền tảng. Các báo cáo theo dõi on-chain ước tính thiệt hại khoảng 80 triệu USD — chủ yếu là USDC sau đó được quy đổi sang gần 38.000 ETH và 18,7 triệu DAI — song Coinbase không xác nhận con số này và chỉ mô tả là 'một khoản tiền mặt doanh nghiệp nhỏ'.",
+            "Sàn giao dịch khẳng định không có hành vi xâm nhập hệ thống hay tài khoản người dùng, lỗ hổng đã được vá xong và toàn bộ tài sản của khách hàng không bị ảnh hưởng."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "crypto.news",
+              "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/"
+            },
+            {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=51049880"
+            }
+          ]
+        },
+        {
+          "headline": "Pháp tạm dừng thanh toán phạt trực tuyến trên Amendes.gouv.fr sau sự cố xâm nhập, lộ kho dữ liệu 6,31 GB",
+          "meta": "An ninh mạng · Pháp",
+          "body": [
+            "Sau khi cơ quan an ninh mạng quốc gia Pháp (ANSSI) xác nhận sự cố xâm nhập, hệ thống nộp phạt giao thông trực tuyến Amendes.gouv.fr đã phải tạm dừng thanh toán từ 24/12. Một kho dữ liệu dung lượng 6,31 GB bị tung lên mạng, chứa 2.731.067 mã biên lai phạt và 1.126.119 bản ghi có một phần số thẻ ngân hàng kéo dài từ tháng 3/2005 đến 19/12/2026.",
+            "Bộ Nội vụ Pháp cho rằng dữ liệu xuất phát từ hệ thống của đối tác xử lý thanh toán cho cơ quan ANTAI chứ không phải hạ tầng lõi của ANTAI và không ảnh hưởng dữ liệu cá nhân — nhận định đang gây tranh cãi vì mâu thuẫn với nội dung kho dữ liệu rò rỉ."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "hol.org",
+              "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended"
+            },
+            {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=51048999"
+            }
+          ]
+        },
+        {
+          "headline": "Ruby 4.1.0 phát hành đúng dịp Giáng sinh: ZJIT sẵn sàng cho production, giảm 16% RAM và hỗ trợ mật mã hậu lượng tử",
+          "meta": "Ngôn ngữ lập trình · 25/12",
+          "body": [
+            "Theo truyền thống phát hành ngày 25/12 hằng năm, Ruby 4.1.0 chính thức ra mắt với trình biên dịch ZJIT nhanh hơn và đạt mức sẵn sàng cho môi trường production. Mức tiêu thụ bộ nhớ cũng được tối ưu rõ rệt: bài đo railsbench chỉ còn dùng 96 MB RAM, giảm 16% so với Ruby 4.0.",
+            "Bản phát hành mới bổ sung hỗ trợ mật mã hậu lượng tử trong OpenSSL và RubyGems (ký gói gem bằng ML-DSA), cơ chế dọn rác (GC) chạy độc lập cho từng Ractor, đồng thời đưa YJIT cùng gói binary chính thức lên Windows."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "Ruby-Lang",
+              "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/"
+            },
+            {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=51049178"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "Khuyến mãi đặc biệt",
+      "title": "Công nghệ · Khuyến mãi đặc biệt",
+      "tags": [
+        "tech",
+        "ai"
+      ],
+      "items": [
+        {
+          "headline": "ZCode tặng 100 triệu token GLM-5.4 miễn phí mỗi tài khoản — đợt 2 mở nhận lúc 23:00 tối nay 26/12 (giờ VN)",
+          "meta": "Ưu đãi AI · Hết hạn token 08:00 ngày 28/12 (giờ VN)",
+          "body": [
+            "Ưu đãi & đối tượng: ZCode phát tặng miễn phí 100 triệu token mô hình GLM-5.4 cho mỗi tài khoản người dùng đăng nhập bằng tài khoản Z.ai trên ứng dụng ZCode chính thức (gói Start Plan).",
+            "Điều kiện, cách nhận & thời hạn: Đợt 1 đã mở tối 25/12; đợt 2 mở lúc 23:00 tối nay 26/12 (giờ VN, tức 16:00 UTC). Mở ứng dụng ZCode chính thức, đăng nhập tài khoản Z.ai và nhận qua cửa sổ pop-up tự động. Số lượng có hạn theo cơ chế ai đến trước được trước, mỗi tài khoản và mỗi thiết bị chỉ nhận tối đa một lần tính chung cả hai đợt.",
+            "Lưu ý rủi ro & giới hạn: Toàn bộ 100 triệu token sẽ hết hạn rất nhanh vào lúc 08:00 sáng thứ Hai 28/12 (giờ VN, tức 01:00 UTC), và chỉ dùng được bên trong ứng dụng ZCode chính thức (không tách ra dùng qua API bên ngoài)."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "DigiAlps",
+              "url": "https://digialps.com/zcode-glm-5-4-token-gift/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Xây dựng",
+      "subtitle": "BIM & openBIM",
+      "title": "Xây dựng · BIM & openBIM",
+      "tags": [
+        "construction"
+      ],
+      "items": [
+        {
+          "headline": "Bộ Nhà ở và Xây dựng Trung Quốc đưa mở rộng ứng dụng BIM và tiêu chuẩn xây dựng thông minh vào trọng tâm năm 2027",
+          "meta": "Chính sách BIM · 25/12",
+          "body": [
+            "Tại hội nghị toàn quốc ngành nhà ở và xây dựng ở Bắc Kinh (23–24/12), Bộ Nhà ở và Phát triển đô thị – nông thôn Trung Quốc (MOHURD) xác định mở rộng chiều sâu ứng dụng BIM là một trong các ưu tiên trọng tâm của năm 2027, song hành với hoàn thiện hệ tiêu chuẩn xây dựng thông minh, quản lý vòng đời công trình và số hóa hồ sơ giám sát an toàn.",
+            "Bản tin chuyên ngành lưu ý đây là định hướng chính sách cấp bộ cho kế hoạch 2027, chưa phải một quy định bắt buộc áp dụng BIM mới ngay lập tức; trong khi đó, ở mảng mã nguồn mở IfcOpenShell/Bonsai không có bản phát hành hay commit mới kể từ bản unstable ngày 22/12."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "BIM Manager Academy",
+              "url": "https://www.bimmanageracademy.com/bim-news-archive/when-a-building-needs-one-identity-across-systems"
+            },
+            {
+              "name": "IfcOpenShell GitHub",
+              "url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/tag/bonsai-0.9.1-alpha2612220841"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Xây dựng",
+      "subtitle": "Thảo luận cộng đồng",
+      "title": "Xây dựng · Thảo luận cộng đồng",
+      "tags": [
+        "construction"
+      ],
+      "items": [
+        {
+          "headline": "Cộng đồng OSArch thảo luận về tương lai Bonsai / IfcOpenShell trong kỷ nguyên AI agent",
+          "meta": "OSArch Forum · Thread #3937 · Cập nhật 25/12",
+          "body": [
+            "Chủ đề 'Bonsai / IfcOpenShell in an agent world' trên diễn đàn OSArch (do brunopostle khởi xướng) tiếp tục thu hút các trao đổi chuyên sâu trong ngày 25/12 giữa các nhà phát triển nòng cốt gồm Moult, Massimo và carlopav về cách các công cụ openBIM nên thích ứng khi AI agent ngày càng tham gia sâu vào quy trình đọc, sửa và tạo mô hình IFC.",
+            "Trong phản hồi mới nhất, Moult — tác giả chính của Bonsai (BlenderBIM) — giải thích nhịp phát triển giao diện Bonsai chậm lại gần đây không phải do dự án chững lại, mà vì anh đang dồn trọng tâm củng cố phần lõi IfcOpenShell để nền tảng vững hơn cho cả người dùng lẫn tác nhân tự động."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "OSArch Forum",
+              "url": "https://community.osarch.org/thread/3937"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Bóng đá",
+      "title": "Bóng đá",
+      "tags": [
+        "football"
+      ],
+      "items": [
+        {
+          "headline": "Ngoại hạng Anh vòng Boxing Day (26–27/12): Arsenal vững ngôi đầu, Man Utd lần đầu đón Giáng sinh ở đáy bảng sau 90 năm",
+          "meta": "Ngoại hạng Anh · Vòng 17 · Giờ VN",
+          "body": [
+            "Vòng 17 Ngoại hạng Anh dịp Boxing Day khởi tranh tối nay 26/12 với 7 trận đấu: Aston Villa gặp Leeds (19h30), loạt trận 22h00 gồm Tottenham – Bournemouth, Everton – Sunderland, Fulham – Brighton, Ipswich – Brentford; rạng sáng 27/12 là Hull City – Liverpool (00h30) và đại chiến Newcastle – Man City (03h00). Ngày 27/12 có Coventry – Chelsea (21h00), Man Utd – Nottingham Forest (23h30) và Crystal Palace – Arsenal (02h00 rạng sáng 28/12).",
+            "Arsenal đang dẫn đầu bảng với 37 điểm, hơn Man City 6 điểm, dù Bukayo Saka phải vắng mặt vì chấn thương cơ tứ đầu. Đáng chú ý nhất là Man Utd: chỉ có 11 điểm và xếp chót bảng lần đầu tiên dịp Giáng sinh kể từ năm 1936, sau khi HLV Mauricio Pochettino thua 5/6 trận giải VĐQG; lực lượng của 'Quỷ đỏ' tiếp tục sứt mẻ khi Sesko, Yoro, Baleba, Ugarte vắng mặt còn De Ligt, Martinez, Mbeumo bỏ ngỏ khả năng ra sân."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/lich-truc-tiep-vong-17-premier-league-man-united-dau-nottingham-man-city-gap-newcastle-100261225201053497.htm"
+            },
+            {
+              "name": "PinkNews",
+              "url": "https://www.thepinknews.com/2026/12/25/boxing-day-football-2026-all-seven-premier-league-fixtures-kick-off-times-and-tv-channels/"
+            },
+            {
+              "name": "Sports Mole",
+              "url": "https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html"
+            }
+          ]
+        },
+        {
+          "headline": "V-League 2026/27: Nam Định vô địch lượt đi dù CAHN thắng đậm Bắc Ninh 5-2; HLV Polking tiến cử Đình Bắc cho Quả bóng vàng",
+          "meta": "Bóng đá Việt Nam · 25/12",
+          "body": [
+            "Ở trận đấu bù vòng 8 V-League tối 25/12, Công an Hà Nội (CAHN) thắng đậm Bắc Ninh 5-2 với màn tỏa sáng của Nguyễn Đình Bắc (lập cú đúp và 1 kiến tạo). Dù vậy, bàn thua ở phút 68 khiến CAHN đánh rơi lợi thế chỉ số phụ và ngậm ngùi xếp nhì bảng, trao danh hiệu vô địch lượt đi cho Nam Định trước khi lượt về (vòng 14) trở lại từ ngày 8/1/2027.",
+            "Sau trận, HLV Alexandre Polking khẳng định Đình Bắc là 'người xứng đáng nhất' cho Quả bóng vàng Việt Nam 2026 (dự kiến trao vào tháng 2/2027 tại TP.HCM), nhắc lại hiệu suất khoảng 30 bàn trong năm 2026 cùng 4 bàn, 5 kiến tạo sau 9 trận V-League."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-nam-dinh-vo-dich-luot-di-clb-cahn-ngam-ngui-top-2-hagl-thoat-day-185261225211647875.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/hlv-polking-dinh-bac-la-nguoi-xung-dang-gianh-qua-bong-vang-nhat-100261225220931518.htm"
+            }
+          ]
+        },
+        {
+          "headline": "FIFA gỡ án cấm đăng ký cầu thủ cho Công an Hà Nội; sân Mỹ Đình đổi tên thành Sân vận động Thể Công Viettel",
+          "meta": "Bóng đá Việt Nam · 25/12",
+          "body": [
+            "FIFA đã xác nhận dỡ bỏ lệnh cấm đăng ký cầu thủ mới trong ba kỳ chuyển nhượng đối với CLB Công an Hà Nội sau khi đội bóng hoàn tất khoản thanh toán cho cựu ngoại binh người Brazil Andrey Ramos. HLV Polking đang tìm bổ sung trung vệ và cựu đội trưởng tuyển Việt Nam Quế Ngọc Hải là một trong các phương án được cân nhắc.",
+            "Ở một diễn biến đáng chú ý khác, sau khi hoàn tất bàn giao về Bộ Quốc phòng hôm 15/12, Sân vận động quốc gia Mỹ Đình sẽ mang tên mới là Sân vận động Thể Công Viettel, còn toàn bộ khu liên hợp trở thành Khu liên hợp Thể thao Quân đội."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/fifa-go-an-phat-cho-cong-an-ha-noi-5160155.html"
+            },
+            {
+              "name": "Dân trí",
+              "url": "https://dantri.com.vn/the-thao/san-van-dong-my-dinh-doi-ten-thanh-san-the-cong-viettel-20261225223041702.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Chuyển nhượng châu Âu trước tháng 1: Man Utd nhắm Balogun và Mateta, HLV De Zerbi hối thúc Tottenham chi tiêu",
+          "meta": "Chuyển nhượng · Ngoại hạng Anh · 25–26/12",
+          "body": [
+            "Trước khi phiên chợ đông mở cửa, Sky Sports cho biết Man Utd đang cân nhắc thương vụ chiêu mộ tiền đạo Folarin Balogun, trong khi chân sút Jean-Philippe Mateta của Crystal Palace cũng được cho là 'rất cởi mở' với khả năng cập bến Old Trafford để tăng hỏa lực cho hàng công đang bết bát.",
+            "Tại London, HLV Roberto De Zerbi thẳng thắn tuyên bố Tottenham buộc phải chi tiền trong tháng 1 nếu muốn giữ nhịp cạnh tranh ở giai đoạn lượt về Ngoại hạng Anh."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "Sky Sports",
+              "url": "https://www.skysports.com/football/news/12040/13627396/man-utd-want-to-reunite-mauricio-pochettino-a"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Chính trị",
+      "title": "Chính trị",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Ngừng bắn Giáng sinh 48 giờ vừa hết hạn, Nga phóng tên lửa đạn đạo vào Kyiv; Phần Lan nghi vật thể bắn hạ là Kh-101",
+          "meta": "Quốc tế · Nga – Ukraine · 26/12",
+          "body": [
+            "Chỉ khoảng một giờ sau khi lệnh ngừng bắn Giáng sinh 48 giờ kết thúc lúc 4h01 sáng nay (giờ VN) mà không được Moscow gia hạn, Nga đã phóng tên lửa đạn đạo nhắm vào Kyiv lúc 5h05 (giờ VN). Thị trưởng Vitali Klitschko xác nhận hạ tầng thiết yếu bị đánh trúng, gây mất điện và nước ở một số khu vực. Trước đó trong hai ngày ngừng bắn, quy mô không kích lớn giảm rõ rệt nhưng hai bên vẫn ghi nhận thương vong và tố nhau hàng nghìn vụ vi phạm.",
+            "Cùng lúc, giới chức Phần Lan cho biết vật thể bay mà nước này bắn hạ ngày 23/12 nhiều khả năng là một tên lửa hành trình Kh-101 mang đầu đạn của Nga. Tổng thư ký NATO Mark Rutte tuyên bố liên minh sẽ tiếp tục tăng cường phòng thủ sườn đông."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Kyiv Independent",
+              "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+            }
+          ]
+        },
+        {
+          "headline": "Căng thẳng Mỹ – Iran: UKMTO xác nhận tàu dầu bị tập kích ngoài khơi Saudi Arabia, IRGC dọa nhắm hạ tầng AI của Mỹ",
+          "meta": "Trung Đông · Eo biển Hormuz · 25–26/12",
+          "body": [
+            "Cơ quan điều phối thương mại hàng hải Anh (UKMTO) xác nhận một tàu chở dầu bị vật thể chưa xác định bắn trúng ngày 25/12 cách Al Jubail (Saudi Arabia) khoảng 66 hải lý về phía đông bắc; hỏa hoạn được dập tắt và thủy thủ đoàn an toàn. Trong khi đó, các nhánh quân đội Iran vẫn đưa ra số liệu vênh nhau quanh tuyên bố tới 14 tàu chở dầu trúng thủy lôi gần Hormuz, còn Washington bác bỏ là thông tin sai sự thật.",
+            "Người phát ngôn Vệ binh Cách mạng Hồi giáo Iran (IRGC) Hossein Mohebbi cảnh báo Tehran đã chọn sẵn các mục tiêu chiến lược — bao gồm hạ tầng AI của Mỹ — nếu chiến sự tái diễn; Bộ Ngoại giao Iran cũng liệt Hải quân Hoàng gia Australia vào danh sách 'tổ chức khủng bố' để đáp trả Canberra. Tại vùng Vịnh, nhóm vũ trang Kataib Hezbollah ở Iraq nhận trách nhiệm vụ UAV tấn công căn cứ Mỹ tại Kuwait hôm 24/12."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+            },
+            {
+              "name": "Dân trí",
+              "url": "https://dantri.com.vn/the-gioi/iran-canh-bao-tan-cong-loat-muc-tieu-chien-luoc-cua-my-20261225215839089.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Đảng Awami League dời ngày cựu Thủ tướng Bangladesh Sheikh Hasina trở về sang 28/12, Dhaka triển khai 10.000 quân",
+          "meta": "Nam Á · Bangladesh · 25–26/12",
+          "body": [
+            "Đảng Awami League ngày 25/12 chính thức ấn định sáng thứ Hai 28/12 là thời điểm cựu Thủ tướng Sheikh Hasina trở về từ Ấn Độ qua cửa khẩu đường bộ Benapole, kêu gọi người ủng hộ tập trung tại khu vực Sharsha (Jashore).",
+            "Phía Bangladesh bác bỏ thông báo này là 'màn đánh lừa trắng trợn', khẳng định bà Hasina không có hộ chiếu hợp lệ và sẽ phải đối mặt với việc thi hành án tử hình vắng mặt vì tội ác chống lại loài người. Khoảng 10.000 binh sĩ cùng 135 trung đội biên phòng đã được điều động quanh Dhaka và các cửa khẩu, sau các vụ đụng độ tuần trước khiến ít nhất 9–10 người thiệt mạng."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "CNN",
+              "url": "https://www.cnn.com/2026/12/25/asia/ousted-bangladesh-pm-sheikh-hasina-to-return-intl-latam"
+            },
+            {
+              "name": "The Hindu",
+              "url": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece"
+            },
+            {
+              "name": "The Wire",
+              "url": "https://thewire.in/south-asia/awami-league-sets-december-28-for-hasina-return-dhaka-brands-it-deception"
+            }
+          ]
+        },
+        {
+          "headline": "Chính phủ ban hành Nghị quyết 51/2026/NQ-CP: tạm dừng tạm hoãn xuất cảnh vì nợ thuế đến 30/6/2028 cho nhiều nhóm đối tượng",
+          "meta": "Việt Nam · Chính sách thuế · 25/12",
+          "body": [
+            "Phó Thủ tướng Nguyễn Văn Thắng vừa ký ban hành Nghị quyết 51/2026/NQ-CP (ngày 25/12) về chính sách đặc thù tháo gỡ vướng mắc tạm hoãn xuất cảnh và xử lý mã số thuế tồn đọng. Theo đó, tạm dừng áp dụng biện pháp tạm hoãn xuất cảnh đến hết ngày 30/6/2028 đối với một số nhóm người nộp thuế thuộc diện không còn hoạt động tại địa chỉ đăng ký: cá nhân kinh doanh, hộ kinh doanh và người Việt Nam định cư ở nước ngoài nợ thuế gốc dưới 50 triệu đồng; doanh nghiệp, hợp tác xã nợ thuế gốc dưới 500 triệu đồng.",
+            "Ngoài ra, trong 180 ngày kể từ khi nghị quyết có hiệu lực, cơ quan thuế cũng tạm dừng tạm hoãn xuất cảnh trong thời gian rà soát với người Việt Nam định cư ở nước ngoài có khoản nợ từ 50 triệu đồng trở lên, đồng thời đóng các mã số thuế ngừng hoạt động từ 10 năm trở lên."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Dân trí",
+              "url": "https://dantri.com.vn/kinh-doanh/ban-hanh-chinh-sach-dac-thu-thao-go-kho-khan-ve-tam-hoan-xuat-canh-xu-ly-ma-so-thue-ton-dong-20261225224756480.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Quốc hội lên kế hoạch tổng kết Hiến pháp 2013 trong năm 2027; trình Bộ Chính trị phương án sáp nhập Cảnh sát biển vào Bộ đội Biên phòng",
+          "meta": "Việt Nam · Thể chế & Đối ngoại · 25/12",
+          "body": [
+            "Chủ tịch Quốc hội Trần Thanh Mẫn đã ký ban hành chương trình công tác năm 2027 của Ủy ban Thường vụ Quốc hội, trong đó có nhiệm vụ chỉ đạo xây dựng đề án tổng kết Hiến pháp năm 2013 và nghiên cứu, đề xuất sửa đổi tổng thể Hiến pháp. Cùng ngày, một đề án trình Bộ Chính trị đề xuất phương án sáp nhập Cảnh sát biển vào Bộ đội Biên phòng, chuyển Tổng cục Công nghiệp quốc phòng thành Cục, và sáp nhập Quân đoàn 11 với Quân đoàn 12, Quân đoàn 15 với Quân đoàn 16.",
+            "Cũng trong chiều 25/12, chủ trì cuộc họp tổng kết của Ban Chỉ đạo Trung ương về đối ngoại và hội nhập quốc tế, Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh mỗi bước đi đối ngoại phải giúp đất nước mạnh lên, giàu lên và coi việc đăng cai APEC 2027 là trọng tâm hàng đầu. Ở mảng quản lý an toàn thực phẩm, từ 1/4/2027 Bộ Y tế sẽ là đầu mối quản lý nhà nước duy nhất, còn Sở An toàn thực phẩm TP.HCM chuyển thành Chi cục trực thuộc Sở Y tế."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/xay-dung-de-an-tong-ket-hien-phap-nam-2013-va-nghien-cuu-de-xuat-sua-doi-tong-the-hien-phap-100261225203557094.htm"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/trinh-bo-chinh-tri-phuong-an-sap-nhap-canh-sat-bien-vao-bo-doi-bien-phong-5160267.html"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/moi-buoc-doi-ngoai-hoi-nhap-phai-giup-dat-nuoc-manh-len-giau-len-185261225215958603.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Văn hoá",
+      "title": "Văn hoá",
+      "tags": [
+        "culture"
+      ],
+      "items": [
+        {
+          "headline": "HOZO 2026 khai mạc trên đại lộ Lê Lợi; tối nay 26/12 TP.HCM bắn pháo hoa gần 10 phút mừng concert 'Say Hi 2027'",
+          "meta": "Âm nhạc · TP.HCM · 25–26/12",
+          "body": [
+            "Tối 25/12, Lễ hội Âm nhạc Quốc tế TP.HCM HOZO 2026 với chủ đề 'Thành phố Âm nhạc Thế giới' chính thức khai mạc trên đại lộ Lê Lợi, quy tụ Hoàng Thùy Linh, Quang Hùng MasterD, NSND Quế Trân, Cao Bá Hưng cùng các ban nhạc Hàn Quốc GUGU và THE FIX. Sự kiện miễn phí kéo dài hai đêm 25–26/12, dự kiến thu hút hơn 200.000 lượt khán giả.",
+            "Cũng trong tối nay 26/12 (19h00–23h00), TP.HCM cho phép bắn pháo hoa nghệ thuật bằng nguồn kinh phí xã hội hóa cho concert 'Say Hi 2027' bên sông Sài Gòn (phường An Khánh) với 900 ống pháo, tổng thời lượng 9 phút 40 giây — điểm nhấn là màn bắn 6 phút lúc 22h30."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Báo Tin tức",
+              "url": "https://baotintuc.vn/ho-do-2026-lan-toa-thong-diep-thanh-pho-am-nhac-the-gioi-post1414071.html"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/tphcm-ban-phao-hoa-gan-10-phut-cuoi-tuan-nay-185261225181709244.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Làn sóng xanh 2026 loại ca khúc 100% tiếng Anh của Sơn Tùng M-TP và nói không với âm nhạc do AI sáng tác",
+          "meta": "Âm nhạc Việt Nam · 25/12",
+          "body": [
+            "Ban tổ chức Giải thưởng Làn sóng xanh lần thứ 29 (dự kiến trao giải ngày 20/1/2027 tại Nhà hát Hòa Bình) xác nhận ca khúc 'Come My Way' của Sơn Tùng M-TP không nằm trong danh sách đề cử do bài hát thể hiện hoàn toàn bằng tiếng Anh, không đáp ứng tiêu chí tôn vinh nhạc Việt.",
+            "Đáng chú ý, ban tổ chức cũng chính thức khẳng định sẽ không đưa các sản phẩm âm nhạc do AI sáng tác vào diện xét giải nhằm bảo vệ giá trị sáng tạo của nghệ sĩ."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Dân trí",
+              "url": "https://dantri.com.vn/giai-tri/son-tung-m-tp-khong-co-ten-tai-giai-lan-song-xanh-vi-ca-khuc-100-tieng-anh-20261225192818128.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Phòng vé Bắc Mỹ Giáng sinh 2026: 'Avengers: Doomsday' vượt 519 triệu USD sau 7 ngày, san bằng kỷ lục của 'Spider-Man'",
+          "meta": "Điện ảnh · Quốc tế · 25/12",
+          "body": [
+            "Bom tấn 'Avengers: Doomsday' thu ước tính 24,7 triệu USD riêng trong đêm Giáng sinh 24/12 — mức doanh thu đêm Giáng sinh cao thứ hai lịch sử phòng vé Bắc Mỹ — qua đó nâng tổng doanh thu nội địa lên khoảng 519,7 triệu USD.",
+            "Thành tích này giúp phim san bằng kỷ lục cán mốc 500 triệu USD nhanh nhất (chỉ trong 7 ngày) của 'Spider-Man: Brand New Day'. Trong khi đó, tân binh 'Jumanji: Open World' thu 5,6 triệu USD từ các suất chiếu sớm."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/"
+            }
+          ]
+        },
+        {
+          "headline": "'Last Christmas' của Wham! lập kỳ tích lần thứ ba đứng số 1 bảng xếp hạng Giáng sinh Anh; Trưởng lão Hòa thượng Thích Thanh Dũng viên tịch",
+          "meta": "Âm nhạc quốc tế & Tin buồn · 25/12",
+          "body": [
+            "Tại Anh, bản hit kinh điển 'Last Christmas' của nhóm Wham! chính thức giành ngôi quán quân bảng xếp hạng Giáng sinh lần thứ ba — trở thành bản thu âm đầu tiên trong lịch sử làm được điều này, với 19,8 triệu lượt nghe trực tuyến tại Anh chỉ trong 7 ngày.",
+            "Trong nước, Giáo hội Phật giáo Việt Nam đón tin buồn khi Phó Pháp chủ Hội đồng Chứng minh, Trưởng lão Hòa thượng Thích Thanh Dũng viên tịch ngày 25/12, trụ thế 94 năm."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Official Charts",
+              "url": "https://www.officialcharts.com/chart-news/wham-last-christmas-number-1-2026/"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/pho-phap-chu-truong-lao-hoa-thuong-thich-thanh-dung-vien-tich-100261225183047077.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Đời sống",
+      "title": "Đời sống",
+      "tags": [
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Thời tiết 26/12: Miền Bắc rét đậm, Hà Nội có thể xuống dưới 10°C cuối tuần; Trung Bộ mưa lớn cục bộ trên 160 mm",
+          "meta": "Thời tiết · Việt Nam · 26/12",
+          "body": [
+            "Trung tâm Dự báo Khí tượng Thủy văn Quốc gia cho biết ngày 26/12, Hà Nội có mây, ngày nắng nhưng trời rét đậm với nhiệt độ thấp nhất 11–13°C, cao nhất 16–18°C; vùng núi Bắc Bộ rét hại, vùng núi cao có nơi dưới 5°C kèm nguy cơ băng giá, sương muối. Chuyên gia khí tượng Nguyễn Văn Hưởng cảnh báo đêm và sáng sớm 27–28/12, nhiệt độ tại Hà Nội có khả năng giảm xuống dưới 10°C, còn vùng núi cao Lào Cai, Tuyên Quang, Cao Bằng, Lạng Sơn đối mặt nguy cơ sương muối rất cao.",
+            "Tại miền Trung, khu vực từ Quảng Trị đến Đà Nẵng và phía đông Quảng Ngãi đến Gia Lai có mưa vừa, mưa to, cục bộ mưa rất to (40–80 mm, có nơi trên 160 mm trong hai ngày)."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VOV",
+              "url": "https://vov.gov.vn/thoi-tiet-ngay-2612-mien-bac-ret-dam-ret-hai-mien-trung-mua-lon-dtnew-1179760"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/cuoi-tuan-ha-noi-ret-duoi-10-do-c-185261225185040098.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Thị trường sáng 26/12: Giá vàng SJC đi ngang ở 135,5 triệu đồng/lượng; thuế VAT trở lại mức 10% từ 1/1/2027",
+          "meta": "Tài chính cá nhân & Tiêu dùng · 25–26/12",
+          "body": [
+            "Sáng sớm 26/12, giá vàng miếng SJC tại các thương hiệu lớn (SJC, DOJI, PNJ, Bảo Tín Mạnh Hải) giữ nguyên mức 131,5–135,5 triệu đồng/lượng (mua vào – bán ra), vàng nhẫn SJC ở mức 131,3–135,3 triệu đồng/lượng. Giá vàng thế giới giao ngay tạm lắng sau kỳ nghỉ Giáng sinh ở mốc 3.637,8 USD/ounce (tương đương khoảng 114,6 triệu đồng/lượng quy đổi theo tỷ giá Vietcombank). Về xăng dầu, sau kỳ điều hành 24/12, xăng E5 RON92 ở mức trần 17.903 đồng/lít, E10 RON95-III là 18.631 đồng/lít.",
+            "Từ ngày 1/1/2027, nhóm hàng hóa và dịch vụ đang được giảm thuế giá trị gia tăng (VAT) xuống 8% sẽ chính thức quay trở lại mức thuế suất 10%, người tiêu dùng và doanh nghiệp cần lưu ý khi lập hóa đơn, mua sắm đầu năm mới."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Quân đội nhân dân",
+              "url": "https://www.qdnd.vn/kinh-te/tin-tuc/gia-vang-hom-nay-26-12-tam-lang-sau-ky-nghi-giang-sinh-1070705"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/thue-vat-voi-nhieu-hang-hoa-dich-vu-tro-lai-muc-10-tu-dau-2027-5160306.html"
+            },
+            {
+              "name": "VietnamPlus",
+              "url": "https://www.vietnamplus.vn/gia-xang-dau-dong-loat-tang-e10ron95-iii-co-gia-moi-18631-dong-moi-lit-post1156558.vnp"
+            }
+          ]
+        },
+        {
+          "headline": "Hạ tầng đô thị: 17 km cầu cạn Vành đai 3 TP.HCM thông xe sáng 28/12; Hà Nội miễn phí xe buýt, tàu điện 23 ngày năm 2027",
+          "meta": "Giao thông & Đô thị · 25–26/12",
+          "body": [
+            "Đoạn cầu cạn dài 17 km thuộc Vành đai 3 TP.HCM (từ nút giao cao tốc TP.HCM – Long Thành – Dầu Giây đến Tân Vạn) sẵn sàng thông xe lúc 9h00 sáng 28/12 với quy mô giai đoạn 1 gồm 2 làn mỗi chiều (tốc độ 60–80 km/h, cấm xe máy, xe khách trên 16 chỗ và xe tải trên 1,5 tấn). TP.HCM cũng dự kiến khởi công đồng loạt ba tuyến metro (Metro 1 nối thành phố mới Bình Dương – Suối Tiên, Metro 2 Thủ Dầu Một – TP.HCM và Metro 6 giai đoạn 1 Tân Sơn Nhất – Phú Hữu) vào ngày 4/1/2027.",
+            "Tại Hà Nội, thành phố sẽ miễn phí vé xe buýt và đường sắt đô thị trong 23 ngày lễ, Tết của năm 2027 (bắt đầu ngay dịp Tết Dương lịch 1–3/1 và Tết Nguyên đán 4–10/2). Lưu ý đi lại tối nay 26/12: Hà Nội tạm cấm, hạn chế nhiều tuyến đường quanh khu vực sân Mỹ Đình từ 18h30 đến 23h00 phục vụ 'No Drugs Concert'; còn tại TP.HCM, hầm Thủ Thiêm tiếp tục cấm xe qua đêm đến hết 28/12 để kiểm định."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/17-km-cau-can-vanh-dai-3-san-sang-don-nhung-chuyen-xe-dau-tien-185261225163812151.htm"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/tphcm-du-kien-khoi-cong-cung-luc-3-tuyen-metro-vao-ngay-412027-185261225170317939.htm"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/ha-noi-mien-phi-xe-buyt-tau-dien-23-ngay-nam-2027-5160345.html"
+            },
+            {
+              "name": "Dân trí",
+              "url": "https://dantri.com.vn/thoi-su/ha-noi-tam-cam-nhieu-tuyen-duong-trong-toi-2612-20261225204645037.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Quốc tế: Ít nhất 19 người thiệt mạng trong vụ giẫm đạp tại sự kiện từ thiện Giáng sinh ở Nigeria",
+          "meta": "Xã hội thế giới · 26/12",
+          "body": [
+            "Ít nhất 19 người đã thiệt mạng trong một vụ giẫm đạp xảy ra tại sự kiện phát quà từ thiện dịp Giáng sinh ở Nigeria khi đám đông quá lớn chen lấn nhau vào khu vực nhận thực phẩm và hỗ trợ.",
+            "Thảm kịch một lần nữa gióng lên hồi chuông cảnh báo về công tác kiểm soát đám đông tại các hoạt động cứu trợ cuối năm trong bối cảnh chi phí sinh hoạt tại quốc gia đông dân nhất châu Phi vẫn ở mức cao."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer_note": "Daily News · Số sáng Thứ Bảy 26/12/2026 · Tổng hợp từ các nguồn công khai có dẫn liên kết, không dịch nguyên văn bài báo của bên thứ ba."
+}
