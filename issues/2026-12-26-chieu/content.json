@@ -1,0 +1,792 @@
+{
+  "date": "2026-12-26",
+  "masthead": "Daily News",
+  "date_vn": "Thứ Bảy, 26/12/2026",
+  "tagline": "Số buổi chiều · Chính trị · Đời sống · Bên lề & Fact hôm nay",
+  "edition": "chieu",
+  "edition_label": "Số buổi chiều",
+  "cover": true,
+  "topics": [
+    "Chính trị Việt Nam",
+    "Chính trị thế giới",
+    "Đời sống trong nước",
+    "Đời sống quốc tế",
+    "Bên lề & Fact hôm nay"
+  ],
+  "highlights": [
+    "Thủ tướng Lê Minh Hưng yêu cầu ngành xây dựng kéo giảm chi phí logistics (hiện 17–18% GDP) và giải ngân 100% vốn đầu tư công năm 2027.",
+    "Cục Thuế đã gỡ tạm hoãn xuất cảnh cho gần 200.000 trường hợp ngay trong đêm theo chính sách đặc thù, tiếp tục xử lý gần 100.000 hồ sơ trong ngày 26/12.",
+    "Nga nối lại tập kích tên lửa vào Kyiv, Vinnytsia, Zaporizhzhia và Odessa ngay sau khi ngừng bắn Giáng sinh hết hạn; Tổng thống Putin ký lệnh gọi 286.000 lính nghĩa vụ năm 2027.",
+    "Iran đưa Hải quân Hoàng gia Australia vào danh sách khủng bố để đáp trả; Boko Haram phục kích khiến 56 binh sĩ Chad thiệt mạng gần biên giới Niger.",
+    "Đại học Bách khoa Hà Nội phá dỡ một phần tòa nhà C9 để mở rộng quốc lộ 1; Bộ Quốc phòng khẳng định chưa có quyết định chính thức đổi tên sân Mỹ Đình.",
+    "Triều cường làm vỡ bờ bao Thanh Đa (TP.HCM) và vượt báo động III tại Vĩnh Long; cao tốc Biên Hòa – Vũng Tàu dự kiến thông xe toàn tuyến trước 31/12.",
+    "Bên lề & Fact: Bí ẩn vụ trộm 30.000 chai vang trị giá 5 triệu euro ở Italy; ngày 26/12/1898 vợ chồng Curie công bố phân lập Radium và 26/12/1991 Liên Xô chính thức giải thể."
+  ],
+  "followups": [
+    {
+      "title": "Chiến sự Nga – Ukraine: nối lại tập kích sau ngừng bắn Giáng sinh, Moscow gọi 286.000 lính nghĩa vụ",
+      "update": "Chỉ vài phút sau khi lệnh ngừng bắn 48 giờ hết hạn đêm 25/12, Nga phóng tên lửa đạn đạo vào Kyiv khiến ít nhất một người thiệt mạng và gây mất nước diện rộng, đồng thời tập kích Vinnytsia, Zaporizhzhia (5 người bị thương tại một chung cư 9 tầng) và Odessa. Bộ Quốc phòng Nga tuyên bố đánh chặn 87 UAV Ukraine. Cùng dịp, Tổng thống Vladimir Putin ký sắc lệnh gọi 286.000 công dân nhập ngũ năm 2027, tăng gần 10% so với năm 2026.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-16",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/ong-putin-ky-lenh-goi-them-286-000-linh-nghia-vu-5160421.html"
+        }
+      ]
+    },
+    {
+      "title": "Căng thẳng Mỹ – Iran & eo biển Hormuz: Tehran trả đũa Australia, hỗ trợ tàu Trung Quốc",
+      "update": "Chính phủ Iran ngày 26/12 đưa Hải quân Hoàng gia Australia vào danh sách tổ chức khủng bố nhằm đáp trả việc Canberra liệt Vệ binh Cách mạng Hồi giáo Iran (IRGC) là tổ chức bảo trợ khủng bố. Trong một cuộc phỏng vấn phát sóng hôm 25/12, Chủ tịch Quốc hội Iran Mohammad Bagher Ghalibaf cho biết Tehran đã triển khai biện pháp bảo đảm an toàn cho tàu thuyền có liên hệ với Trung Quốc khi đi qua eo biển Hormuz.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-17-chieu",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/iran-tuyen-bo-ho-tro-tau-trung-quoc-vuot-hormuz-an-toan-5160390.html"
+        }
+      ]
+    },
+    {
+      "title": "Chính sách tạm dừng tạm hoãn xuất cảnh vì nợ thuế: gần 200.000 trường hợp đã được gỡ lệnh",
+      "update": "Tiếp sau Nghị quyết 51/2026/NQ-CP, tại họp báo ngày 26/12, Cục Thuế cho biết đã rà soát và gỡ tạm hoãn xuất cảnh ngay trong đêm cho gần 200.000 trường hợp dưới ngưỡng hoặc hết nợ sau khi xóa lệ phí môn bài và tiền chậm nộp; khoảng 100.000 hồ sơ còn lại dự kiến hoàn tất trong ngày 26/12 và đồng bộ trực tiếp sang cơ quan quản lý xuất nhập cảnh.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-26",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/gan-200-000-truong-hop-duoc-go-tam-hoan-xuat-canh-5160427.html"
+        }
+      ]
+    },
+    {
+      "title": "Thông tin đổi tên sân vận động quốc gia Mỹ Đình: chưa có quyết định chính thức",
+      "update": "Trái với thông tin lan truyền từ sáng 26/12, Đại tá Phạm Thanh Hải (Cục Quân huấn - Nhà trường, Bộ Tổng Tham mưu) khẳng định biển ghi 'Sân vận động Thể Công - Viettel' hiện chỉ là tạm thời và chưa có công văn hay quyết định chính thức nào của Bộ Quốc phòng về việc đổi tên sân Mỹ Đình. Lễ công bố quyết định tổ chức lại Khu liên hợp thể thao quốc gia thành Khu liên hợp thể thao Quân đội sẽ được tổ chức sau.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-26",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/chua-co-quyet-dinh-chinh-thuc-ve-viec-doi-ten-san-my-dinh-100261226142741928.htm"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-27",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Thủ tướng Lê Minh Hưng dự Hội nghị cấp cao hợp tác Mekong – Lan Thương lần thứ 5 tại Trung Quốc (27–28/12)",
+      "topic": "Chính trị",
+      "note": "Chuyến công tác có cuộc hội đàm trực tiếp đầu tiên giữa Thủ tướng Lê Minh Hưng và Thủ tướng Trung Quốc Lý Cường.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/viet-nam-mang-nhieu-sang-kien-toi-hoi-nghi-mekong-lan-thuong-lan-thu-5-100261226140642168.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "time": "09:00",
+      "timezone": "giờ VN",
+      "title": "Thông xe 17 km cầu cạn Vành đai 3 TP.HCM & cựu Thủ tướng Bangladesh Sheikh Hasina dự kiến về nước",
+      "topic": "Chính trị",
+      "note": "Đoạn cầu cạn Vành đai 3 TP.HCM đưa vào khai thác sáng 28/12; cùng ngày đảng Awami League thông báo bà Hasina trở lại Dhaka giữa lúc 10.000 quân được triển khai.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/oto-di-the-nao-khi-17-km-vanh-dai-3-tp-hcm-tren-cao-thong-xe-5160133.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Dự kiến đợt ngừng bắn 48 giờ dịp Năm mới Nga – Ukraine (30/12–1/1)",
+      "topic": "Chính trị",
+      "note": "Đợt ngừng bắn thứ hai trong chuỗi ba đợt ngừng bắn dịp lễ do Mỹ làm trung gian.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Thông xe toàn tuyến cao tốc Biên Hòa – Vũng Tàu (54 km) & khởi công đường trên cao Nguyễn Hữu Thọ",
+      "topic": "Đời sống",
+      "note": "Cao tốc Biên Hòa – Vũng Tàu dự kiến thông xe trước Tết Dương lịch 2027, cho ôtô đủ điều kiện chạy tối đa 100 km/h.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/cao-toc-bien-hoa-vung-tau-thong-xe-toan-tuyen-truoc-31-12-5160406.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "00:00",
+      "timezone": "giờ VN",
+      "title": "Tết Dương lịch 2027: tăng lương tối thiểu vùng, VAT trở lại 10%, Hà Nội mở rộng vùng phát thải thấp",
+      "topic": "Chính trị",
+      "note": "Lương tối thiểu vùng tăng 310.000–390.000 đồng/tháng; xe máy chạy xăng công nghệ bị cấm trong vùng phát thải thấp Hoàn Kiếm, Cửa Nam; Hà Nội miễn phí xe buýt và tàu điện (1–3/1).",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/luong-toi-thieu-vung-tang-310-000-390-000-dong-tu-nam-2027-5140183.html"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/tu-1-1-2027-ha-noi-mo-rong-vung-phat-thai-thap-xe-cong-nghe-chay-xang-bi-cam-luu-thong-100261222131016702.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Bà Catherine Pollard bắt đầu nhiệm kỳ Tổng thư ký Liên Hợp Quốc lâm thời",
+      "topic": "Chính trị",
+      "note": "Nhiệm kỳ lâm thời từ 1/1/2027 đến 28/2/2027 trong thời gian Hội đồng Bảo an tìm người kế nhiệm ông Antonio Guterres.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/lien-hop-quoc-lan-dau-co-nu-lanh-dao-5159577.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "TP.HCM dự kiến khởi công cùng lúc 3 tuyến metro (tuyến 1, 2 và 6)",
+      "topic": "Đời sống",
+      "note": "Mở đầu kế hoạch tăng tốc hạ tầng đường sắt đô thị của TP.HCM trong năm 2027.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/nam-2026-them-gan-400-km-cao-toc-khoi-cong-7-tuyen-metro-5160422.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Đợt ngừng bắn 48 giờ Nga – Ukraine dịp Giáng sinh Chính thống giáo (5–7/1)",
+      "topic": "Chính trị",
+      "note": "Đợt ngừng bắn thứ ba trong chuỗi ngừng bắn dịp lễ theo thỏa thuận do Mỹ làm trung gian.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Khởi tranh lượt về (vòng 14) V-League 2026/27",
+      "topic": "Bóng đá",
+      "note": "Giải vô địch quốc gia trở lại sau khi Nam Định giành chức vô địch lượt đi.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/the-thao"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "title": "Chính trị Việt Nam",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Thủ tướng Lê Minh Hưng yêu cầu kéo giảm chi phí logistics và giải ngân 100% đầu tư công năm 2027",
+          "meta": "Hà Nội · 26/12/2026",
+          "body": [
+            "Phát biểu chỉ đạo tại Hội nghị tổng kết công tác năm 2026, triển khai nhiệm vụ năm 2027 của Bộ Xây dựng ngày 26/12, Thủ tướng Lê Minh Hưng giao ngành xây dựng sáu nhóm nhiệm vụ trọng tâm, trong đó yêu cầu bắt buộc phải giảm chi phí logistics để nâng sức cạnh tranh của nền kinh tế.",
+            "Thủ tướng dẫn thực tế chi phí logistics trong nước đang ở mức 17–18% GDP, cao hơn nhiều so với mức bình quân quốc tế 10–11%, trong khi thủ tục chuyên ngành về hải quan, thuế còn phức tạp và thời gian xử lý hàng hóa tại kho bãi, cảng kéo dài. Bên cạnh hạ tầng giao thông, ông yêu cầu Bộ Xây dựng tăng tốc giải ngân, quyết tâm hoàn thành 100% kế hoạch vốn đầu tư công năm 2027 để tránh lãng phí nguồn lực và cơ hội phát triển."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/thu-tuong-yeu-cau-giam-chi-phi-logistics-tang-toc-giai-ngan-dau-tu-cong-5160499.html"
+            }
+          ]
+        },
+        {
+          "headline": "Thủ tướng Lê Minh Hưng chuẩn bị dự Hội nghị cấp cao Mekong – Lan Thương lần thứ 5 tại Trung Quốc",
+          "meta": "Đối ngoại · 26/12/2026",
+          "body": [
+            "Nhận lời mời của Thủ tướng Trung Quốc Lý Cường, Thủ tướng Lê Minh Hưng sẽ dẫn đầu đoàn đại biểu cấp cao Việt Nam dự Hội nghị cấp cao hợp tác Mekong – Lan Thương lần thứ 5 tại Trung Quốc trong hai ngày 27–28/12.",
+            "Theo Thứ trưởng thường trực Bộ Ngoại giao Nguyễn Minh Vũ, trong chuyến công tác này Thủ tướng Lê Minh Hưng sẽ có cuộc hội đàm trực tiếp đầu tiên với Thủ tướng Lý Cường, đồng thời mang tới hội nghị nhiều sáng kiến mới khi cơ chế hợp tác Mekong – Lan Thương bước sang thập kỷ thứ hai."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/viet-nam-mang-nhieu-sang-kien-toi-hoi-nghi-mekong-lan-thuong-lan-thu-5-100261226140642168.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Cục Thuế gỡ tạm hoãn xuất cảnh cho gần 200.000 trường hợp ngay trong đêm",
+          "meta": "Chính sách thuế · 26/12/2026",
+          "body": [
+            "Tại họp báo ngày 26/12, Phó trưởng Ban nghiệp vụ Thuế (Cục Thuế) Nguyễn Đức Huy cho biết ngành thuế đã nhanh chóng rà soát các trường hợp nợ thuế dưới ngưỡng tạm hoãn xuất cảnh hoặc hết nợ sau khi xóa lệ phí môn bài, tiền chậm nộp theo các chính sách đặc thù của Quốc hội và Chính phủ.",
+            "Thống kê nhanh cho thấy gần 200.000 trường hợp đã được gỡ lệnh và gửi thông báo ngay trong đêm 25/12; gần 100.000 hồ sơ còn lại dự kiến xử lý xong trong ngày 26/12. Toàn bộ thông báo hủy bỏ được chuyển trực tiếp sang hệ thống của cơ quan quản lý xuất nhập cảnh để người dân và kiều bào yên tâm đi lại dịp Tết."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/gan-200-000-truong-hop-duoc-go-tam-hoan-xuat-canh-5160427.html"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/cuc-thue-kieu-bao-yen-tam-ve-que-an-tet-tham-nguoi-than-5160521.html"
+            }
+          ]
+        },
+        {
+          "headline": "Năm 2026 cả nước thêm 395 km cao tốc, khởi công 7 tuyến đường sắt đô thị",
+          "meta": "Hạ tầng · 26/12/2026",
+          "body": [
+            "Báo cáo tại Hội nghị tổng kết ngành xây dựng sáng 26/12, Bộ trưởng Xây dựng Trần Hồng Minh cho biết trong năm 2026 cả nước đã đưa vào khai thác thêm 395 km đường cao tốc, nâng tổng chiều dài mạng lưới cao tốc toàn quốc lên 3.345 km.",
+            "Ở lĩnh vực giao thông đô thị, các địa phương đã đồng loạt khởi công 7 tuyến đường sắt đô thị với tổng chiều dài khoảng 271 km, bất chấp sức ép tăng giá vật liệu và đứt gãy chuỗi cung ứng từ biến động địa chính trị toàn cầu."
+          ],
+          "tags": [
+            "politics",
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/nam-2026-them-gan-400-km-cao-toc-khoi-cong-7-tuyen-metro-5160422.html"
+            }
+          ]
+        },
+        {
+          "headline": "Bộ Nội vụ hướng dẫn bổ nhiệm phó trưởng phòng thuộc sở và xếp lương công chức",
+          "meta": "Hành chính công · 26/12/2026",
+          "body": [
+            "Bộ Nội vụ ngày 26/12 đã giải đáp kiến nghị của nhiều bộ, ngành và địa phương liên quan đến tổ chức chính quyền địa phương và quản lý công chức, viên chức.",
+            "Văn bản hướng dẫn làm rõ tiêu chuẩn, điều kiện bổ nhiệm phó trưởng phòng và chức danh tương đương thuộc sở, đồng thời thống nhất nguyên tắc xếp lương đối với công chức khi được tuyển dụng, tiếp nhận hoặc thay đổi vị trí việc làm nhằm tháo gỡ vướng mắc trong quá trình vận hành bộ máy sau sắp xếp."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/bo-noi-vu-huong-dan-bo-nhiem-pho-truong-phong-thuoc-so-xep-luong-voi-cong-chuc-100261226105623921.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Vụ án Khoáng sản Việt Trung: cựu tổng giám đốc bị đề nghị 20 năm tù vì nhận hối lộ hơn 74 tỷ đồng",
+          "meta": "Pháp luật · 26/12/2026",
+          "body": [
+            "Sáng 26/12, đại diện VKSND TP Hà Nội đã luận tội và đề nghị mức án đối với 31 bị cáo trong vụ án xảy ra tại Công ty Khoáng sản và Luyện kim Việt Trung (VTM), Tổng công ty Thép Việt Nam (VNS) và các đơn vị liên quan.",
+            "Ông Bùi Thanh Bình, cựu Tổng giám đốc VTM, là người duy nhất bị truy tố ba tội danh, bị cáo buộc gây thiệt hại gần 500 tỷ đồng và nhận hối lộ hơn 74 tỷ đồng trong 5 năm, bị viện kiểm sát đề nghị tổng hợp mức án 20 năm tù."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/nhan-hoi-lo-74-ty-cuu-tong-giam-doc-khoang-san-viet-trung-bi-de-nghi-20-nam-tu-5160441.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chính trị thế giới",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Nga nối lại không kích diện rộng tại Ukraine và ký lệnh gọi 286.000 lính nghĩa vụ năm 2027",
+          "meta": "Nga – Ukraine · 26/12/2026",
+          "body": [
+            "Ngay sau khi lệnh ngừng bắn Giáng sinh kéo dài 48 giờ hết hiệu lực vào đêm 25/12, Nga đã phóng tên lửa đạn đạo vào thủ đô Kyiv khiến ít nhất một người thiệt mạng và làm gián đoạn nguồn cấp nước tại nhiều khu vực, theo Thị trưởng Vitali Klitschko. Các đòn tập kích trong đêm cũng đánh trúng Vinnytsia, cảng Odessa và một tòa chung cư 9 tầng ở Zaporizhzhia khiến 5 người bị thương; phía Nga tuyên bố đã bắn hạ 87 UAV Ukraine.",
+            "Cùng ngày, cổng thông tin pháp lý chính phủ Nga công bố sắc lệnh do Tổng thống Vladimir Putin ký hôm 25/12, phê chuẩn chỉ tiêu gọi 286.000 công dân thực hiện nghĩa vụ quân sự trong năm 2027, tăng gần 10% so với năm 2026."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/ong-putin-ky-lenh-goi-them-286-000-linh-nghia-vu-5160421.html"
+            }
+          ]
+        },
+        {
+          "headline": "Iran liệt Hải quân Australia vào danh sách khủng bố, tuyên bố hỗ trợ tàu Trung Quốc qua Hormuz",
+          "meta": "Trung Đông · 26/12/2026",
+          "body": [
+            "Chính phủ Iran ngày 26/12 tuyên bố liệt Hải quân Hoàng gia Australia vào danh sách tổ chức khủng bố. Động thái mang tính đáp trả chính trị này diễn ra sau khi Canberra xếp Vệ binh Cách mạng Hồi giáo Iran (IRGC) là tổ chức nhà nước bảo trợ khủng bố.",
+            "Ở chiều ngược lại, trong cuộc phỏng vấn phát sóng hôm 25/12, Chủ tịch Quốc hội kiêm trưởng đoàn đàm phán Iran Mohammad Bagher Ghalibaf cho biết Tehran đã triển khai các biện pháp nhằm bảo đảm an toàn cho tàu thuyền có liên hệ với Trung Quốc — từ chủ sở hữu, thủy thủ đoàn đến hàng hóa — khi lưu thông qua eo biển Hormuz."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/iran-tuyen-bo-ho-tro-tau-trung-quoc-vuot-hormuz-an-toan-5160390.html"
+            }
+          ]
+        },
+        {
+          "headline": "Boko Haram phục kích khiến 56 binh sĩ Chad thiệt mạng gần biên giới Niger",
+          "meta": "Châu Phi · 26/12/2026",
+          "body": [
+            "Quân đội Chad ngày 26/12 thông báo ít nhất 56 binh sĩ nước này đã thiệt mạng và hơn 100 người khác bị thương trong loạt vụ tấn công xuyên biên giới mới nhất do nhóm phiến quân Boko Haram tiến hành tại khu vực hồ Chad, giáp ranh Niger.",
+            "Lực lượng vũ trang Chad cho biết đã tiêu diệt hơn 200 tay súng Boko Haram trong các cuộc giao tranh đáp trả, trong đó có 4 chỉ huy cấp cao của nhóm cực đoan này."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo"
+            }
+          ]
+        },
+        {
+          "headline": "Pakistan cấm kênh truyền hình Al Jazeera hoạt động",
+          "meta": "Nam Á · 26/12/2026",
+          "body": [
+            "Nhà chức trách Pakistan vừa ban hành lệnh cấm mạng lưới truyền thông Al Jazeera (trụ sở tại Qatar) hoạt động tại nước này, viện dẫn lý do đài không đáp ứng các yêu cầu quản lý sau cách đưa tin về một vụ tấn công cực đoan hồi đầu tháng.",
+            "Al Jazeera đã lên tiếng phản đối mạnh mẽ, kêu gọi Islamabad đảo ngược quyết định và mô tả lệnh cấm là bước leo thang nghiêm trọng làm suy yếu tự do báo chí và tính độc lập của nghề báo."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo"
+            }
+          ]
+        },
+        {
+          "headline": "Phần Lan điều tiêm kích F/A-18, điều tra nghi vấn máy bay quân sự Nga xâm phạm không phận",
+          "meta": "Bắc Âu · 26/12/2026",
+          "body": [
+            "Bộ Quốc phòng Phần Lan ngày 26/12 thông báo đang khẩn trương điều tra nghi vấn một máy bay quân sự Nga xâm phạm không phận tối 25/12 trên vịnh Phần Lan, ngoài khơi thành phố Porvoo gần thủ đô Helsinki.",
+            "Bộ trưởng Quốc phòng Antti Hakkanen khẳng định Helsinki xem xét vụ việc một cách nghiêm túc. Đài Yle cho biết nhiều tiêm kích F/A-18 của Phần Lan đã xuất kích trên bầu trời Turku và Tampere trong tối xảy ra sự cố."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/phan-lan-nghi-may-bay-quan-su-nga-xam-pham-khong-phan-5160399.html"
+            }
+          ]
+        },
+        {
+          "headline": "Bộ trưởng Quốc phòng Nhật Bản Shinjiro Koizumi thừa nhận sai sót liên lạc vụ quân nhân tử vong",
+          "meta": "Đông Á · 26/12/2026",
+          "body": [
+            "Bộ trưởng Quốc phòng Nhật Bản Shinjiro Koizumi đã công khai thừa nhận việc chậm trễ báo cáo với các lãnh đạo cấp cao về cái chết của một quân nhân trong buổi 'huấn luyện riêng' xảy ra từ hai tháng trước tại vùng núi thành phố Matsumoto.",
+            "Năm nghi phạm đã bị bắt giữ liên quan cáo buộc đánh tử vong sĩ quan này hồi tháng 9. Ông Koizumi vấp phải chỉ trích từ Thủ tướng Nhật Bản sau khi kết quả điều tra ban đầu cho thấy ông chỉ báo cáo sự việc khi thông tin xuất hiện trên truyền thông."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống trong nước",
+      "tags": [
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Đại học Bách khoa Hà Nội phá dỡ một phần tòa nhà C9 để mở rộng quốc lộ 1",
+          "meta": "Hà Nội · 26/12/2026",
+          "body": [
+            "Sáng 26/12, công trường mở rộng quốc lộ 1 đoạn qua đường Giải Phóng (phường Bạch Mai, Hà Nội) tiếp tục phá dỡ một phần tòa nhà C9 cùng khu cầu thang ngoài trời của Đại học Bách khoa Hà Nội, sau khi cổng Parabol biểu tượng được dịch chuyển lùi vào phía trong khoảng 20 m.",
+            "Theo phương án giải phóng mặt bằng, phần đất khuôn viên trường thuộc diện thu hồi kéo dài khoảng 300 m dọc đường Giải Phóng, vị trí hẹp nhất rộng khoảng 20 m. Tường rào mới của trường đang dần hình thành lùi sâu hơn so với hiện trạng cũ."
+          ],
+          "tags": [
+            "lifestyle",
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/can-canh-pha-do-mot-phan-toa-nha-c9-dai-hoc-bach-khoa-ha-noi-de-mo-rong-quoc-lo-1-100261226114736855.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Triều cường làm vỡ bờ bao Thanh Đa (TP.HCM) và vượt báo động III tại Vĩnh Long",
+          "meta": "Thời tiết · 26/12/2026",
+          "body": [
+            "Sáng 26/12, triều cường dâng cao kết hợp sự cố vỡ bờ bao tại bán đảo Thanh Đa (phường Bình Quới, TP.HCM) khiến nước tràn nhanh vào khu dân cư và trụ sở nhiều doanh nghiệp trên đường Thanh Đa, gây ngập sâu và hư hỏng máy móc, hồ sơ.",
+            "Tại Đồng bằng sông Cửu Long, Đài khí tượng thủy văn tỉnh Vĩnh Long cho biết đợt triều cường rằm tháng 11 âm lịch đạt đỉnh trong ngày 26/12 với mực nước nhiều trạm vượt báo động III từ 5–16 cm, cảnh báo nguy cơ ngập sâu 40–55 cm tại nhiều khu vực trũng thấp."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/vo-bo-bao-thanh-da-nuoc-tran-vao-khu-dan-cu-tp-hcm-5160398.html"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/trieu-cuong-tai-vinh-long-vuot-bao-dong-iii-nguy-co-ngap-sau-den-55cm-100261226130544938.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Cao tốc Biên Hòa – Vũng Tàu dài gần 54 km dự kiến thông xe toàn tuyến trước 31/12",
+          "meta": "Giao thông · 26/12/2026",
+          "body": [
+            "Ban Quản lý dự án đầu tư xây dựng công trình giao thông Đồng Nai ngày 26/12 cho biết tuyến cao tốc Biên Hòa – Vũng Tàu dài gần 54 km, tổng vốn đầu tư khoảng 17.800 tỷ đồng, dự kiến thông xe chính thức toàn tuyến trước Tết Dương lịch 2027.",
+            "Khi đưa vào khai thác, các loại ôtô đủ điều kiện được phép lưu thông với vận tốc tối đa 100 km/h, giúp giảm tải đáng kể cho quốc lộ 51 trong kỳ nghỉ lễ cuối năm."
+          ],
+          "tags": [
+            "lifestyle",
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/cao-toc-bien-hoa-vung-tau-thong-xe-toan-tuyen-truoc-31-12-5160406.html"
+            }
+          ]
+        },
+        {
+          "headline": "Vé máy bay Tết 2027: chiều TP.HCM đi miền Trung gần kín chỗ, chiều ngược lại còn trên 90% ghế",
+          "meta": "Hàng không · 26/12/2026",
+          "body": [
+            "Số liệu cập nhật từ Cục Hàng không Việt Nam cho thấy thị trường vé máy bay dịp Tết Nguyên đán 2027 đang phân hóa mạnh theo chiều bay và từng ngày cao điểm: nhiều chặng từ TP.HCM đi các tỉnh miền Trung trước Tết đã gần kín chỗ.",
+            "Ngược lại, chiều từ miền Trung vào TP.HCM cùng thời điểm vẫn còn tới hơn 90% số ghế trống. Các hãng khuyến nghị hành khách chủ động linh hoạt ngày bay sớm hoặc muộn hơn cao điểm để dễ tìm vé hợp túi tiền."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/ve-tet-2027-nhieu-chang-gan-kin-cho-bay-ngay-nao-de-de-tim-ve-10026122614102501.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Chưa có quyết định chính thức về việc đổi tên sân vận động quốc gia Mỹ Đình",
+          "meta": "Thể thao · 26/12/2026",
+          "body": [
+            "Chiều 26/12, Đại tá Phạm Thanh Hải, Trưởng phòng Thể dục thể thao (Cục Quân huấn - Nhà trường, Bộ Tổng Tham mưu), xác nhận đến thời điểm hiện tại chưa có công văn hay quyết định chính thức nào của Bộ Quốc phòng về việc đổi tên sân Mỹ Đình thành sân vận động Thể Công – Viettel.",
+            "Ông cho biết tấm biển đang treo tại sân chỉ mang tính tạm thời; việc đổi tên nếu có sẽ cần quyết định của thủ trưởng Bộ Quốc phòng, tách biệt với kế hoạch tổ chức lại Khu liên hợp thể thao quốc gia thành Khu liên hợp thể thao Quân đội."
+          ],
+          "tags": [
+            "lifestyle",
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/chua-co-quyet-dinh-chinh-thuc-ve-viec-doi-ten-san-my-dinh-100261226142741928.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Sập cần cẩu đè người đi xe máy ở TP.HCM; Đà Nẵng yêu cầu dừng kinh doanh nhà hàng trên hồ điều tiết",
+          "meta": "Đô thị · 26/12/2026",
+          "body": [
+            "Trưa 26/12, một vụ tai nạn nghiêm trọng xảy ra tại TP.HCM khi cần cẩu bất ngờ đổ sập ra mặt đường, đè trúng một người đàn ông đi xe máy khiến nạn nhân bị thương rất nặng. Lực lượng chức năng đã phong tỏa hiện trường để làm rõ nguyên nhân.",
+            "Tại miền Trung, cơ quan chức năng Đà Nẵng chiều 26/12 yêu cầu dừng hoạt động kinh doanh đối với nhà hàng xây dựng trên hồ điều tiết giữa khu vực trung tâm nhằm bảo đảm chức năng thoát nước và trật tự xây dựng đô thị."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/can-cau-sap-de-bep-xe-may-nguoi-dan-ong-bi-thuong-nang-5160472.html"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/yeu-cau-dung-kinh-doanh-nha-hang-tren-ho-dieu-tiet-giua-trung-tam-da-nang-100261226151843768.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống quốc tế",
+      "tags": [
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Cháy viện dưỡng lão ở miền nam Brazil khiến ít nhất 14 người cao tuổi thiệt mạng",
+          "meta": "Nam Mỹ · 26/12/2026",
+          "body": [
+            "Ít nhất 14 người cao tuổi đã tử vong trong vụ hỏa hoạn bùng phát tối 25/12 tại viện dưỡng lão Lírio do Campo ở đô thị Porto Belo, bang Santa Catarina (miền nam Brazil).",
+            "Lực lượng cứu hỏa bang Santa Catarina cho biết đám cháy đã được khống chế và nhiều người khác đã được giải cứu kịp thời, trong khi công tác tìm kiếm nạn nhân mất tích và điều tra nguyên nhân vẫn tiếp diễn."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+            }
+          ]
+        },
+        {
+          "headline": "Trung Quốc đẩy mạnh nhà trẻ đối phó khủng hoảng dân số; nhiều du học sinh 'hải quy' về nước chạy giao hàng",
+          "meta": "Trung Quốc · 26/12/2026",
+          "body": [
+            "Trong bối cảnh tỷ lệ sinh giảm một nửa xuống mức thấp kỷ lục, Bắc Kinh đang đặt cược vào việc mở rộng hệ thống nhà trẻ chất lượng cao — như các cơ sở giữ trẻ có nhân viên y tế túc trực tại Thâm Quyến — nhằm giảm gánh nặng chăm con và khuyến khích các gia đình trẻ sinh thêm con.",
+            "Song song đó, áp lực thị trường lao động khiến không ít 'hải quy' (du học sinh trở về từ các nước phát triển sau khi chi hàng tỷ đồng ăn học) phải chật vật tìm việc đúng chuyên ngành, thậm chí chấp nhận làm tài xế giao đồ ăn để trang trải chi phí sinh hoạt và nợ mua nhà."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/di-du-hoc-ve-lam-shipper-the-he-hai-quy-o-trung-quoc-co-het-thoi-100261226101821809.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Australia hứng thời tiết cực đoan sau Giáng sinh lạnh kỷ lục ở Sydney, Queensland đề phòng bão đầu mùa",
+          "meta": "Châu Đại Dương · 26/12/2026",
+          "body": [
+            "Hàng triệu người dân miền đông nam Australia đang chuẩn bị ứng phó thêm một đợt thời tiết khắc nghiệt cuối tuần này, ngay sau khi Sydney ghi nhận ngày Giáng sinh lạnh nhất trong hơn 60 năm và lực lượng cứu hộ bang New South Wales phải xử lý tới 1.700 cuộc gọi khẩn cấp.",
+            "Tại cực bắc bang Queensland, cơ quan khí tượng cảnh báo một vùng áp thấp nhiệt đới nhiều khả năng mạnh lên thành cơn bão đầu tiên của mùa hè Nam bán cầu."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone"
+            }
+          ]
+        },
+        {
+          "headline": "Anh chuẩn bị cấm các hãng cá cược không giấy phép tài trợ câu lạc bộ Ngoại hạng Anh",
+          "meta": "Vương quốc Anh · 26/12/2026",
+          "body": [
+            "Chính phủ Anh công bố kế hoạch bịt kẽ hở pháp lý cho phép các công ty cá cược không có giấy phép tại Anh ký hợp đồng tài trợ với các câu lạc bộ Ngoại hạng Anh.",
+            "Lệnh cấm dự kiến có hiệu lực từ tháng 8 nhằm siết chặt trách nhiệm của các nhà điều hành cá cược trực tuyến và giảm tác động tiêu cực tới người hâm mộ bóng đá."
+          ],
+          "tags": [
+            "lifestyle",
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs"
+            }
+          ]
+        },
+        {
+          "headline": "Tin nhanh công nghệ: Khảo sát YouGov cho thấy tâm lý nghi ngờ AI bao trùm 6 nước phương Tây",
+          "meta": "Xã hội & Công nghệ · 26/12/2026",
+          "body": [
+            "Một cuộc khảo sát do YouGov thực hiện trong tháng 12 tại Mỹ, Anh, Pháp, Đức, Italy và Đan Mạch cho thấy dư luận hai bờ Đại Tây Dương có sự đồng thuận đáng chú ý: phần lớn người dân tỏ ra bi quan về tác động xã hội của AI, thiếu tin tưởng các tập đoàn phát triển AI và muốn chính phủ siết chặt quy định cũng như làm chậm tốc độ phát triển công nghệ này."
+          ],
+          "tags": [
+            "lifestyle",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bên lề & Fact hôm nay",
+      "tags": [
+        "culture",
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Bí ẩn vụ trộm 30.000 chai rượu vang trị giá 5 triệu euro tại nhà làm vang 600 năm tuổi ở Italy",
+          "meta": "Bên lề · Tuscany, Italy",
+          "body": [
+            "Hơn hai tháng đã trôi qua nhưng cảnh sát Italy vẫn chưa tìm ra thủ phạm vụ trộm rượu vang lớn bậc nhất lịch sử nước này tại điền trang Marchesi Antinori (vùng Tuscany) — doanh nghiệp gia đình thành lập từ cuối thế kỷ 14, nổi tiếng với hai dòng vang thượng hạng Tignanello và Solaia.",
+            "Khoảng 30.000 chai vang trị giá ước tính 5 triệu euro đã bị lấy đi khỏi hầm ngầm, nối tiếp hai vụ đột nhập quy mô nhỏ hơn tại vùng Piedmont, cho thấy rượu vang cao cấp đang trở thành mục tiêu hấp dẫn giới tội phạm không kém các tác phẩm nghệ thuật."
+          ],
+          "tags": [
+            "culture",
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori"
+            }
+          ]
+        },
+        {
+          "headline": "Lá thư năm 1967 của người lính Việt Nam lưu lạc sang Mỹ và hành trình trở về từ Đại học Massachusetts",
+          "meta": "Câu chuyện đẹp · Việt Nam",
+          "body": [
+            "Năm 1967, giữa những ngày kháng chiến gian khổ, Đại tá Trần Ngọc Giao viết một lá thư gửi về cho vợ kể chuyện đưa cậu con trai 16 tuổi lên chiến khu. Lá thư thất lạc trên chiến trường, rơi vào tay lính Mỹ, rồi được dịch sang tiếng Anh, lưu giữ và trưng bày tại Đại học Massachusetts suốt nhiều thập kỷ.",
+            "Nhờ một cuộc gặp gỡ tình cờ của nhà văn Nguyễn Quang Sáng tại Mỹ, kỷ vật quý giá ấy đã tìm được đường trở về với gia đình chủ nhân sau hàng chục năm lưu lạc."
+          ],
+          "tags": [
+            "culture",
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/la-thu-bo-doi-gui-vo-nam-1967-luu-lac-qua-tan-my-duoc-trung-bay-o-dai-hoc-massachusetts-100261226123322887.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Gấu nâu 'vây hãm' thị trấn Siberia suốt hai tháng; Đồng Nai cảnh báo cá sấu trên sông Soài Rạp",
+          "meta": "Động vật hoang dã · 26/12/2026",
+          "body": [
+            "Thị trấn Abaza với 15.000 dân ở vùng Siberia (Nga) — nơi vốn lấy hình ảnh gấu nâu làm biểu tượng trên huy hiệu — đã phải cử lực lượng tuần tra mỗi đêm suốt hai tháng qua khi đàn gấu liên tục tiến vào khu dân cư. Nguyên nhân được cho là biến đổi khí hậu phá vỡ chu kỳ ngủ đông trong khi số thợ săn địa phương giảm do nhập ngũ.",
+            "Ở trong nước, Công an xã Đại Phước (Đồng Nai) ngày 26/12 cũng phát đi cảnh báo người dân ven sông sau khi bảo vệ một khu đô thị phát hiện cá sấu nổi trên nhánh sông Soài Rạp tối 25/12 — lần thứ hai trong vòng hai tuần, cách vị trí ghi nhận hôm 13/12 khoảng 800 m."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/gau-nau-vay-ham-thi-tran-nga-5160426.html"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/hai-lan-phat-hien-ca-sau-tren-song-soai-rap-o-dong-nai-5160444.html"
+            }
+          ]
+        },
+        {
+          "headline": "Các nhà thiên văn đề xuất lập khu bảo tồn 'bầu trời tối nhất châu Âu có thể tiếp cận' ở Scotland",
+          "meta": "Khoa học & Thiên nhiên · Vương quốc Anh",
+          "body": [
+            "Các nhà thiên văn học và cộng đồng yêu thích ngắm sao đang vận động thành lập khu bảo tồn bầu trời đêm tại Cao nguyên Scotland nhằm ngăn ô nhiễm ánh sáng cho những thung lũng và dãy núi nơi con người vẫn có thể quan sát Dải Ngân Hà bằng mắt thường.",
+            "Theo giới chuyên môn, nhiều điểm gần Edinburgh như hồ chứa Whiteadder vốn đã đủ tối để che khuất ánh đèn đô thị, mở ra tiềm năng bảo tồn bầu trời đêm hiếm có ngay gần khu vực dễ tiếp cận tại châu Âu."
+          ],
+          "tags": [
+            "culture",
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands"
+            }
+          ]
+        },
+        {
+          "headline": "Fact lịch sử & khoa học ngày 26/12: Vợ chồng Curie công bố phân lập Radium (1898) và Liên Xô giải thể (1991)",
+          "meta": "Ngày này năm xưa · 26/12",
+          "body": [
+            "Ngày 26/12/1898, hai nhà khoa học Marie và Pierre Curie công bố trước Viện Hàn lâm Khoa học Pháp việc phân lập thành công nguyên tố phóng xạ mới đặt tên là Radium — cột mốc mở ra kỷ nguyên nghiên cứu vật lý hạt nhân và y học phóng xạ.",
+            "Đúng 93 năm sau, ngày 26/12/1991, Xô viết Tối cao Liên Xô họp phiên cuối cùng và thông qua tuyên bố chính thức giải thể Liên bang Cộng hòa Xã hội chủ nghĩa Xô viết, khép lại thời kỳ Chiến tranh Lạnh kéo dài hơn bốn thập kỷ."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/December_26"
+            }
+          ]
+        },
+        {
+          "headline": "Fact ngày 26/12: Ký ức sóng thần Ấn Độ Dương 2004 và quy tắc 'dời ngày' thú vị của Boxing Day",
+          "meta": "Fact hôm nay · 26/12",
+          "body": [
+            "Ngày 26/12/2004, trận động đất mạnh 9,1–9,3 độ ngoài khơi phía bắc đảo Sumatra (Indonesia) đã tạo ra một trong những đợt sóng thần lớn nhất từng được quan sát trong lịch sử hiện đại, tác động nặng nề đến bờ biển Indonesia, Thái Lan, Sri Lanka, Ấn Độ, Maldives và nhiều quốc gia quanh Ấn Độ Dương.",
+            "Ở khía cạnh văn hóa, ngày 26/12 tại các nước Khối Thịnh vượng chung được gọi là Boxing Day — nhưng theo sắc lệnh hoàng gia, nếu 26/12 rơi vào Chủ nhật thì Boxing Day sẽ được chính thức dời sang ngày 27/12 (năm nay 26/12 là thứ Bảy nên giữ nguyên)."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/December_26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer_note": "Daily News · Số buổi chiều thứ Bảy 26/12/2026 · Tổng hợp từ các nguồn báo chí công khai, cập nhật đến khoảng 17:20 giờ Việt Nam."
+}
