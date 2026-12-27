@@ -1,0 +1,1220 @@
+{
+  "date": "2026-12-28",
+  "masthead": "Daily News",
+  "date_vn": "Thứ Hai, 28 tháng 12, 2026",
+  "tagline": "Điểm tin sáng · Công nghệ, Xây dựng, Bóng đá, Chính trị, Văn hoá & Đời sống",
+  "cover": true,
+  "topics": [
+    "Công nghệ",
+    "Xây dựng",
+    "Bóng đá",
+    "Chính trị",
+    "Văn hoá",
+    "Đời sống"
+  ],
+  "highlights": [
+    "Serbia: ứng viên của phong trào sinh viên Radomir Saičić thắng áp đảo bầu cử tổng thống với hơn 80% phiếu, tỷ lệ cử tri đi bỏ phiếu 33,2%.",
+    "Công nghệ: OpenAI công bố bản thảo tuyên bố chứng minh giả thuyết Birch và Swinnerton-Dyer (chưa kiểm chứng độc lập); Google thêm hàng rào để Gemini không hỗ trợ phá mật mã; SK hynix sản xuất hàng loạt HBM4E sớm hơn kế hoạch.",
+    "Ngoại hạng Anh: Man Utd thắng Nottingham Forest 2-0 nhờ bàn của Rashford, thoát đáy; Arsenal bị Crystal Palace cầm hòa 1-1, chỉ còn hơn Man City 4 điểm; Chelsea thắng Coventry 3-1 nhờ hat-trick của João Pedro.",
+    "Ukraine nói lần đầu dùng tên lửa đạn đạo nội địa tấn công mục tiêu trên lãnh thổ Nga; Iran trình ngân sách dành gần 13% cho quốc phòng.",
+    "Khuyến mãi: PLaMo 3.0 Translate Trial của Preferred Networks miễn phí trên mọi gói API đến 31/1/2027.",
+    "Đời sống: Bắc Bộ tiếp tục rét đậm, có nơi rét hại, Hà Nội thấp nhất 9–11°C; Bộ Chính trị yêu cầu hoàn thiện cơ sở dữ liệu vị trí việc làm trước 31/12."
+  ],
+  "followups": [
+    {
+      "title": "Chiến sự Nga – Ukraine: sau khi ngừng bắn Giáng sinh kết thúc",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-16",
+      "update": "Ngày 27/12, Tổng thống Zelensky nói Ukraine lần đầu tấn công một mục tiêu trên lãnh thổ Nga (nhà máy Elektrodetal ở Bryansk) chỉ bằng tên lửa nội địa, gồm tên lửa đạn đạo Sapsan và FP-7. Tỉnh trưởng Bryansk cho biết ít nhất 3 người bị thương ở thị trấn Karachev. Cùng ngày, Tổng thống Putin nói hy vọng hòa bình ở Ukraine được lập lại càng sớm càng tốt. Đợt ngừng bắn dịp Năm mới dự kiến 30/12–1/1.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/ukraine-lan-dau-tap-kich-nga-bang-ten-lua-dan-dao-noi-dia-5160782.html"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/sap-buoc-sang-2027-tong-thong-putin-noi-gi-ve-hoa-binh-o-ukraine-100261227185759335.htm"
+        }
+      ]
+    },
+    {
+      "title": "Căng thẳng Mỹ – Iran và các lực lượng thân Iran trong khu vực",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-17-chieu",
+      "update": "Ngày 27/12, Iran trình dự thảo ngân sách nâng phần quốc phòng lên 12,9% và tuyên bố không giảm tốc chương trình hạt nhân. Iran và Tổng thống Lebanon lên án cuộc tấn công của Israel làm chết chỉ huy quân sự Hezbollah; Israel tiếp tục không kích ở phía đông Lebanon. Tại Riyadh, mảnh vỡ tên lửa Houthi bị đánh chặn làm 2 người chết hôm 26/12.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/iran-danh-nhieu-tien-cho-quoc-phong-tuyen-bo-khong-giam-toc-hat-nhan-100261227202224024.htm"
+        },
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/iran-phan-ung-vu-israel-tan-cong-chi-huy-quan-su-hezbollah-185261227200830573.htm"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o"
+        }
+      ]
+    },
+    {
+      "title": "Cựu Thủ tướng Bangladesh Sheikh Hasina dự kiến trở về ngày 28/12",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-23",
+      "update": "Tính đến sáng 28/12 (giờ VN), chưa thấy tin xác nhận bà Hasina đã qua cửa khẩu. Theo Al Jazeera ngày 27/12, đảng Awami League cho biết bà sẽ tìm cách vào Bangladesh hôm thứ Hai 28/12 qua cửa khẩu Benapole; công tố trưởng Aminul Islam cảnh báo bà sẽ bị bắt ngay nếu trở về, và chính quyền đã siết an ninh quanh cửa khẩu.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence/"
+        }
+      ]
+    },
+    {
+      "title": "Sân nhà của đội tuyển Việt Nam và Khu liên hợp thể thao Mỹ Đình",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-26",
+      "update": "Thanh Niên tối 27/12 đưa tin VFF và Ban Quản lý sân PVF đang làm việc và có thể thống nhất chọn sân PVF (60.000 chỗ, Hưng Yên) làm sân nhà ở vòng loại World Cup 2030 khi sân hoàn thành, dự kiến cuối quý I/2027. Cùng ngày, báo này cho biết Cung thể thao dưới nước Mỹ Đình chính thức thuộc Khu liên hợp thể thao Quân đội sau khi bàn giao về Bộ Quốc phòng ngày 15/12. Chưa có quyết định chính thức về sân nhà.",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/doi-tuyen-viet-nam-da-vong-loai-world-cup-2030-tren-sieu-san-pvf-60000-cho-ngoi-185261227203438863.htm"
+        },
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/cung-the-thao-duoi-nuoc-my-dinh-chinh-thuc-thuoc-khu-lien-hop-the-thao-quan-doi-185261227145434162.htm"
+        }
+      ]
+    },
+    {
+      "title": "Đợt rét đậm miền Bắc và giá vàng",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-13",
+      "update": "Ngày 28/12, Bắc Bộ tiếp tục rét đậm, có nơi rét hại đến 29/12; Hà Nội thấp nhất 9–11°C, vùng núi cao Đông Bắc có nơi dưới 3°C. Giá vàng miếng SJC tại TP.HCM cập nhật lúc 06:05 ngày 28/12 vẫn ở 131,5 triệu đồng/lượng mua vào và 135,5 triệu đồng/lượng bán ra.",
+      "sources": [
+        {
+          "name": "VOV",
+          "url": "https://vov.gov.vn/thoi-tiet-ngay-2812-bac-bo-ret-dam-vung-nui-cao-de-phong-bang-gia-dtnew-1179966"
+        },
+        {
+          "name": "Webgia",
+          "url": "https://webgia.com/gia-vang/sjc/28-12-2026.html"
+        }
+      ]
+    },
+    {
+      "title": "Thủ tướng Lê Minh Hưng dự Hội nghị cấp cao Mekong – Lan Thương lần thứ 5 tại Trung Quốc (27–28/12)",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-27-chieu",
+      "update": "Tính đến sáng 28/12, chưa thấy tin về kết quả phiên họp cấp cao. Hội nghị diễn ra trong hai ngày 27–28/12 tại Quế Lâm; số chiều 27/12 đã đưa tin Thủ tướng tới Quế Lâm và tiếp Bí thư Khu ủy Quảng Tây.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/hop-tac-mekong-lan-thuong-20-tu-cam-ket-den-hanh-dong-thuc-chat-100261227192824638.htm"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-28",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Bà Sheikh Hasina dự kiến tìm cách trở về Bangladesh qua cửa khẩu Benapole; thông xe 17 km cầu cạn Vành đai 3 TP.HCM",
+      "topic": "Chính trị",
+      "note": "Chuyển tiếp từ số 27/12.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence/"
+        },
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/17-km-cau-can-vanh-dai-3-san-sang-don-nhung-chuyen-xe-dau-tien-185261225163812151.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Ngày cuối Hội nghị cấp cao Mekong – Lan Thương lần thứ 5 tại Quế Lâm, Trung Quốc",
+      "topic": "Chính trị",
+      "note": "Thủ tướng Lê Minh Hưng tham dự 27–28/12.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/hop-tac-mekong-lan-thuong-20-tu-cam-ket-den-hanh-dong-thuc-chat-100261227192824638.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Inception: API Mercury và dashboard nền tảng ngừng hoạt động sau ngày này",
+      "topic": "Công nghệ",
+      "note": "Theo thông báo wind-down; ưu đãi 100 triệu token cho API key mới vì thế chỉ còn ý nghĩa đến 28/12.",
+      "sources": [
+        {
+          "name": "Inception wind-down",
+          "url": "https://docs.inceptionlabs.ai/support/wind-down"
+        },
+        {
+          "name": "that.promo",
+          "url": "https://that.promo/inception-mercury-free-tokens"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "time": "tối",
+      "timezone": "giờ VN",
+      "title": "Lễ trao giải Human Act Prize 2026, lần đầu vinh danh đặc biệt chiến dịch Quang Trung thần tốc và 500 ngày đêm",
+      "topic": "Văn hoá",
+      "note": "Chuyển tiếp từ số 27/12.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/vinh-danh-dac-biet-chien-dich-quang-trung-than-toc-va-500-ngay-dem-100261226192125385.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "10:00",
+      "timezone": "AEDT (06:00 giờ VN)",
+      "title": "PaperCut dự kiến phát hành bản vá cho các cuộc tấn công nhắm sản phẩm NG và MF",
+      "topic": "Công nghệ",
+      "note": "Khách hàng được khuyến cáo chặn truy cập từ Internet cho tới khi có bản vá.",
+      "sources": [
+        {
+          "name": "Agent News Daily",
+          "url": "https://agentnewsdaily.com/brief/2026-12-26"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "chiều",
+      "timezone": "giờ VN",
+      "title": "U23 nữ Việt Nam giao hữu với U20 nữ Tân Cương, khép lại đợt tập huấn tại Phật Sơn",
+      "topic": "Bóng đá",
+      "note": "Đội vừa thắng U18 nữ Quảng Châu 5-0.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/u23-nu-viet-nam-thang-tran-giao-huu-thu-hai-o-trung-quoc-100261227151227915.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Dự kiến đợt ngừng bắn 48 giờ dịp Năm mới Nga – Ukraine (30/12–1/1); Ngoại hạng Anh: Man Utd – Sunderland, Arsenal – Fulham",
+      "topic": "Chính trị",
+      "note": "Man Utd và Arsenal đá trận cuối năm 2026 ngày 30/12.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/man-utd-thoat-nhom-xuong-hang-5160810.html"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/arsenal-mat-diem-truoc-doi-bet-bang-ngoai-hang-anh-5160811.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "time": "23:59",
+      "timezone": "CET (05:59 ngày 1/1/2027 giờ VN)",
+      "title": "Hết hạn ưu đãi Lovable tối đa 20 credit cho ứng dụng di động; Hover của H Company miễn phí đến 31/12",
+      "topic": "Công nghệ",
+      "note": "Lovable: mọi gói trừ Enterprise, mỗi tài khoản một lần. Hover: cần Mac Apple Silicon và tài khoản H Company; nguồn không nêu giờ kết thúc.",
+      "sources": [
+        {
+          "name": "Lovable Docs",
+          "url": "https://docs.lovable.dev/promotions/mobile-app-promo-december"
+        },
+        {
+          "name": "H Company",
+          "url": "https://hcompany.ai/blog/hover"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "time": "23:59",
+      "timezone": "PST (15:59 ngày 1/1/2027 giờ VN)",
+      "title": "Replit: hết hạn đăng ký ưu đãi 2 tháng Replit Pro miễn phí dịp lễ",
+      "topic": "Công nghệ",
+      "note": "Dành cho người đăng ký bằng email doanh nghiệp thuộc tên miền công ty đủ điều kiện, không cần thẻ.",
+      "sources": [
+        {
+          "name": "Replit",
+          "url": "https://replit.com/holiday-promo-2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Cao tốc Biên Hòa – Vũng Tàu dự kiến thông xe đồng bộ toàn tuyến; hạn hoàn thiện cơ sở dữ liệu vị trí việc làm (31/12/2026); đêm 31/12 các chương trình đếm ngược ở Hà Nội",
+      "topic": "Đời sống",
+      "note": "Chuyển tiếp từ số 27/12, bổ sung hạn vị trí việc làm.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/cao-toc-bien-hoa-vung-tau-thong-xe-toan-tuyen-truoc-31-12-5160406.html"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/bo-chinh-tri-ket-luan-moi-ve-vi-tri-viec-lam-va-phuong-an-bien-che-100261227203151871.htm"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/ha-noi-to-chuc-loat-chuong-trinh-don-nam-moi-2027-5160753.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "00:00",
+      "timezone": "giờ VN",
+      "title": "Tết Dương lịch 2027: nghỉ 3 ngày liền (1–3/1), VAT trở lại 10%, bỏ tem kiểm định ô tô; Hà Nội bắn pháo hoa 5 điểm, TP.HCM 8 điểm",
+      "topic": "Chính trị",
+      "note": "Chuyển tiếp từ số 27/12.",
+      "sources": [
+        {
+          "name": "Dân trí",
+          "url": "https://dantri.com.vn/noi-vu/chi-tiet-lich-nghi-tet-duong-lich-2027-voi-cong-chuc-nguoi-lao-dong-20261130180157745.htm"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/ha-noi-to-chuc-loat-chuong-trinh-don-nam-moi-2027-5160753.html"
+        },
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/tphcm-ban-phao-hoa-tai-8-diem-don-nam-moi-2027-185261227114016699.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "09:00",
+      "timezone": "PT (00:00 ngày 2/1/2027 giờ VN)",
+      "title": "Sybil: kết thúc giai đoạn dùng miễn phí các mô hình mã nguồn mở trên chat và API",
+      "topic": "Công nghệ",
+      "note": "Sau thời điểm này cần gói hoặc credit để tiếp tục dùng.",
+      "sources": [
+        {
+          "name": "that.promo",
+          "url": "https://that.promo/ending-soon"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Arsenal tiếp Ipswich ở trận mở màn năm 2027",
+      "topic": "Bóng đá",
+      "note": "Theo FMT.",
+      "sources": [
+        {
+          "name": "FMT (AFP)",
+          "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/28/arsenal-frustrated-by-disasi-s-late-leveller-in-palace-draw"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "trong ngày",
+      "timezone": "PT",
+      "title": "Kết thúc dùng thử miễn phí OpenAI Skydive & đợt nhân đôi (2×) hạn mức Anthropic Holiday 2026",
+      "topic": "Công nghệ",
+      "note": "Chuyển tiếp từ số 27/12, chưa kiểm tra lại; số 22/12 từng ghi ưu đãi Anthropic kéo dài đến 07:00 ngày 4/1/2027.",
+      "sources": [
+        {
+          "name": "PromoClock",
+          "url": "https://promoclock.co/en/calendar/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "TP.HCM dự kiến khởi công cùng lúc 3 tuyến metro (tuyến 1, 2 và 6)",
+      "topic": "Đời sống",
+      "note": "Chuyển tiếp từ số 27/12.",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/tphcm-du-kien-khoi-cong-cung-luc-3-tuyen-metro-vao-ngay-412027-185261225170317939.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "18:30",
+      "timezone": "PT (09:30 ngày 6/1/2027 giờ VN)",
+      "title": "CES 2027: keynote của Waymo (Tekedra Mawakana) tại Venetian",
+      "topic": "Công nghệ",
+      "note": "CES 2027 diễn ra 6–9/1 tại Las Vegas; keynote Waymo nằm trong ngày trước thềm triển lãm.",
+      "sources": [
+        {
+          "name": "Vegas Team Retreat",
+          "url": "https://vegasteamretreat.com/conventions/ces-2027-keynotes"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "08:30",
+      "timezone": "PT (23:30 ngày 6/1/2027 giờ VN)",
+      "title": "Khai mạc CES 2027 tại Las Vegas (6–9/1): bài phát biểu State of the Industry của CTA",
+      "topic": "Công nghệ",
+      "note": "Cùng ngày có keynote Qualcomm (10:40 PT), WPP (11:00 PT) và Lenovo Tech World tại Sphere (17:00 PT, cần vé riêng).",
+      "sources": [
+        {
+          "name": "Vegas Team Retreat",
+          "url": "https://vegasteamretreat.com/conventions/ces-2027-keynotes"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "OSArch: hết thời hạn góp ý đề xuất cách đếm 'top 25' ban điều hành",
+      "topic": "Xây dựng",
+      "note": "Cửa sổ 14 ngày kể từ đề xuất ngày 24/12.",
+      "sources": [
+        {
+          "name": "OSArch Forum",
+          "url": "https://community.osarch.org/thread/3939"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Khởi tranh lượt về (vòng 14) V-League 2026/27",
+      "topic": "Bóng đá",
+      "note": "Chuyển tiếp từ số 27/12.",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-tpdong-nai-day-the-cong-viettel-xuong-day-vuc-hagl-bot-nguy-nan-185261226211013477.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Úc: hạn góp ý tham vấn cải cách National Construction Code (tiếp cận và hiệu quả năng lượng nhà ở)",
+      "topic": "Xây dựng",
+      "note": "Đây là tham vấn, chưa phải sửa đổi quy chuẩn.",
+      "sources": [
+        {
+          "name": "BIM Manager Academy",
+          "url": "https://www.bimmanageracademy.com/bim-news-archive/when-a-building-needs-one-identity-across-systems"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-31",
+      "time": "trong ngày",
+      "timezone": "giờ Nhật Bản",
+      "title": "PLaMo: kết thúc giai đoạn miễn phí mô hình PLaMo 3.0 Translate Trial",
+      "topic": "Công nghệ",
+      "note": "Ngoài khoảng 14 ngày nhưng là hạn của ưu đãi trong số này.",
+      "sources": [
+        {
+          "name": "PLaMo Translate API",
+          "url": "https://plamo.preferredai.jp/translate-api"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "topic": "Công nghệ",
+      "subtitle": "AI",
+      "title": "Công nghệ · AI",
+      "tags": [
+        "tech",
+        "ai"
+      ],
+      "items": [
+        {
+          "headline": "Google bắt đầu thêm hàng rào để Gemini Carbon và Neon không hỗ trợ phá các hệ mật mã phổ biến",
+          "meta": "Google DeepMind · Gemini · 27/12",
+          "body": [
+            "Ngày 27/12, Google cho biết đang triển khai các biện pháp bảo vệ trên những mô hình Gemini mới nhất, hiện là Carbon và Neon, nhằm ngăn việc dùng Gemini để 'phá các hệ mật mã được dùng rộng rãi', làm yếu các giả định độ khó làm nền cho mật mã, hoặc thu hẹp khoảng cách giữa các lớp độ phức tạp tính toán theo cách ảnh hưởng tới mật mã. Google cũng sẽ cập nhật chính sách sử dụng bị cấm đối với AI tạo sinh để nói rõ rằng dùng mô hình của hãng nhằm làm giảm độ an toàn của mật mã phổ biến là bị cấm.",
+            "Theo TechCrunch, Google đưa ra thay đổi này sau 'các cuộc thảo luận sâu với giới phòng thủ và làm việc với chính phủ Mỹ', trong bối cảnh đầu tháng 12 NSA cùng các cơ quan khác ra tuyên bố về mối đe dọa đang thay đổi, còn Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI và Oracle cùng cam kết đẩy nhanh chuyển sang mật mã hậu lượng tử. Google nói hạn chế chỉ ảnh hưởng 'một số ít yêu cầu rất cụ thể': người dùng vẫn có thể chuyển mã sang mật mã hậu lượng tử và bảo mật phần mềm bằng thư viện mật mã. Hãng thừa nhận có thể có một số lần từ chối không cần thiết và sẽ tiếp tục tinh chỉnh để giảm dương tính giả.",
+            "Vì sao quan trọng: các phòng lab AI đang chủ động giới hạn năng lực mô hình ở những lĩnh vực nhạy cảm; với lập trình viên, việc cần theo dõi là các tác vụ bảo mật phòng thủ có bị từ chối nhầm hay không."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+            },
+            {
+              "name": "Superobserver",
+              "url": "https://superobserver.ai/digest/digest-2026-12-27/"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI công bố bản thảo khẳng định đã chứng minh toàn bộ giả thuyết Birch và Swinnerton-Dyer; chưa được kiểm chứng độc lập",
+          "meta": "OpenAI · Toán học & AI · 27/12",
+          "body": [
+            "Rạng sáng 27/12 (07:10 UTC, tức 14:10 giờ VN), OpenAI hợp nhất vào kho GitHub công khai openai/math tám bản thảo đề ngày 25/12, khẳng định đã chứng minh toàn bộ giả thuyết Birch và Swinnerton-Dyer, gồm cả công thức hệ số dẫn đầu, cho mọi đa tạp Abel trên trường số. Chủ tịch OpenAI Greg Brockman mô tả đây là 'chứng minh toàn bộ giả thuyết Birch và Swinnerton-Dyer, bao gồm một số phát triển lý thuyết liên quan'. Đây là một trong bảy bài toán thiên niên kỷ.",
+            "Số sáng 21/12 đã đưa tin đợt công bố ngày 19–20/12, khi OpenAI chỉ khẳng định phần rank cho đường cong elliptic trên trường số hữu tỷ. Theo i10X, đợt mới gồm 2.478 trang, trong đó bốn bài hỗ trợ về 'synthetic arithmetic cohomology' chiếm 1.943 trang; hướng dẫn hình thức hóa Lean liệt kê 11 phát biểu để kiểm tra độc lập nhưng nêu hai giới hạn, chẳng hạn với Artin twist Lean chỉ chứng minh phần giống rank. Cùng đợt này OpenAI sửa một câu ở trang 479 của một bài trước về tính hữu hạn của nhóm Tate-Shafarevich và nói định lý không đổi. Chưa có kiểm chứng độc lập nào cho đợt mới được công bố, trong khi đợt trước từng được nhà toán học Andrew Sutherland (MIT) kiểm tra.",
+            "Vì sao quan trọng: nếu được giới toán xác nhận, đây là một cột mốc về năng lực nghiên cứu của AI; nhưng hiện đây vẫn là tuyên bố của chính OpenAI, và khối lượng gần 2.500 trang dồn phần lớn việc thẩm định sang các nhà bình duyệt bên ngoài."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "i10X News",
+              "url": "https://i10x.ai/news/openai-birch-swinnerton-dyer-full-formula-lean"
+            },
+            {
+              "name": "Superobserver",
+              "url": "https://superobserver.ai/digest/digest-2026-12-27/"
+            },
+            {
+              "name": "GitHub openai/math",
+              "url": "https://github.com/openai/math"
+            }
+          ]
+        },
+        {
+          "headline": "Codex bản alpha siết quyền SDK TypeScript; Hermes Agent thêm hồ sơ máy theo phần cứng",
+          "meta": "OpenAI Codex · Hermes Agent · 27/12",
+          "body": [
+            "Theo Daily AI Digest ngày 27/12, Codex 0.181.0-alpha.24 thêm callback tùy chọn onNotification cho run() và runStreamed(), giữ nguyên câu trả lời cuối và trạng thái luồng bằng cách theo dõi ID tin nhắn đã hoàn tất. Bản này xác định quyền ghi tương đối theo thư mục làm việc được cung cấp, từ chối khởi động luồng khi một symlink và đích của nó nạp cấu hình dự án xung đột, và không để biến CODEX_API_KEY kế thừa ghi đè đăng nhập workspace đã lưu trừ khi người gọi chủ động mở phiên bằng API key. Trên GitHub, các bản alpha của Codex 0.181.0 tiếp tục ra tới alpha.32 lúc 20:21 UTC ngày 27/12 (03:21 ngày 28/12 giờ VN).",
+            "Cùng ngày, bản canary của Hermes Agent thêm vào prompt thông tin đo được về hệ điều hành, CPU, số nhân, bộ nhớ và GPU của máy cục bộ lẫn máy SSH, cho phép gắn mô tả cho từng máy để agent chọn nơi chạy việc. Bản này cũng thêm cơ chế bảo đảm chỉ một tiến trình thực hiện nén ngữ cảnh tại một thời điểm, và che bí mật theo từng dòng diff khi duyệt phê duyệt.",
+            "Vì sao quan trọng: các coding agent đang siết những chi tiết nhỏ về quyền và cấu hình, vốn là nơi dễ phát sinh truy cập ngoài ý muốn khi chạy tự động."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Daily AI Digest",
+              "url": "https://pnx-ai-digest.vercel.app/"
+            },
+            {
+              "name": "OpenAI Codex releases",
+              "url": "https://github.com/openai/codex/releases"
+            }
+          ]
+        },
+        {
+          "headline": "Higgsfield ra MCP 3.0 để làm phim, game và nhạc ngay trong khung chat Claude",
+          "meta": "Higgsfield · Claude · MCP · 27/12",
+          "body": [
+            "Ngày 27/12, Higgsfield công bố 'Higgsfield MCP 3.0' trên X, mô tả là cách 'làm phim, game và nhạc trong khung chat Claude' bắt đầu từ một kịch bản, một bức ảnh hoặc một ý tưởng, với các lệnh như /anime, /3d, /use-roblox, /music và /sfx. Theo tổng hợp của Superobserver, công cụ đã dùng được trong Claude qua Higgsfield MCP.",
+            "Trang trợ giúp của Higgsfield (cập nhật 26/12) cho biết Higgsfield kết nối với Claude, ChatGPT, Cursor và các agent hỗ trợ MCP khác mà không cần API key: trong Claude, người dùng thêm custom connector với địa chỉ https://mcp.higgsfield.ai/mcp. Điều kiện là có gói đăng ký Higgsfield đang hoạt động.",
+            "Vì sao quan trọng: các công cụ sáng tạo đang được đóng gói thành connector cho trợ lý chat, biến Claude thành nơi điều phối nhiều bước sản xuất nội dung."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Superobserver",
+              "url": "https://superobserver.ai/digest/digest-2026-12-27/"
+            },
+            {
+              "name": "Higgsfield Help Center",
+              "url": "https://higgsfield.ai/creator-hub/help-center/integrations/how-do-i-connect-higgsfield-to-ai-agent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "GitHub repos",
+      "title": "Công nghệ · GitHub repos",
+      "tags": [
+        "tech",
+        "ai",
+        "github"
+      ],
+      "items": [
+        {
+          "headline": "abdelrahmanwesamgad/agentaudit — Kiểm tra repo trước khi mở bằng VS Code, Cursor hay AI coding agent (Rust, ★264)",
+          "meta": "Rust · Không phụ thuộc bên thứ ba · Tạo 21/12 · Push mới nhất 25/12",
+          "body": [
+            "agentaudit đọc các tệp cấu hình mà một repo vừa clone mang theo — tác vụ tự chạy, hook, máy chủ MCP, quyền của agent — và cho biết chúng sẽ làm gì mà không chạy bất cứ thứ gì. README nêu một thủ thuật có thật: tệp đặt tên như font nhưng thực chất là script, được một tác vụ VS Code ẩn khởi động khi mở thư mục và chọn tin tưởng; trong mẫu 287 repo GitHub công khai có tác vụ chạy khi mở thư mục (22/12), 51 repo được thiết lập như vậy. Công cụ cũng rà soát thiết lập của chính người dùng: khóa bị lộ, quy tắc quyền cho phép mọi thứ, máy chủ MCP không ghim phiên bản.",
+            "Vì sao quan trọng: người hay clone repo lạ để nhờ agent xử lý có thêm một bước kiểm tra chỉ đọc trước khi mở; công cụ không kết nối mạng và không in giá trị bí mật."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/abdelrahmanwesamgad/agentaudit"
+            }
+          ]
+        },
+        {
+          "headline": "afterlight-engineering/open-maker — AI chuyển mô tả thành mô hình CAD để in 3D, chạy trên máy cá nhân cùng Claude Code, Codex hoặc Cursor (Python, ★211)",
+          "meta": "Python · AGPL-3.0 · Bản beta · Tạo 23/12 · Push mới nhất 27/12",
+          "body": [
+            "Open Maker của Afterlight Engineering tự giới thiệu là công cụ text-to-CAD mã nguồn mở, miễn phí, thay thế cho tính năng 3D Builds của Claude. Người dùng mô tả vật muốn làm, AI thiết kế mô hình 3D, sau đó có thể chỉnh sửa, tách rời, xem trước và in 3D. Công cụ chạy trên Mac, Windows hoặc Linux với Claude Code, Codex, Cursor, OpenCode hoặc API key Anthropic riêng; cũng có bản dùng trên trình duyệt, kể cả điện thoại. Cài trên máy bằng lệnh npx open-maker.",
+            "Vì sao quan trọng: cho thấy coding agent đang được dùng để tạo mô hình 3D từ lời mô tả, hữu ích cho người làm mô hình, sa bàn hay nguyên mẫu."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/afterlight-engineering/open-maker"
+            }
+          ]
+        },
+        {
+          "headline": "agegr/pi-web — Giao diện web cục bộ cho coding agent pi, quản lý phiên, worktree và cấu hình (TypeScript, ★9.502)",
+          "meta": "TypeScript · MIT · 1.444 fork · Push mới nhất 27/12",
+          "body": [
+            "Pi Web là giao diện trình duyệt chạy cục bộ cho coding agent pi, dùng chung cấu hình và tệp phiên với pi. Người dùng có thể duyệt, tiếp tục, đổi tên, xuất và xóa hội thoại theo dự án, xem mức dùng ngữ cảnh, chi phí; tạo nhánh từ một tin nhắn cũ; tham chiếu bản ghi của phiên khác bằng ký tự #. Công cụ còn cho xem tệp dự án và Git diff, chuyển giữa các Git worktree, và cấu hình đăng nhập nhà cung cấp, mô hình, plugin, skill ngay trên web. Repo đang nằm trong danh sách thịnh hành trong ngày của GitHub.",
+            "Vì sao quan trọng: với người chạy coding agent trên terminal, một giao diện web giúp theo dõi nhiều phiên và chi phí dễ hơn."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/agegr/pi-web"
+            },
+            {
+              "name": "GitHub Trending",
+              "url": "https://github.com/trending?since=daily"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "IT & công nghệ chung",
+      "title": "Công nghệ · IT & công nghệ chung",
+      "tags": [
+        "tech"
+      ],
+      "items": [
+        {
+          "headline": "SK hynix bắt đầu sản xuất hàng loạt HBM4E sớm hơn kế hoạch, tốc độ trên 16 Gbps mỗi chân",
+          "meta": "Bộ nhớ AI · Bán dẫn · 27/12",
+          "body": [
+            "Ngày 27/12, SK hynix thông báo đã hoàn tất phát triển HBM4E, thế hệ DRAM hiệu năng cao tiếp theo cho AI, và bắt đầu sản xuất hàng loạt. Đợt này tập trung vào bản 8 lớp (8-High) dung lượng 32 GB, xếp chồng tám die DRAM 32 Gb; hãng cho biết yêu cầu của khách hàng đang chuyển sang cấu hình này. SK hynix đã lấy mẫu bản 12 lớp 48 GB từ tháng 6.",
+            "Theo hãng, sản phẩm đạt tốc độ trên 16 Gbps mỗi chân và cải thiện hiệu suất điện hơn 20% so với HBM4, dùng die DRAM tiến trình 1c, base die 12nm và công nghệ đóng gói Advanced MR-MUF. Chủ tịch mảng AI Infra Justin Kim nói việc sản xuất sớm giúp cung cấp sản phẩm đạt chuẩn sản xuất cho nhiều khách hàng toàn cầu thẩm định.",
+            "Vì sao quan trọng: HBM là linh kiện then chốt của các bộ tăng tốc AI, nên tiến độ HBM4E ảnh hưởng tới nguồn cung và chi phí hạ tầng AI trong năm tới."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "SK hynix Newsroom",
+              "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+            }
+          ]
+        },
+        {
+          "headline": "Vodafone Anh xác nhận vụ xâm nhập ngày 22/12 ảnh hưởng dưới 25.000 khách hàng",
+          "meta": "An ninh mạng · Viễn thông · 27/12",
+          "body": [
+            "Ngày 27/12, Vodafone — nhà mạng di động lớn nhất Anh với khoảng 30 triệu khách hàng — cho biết vụ xâm nhập ngày 22/12 ảnh hưởng 'một phần giới hạn' hệ thống và làm lộ 'thông tin giới hạn về một số khách hàng'. Dưới 25.000 khách hàng bị ảnh hưởng; hãng đã lập tức ngắt các hệ thống liên quan và liên hệ từng người để hướng dẫn cách tự bảo vệ. Dịch vụ liên lạc không bị ảnh hưởng.",
+            "Vodafone nói thông tin bị truy cập khác nhau tùy khách hàng và mỗi người đã được báo cụ thể dữ liệu nào của mình có thể bị lộ. Hãng cho biết chưa phát hiện thêm hoạt động đáng ngờ và đã thông báo cho cơ quan chức năng, cơ quan quản lý Anh. The Guardian đặt vụ việc trong làn sóng tấn công dịp lễ nhắm vào các doanh nghiệp lớn ở Anh như Sainsbury's, Ryanair, Premier Inn và Eurostar.",
+            "Vì sao quan trọng: dữ liệu khách hàng tại nhà mạng tiếp tục là mục tiêu; người dùng nên cảnh giác với email, tin nhắn giả danh nhà mạng sau các thông báo lộ dữ liệu."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack"
+            }
+          ]
+        },
+        {
+          "headline": "Mã nguồn Windows 3.1 lộ trên Internet Archive qua một đĩa IBM OS/2 cũ",
+          "meta": "Lịch sử phần mềm · 25–27/12",
+          "body": [
+            "Notebookcheck đưa tin ngày 27/12 rằng mã nguồn gốc của Windows 3.1 đã xuất hiện trên Internet Archive bên trong bản dump một đĩa CD IBM OS/2 cũ. Bản tải lên ngày 25/12, dung lượng 647,2 MB, có tiêu đề 'IBM OS/2 v2.x Windows 3.1 source code' và đề ngày 19/7/1997; ảnh đĩa dùng được là 225,4 MB.",
+            "Những người kiểm tra cho biết đây là cây mã Windows 3.10 RTM (Build 103) tháng 3/1992 của Microsoft, gần như nguyên vẹn với 15.071 tệp, và có thể biên dịch thành một bản Windows 3.1 độc lập chạy được. Đã có người dựng được bản cài khởi động từ MS-DOS, cùng một hướng dẫn trên GitHub dùng trình giả lập 86Box. Trong mã còn nhiều ghi chú của kỹ sư từ năm 1992.",
+            "Vì sao quan trọng: đây là tư liệu lịch sử hiếm về một hệ điều hành ra mắt năm 1992; tuy vậy mã vẫn thuộc bản quyền của Microsoft."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "Notebookcheck",
+              "url": "https://www.notebookcheck.net/Windows-3-1-source-code-leaks-on-the-Internet-Archive-via-an-old-IBM-OS-2-disc.1488345.0.html"
+            }
+          ]
+        },
+        {
+          "headline": "GitHub secret scanning thêm bộ phát hiện token OAuth của Anthropic và khóa API Baseten",
+          "meta": "GitHub · Bảo mật · 26/12",
+          "body": [
+            "GitHub Changelog ngày 26/12 cho biết secret scanning nay cảnh báo khi phát hiện token truy cập, refresh token và client secret OAuth của Anthropic, khóa API Baseten, cùng token SCIM của LogicMonitor và khóa API của Stone Pagamentos. Khi bật push protection, các commit chứa ba loại bí mật OAuth của Anthropic sẽ bị chặn theo mặc định.",
+            "Nếu khóa API Baseten bị lộ trong repo công khai, GitHub báo cho Baseten qua chương trình đối tác để khóa được thu hồi hoặc thay. Tính năng miễn phí cho repo công khai và có cho repo riêng tư, nội bộ thuộc tổ chức dùng GitHub Secret Protection.",
+            "Vì sao quan trọng: token của công cụ AI bị đẩy nhầm lên repo là rủi ro phổ biến; chặn ngay lúc push giúp giảm khả năng lộ khóa."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "GitHub Changelog",
+              "url": "https://github.blog/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "Khuyến mãi đặc biệt",
+      "title": "Công nghệ · Khuyến mãi đặc biệt",
+      "tags": [
+        "tech",
+        "ai"
+      ],
+      "items": [
+        {
+          "headline": "PLaMo (Preferred Networks): mô hình dịch PLaMo 3.0 Translate Trial dùng miễn phí trên mọi gói API đến 31/1/2027",
+          "meta": "Ưu đãi API dịch thuật · Đến 31/1/2027",
+          "body": [
+            "Ưu đãi & đối tượng: trang PLaMo Translate API của Preferred Networks ghi mô hình 'PLaMo 3.0 Translate Trial' có giá 0 yên đến 31/1/2027 trên cả ba gói Free, Standard và Provider; API hỗ trợ dịch giữa 53 ngôn ngữ, gồm tiếng Nhật và tiếng Anh, và tương thích OpenAI. Đây là ưu đãi chưa từng xuất hiện trong các số trước.",
+            "Điều kiện & cách nhận: tạo tài khoản và API key trên nền tảng PLaMo của Preferred Networks, rồi gọi API qua base URL https://api.platform.preferredai.jp/v1 với tên mô hình Trial. Trang và bảng điều khiển chủ yếu bằng tiếng Nhật. Ngày bắt đầu ưu đãi không được nêu.",
+            "Giới hạn & rủi ro: trang giá chính thức không nêu hạn mức ký tự hay số yêu cầu; một trang tổng hợp ghi 2 triệu ký tự mỗi ngày nhưng chưa được xác nhận trên trang chính thức. Bảng giá tách riêng bản Trial và bản PLaMo 3.0 Translate trả phí, nên không nên mặc định hai bản giống hệt nhau. Sau 31/1/2027, gói Free không dùng được bản trả phí."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "promo"
+          ],
+          "sources": [
+            {
+              "name": "PLaMo Translate API",
+              "url": "https://plamo.preferredai.jp/translate-api"
+            },
+            {
+              "name": "Newish",
+              "url": "https://newish.dev/limited-time/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Xây dựng",
+      "subtitle": "BIM & openBIM",
+      "title": "Xây dựng · BIM & openBIM",
+      "tags": [
+        "construction"
+      ],
+      "items": [
+        {
+          "headline": "BIM và thực tế tăng cường cần hai phép kiểm độ chính xác riêng: ca cảng Santander lệch khoảng 1,8 m ở một cột đèn cách 78 m dù truyền IFC sai số 1,0 mm",
+          "meta": "openBIM · IFC & AR · Bản tin 27/12",
+          "body": [
+            "Bản tin BIM hằng ngày ngày 27/12 của BIM Manager Academy tổng hợp một nghiên cứu tình huống đăng trên Applied Sciences ngày 25/12 về cầu cảng dài 250 m ở cảng Santander. Mười hai mô hình IFC được nhập vào Unity cho ứng dụng AR trên di động; sai số RMS ba chiều của toàn bộ chuỗi truyền dữ liệu là 1,0 mm so với tọa độ thiết kế của 7.228 cấu kiện Civil 3D, và định danh, loại đối tượng, thuộc tính IFC phần lớn được giữ nguyên.",
+            "Tuy vậy, trong một đoạn ghi hình tại hiện trường, sau một quãng đi bộ ngắn, lớp phủ của một cột đèn cách 78 m lệch khoảng 1,8 m. Tác giả không tách được phần đóng góp của căn chỉnh, trôi vị trí, kết xuất, đặt mô hình thủ công hay sai lệch thi công; đây là nghiên cứu hồi cứu, không phải kiểm định độc lập. Cùng bản tin, nghiên cứu trên Buildings ngày 26/12 dựng lại các cấu kiện IFC tường, lỗ mở, sàn, trần từ nhiều ảnh panorama 360° tại hai căn hộ ở Seoul, sai số tuyệt đối trung bình 1,8 và 2,2 cm so với đám mây điểm LiDAR.",
+            "Vì sao quan trọng: độ chính xác khi chuyển mô hình IFC không đồng nghĩa độ chính xác khi chồng mô hình lên hiện trường; khi dùng AR ngoài công trường cần đo kiểm riêng với các mốc đã khảo sát."
+          ],
+          "tags": [
+            "construction",
+            "bim"
+          ],
+          "sources": [
+            {
+              "name": "BIM Manager Academy",
+              "url": "https://www.bimmanageracademy.com/bim-news-archive/bim-and-augmented-reality-two-different-accuracy-tests"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Xây dựng",
+      "subtitle": "Thảo luận cộng đồng",
+      "title": "Xây dựng · Thảo luận cộng đồng",
+      "tags": [
+        "construction"
+      ],
+      "items": [
+        {
+          "headline": "OSArch: Moult kể lại việc dùng Claude 'thiết kế ngược' ngôi nhà của mình, tạo mô hình IFC, mô phỏng kết cấu và năng lượng chỉ bằng lời nói",
+          "meta": "OSArch Forum · Thread #3941 · 27/12",
+          "body": [
+            "Ngày 27/12, Moult đăng trên diễn đàn OSArch rằng ông giao cho Claude thiết kế lại ngôi nhà của mình. Theo mô tả, AI tạo bản vẽ, một mô hình IFC đầy đủ, mô phỏng kết cấu, suy ra vị trí dầm từ các bằng chứng gián tiếp, mô phỏng năng lượng, lập danh mục tài sản, mô phỏng chiếu sáng, thiết kế cơ điện, thủy lực, cảnh quan, chi tiết đồ gỗ, phân tích carbon và vòng đời, nghiên cứu tiện nghi. Ông cho biết không dùng phần mềm trực tiếp; AI được dùng Python, IfcOpenShell, Blender, Radiance, EnergyPlus và một bộ giải kết cấu.",
+            "Moult nói cách hiệu quả nhất là đi quanh nhà và mô tả bằng giọng nói những gì thấy, dùng máy dò đinh tán, máy đo laser, thước dây và thỉnh thoảng chụp ảnh; AI dựng lại phần lớn chính xác ngay lần đầu. Toàn bộ mất khoảng 2 ngày. Ông không công khai kết quả vì lo lộ hệ thống an ninh của nhà, nhưng sẵn sàng chia sẻ quyền truy cập tạm thời qua liên hệ riêng. Đây là trải nghiệm cá nhân, chưa được kiểm chứng độc lập.",
+            "Vì sao quan trọng: Moult, người đăng nhiều chủ đề về Bonsai và việc chuyển diễn đàn OSArch, cho rằng giao diện vẽ có thể không còn cần thiết khi AI điều khiển các công cụ openBIM phía sau."
+          ],
+          "tags": [
+            "construction",
+            "bim"
+          ],
+          "sources": [
+            {
+              "name": "OSArch Forum",
+              "url": "https://community.osarch.org/thread/3941/p1"
+            }
+          ]
+        },
+        {
+          "headline": "OSArch: sách 'Bonsai for Blender: In Practice' ra bản cập nhật lớn, hơn 1.600 trang trong 4 tập",
+          "meta": "OSArch Forum · Thread #3940 · 27/12",
+          "body": [
+            "Ngày 27/12, thành viên chadjosewski thông báo đã phát hành bản cập nhật lớn cho sách 'Bonsai for Blender: In Practice', nay dài hơn 1.600 trang, chia thành 4 tập, và mời cộng đồng góp ý. Sách được đăng tại bonsai-book.cjosewski.workers.dev.",
+            "Vì sao quan trọng: tài liệu học Bonsai bằng tiếng Anh ngày càng đầy đủ, hữu ích cho sinh viên muốn tự học quy trình BIM mã nguồn mở."
+          ],
+          "tags": [
+            "construction",
+            "bim"
+          ],
+          "sources": [
+            {
+              "name": "OSArch Forum",
+              "url": "https://community.osarch.org/thread/3940/p1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Bóng đá",
+      "title": "Bóng đá",
+      "tags": [
+        "football"
+      ],
+      "items": [
+        {
+          "headline": "Man Utd thắng Nottingham Forest 2-0, thoát đáy và rời nhóm xuống hạng",
+          "meta": "Ngoại hạng Anh · 27/12",
+          "tags": [
+            "football"
+          ],
+          "body": [
+            "Tối 27/12 (giờ VN), Man Utd thắng Nottingham Forest 2-0 tại Old Trafford. Sau hiệp một bế tắc, Youri Tielemans mở tỷ số ở phút 47, rồi Marcus Rashford nhân đôi cách biệt ở phút 51 bằng cú sút từ khoảng 18 m, đập mép trong cột dọc vào lưới. Đây là bàn đầu tiên của Rashford cho Man Utd sau hơn hai năm; lần gần nhất anh ghi bàn cho đội là trận thắng Everton 4-0 ngày 1/12/2024.",
+            "Với 14 điểm sau 17 trận, Man Utd vươn từ cuối bảng lên thứ 17, thoát nhóm xuống hạng. Đây cũng là trận đầu tiên mùa này đội giữ sạch lưới. Theo Thanh Niên, phía sau Man Utd là Fulham và Ipswich Town (cùng 13 điểm) và Crystal Palace (12 điểm). Trước trận, đội phải đến sân sớm khoảng bốn tiếng vì cuộc biểu tình của cổ động viên phản đối giới chủ.",
+            "Vì sao quan trọng: chiến thắng có thể khiến Man Utd cân nhắc lại tương lai của Rashford, người đang được Bayern quan tâm. Man Utd sẽ tiếp Sunderland ngày 30/12 trong trận cuối năm 2026."
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/man-utd-thoat-nhom-xuong-hang-5160810.html"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/mu-choi-hay-kho-tin-thang-thuyet-phuc-nottingham-forest-thoat-day-ngoan-muc-185261228012419171.htm"
+            },
+            {
+              "name": "BBC Sport",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro"
+            }
+          ]
+        },
+        {
+          "headline": "Arsenal bị Crystal Palace cầm hòa 1-1, khoảng cách với Man City còn 4 điểm",
+          "meta": "Ngoại hạng Anh · Rạng sáng 28/12 (giờ VN)",
+          "tags": [
+            "football"
+          ],
+          "body": [
+            "Arsenal hòa Crystal Palace 1-1 trên sân Selhurst Park. Kai Havertz đưa đội khách vượt lên ở phút 71 bằng pha vô-lê chân trái; bàn thắng gây tranh cãi vì bóng dường như chạm tay anh khi khống chế, nhưng VAR vẫn công nhận. Phút 80, từ quả đá phạt của Daichi Kamada, Axel Disasi bật cao đánh đầu thắng William Saliba để gỡ hòa. Havertz cũng bỏ lỡ một cơ hội đối mặt thủ môn ngay sau khi ghi bàn.",
+            "Arsenal vẫn dẫn đầu nhưng chỉ còn hơn Man City 4 điểm, và đã trải qua trận thứ chín liên tiếp không giữ sạch lưới trên mọi đấu trường. Kết quả hòa cũng khiến Arsenal dừng ở 18 trận thắng sân khách trong năm dương lịch, không lập được kỷ lục 19 trận. Crystal Palace nối dài mạch bất bại lên bốn trận và đứng thứ 19 với 13 điểm.",
+            "Vì sao quan trọng: Arsenal sẽ khép lại năm 2026 bằng chuyến làm khách trên sân Fulham ngày 30/12, rồi mở màn năm mới bằng trận tiếp Ipswich ngày 2/1."
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/arsenal-mat-diem-truoc-doi-bet-bang-ngoai-hang-anh-5160811.html"
+            },
+            {
+              "name": "FMT (AFP)",
+              "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/28/arsenal-frustrated-by-disasi-s-late-leveller-in-palace-draw"
+            },
+            {
+              "name": "ESPN",
+              "url": "http://www.espn.co.uk/football/scoreboard/_/league/eng.1/date/20261227"
+            }
+          ]
+        },
+        {
+          "headline": "João Pedro lập hat-trick giúp Chelsea thắng Coventry 3-1",
+          "meta": "Ngoại hạng Anh · 27/12",
+          "tags": [
+            "football"
+          ],
+          "body": [
+            "Chelsea thắng Coventry City 3-1 trên sân CBS Arena nhờ cú hat-trick của João Pedro, người trở lại đá chính ở Ngoại hạng Anh lần đầu kể từ tháng 10. Tiền đạo Brazil ghi bàn ở các phút 7, 56 và 62, với hai pha kiến tạo của Cole Palmer và Malo Gusto. Ephram Mason-Clark rút ngắn tỷ số cho Coventry ở phút 76 sau khi VAR can thiệp.",
+            "Niềm vui của Chelsea bị giảm bớt khi João Pedro phải rời sân vì cảm thấy đau ở đầu gối. HLV Xabi Alonso nói còn quá sớm để kết luận và đội chưa có thông tin mới về chấn thương. Theo Sky Sports, chiến thắng giúp Chelsea vươn lên thứ 8. Ở phía Coventry, HLV Frank Lampard trở lại đối đầu đội bóng cũ, nơi ông gắn bó 13 năm với tư cách cầu thủ.",
+            "Vì sao quan trọng: tình trạng chấn thương của João Pedro sẽ là điều Chelsea cần theo dõi trước trận kế tiếp."
+          ],
+          "sources": [
+            {
+              "name": "Sky Sports",
+              "url": "https://www.skysports.com/football/news/13626808/coventry-1-3-chelsea-joao-pedro-marked-his-return-with-a-hat-trick-as-cole-palmer-also-starred-for-the-blues"
+            },
+            {
+              "name": "ESPN",
+              "url": "http://www.espn.co.uk/football/scoreboard/_/league/eng.1/date/20261227"
+            }
+          ]
+        },
+        {
+          "headline": "Đội tuyển Việt Nam có thể chọn sân PVF 60.000 chỗ làm sân nhà ở vòng loại World Cup 2030",
+          "meta": "Đội tuyển Việt Nam · Sân nhà",
+          "tags": [
+            "football"
+          ],
+          "body": [
+            "Theo tìm hiểu của Thanh Niên đăng tối 27/12, VFF và Ban Quản lý sân PVF đang làm việc và có thể đi tới thống nhất kế hoạch chọn sân PVF ở xã Nghĩa Trụ, tỉnh Hưng Yên làm sân nhà của đội tuyển Việt Nam tại vòng loại World Cup 2030 và các trận giao hữu, khi sân xây xong. Sân có sức chứa dự kiến 60.000 chỗ, mái vòm thép đóng mở tự động, do Bộ Công an làm chủ đầu tư và Vinhomes làm tổng thầu; dự án hướng tới hoàn thành vào cuối quý I/2027.",
+            "Bài báo cho rằng dù Mỹ Đình sẽ được quản lý chặt chẽ hơn sau khi chuyển về Bộ Quốc phòng, khả năng cao đội tuyển sẽ khó quay lại đây, còn sức chứa lớn là lợi thế của PVF trước nhu cầu vé lớn. Trước đó, Thanh Niên từng đặt câu hỏi giữa Mỹ Đình và sân Việt Trì.",
+            "Vì sao quan trọng: vòng loại thứ hai World Cup 2030 của đội tuyển gồm 6 trận, bắt đầu từ 30/9/2027. Đây mới là thông tin đang được trao đổi, chưa có quyết định chính thức."
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/doi-tuyen-viet-nam-da-vong-loai-world-cup-2030-tren-sieu-san-pvf-60000-cho-ngoi-185261227203438863.htm"
+            }
+          ]
+        },
+        {
+          "headline": "U23 nữ Việt Nam thắng U18 nữ Quảng Châu 5-0 ở trận giao hữu thứ hai tại Trung Quốc",
+          "meta": "Bóng đá nữ Việt Nam · Giao hữu",
+          "tags": [
+            "football"
+          ],
+          "body": [
+            "U23 nữ Việt Nam thắng U18 nữ Quảng Châu 5-0 ở trận giao hữu lượt về, sau khi đã thắng 3-0 ở lượt đi ngày 24/12. Vũ Thị Hoa mở tỷ số phút 22, K'Thủa và Đào Thị Ngân giúp đội dẫn 3-0 trước giờ nghỉ. Sang hiệp hai, Vũ Thị Hoa ghi bàn từ chấm phạt đền, còn Ngọc Minh Chuyên ấn định tỷ số 5-0.",
+            "Đây là đợt tập trung và thi đấu giao hữu quốc tế đầu tiên trong lịch sử của U23 nữ Việt Nam. HLV Hoàng Văn Phúc trao cơ hội cho nhiều cầu thủ trẻ để xây dựng thế hệ kế cận cho đội tuyển nữ quốc gia. Đội sẽ đá trận giao hữu cuối với U20 nữ Tân Cương chiều 29/12, trước khi khép lại đợt tập huấn tại Phật Sơn."
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/u23-nu-viet-nam-thang-tran-giao-huu-thu-hai-o-trung-quoc-100261227151227915.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Chính trị",
+      "title": "Chính trị",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Serbia: ứng viên của phong trào sinh viên Radomir Saičić thắng áp đảo bầu cử tổng thống",
+          "meta": "Châu Âu · Bầu cử · 27/12",
+          "tags": [
+            "politics"
+          ],
+          "body": [
+            "Phong trào do sinh viên Serbia dẫn dắt tuyên bố chiến thắng trong cuộc bầu cử tổng thống ngày 27/12. Theo dữ liệu của Student List, ứng viên của họ là giáo sư hóa học Radomir Saičić, 65 tuổi, giành 86,6% số phiếu; tổ chức thăm dò CRTA đưa ra con số 83,7%. Tỷ lệ cử tri đi bỏ phiếu là 33,2% theo CRTA, thấp hơn đáng kể so với cuộc bầu cử quốc hội tháng 10.",
+            "Cuộc bầu cử nhằm chọn người thay ông Aleksandar Vučić, người đã rời ghế tổng thống để tranh cử trong cuộc bầu cử quốc hội tháng 10, khi đảng của ông bị Student List đánh bại. Đảng SNS của ông Vučić không đưa ứng viên. Theo CRTA, cựu Bộ trưởng Nội vụ Ivica Dačić được 9,2% và doanh nhân Bogoljub Karić được 4,1%.",
+            "Vì sao quan trọng: ông Saičić muốn đẩy nhanh tiến trình Serbia gia nhập EU. Một trong những thách thức lớn của chính quyền mới là bảo đảm điều tra đầy đủ, minh bạch vụ nổ nhà máy thuốc nổ Prva Iskra ở Barič ngày 12/12 khiến 20 người chết."
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
+            }
+          ]
+        },
+        {
+          "headline": "Ukraine nói lần đầu dùng tên lửa đạn đạo nội địa tấn công mục tiêu trên lãnh thổ Nga",
+          "meta": "Nga – Ukraine · 27/12",
+          "tags": [
+            "politics"
+          ],
+          "body": [
+            "Ngày 27/12, Tổng thống Zelensky thông báo quân đội Ukraine lần đầu tấn công một mục tiêu trên lãnh thổ Nga chỉ bằng tên lửa do Ukraine tự sản xuất. Theo ông, tên lửa đạn đạo Sapsan và FP-7 được dùng cùng tên lửa hành trình FP-5 Flamingo và Neptune để tấn công nhà máy Elektrodetal ở tỉnh Bryansk, nơi ông nói sản xuất linh kiện thiết yếu cho tên lửa Iskander và Kinzhal của Nga. Ông không nêu thiệt hại tại nhà máy.",
+            "Tỉnh trưởng Bryansk Yegor Kovalchuk cho biết ít nhất 3 người bị thương tại thị trấn Karachev; 2 trường học, 2 trường mẫu giáo, một phân hiệu đại học và hơn 160 nhà dân bị hư hại, 4 ngôi nhà bị phá hủy hoàn toàn. Cùng ngày, trong trả lời phỏng vấn, Tổng thống Putin nói ông hy vọng hòa bình ở Ukraine được lập lại càng sớm càng tốt.",
+            "Vì sao quan trọng: diễn biến này diễn ra sau khi lệnh ngừng bắn Giáng sinh kết thúc và trước đợt ngừng bắn dịp Năm mới dự kiến 30/12–1/1."
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/ukraine-lan-dau-tap-kich-nga-bang-ten-lua-dan-dao-noi-dia-5160782.html"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/ukraine-lan-dau-dung-ten-lua-dan-dao-nha-lam-danh-trung-muc-tieu-tren-dat-nga-100261227230503884.htm"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/sap-buoc-sang-2027-tong-thong-putin-noi-gi-ve-hoa-binh-o-ukraine-100261227185759335.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Iran trình dự thảo ngân sách dành gần 13% cho quốc phòng, tuyên bố không giảm tốc chương trình hạt nhân",
+          "meta": "Trung Đông · Iran · 27/12",
+          "tags": [
+            "politics"
+          ],
+          "body": [
+            "Ngày 27/12, Tổng thống Iran Masoud Pezeshkian trình Quốc hội dự thảo ngân sách tài khóa mới bắt đầu từ tháng 3/2027, trong đó phần dành để củng cố quốc phòng tăng lên 12,9% ngân sách công, cao hơn gấp đôi mức tối thiểu 5% trong kế hoạch phát triển 5 năm thông qua năm 2024. Ông nói Iran đã lên kế hoạch để việc sản xuất tên lửa và UAV có thể tiếp tục suốt ngày đêm.",
+            "Dự thảo được đưa ra khi tài chính Iran eo hẹp sau gần 10 tháng chiến sự với Mỹ. Giá tiêu dùng tháng 11 tăng 91% so với cùng kỳ năm trước. Ngân sách được xây dựng trên kịch bản bán 600.000 thùng dầu mỗi ngày, trong khi lệnh phong tỏa của hải quân Mỹ khiến xuất khẩu dầu của Iran gần như tê liệt; theo Vortexa, các chuyến dầu xuất khẩu bằng đường biển đã dừng từ giữa tháng 9.",
+            "Cùng ngày, người đứng đầu Tổ chức Năng lượng nguyên tử Iran Mohammad Eslami nói nước này sẽ tiếp tục hoạt động hạt nhân mạnh mẽ hơn, không giảm cả tốc độ lẫn quy mô, và IAEA chưa thể trở lại thanh sát các cơ sở từng bị Mỹ và Israel tấn công khi chưa có quy trình riêng."
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/iran-danh-nhieu-tien-cho-quoc-phong-tuyen-bo-khong-giam-toc-hat-nhan-100261227202224024.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Bộ Chính trị: hoàn thiện cơ sở dữ liệu vị trí việc làm trước 31/12, không coi mức giảm 10% biên chế là giới hạn cuối cùng",
+          "meta": "Việt Nam · Bộ máy · Kết luận 150",
+          "tags": [
+            "politics"
+          ],
+          "body": [
+            "Thường trực Ban Bí thư Trần Cẩm Tú ký ban hành Kết luận 150 ngày 25/12 của Bộ Chính trị về kết quả thực hiện Kết luận 107 và phương án giao biên chế của hệ thống chính trị giai đoạn 2027–2031. Kết luận yêu cầu các cơ quan, địa phương, đơn vị hoàn thiện cơ sở dữ liệu vị trí việc làm trước ngày 31/12/2026; thủ trưởng các đơn vị cụ thể hóa danh mục, bản mô tả công việc, khung năng lực của từng vị trí, hoàn thành trong quý I/2027.",
+            "Về biên chế, đến năm 2031 đặt mục tiêu giảm khoảng 10% biên chế toàn hệ thống chính trị so với biên chế được giao năm 2026. Kết luận nêu rõ nơi còn dư địa phải tiếp tục giảm, không coi mức giảm 10% là giới hạn cuối cùng; nơi thực sự thiếu được xem xét bổ sung sau khi đã khai thác hết khả năng tự cân đối, ưu tiên cấp xã, giáo dục, y tế và các lĩnh vực trọng điểm.",
+            "Vì sao quan trọng: hạn hoàn thiện cơ sở dữ liệu vị trí việc làm chỉ còn vài ngày, và định hướng này liên quan trực tiếp đến việc sắp xếp bộ máy, biên chế trong 5 năm tới."
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/bo-chinh-tri-ket-luan-moi-ve-vi-tri-viec-lam-va-phuong-an-bien-che-100261227203151871.htm"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/bo-chinh-tri-giam-10-bien-che-chua-phai-gioi-han-cuoi-cung-5160809.html"
+            }
+          ]
+        },
+        {
+          "headline": "Mảnh vỡ tên lửa Houthi bị đánh chặn làm 2 người chết ở Riyadh; Israel tiếp tục không kích ở Lebanon",
+          "meta": "Trung Đông · 27/12",
+          "tags": [
+            "politics"
+          ],
+          "body": [
+            "Cơ quan phòng vệ dân sự Saudi Arabia cho biết hai phụ nữ, một người Ai Cập và một người Syria, đã thiệt mạng vì mảnh vỡ từ một tên lửa của Houthi bị đánh chặn ở Riyadh; 24 người khác bị thương, trong đó có 8 công dân Saudi. Các ca tử vong xảy ra hôm thứ Bảy 26/12, là những trường hợp đầu tiên được ghi nhận tại thủ đô Saudi kể từ tháng 10 trong giao tranh với lực lượng Houthi.",
+            "Tại Lebanon, ngày 27/12 Iran và Tổng thống Lebanon Joseph Aoun lên án cuộc tấn công của Israel khiến chỉ huy quân sự Hezbollah thiệt mạng; Hezbollah cảnh báo vụ việc sẽ gây ra 'những hậu quả nguy hiểm'. Cùng ngày, Israel tiếp tục không kích ở một khu vực miền núi phía đông Lebanon, và Thủ tướng Gadi Eisenkot phát tín hiệu có thể có thêm hành động quân sự.",
+            "Vì sao quan trọng: căng thẳng lan rộng trên nhiều mặt trận Trung Đông cùng lúc, từ Saudi Arabia đến Lebanon."
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/iran-phan-ung-vu-israel-tan-cong-chi-huy-quan-su-hezbollah-185261227200830573.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Văn hoá",
+      "title": "Văn hoá",
+      "tags": [
+        "culture"
+      ],
+      "items": [
+        {
+          "headline": "Khảo cổ công bố dấu tích công xưởng chế tác ngọc ở di chỉ Vườn Chuối, Hà Nội",
+          "meta": "Hà Nội · Khảo cổ",
+          "tags": [
+            "culture"
+          ],
+          "body": [
+            "Nhóm khảo cổ do GS-TS Lâm Thị Mỹ Dung (ĐHQG Hà Nội) dẫn đầu tìm thấy bàn mài bằng đá kích thước lớn, nhiều mũi khoan đá, số lượng lớn lõi vòng và hơn 400 mảnh tước nhỏ tại di chỉ Vườn Chuối (xã Hoài Đức, Hà Nội), từ đó cho rằng nơi đây từng có một công xưởng chế tác ngọc. Mặt bằng đất sét, hào nước và các điểm chế tác tập trung cho thấy hoạt động sản xuất có sự phối hợp lao động ở cấp cộng đồng.",
+            "Qua nhiều năm khai quật, Vườn Chuối đã phát hiện hơn 1.200 tiêu bản gồm đồ trang sức, công cụ lao động và một số hiện vật nghi lễ. Trong số quý hiếm có Bích, hiện vật tùy táng bằng đá ngọc màu xanh rêu hình lục giác nặng 524 g. Kết quả nghiên cứu được in thành sách 'Đồ ngọc ở di tích Vườn Chuối, Hà Nội - Hành trình tinh hoa Ngọc Việt'."
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/cong-xuong-che-tac-ngoc-o-di-tich-thoi-hung-vuong-185261227202407471.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Đêm bế mạc HOZO 2026 đón 100.000 lượt khách, Mỹ Tâm và Trúc Nhân khuấy động phố đi bộ Nguyễn Huệ",
+          "meta": "TP.HCM · Âm nhạc · 26/12",
+          "tags": [
+            "culture"
+          ],
+          "body": [
+            "Tối 26/12, đêm nhạc bế mạc lễ hội HOZO 2026 diễn ra trên đại lộ Lê Lợi và phố đi bộ Nguyễn Huệ. Theo ban tổ chức, riêng ngày cuối sự kiện đón 100.000 lượt khách; tính chung hai ngày 25 và 26/12, lễ hội ghi nhận 170.000 lượt khách.",
+            "Sân khấu chính có Mỹ Tâm, Trúc Nhân, Hanbin, cùng màn hội ngộ của Đăng Khôi, Trịnh Thăng Bình và 14 Casper. Hanbin lần đầu biểu diễn solo tại Việt Nam và giới thiệu album đầu tay 'No fear'. Mỹ Tâm cho biết đây là năm thứ ba liên tiếp cô đồng hành cùng HOZO. Tổng đạo diễn, nhạc sĩ Huy Tuấn nhận xét khán giả ngày càng quan tâm khám phá những thể loại âm nhạc mới."
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/100000-khan-gia-do-ve-dem-be-mac-hozo-2026-my-tam-va-truc-nhan-chiem-song-185261227105126227.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Thương xá BHV ở Paris đóng cửa vĩnh viễn sau 170 năm",
+          "meta": "Pháp · Di sản đô thị · 27/12",
+          "tags": [
+            "culture"
+          ],
+          "body": [
+            "Ngày 27/12, thương xá BHV nổi tiếng ở trung tâm Paris đóng cửa vĩnh viễn sau 170 năm hoạt động. Mở cửa từ năm 1856, BHV (Bazar de l'Hôtel de Ville) nằm sát Tòa thị chính Paris, bên bờ sông Seine, và từng là nơi có thể tìm thấy đủ loại hàng hóa, từ bút cao cấp đến đồ kim khí, dụng cụ bếp.",
+            "Vài giờ trước khi đóng cửa, nhiều người Paris đã đến lần cuối. Theo AFP, tầng trệt khi đó ảm đạm với các kệ hàng gần như trống trơn. Khoảng 650 nhân viên bị ảnh hưởng khi BHV đóng cửa."
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/nguoi-paris-bui-ngui-chia-tay-thuong-xa-bhv-170-nam-tuoi-100261227232850753.htm"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro"
+            }
+          ]
+        },
+        {
+          "headline": "Tết Đinh Mùi 2027 không có ngày 30 Tết, mùng 1 Tết trùng nhật thực hình khuyên",
+          "meta": "Lịch âm · Tết Nguyên đán 2027",
+          "tags": [
+            "culture"
+          ],
+          "body": [
+            "Theo Tuổi Trẻ, năm 2027 người dân đón giao thừa vào tối 29 tháng Chạp, tức ngày 5/2 dương lịch; mùng 1 Tết Đinh Mùi rơi vào ngày 6/2. Tháng Chạp năm Bính Ngọ chỉ có 29 ngày nên không có ngày 30 Tết, vì hai lần trăng non liền kề rơi vào hai ngày cách nhau 29 ngày theo lịch Việt Nam.",
+            "Tiết Lập xuân năm 2027 diễn ra ngày 4/2, trước Tết hai ngày khi vẫn còn là năm Bính Ngọ, nên năm âm lịch Đinh Mùi không có tiết Lập xuân. Đúng ngày mùng 1 Tết cũng có nhật thực hình khuyên, hiện tượng chỉ xảy ra vào kỳ trăng non."
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/nam-dinh-mui-2027-khong-co-ngay-30-tet-mung-1-tet-co-nhat-thuc-10026122713505986.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Đời sống",
+      "title": "Đời sống",
+      "tags": [
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Thời tiết 28/12: Bắc Bộ tiếp tục rét đậm, có nơi rét hại; Hà Nội thấp nhất 9–11°C",
+          "meta": "Thời tiết · Dự báo",
+          "tags": [
+            "lifestyle"
+          ],
+          "body": [
+            "Theo Trung tâm Dự báo Khí tượng thủy văn Quốc gia, từ đêm 27/12 đến ngày 29/12, Bắc Bộ và Bắc Trung Bộ ít mưa, ngày nắng, trời rét đậm, có nơi rét hại; vùng núi cao Bắc Bộ đề phòng băng giá, sương muối. Từ ngày 29/12, trời chuyển rét, vùng núi có nơi rét đậm, rét hại. Hà Nội rét đậm, thấp nhất 9–11°C, cao nhất 20–22°C.",
+            "Đông Bắc Bộ thấp nhất 8–11°C, vùng núi 4–7°C, vùng núi cao có nơi dưới 3°C. Nam Bộ và TP.HCM có mây, ngày nắng; TP.HCM thấp nhất 22–24°C, cao nhất 30–33°C."
+          ],
+          "sources": [
+            {
+              "name": "VOV",
+              "url": "https://vov.gov.vn/thoi-tiet-ngay-2812-bac-bo-ret-dam-vung-nui-cao-de-phong-bang-gia-dtnew-1179966"
+            }
+          ]
+        },
+        {
+          "headline": "Sự cố thang máy khách sạn ở Vũng Tàu: công an xác định lỗi cảm biến, 3 trong 8 du khách bị thương",
+          "meta": "TP.HCM · An toàn · 27/12",
+          "tags": [
+            "lifestyle"
+          ],
+          "body": [
+            "Chiều 27/12, Công an phường Vũng Tàu thông tin về sự cố thang máy tại khách sạn Bạch Dương. Khoảng 14h ngày 26/12, nhóm 8 du khách từ 11 đến 73 tuổi đi thang máy từ tầng trệt; đến tầng 7, cabin không dừng mà chạy tiếp lên tầng 9, sau đó trở về tầng trệt và bị kẹt cửa. Nguyên nhân sơ bộ là lỗi cảm biến báo tầng.",
+            "Cabin chở 5 người lớn và 3 trẻ em, chưa quá tải. Thang máy còn thời hạn kiểm định (lần gần nhất ngày 13/4/2026, hạn đến 13/4/2028) và được bảo dưỡng mỗi tháng. Công an cho biết 3 người bị thương, 5 người không bị thương, không ai nguy hiểm đến tính mạng. Trước đó, UBND phường cho biết 7 người được đưa vào bệnh viện cấp cứu, một trường hợp chấn thương phức tạp được chuyển về trung tâm TP.HCM."
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/cong-an-thong-tin-chi-tiet-ve-su-co-thang-may-khach-san-khien-7-du-khach-nhap-vien-o-vung-tau-10026122718364189.htm"
+            },
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/su-co-thang-may-khach-san-bach-duong-vung-tau-loi-cam-bien-5160751.html"
+            }
+          ]
+        },
+        {
+          "headline": "Hà Nội bắn pháo hoa tại 5 điểm đêm giao thừa Tết Dương lịch, miễn phí tham quan 17 di tích ngày 1/1/2027",
+          "meta": "Hà Nội · Tết Dương lịch 2027",
+          "tags": [
+            "lifestyle"
+          ],
+          "body": [
+            "Ngày 27/12, Sở Văn hóa, Thể thao và Du lịch Hà Nội cho biết đúng 0h ngày 1/1/2027, thành phố sẽ bắn pháo hoa tại Hồ Gươm, trường đua F1 thuộc Khu liên hợp thể thao Mỹ Đình, Hồ Tây, hồ Văn Quán và khu đô thị Mailand Hanoi City. Năm chương trình nghệ thuật sẽ diễn ra, trong đó có hai chương trình đếm ngược tại Hồ Gươm (từ 20h ngày 31/12) và trường đua F1 Mỹ Đình (từ 18h ngày 31/12, với Sơn Tùng M-TP, DJ Dimitri Vegas, Chi Pu...).",
+            "Ngày 1/1/2027, Hà Nội miễn phí tham quan 17 địa điểm, trong đó có Cổ Loa, Hoàng thành Thăng Long, Văn Miếu - Quốc Tử Giám, đền Ngọc Sơn, Nhà tù Hỏa Lò và Bảo tàng Hà Nội. Cùng ngày, thành phố đón những du khách quốc tế đầu tiên trên chuyến bay VN18 của Vietnam Airlines từ Paris."
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/ha-noi-to-chuc-loat-chuong-trinh-don-nam-moi-2027-5160753.html"
+            }
+          ]
+        },
+        {
+          "headline": "Thuế VAT trở lại 10% từ 1/1/2027: lưu ý thời điểm chuyển giao hàng hóa, dịch vụ",
+          "meta": "Thuế · Chính sách",
+          "tags": [
+            "lifestyle"
+          ],
+          "body": [
+            "Cục trưởng Cục Thuế đã gửi Công điện số 44 yêu cầu cơ quan thuế các địa phương triển khai chính sách thuế giá trị gia tăng từ ngày 1/1/2027. Chuyên gia tư vấn thuế lưu ý mức 8% vẫn áp dụng với hàng hóa đã hoàn tất chuyển giao, dịch vụ đã hoàn thành trước hoặc trong ngày 31/12/2026; với dịch vụ thu tiền trước đến hết 31/12/2026, mức 8% áp dụng cho phần tiền đã thu, không gồm tiền đặt cọc.",
+            "Hàng hóa chuyển giao từ 1/1/2027 áp dụng thuế suất 10%, kể cả khi hợp đồng đã ký trước đó; với giao dịch giao hàng nhiều lần, thuế suất căn cứ thời điểm bàn giao thực tế của từng lần. Hóa đơn điều chỉnh, thay thế trong năm 2027 cho hóa đơn đã lập đúng quy định năm 2026 vẫn áp dụng thuế suất 8% theo hóa đơn gốc."
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/doanh-nghiep-can-lam-gi-truoc-khi-thue-gia-tri-gia-tang-tro-lai-10-185261227182936545.htm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer_note": "Daily News · Số sáng Thứ Hai 28/12/2026 · Tổng hợp từ các nguồn công khai có dẫn liên kết, không dịch nguyên văn bài báo của bên thứ ba."
+}
