@@ -1,0 +1,1540 @@
+{
+  "date": "2026-12-30",
+  "masthead": "Daily News",
+  "date_vn": "Thứ Tư, 30 tháng 12, 2026",
+  "tagline": "Điểm tin sáng · Công nghệ, Xây dựng, Bóng đá, Chính trị, Văn hoá & Đời sống",
+  "cover": true,
+  "topics": [
+    "Công nghệ",
+    "Xây dựng",
+    "Bóng đá",
+    "Chính trị",
+    "Văn hoá",
+    "Đời sống"
+  ],
+  "highlights": [
+    "Nhiều thành viên Hội đồng Bảo an, trong đó có Anh và Pháp, chỉ trích Mỹ không kích Cuba tại phiên họp khẩn.",
+    "Google xác nhận tin tặc lấy cắp mã của Gemini 4 Hydrogen và Gemini 4 Carbon dịp Giáng sinh.",
+    "Nga mở cuộc tấn công tên lửa quy mô lớn vào Kyiv khi còn chưa đầy một ngày trước giờ ngừng bắn Năm mới với Ukraine.",
+    "Anthropic xin lỗi về thử nghiệm thu thập dữ liệu thiết bị trên Claude và cho biết đang xóa dữ liệu đã thu thập.",
+    "Thủ tướng Lê Minh Hưng yêu cầu các địa phương không đầu tư sân bay, cảng biển theo phong trào trong năm 2027.",
+    "Benfica ngược dòng thắng Sporting CP 3-1, rút ngắn khoảng cách với đội đầu bảng Porto xuống còn 3 điểm."
+  ],
+  "followups": [
+    {
+      "title": "Chiến sự Nga – Ukraine: sau khi ngừng bắn Giáng sinh kết thúc",
+      "update": "Rạng sáng 30/12 (giờ VN), Nga mở cuộc tấn công tên lửa quy mô lớn vào Kyiv; phóng viên AFP nghe thấy ít nhất bốn tiếng nổ lớn và chính quyền thành phố yêu cầu người dân xuống nơi trú ẩn. Tối 29/12, Odesa và các khu vực lân cận cũng mất điện trên diện rộng. Đợt ngừng bắn 48 giờ do Mỹ làm trung gian vẫn dự kiến bắt đầu lúc 04:01 ngày 31/12 (giờ VN). Ông Trump thông báo Nga và Ukraine sẽ trao đổi 700 tù binh mỗi bên tại Belarus trong hai ngày 30–31/12.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-16",
+      "sources": [
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94194"
+        },
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94192"
+        },
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94185"
+        }
+      ]
+    },
+    {
+      "title": "Căng thẳng Mỹ – Iran và các lực lượng thân Iran trong khu vực",
+      "update": "Bộ Tư lệnh Trung tâm Mỹ (CENTCOM) cho biết một máy bay quân sự Mỹ đã dùng vũ khí dẫn đường chính xác để phá hủy một phương tiện không người lái do Vệ binh Cách mạng Hồi giáo Iran (IRGC) phóng từ vùng ven biển miền trung Iran, nhằm ngăn việc rải thủy lôi ở eo biển Hormuz. Dân trí đưa tin tối 29/12. Đây là diễn biến tiếp theo sau khi IRGC tuyên bố ba tàu dầu trúng thủy lôi và bốc cháy trong khu vực.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-17-chieu",
+      "sources": [
+        {
+          "name": "Dân trí",
+          "url": "https://dantri.com.vn/the-gioi/my-pha-huy-xuong-khong-nguoi-lai-iran-o-hormuz-20261229155922544.htm"
+        }
+      ]
+    },
+    {
+      "title": "Cựu Thủ tướng Bangladesh Sheikh Hasina dự kiến trở về ngày 28/12",
+      "update": "Ngày 29/12, người phát ngôn Bộ Ngoại giao Ấn Độ Randhir Jaiswal cho biết việc dẫn độ cần được xem xét qua nhiều cấp, bao gồm các thủ tục tư pháp. Ông nói bà Hasina muốn tự nguyện trở về Bangladesh và coi đó là hướng đi bình thường. Theo Al Jazeera, các cuộc đụng độ liên quan đến việc bà trở về đã xảy ra trên toàn bộ 64 huyện của Bangladesh giữa những người ủng hộ bà, các nhóm đối lập và lực lượng an ninh.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-23",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily"
+        }
+      ]
+    },
+    {
+      "title": "Đợt rét đậm miền Bắc và giá vàng",
+      "update": "Chiều 29/12, Trung tâm Dự báo khí tượng thủy văn quốc gia dự báo miền Bắc có mưa nhỏ trong hai ngày 1–2/1/2027, độ ẩm cao khiến cảm giác rét tăng lên. Đêm 2/1, không khí lạnh tăng cường có thể làm nhiệt độ xuống 11–14°C, vùng núi có nơi dưới 10°C. Về giá vàng, lúc 23h50 ngày 29/12, vàng thế giới còn 3.556 USD/ounce, giảm hơn 38 USD trong buổi tối do căng thẳng Mỹ – Iran và lo ngại Fed tiếp tục tăng lãi suất. Vàng miếng SJC giữ nguyên ở mức 130,4–134,4 triệu đồng/lượng (mua vào – bán ra).",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-13",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/mien-bac-ret-buot-mien-trung-mua-lon-dip-tet-duong-lich-185261229183135775.htm"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/gia-vang-the-gioi-quay-dau-giam-do-tinh-hinh-my-iran-nong-len-gia-trong-nuoc-dung-im-100261230000144232.htm"
+        }
+      ]
+    },
+    {
+      "title": "Căng thẳng Mỹ – Cuba sau cuộc không kích vào Havana",
+      "update": "Ngoài các tranh luận tại Hội đồng Bảo an, ngày 29/12 Tổng thống Nga Vladimir Putin điện đàm với Chủ tịch Cuba Miguel Díaz-Canel để bày tỏ sự ủng hộ; hai bên cũng bàn về việc tăng cường hợp tác song phương. Thủ tướng Anh Andy Burnham nói chính phủ Anh chưa thấy bằng chứng biện minh cho hành động của Mỹ và không thể ủng hộ, đồng thời tập trung vào ngoại giao để hạ nhiệt.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-28-chieu",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/tong-thong-nga-dien-dam-voi-chu-tich-cuba-5161605.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o"
+        }
+      ]
+    },
+    {
+      "title": "U23 nữ Việt Nam tập huấn tại Trung Quốc",
+      "update": "Ngày 29/12, U23 nữ Việt Nam thắng U20 nữ Tân Cương 8-0 trong trận đấu cuối cùng của đợt tập huấn, sau hai chiến thắng trước U18 nữ Quảng Châu. Đội dự kiến về nước ngày 30/12.",
+      "status": "đã kết thúc",
+      "first_issue": "2026-12-28",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/u23-nu-viet-nam-thang-u20-nu-tan-cuong-8-0-100261229184928132.htm"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-30",
+      "time": "23:01",
+      "timezone": "giờ Kyiv (04:01 ngày 31/12 giờ VN)",
+      "title": "Dự kiến bắt đầu đợt ngừng bắn 48 giờ dịp Năm mới Nga – Ukraine",
+      "topic": "Chính trị",
+      "note": "Kyiv Post ngày 30/12 xác nhận đợt ngừng bắn 48 giờ do Mỹ làm trung gian vẫn dự kiến bắt đầu lúc 23:01 ngày 30/12 giờ Kyiv và kết thúc lúc 23:01 ngày 1/1.",
+      "sources": [
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94194"
+        },
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94109"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Hạn Bộ Công an hoàn thành chức năng xác thực văn bằng, chứng chỉ đã số hóa trên VNeID",
+      "topic": "Đời sống",
+      "note": "Theo Công điện 82/CĐ-TTg, chức năng xác thực dữ liệu văn bằng, chứng chỉ đã số hóa phải hoàn thành trước ngày 30/12/2026.",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/so-hoa-toan-bo-van-bang-chung-chi-cua-nguoi-sinh-tu-nam-1970-truoc-ngay-1512027-185261228202156016.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Bắt đầu kỳ thi chọn học sinh giỏi quốc gia THPT (30–31/12)",
+      "topic": "Đời sống",
+      "note": "6.579 thí sinh dự thi 14 môn; năm nay lần đầu có môn tiếng Hàn và camera giám sát.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/hon-6500-thi-sinh-thi-hoc-sinh-gioi-quoc-gia-lan-dau-co-them-mon-tieng-han-100261229142404709.htm"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/lan-dau-lap-camera-o-ky-thi-hoc-sinh-gioi-quoc-gia-5161454.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Hạn cuối nộp các khoản thuế và tiền thuê đất năm 2026 được gia hạn",
+      "topic": "Đời sống",
+      "note": "Áp dụng với VAT, thuế thu nhập doanh nghiệp, thuế thu nhập cá nhân và tiền thuê đất; nộp chậm bị phạt 0,03% mỗi ngày.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/ca-nhan-ho-kinh-doanh-luu-y-gi-ve-thue-truoc-ngay-1-1-2027-5161296.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Nga và Ukraine bắt đầu trao đổi 1.400 tù binh tại Belarus (30–31/12)",
+      "topic": "Chính trị",
+      "note": "Theo thông báo của ông Trump ngày 29/12, mỗi bên trao trả 700 người trong hai ngày 30 và 31/12. Đây là đợt cuối của thỏa thuận được Mỹ làm trung gian tại Abu Dhabi.",
+      "sources": [
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94185"
+        },
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94121"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/700-tu-binh-ukraine-sap-tro-ve-nha-truoc-them-nam-moi-100261229121842934.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Hạn đăng ký người phụ thuộc để giảm trừ gia cảnh khi tính thuế thu nhập năm 2026",
+      "topic": "Đời sống",
+      "note": "Thuế TP.HCM nhắc người chưa đăng ký phải hoàn tất đăng ký và nộp hồ sơ chứng minh trước ngày 31/12/2026. Mức giảm trừ là 6,2 triệu đồng/tháng cho mỗi người phụ thuộc; người đã đăng ký và không thay đổi không cần làm lại.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/chi-con-2-ngay-dang-ky-nguoi-phu-thuoc-de-duoc-giam-tru-gia-canh-nam-2026-100261229231155725.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "time": "02:30",
+      "timezone": "giờ VN",
+      "title": "Ngoại hạng Anh: Man Utd – Sunderland, Fulham – Arsenal (02:30); Aston Villa – Liverpool, Ipswich – Chelsea (03:15)",
+      "topic": "Bóng đá",
+      "note": "Cùng lúc 02:30 còn có Coventry City – Brentford, Crystal Palace – Bournemouth và Newcastle – Nottingham Forest. Các trận diễn ra tối 30/12 theo giờ Anh.",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "time": "18:30",
+      "timezone": "giờ VN",
+      "title": "Đà Lạt bế mạc Festival Hoa 2026 và đón năm mới tại quảng trường Lâm Viên",
+      "topic": "Văn hoá",
+      "note": "Chương trình miễn phí; sau giờ đếm ngược sẽ lần đầu trình diễn jetski và flyboard trên hồ Xuân Hương.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/lan-dau-trinh-dien-jetski-flyboard-tren-ho-xuan-huong-don-nam-moi-2027-10026122917055195.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "time": "23:59 PST (15:59 ngày 1/1/2027 giờ VN)",
+      "timezone": "PST",
+      "title": "Replit: hết hạn đăng ký ưu đãi 2 tháng Replit Pro miễn phí dịp lễ",
+      "topic": "Công nghệ",
+      "note": "Dành cho người mới đăng ký bằng email doanh nghiệp thuộc tên miền công ty đủ điều kiện; không cần thẻ.",
+      "sources": [
+        {
+          "name": "Replit",
+          "url": "https://replit.com/holiday-promo-2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Cao tốc Biên Hòa – Vũng Tàu dự kiến thông xe toàn tuyến; Hà Nội thông xe kỹ thuật cầu đường bộ Đuống mới; hạn hoàn thiện cơ sở dữ liệu vị trí việc làm; đêm đếm ngược ở Hà Nội",
+      "topic": "Đời sống",
+      "note": "Theo ban quản lý dự án, từ ngày 31/12, ô tô con, xe khách và xe tải đủ điều kiện được lưu thông trên toàn tuyến cao tốc Biên Hòa – Vũng Tàu với tốc độ tối đa 100 km/h. Cùng ngày Hà Nội dự kiến thông xe kỹ thuật cầu đường bộ Đuống mới. Miền Bắc được dự báo đón không khí lạnh trong những ngày nghỉ đầu năm.",
+      "sources": [
+        {
+          "name": "Tiền Phong",
+          "url": "https://tienphong.vn/cao-toc-bien-hoa-vung-tau-cho-xe-tai-luu-thong-toc-do-toi-da-100-kmh-post1906515.tpo"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/toan-canh-cau-duong-day-vang-truoc-moc-thong-xe-ky-thuat-31-12-100261228215918557.htm"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/bo-chinh-tri-ket-luan-moi-ve-vi-tri-viec-lam-va-phuong-an-bien-che-100261227203151871.htm"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/ha-noi-to-chuc-loat-chuong-trinh-don-nam-moi-2027-5160753.html"
+        },
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/mien-bac-ret-buot-mien-trung-mua-lon-dip-tet-duong-lich-185261229183135775.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Hạn chót để ông Zahid và các bộ trưởng UMNO quyết định về việc tiếp tục ở lại chính phủ Malaysia",
+      "topic": "Chính trị",
+      "note": "Thủ tướng Anwar Ibrahim nói những người không cam kết sẽ mất chức.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "time": "trong ngày",
+      "timezone": "không nêu",
+      "title": "Vercel AI Gateway: hết hạn dùng miễn phí Fish Audio S3 Pro và Transcribe 2 Pro",
+      "topic": "Công nghệ",
+      "note": "Ưu đãi bắt đầu từ 2/12/2026; Vercel không nêu giờ kết thúc.",
+      "sources": [
+        {
+          "name": "Vercel Changelog",
+          "url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "00:00",
+      "timezone": "giờ VN",
+      "title": "Tết Dương lịch 2027: nghỉ 3 ngày liền (1–3/1), VAT trở lại 10%, bỏ tem kiểm định ô tô; Hà Nội bắn pháo hoa 5 điểm, TP.HCM 8 điểm",
+      "topic": "Chính trị",
+      "note": "VAT dự kiến từ 8% trở lại 10% khi chính sách giảm thuế kết thúc vào ngày 31/12/2026. Hà Nội được dự báo có mưa và trời rét ngày 1/1.",
+      "sources": [
+        {
+          "name": "Dân trí",
+          "url": "https://dantri.com.vn/noi-vu/chi-tiet-lich-nghi-tet-duong-lich-2027-voi-cong-chuc-nguoi-lao-dong-20261130180157745.htm"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/ha-noi-to-chuc-loat-chuong-trinh-don-nam-moi-2027-5160753.html"
+        },
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/tphcm-ban-phao-hoa-tai-8-diem-don-nam-moi-2027-185261227114016699.htm"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/ca-nhan-ho-kinh-doanh-luu-y-gi-ve-thue-truoc-ngay-1-1-2027-5161296.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "00:30",
+      "timezone": "giờ VN",
+      "title": "Metro số 1 TP.HCM miễn vé trong ngày đầu năm mới",
+      "topic": "Đời sống",
+      "note": "Có 271 lượt tàu, gồm 21 lượt từ 00:30 đến 02:00 sau pháo hoa giao thừa và các chuyến từ 05:00 đến 23:00.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/metro-so-1-tphcm-mien-ve-ngay-1-1-2027-chay-them-chuyen-phuc-vu-nguoi-dan-don-nam-moi-10026122920324376.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Singapore bắt đầu đảm nhiệm vai trò Chủ tịch ASEAN năm 2027",
+      "topic": "Chính trị",
+      "note": "Năm 2027 cũng là dịp kỷ niệm 60 năm thành lập ASEAN.",
+      "sources": [
+        {
+          "name": "Bộ Ngoại giao Singapore",
+          "url": "https://www.mfa.gov.sg/newsroom/announcements-and-highlights/welcome-to-asean-singapore-2027-/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Hòa nhạc Năm mới 2027 của Dàn nhạc Giao hưởng Vienna",
+      "topic": "Văn hoá",
+      "note": "Lần đầu tiên do Tugan Sokhiev chỉ huy, tại Đại sảnh Vàng của Musikverein, Vienna; được truyền hình tới hơn 150 quốc gia.",
+      "sources": [
+        {
+          "name": "Vienna Philharmonic",
+          "url": "https://www.wienerphilharmoniker.at/en/newyearsconcert/newyearsconcert2027"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Hà Nội miễn phí tham quan Văn Miếu – Quốc Tử Giám cùng 16 di tích, danh thắng",
+      "topic": "Văn hoá",
+      "note": "Chương trình chỉ áp dụng trong ngày 1/1/2027, theo thông báo của Sở Văn hóa, Thể thao và Du lịch Hà Nội.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/tham-quan-mien-phi-van-mieu-quoc-tu-giam-va-16-di-tich-o-ha-noi-ngay-tet-duong-lich-100261229192753482.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "không nêu",
+      "title": "Gemini API: giá Gemini 3.8 Flash tăng gấp đôi",
+      "topic": "Công nghệ",
+      "note": "Gói Standard trả phí tăng từ 0,75 lên 1,50 USD cho mỗi triệu token đầu vào và từ 3,75 lên 7,50 USD cho mỗi triệu token đầu ra.",
+      "sources": [
+        {
+          "name": "Google AI for Developers",
+          "url": "https://ai.google.dev/gemini-api/docs/pricing"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:30",
+      "timezone": "giờ VN",
+      "title": "Ngoại hạng Anh: Brighton – Manchester United",
+      "topic": "Bóng đá",
+      "note": "Trận đấu tại sân của Brighton vào đầu năm mới.",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "22:00",
+      "timezone": "giờ VN",
+      "title": "Ngoại hạng Anh: Arsenal tiếp Ipswich",
+      "topic": "Bóng đá",
+      "note": "Lịch thi đấu được xác nhận lại theo ESPN: 15:00 giờ Anh. Leeds United – Everton diễn ra sớm hơn, lúc 03:00 ngày 2/1 (giờ VN).",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270101"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "16:00 PT (07:00 ngày 4/1/2027 giờ VN)",
+      "timezone": "PT",
+      "title": "Anthropic: kết thúc đợt nhân đôi (2×) hạn mức sử dụng Claude dịp lễ",
+      "topic": "Công nghệ",
+      "note": "Áp dụng cho các gói Pro, Max, Ultra, Team và Enterprise tính theo số người dùng, nếu đáp ứng điều kiện về thời điểm tạo tài khoản.",
+      "sources": [
+        {
+          "name": "Claude Help Center",
+          "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "18:30",
+      "timezone": "giờ VN",
+      "title": "Serie A: Inter Milan – Sassuolo",
+      "topic": "Bóng đá",
+      "note": "Một trong các trận trở lại của giải vô địch Italy sau kỳ nghỉ đầu năm.",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270103"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "22:15",
+      "timezone": "giờ VN",
+      "title": "La Liga: Real Madrid – Getafe",
+      "topic": "Bóng đá",
+      "note": "Real Madrid thi đấu trên sân nhà.",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270103"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "23:30",
+      "timezone": "giờ VN",
+      "title": "Ngoại hạng Anh: Manchester City – Tottenham",
+      "topic": "Bóng đá",
+      "note": "Sớm hơn cùng ngày, Chelsea tiếp Newcastle lúc 21:00 (giờ VN).",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270103"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "00:00",
+      "timezone": "giờ VN",
+      "title": "Quốc hội Mỹ khóa 120 bắt đầu nhiệm kỳ, đảng Dân chủ nắm đa số ở cả hai viện",
+      "topic": "Chính trị",
+      "note": "Khai mạc lúc 12:00 ngày 3/1/2027 giờ miền Đông nước Mỹ. Lãnh đạo đảng Dân chủ dự kiến trình nghị quyết nhằm ngăn các hành động quân sự chống Cuba.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/120th_United_States_Congress"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "TP.HCM dự kiến khởi công cùng lúc 3 tuyến metro (tuyến 1, 2 và 6)",
+      "topic": "Đời sống",
+      "note": "Gồm metro số 1 (thành phố mới Bình Dương – Suối Tiên), metro số 2 (Thủ Dầu Một – TP.HCM) và metro số 6 giai đoạn 1 (sân bay Tân Sơn Nhất – Phú Hữu). Thành phố phấn đấu thi công cả 3 dự án trong quý 3/2027.",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/tphcm-du-kien-khoi-cong-cung-luc-3-tuyen-metro-vao-ngay-412027-185261225170317939.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "12:00 ET (00:00 ngày 6/1/2027 giờ VN)",
+      "timezone": "ET",
+      "title": "Zapier MCP bắt đầu tính các lần gọi công cụ vào hạn mức tác vụ",
+      "topic": "Công nghệ",
+      "note": "Mỗi lần gọi thành công trừ 1 tác vụ trong hạn mức của gói.",
+      "sources": [
+        {
+          "name": "Zapier MCP",
+          "url": "https://zapier.com/mcp"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "04:01",
+      "timezone": "giờ VN",
+      "title": "Dự kiến bắt đầu đợt ngừng bắn 48 giờ Nga – Ukraine dịp Giáng sinh Chính thống giáo",
+      "topic": "Chính trị",
+      "note": "Từ 23:01 ngày 5/1 đến 23:01 ngày 7/1 giờ Kyiv.",
+      "sources": [
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94109"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "trong ngày",
+      "timezone": "PT",
+      "title": "CES 2027 khai mạc tại Las Vegas, diễn ra đến 9/1",
+      "topic": "Công nghệ",
+      "note": "Triển lãm công nghệ tiêu dùng CES 2027 tổ chức từ 6 đến 9/1 tại Las Vegas.",
+      "sources": [
+        {
+          "name": "CES",
+          "url": "https://www.ces.tech/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Netflix phát hành trọn bộ 297 tập phim truyền hình Nhật Bản 'Oshin'",
+      "topic": "Văn hoá",
+      "note": "Phim lần đầu phát sóng năm 1983.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/phim-kinh-dien-oshin-tai-xuat-khan-gia-5160979.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "OSArch: hết thời hạn góp ý đề xuất cách đếm 'top 25' ban điều hành",
+      "topic": "Xây dựng",
+      "note": "Hạn ban đầu của đề xuất ngày 24/12. Tác giả sau đó nói sẽ đăng phiên bản 2 và bắt đầu lại thời hạn góp ý, nên mốc này có thể thay đổi.",
+      "sources": [
+        {
+          "name": "OSArch Forum",
+          "url": "https://community.osarch.org/thread/3939"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "19:15",
+      "timezone": "giờ VN",
+      "title": "Khởi tranh lượt về (vòng 14) V-League 2026/27",
+      "topic": "Bóng đá",
+      "note": "Trận mở màn vòng 14: Thể Công Viettel – Công an TP.HCM.",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-tpdong-nai-day-the-cong-viettel-xuong-day-vuc-hagl-bot-nguy-nan-185261226211013477.htm"
+        },
+        {
+          "name": "Báo Lâm Đồng",
+          "url": "https://baolamdong.vn/bong-da/v-league/lich-thi-dau"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "cuối ngày UTC (sáng 9/1/2027 giờ VN)",
+      "timezone": "UTC",
+      "title": "Inferaft: kết thúc ưu đãi 10 triệu token DeepSeek V4.1 Flash miễn phí mỗi ngày",
+      "topic": "Công nghệ",
+      "note": "Giới hạn cho 25.000 không gian làm việc đầu tiên và tùy năng lực phục vụ.",
+      "sources": [
+        {
+          "name": "Inferaft",
+          "url": "https://inferaft.com/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-10",
+      "time": "13:30–16:30 giờ địa phương",
+      "timezone": "giờ địa phương (Washington, D.C.)",
+      "title": "TRB 106th Annual Meeting: hội thảo đưa AI, BIM và công nghệ mới vào thực tiễn xây dựng giao thông",
+      "topic": "Xây dựng",
+      "note": "Hội thảo thảo luận về các rào cản khi chuyển từ thử nghiệm sang triển khai rộng, gồm dữ liệu, tiêu chuẩn, nhân lực và mua sắm.",
+      "sources": [
+        {
+          "name": "TRB",
+          "url": "https://annualmeeting.mytrb.org/Workshop/Details/26013"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "topic": "Công nghệ",
+      "subtitle": "AI",
+      "title": "Công nghệ · AI",
+      "tags": [
+        "tech",
+        "ai"
+      ],
+      "items": [
+        {
+          "headline": "Google xác nhận tin tặc lấy cắp mã của Gemini 4 Hydrogen và Gemini 4 Carbon dịp Giáng sinh",
+          "meta": "Google · Gemini · 29/12",
+          "body": [
+            "Google cho biết trong hai ngày 24 và 25/12, kẻ tấn công đã xâm nhập một môi trường thử nghiệm độc lập trên đám mây và sao chép mã của hai mô hình Gemini 4 Hydrogen và Gemini 4 Carbon. Theo công ty, vụ xâm nhập lợi dụng một lỗ hổng liên quan đến thông tin xác thực của nhân viên. Google đã chặn quyền truy cập và đang phối hợp với cơ quan thực thi pháp luật để điều tra.",
+            "Google nói chưa thấy dấu hiệu mô hình bị sửa đổi, có người nội bộ tham gia, hay dữ liệu khách hàng, người dùng và dữ liệu huấn luyện bị truy cập. Công ty cũng chưa ghi nhận việc kẻ tấn công tiếp cận các mô hình khác, kể cả những mô hình chưa phát hành, và cho biết sản phẩm vẫn hoạt động bình thường."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Google",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+            },
+            {
+              "name": "9to5Google",
+              "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"
+            }
+          ]
+        },
+        {
+          "headline": "Antigravity cho phép tách phiên làm việc từ xa để thử nhiều hướng song song và đồng bộ plugin giữa web với máy tính",
+          "meta": "Antigravity trên X · Google Antigravity · 30/12",
+          "body": [
+            "Antigravity công bố bốn cập nhật trên web và máy tính vào rạng sáng 30/12 giờ Việt Nam. Trên web, nút \"Fork in New Sandbox\" sao chép một phiên từ xa đang chạy sang sandbox mới, giữ nguyên mã và tệp hiện có để hai agent làm việc song song. Ứng dụng máy tính cũng nhận trình xem tệp nâng cao, cho phép xem trước HTML, biểu đồ, bảng, Markdown, notebook và hình ảnh do agent từ xa tạo ra.",
+            "Các agent từ xa trên web giờ hiển thị giao diện tương tác của MCP Apps, như bảng điều khiển và bản xem trước, thay vì chỉ trả về văn bản hoặc JSON. Plugin trên Marketplace được đồng bộ giữa ứng dụng máy tính và web sau khi cài và đăng nhập một lần; plugin đồng bộ có chứa hook sẽ tạm dừng để người dùng xem xét tại máy trước khi kích hoạt trên máy tính."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Antigravity trên X",
+              "url": "https://x.com/antigravity/status/2138005673271075090"
+            },
+            {
+              "name": "Antigravity trên X – tách phiên",
+              "url": "https://x.com/antigravity/status/2138005729738993972"
+            },
+            {
+              "name": "Antigravity trên X – plugin",
+              "url": "https://x.com/antigravity/status/2138005739515846728"
+            }
+          ]
+        },
+        {
+          "headline": "Anthropic xin lỗi về thử nghiệm thu thập dữ liệu thiết bị trên Claude và cho biết đang xóa dữ liệu đã thu thập",
+          "meta": "Claude Help Center, The Decoder · Claude · 29/12",
+          "body": [
+            "Sau khi gỡ mô-đun Umber Finch, việc đã được đưa tin trong số trước, Anthropic công bố thêm chi tiết: thử nghiệm diễn ra trên chưa đến 10% tài khoản Free, Pro, Max và Ultra, không áp dụng cho Team hay Enterprise. Công ty nói đang xóa thông tin đã thu thập trong thử nghiệm này. Addy Osmani của nhóm Claude Code công khai nhận lỗi vì Anthropic thiếu minh bạch; công ty thừa nhận đoạn mã có phạm vi rộng hơn mức thử nghiệm cần.",
+            "Theo The Decoder, thử nghiệm trên máy tính diễn ra từ 15 đến 27/12 và Anthropic cũng xác nhận ứng dụng di động có các bước kiểm tra tương tự. Anthropic vẫn khẳng định thử nghiệm không đọc cuộc trò chuyện, tài liệu hay nội dung người dùng nhập. Thử nghiệm đã tắt với mọi người dùng; để xóa phần mã không còn hoạt động khỏi máy, người dùng cần cập nhật Claude Desktop lên bản mới nhất."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Claude Help Center",
+              "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+            },
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/"
+            }
+          ]
+        },
+        {
+          "headline": "OpenAI đặt doanh thu và hiệu quả sử dụng năng lực tính toán lên trước tăng trưởng người dùng, chuẩn bị IPO",
+          "meta": "The Decoder · OpenAI · 29/12",
+          "body": [
+            "Theo Financial Times, được The Decoder dẫn lại, chủ tịch OpenAI Greg Brockman đầu tháng này đã nhắn với nhân viên rằng doanh thu sẽ là chỉ số kinh doanh quan trọng nhất. Lý do ông đưa ra là khi tiết kiệm năng lực tính toán hơn, công ty có thể dành nhiều tài nguyên hơn cho các hoạt động tạo doanh thu. Những người am hiểu vụ việc cho biết OpenAI vẫn dự kiến lên sàn trong nửa đầu năm 2027.",
+            "OpenAI kỳ vọng các mô hình chuyên biệt, quảng cáo và chip riêng sẽ thúc đẩy doanh thu năm 2027, đồng thời mở rộng bán hàng qua các đối tác đám mây như Microsoft, Amazon và Google. FT cho biết một số nhà đầu tư còn hoài nghi về đợt IPO và mức định giá đề xuất 1.250 tỷ USD của công ty."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/"
+            }
+          ]
+        },
+        {
+          "headline": "Hermes Mobile chính thức lên App Store, giúp điều khiển agent Hermes tự lưu trữ từ iPhone và iPad",
+          "meta": "9to5Mac · AI agents · 30/12",
+          "body": [
+            "Nous Research đã phát hành chính thức Hermes Mobile sau giai đoạn thử nghiệm công khai trên TestFlight bắt đầu từ cuối tháng 10. Người dùng có thể gửi tác vụ cho Hermes Agent chạy trên máy của mình hoặc máy chủ từ xa, theo dõi công việc đang thực hiện, phê duyệt các lần gọi công cụ và tiếp tục phiên làm việc đã bắt đầu trên máy tính.",
+            "Ứng dụng tải xuống miễn phí và yêu cầu iOS 26 hoặc iPadOS 26 trở lên. Trước đây, người dùng điện thoại đã có thể truy cập Hermes qua trình duyệt, các dịch vụ nhắn tin như Telegram hoặc ứng dụng bên thứ ba. 9to5Mac lưu ý rằng tại Mỹ, mua gói Hermes Cloud hoặc nạp credit trong ứng dụng có thể đắt hơn tới 60% so với mua trực tiếp từ Nous Research."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "GitHub repos",
+      "title": "Công nghệ · GitHub repos",
+      "tags": [
+        "tech",
+        "ai",
+        "github"
+      ],
+      "items": [
+        {
+          "headline": "yetone/alma — Một giao diện để theo dõi và trả lời các agent Claude Code, Codex, pi từ máy tính hoặc điện thoại (Go, ★8.029)",
+          "meta": "GitHub · AI agents · 24/12",
+          "body": [
+            "Alma, kho mã được tạo ngày 24/12, hiển thị từng agent Claude Code, Codex và pi dưới dạng cuộc trò chuyện, báo cho người dùng biết agent nào đang cần phản hồi để trả lời ngay trên máy tính hoặc điện thoại. Ứng dụng có bản cài đặt cho macOS, Windows và Linux, bản APK cho Android và bản beta qua TestFlight cho iPhone.",
+            "Ngoài việc quản lý các agent sẵn có, Alma còn có agent riêng hỗ trợ nhiều nhà cung cấp mô hình, skills, MCP, trình duyệt tích hợp và bộ nhớ cục bộ. Theo README, điện thoại kết nối với máy tính qua máy chủ chuyển tiếp được mã hóa đầu cuối. Dự án dùng giấy phép MIT."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/yetone/alma"
+            },
+            {
+              "name": "README",
+              "url": "https://raw.githubusercontent.com/yetone/alma/HEAD/README.md"
+            }
+          ]
+        },
+        {
+          "headline": "HHAKOBIAN/claudus — Trình soạn thảo miễn phí giúp theo dõi từng bước và từng agent phụ của Claude Code (TypeScript, ★309)",
+          "meta": "GitHub · Claude Code · 28/12",
+          "body": [
+            "Claudus, tạo ngày 28/12, là giao diện đồ họa cho Claude Code trên macOS, Windows và Linux. Ứng dụng cho phép xem từng bước làm việc, mở các agent phụ để đọc những gì chúng đã làm, kiểm tra thay đổi và trả lời câu hỏi hoặc cấp quyền bằng các nút ngay trong khung chat.",
+            "Đây là dự án độc lập ở giai đoạn đầu, phiên bản 0.1, không do Anthropic phát triển; người dùng cần cài sẵn Git và Claude Code. Bản Windows chưa được ký nên hệ điều hành sẽ hiện cảnh báo khi cài. Tác giả cũng lưu ý giao diện agent là bản xem trước và có thể lỗi khi Claude Code thay đổi định dạng tệp hội thoại; khi đó vẫn dùng được nút mở terminal."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/HHAKOBIAN/claudus"
+            },
+            {
+              "name": "README",
+              "url": "https://raw.githubusercontent.com/HHAKOBIAN/claudus/HEAD/README.md"
+            }
+          ]
+        },
+        {
+          "headline": "AliSharjeell/BUADive — Agent điều khiển máy tính bằng giọng nói, có thể đổi yêu cầu giữa chừng (Rust, ★981)",
+          "meta": "GitHub · AI agents · 25/12",
+          "body": [
+            "BUA Dive, tạo ngày 25/12, là agent điều khiển máy tính viết bằng Rust cho Windows, macOS và Linux. Theo mô tả của tác giả, agent bắt đầu hành động ngay khi người dùng đang nói và có thể nhận chỉ dẫn điều chỉnh trong cùng một lượt chạy. Người dùng nhấn Alt+Shift+Space để ra lệnh hoặc nhập yêu cầu trong ứng dụng, và nhấn Esc để dừng.",
+            "Công cụ không thu thêm phí thuê bao hay phí theo tác vụ, nhưng cần dùng quyền truy cập mô hình sẵn có qua Codex, Claude Code, Antigravity, Cursor, OpenCode và một số công cụ khác. Hạn mức và chi phí của nhà cung cấp vẫn áp dụng; nếu dùng API key, nhà cung cấp sẽ tính phí riêng. Nhận dạng giọng nói chạy ngay trên máy người dùng."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/AliSharjeell/BUADive"
+            },
+            {
+              "name": "README",
+              "url": "https://raw.githubusercontent.com/AliSharjeell/BUADive/HEAD/README.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "IT & công nghệ chung",
+      "title": "Công nghệ · IT & công nghệ chung",
+      "tags": [
+        "tech"
+      ],
+      "items": [
+        {
+          "headline": "Lỗ hổng QEMU buộc khách hàng netcup tắt hẳn rồi bật lại máy chủ ảo để áp dụng bản vá",
+          "meta": "The Hacker News · Đám mây & bảo mật · 29/12",
+          "body": [
+            "Nhà cung cấp dịch vụ lưu trữ netcup của Đức yêu cầu khách hàng tắt và bật lại máy chủ ảo để khắc phục lỗi mức độ cao trong QEMU, phần mềm ảo hóa chạy bên dưới. Lỗi này có thể cho phép người có quyền quản trị bên trong máy ảo chạy mã trên máy chủ vật lý. Khởi động lại từ bên trong hệ điều hành là không đủ; netcup cho biết sẽ tự tắt và bật lại các máy chủ quá hạn.",
+            "Đến thời điểm The Hacker News đăng bài, chưa có báo cáo về các cuộc tấn công lợi dụng lỗi này. Tình trạng phát hành bản vá khác nhau giữa các nền tảng; Red Hat đưa ra một biện pháp tạm thời cho người dùng của mình. Với hệ thống tự quản lý, quản trị viên cần cập nhật phần mềm ở máy chủ vật lý rồi khởi động lại hoàn toàn máy ảo hoặc chuyển máy ảo sang máy chủ đã vá."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
+            }
+          ]
+        },
+        {
+          "headline": "Citrix khuyên mọi khách hàng Endpoint Management đổi thông tin xác thực sau vụ xâm nhập dịch vụ đám mây",
+          "meta": "The Hacker News · Đám mây & bảo mật · 29/12",
+          "body": [
+            "Citrix cho biết một kẻ tấn công đã xâm nhập Citrix Endpoint Management, dịch vụ đám mây giúp doanh nghiệp quản lý thiết bị của nhân viên, và sao chép dữ liệu của một số khách hàng. Công ty coi mọi thông tin xác thực và khóa lưu trong dịch vụ của khách hàng bị ảnh hưởng là đã bị lộ, kể cả các giá trị được mã hóa.",
+            "Những dữ liệu này có thể gồm mật khẩu Active Directory, Microsoft Entra ID, Wi-Fi, VPN và chứng chỉ quản lý thiết bị Apple. Citrix đã chặn kẻ tấn công, vá thành phần có lỗi và thay các khóa do chính mình quản lý. Tuy nhiên, khách hàng phải tự thay các thông tin xác thực mà họ đã cấu hình; Citrix khuyến nghị tất cả khách hàng làm việc này, kể cả những tổ chức chưa được liên hệ."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+            }
+          ]
+        },
+        {
+          "headline": "Sony cho phép dùng dữ liệu cá nhân của người chơi PlayStation để huấn luyện AI, không đưa ra cách từ chối rõ ràng",
+          "meta": "The Verge · Quyền riêng tư · 29/12",
+          "body": [
+            "The Verge đưa tin Sony bắt đầu gửi thông báo từ ngày 26/12 về chính sách quyền riêng tư mới của PlayStation, cho phép dùng thông tin cá nhân để phát triển và huấn luyện các mô hình AI, học máy. Chính sách này có hiệu lực từ ngày 29/9/2026, tức gần ba tháng trước khi người dùng nhận được thông báo.",
+            "Sony nói chính sách toàn cầu mới gộp và làm rõ các nội dung trước đây, đồng thời cho biết người dùng không cần làm gì để thay đổi có hiệu lực. Theo The Verge, chính sách không cung cấp cho người chơi một cách từ chối rõ ràng; tòa soạn đã hỏi Sony về khả năng từ chối và chờ phản hồi tại thời điểm đăng bài."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+            }
+          ]
+        },
+        {
+          "headline": "GitHub xây lại hệ thống DNS nội bộ trên nền PowerDNS để đơn giản hóa vận hành",
+          "meta": "GitHub Blog · Hạ tầng · 28/12",
+          "body": [
+            "GitHub đã công bố chi tiết về việc nhóm Edge Foundation thiết kế lại hệ thống DNS nội bộ. Trước đây, một lần tra cứu có thể đi qua ba thành phần DNS riêng biệt gồm Unbound, NSD và PowerDNS, khiến việc xác định nguyên nhân khi tra cứu thất bại trở nên khó khăn, nhất là khi hạ tầng của GitHub mở rộng từ các trung tâm dữ liệu riêng sang Azure.",
+            "Hệ thống mới, có tên Excelsior, hợp nhất nhiều thành phần vào PowerDNS và cho phép mỗi máy chủ trả lời truy vấn bằng các bản ghi có sẵn tại chỗ. Trước khi chuyển lưu lượng thực tế sang hệ thống mới, GitHub đã cho hệ thống xử lý các truy vấn thật để so sánh kết quả và theo dõi hiệu năng."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "GitHub Blog",
+              "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "Khuyến mãi đặc biệt",
+      "title": "Công nghệ · Khuyến mãi đặc biệt",
+      "tags": [
+        "tech",
+        "ai"
+      ],
+      "items": [
+        {
+          "headline": "Zapier MCP miễn phí các lần gọi công cụ cho AI agent đến 6/1/2027 theo giờ Việt Nam",
+          "meta": "Zapier · Ưu đãi AI agents · 30/12",
+          "body": [
+            "Ưu đãi & đối tượng: Zapier không tính phí các lần gọi công cụ qua Zapier MCP, dịch vụ kết nối AI agent với hơn 10.000 ứng dụng như Gmail, Slack và Google Sheets. Người dùng kết nối dịch vụ thông qua tài khoản Zapier của mình. Cách nhận: mở https://zapier.com/mcp, đăng nhập và thêm Zapier MCP vào Claude, Claude Code, ChatGPT, Codex, Cursor hoặc agent được hỗ trợ, sau đó chọn ứng dụng mà agent được phép sử dụng.",
+            "Thời hạn & rủi ro: Zapier không nêu ngày bắt đầu. Từ 12:00 trưa ngày 5/1/2027 giờ miền Đông Mỹ, tức 00:00 ngày 6/1/2027 giờ Việt Nam, mỗi lần gọi công cụ thành công sẽ trừ 1 tác vụ trong hạn mức của gói. Trang Zapier không liệt kê giới hạn khu vực hay yêu cầu thẻ đối với riêng ưu đãi này. Agent có thể thực hiện hành động trong các ứng dụng đã kết nối, nên chỉ nên cấp quyền cho những ứng dụng cần thiết."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "promo"
+          ],
+          "sources": [
+            {
+              "name": "Zapier MCP",
+              "url": "https://zapier.com/mcp"
+            }
+          ]
+        },
+        {
+          "headline": "Inferaft tặng 10 triệu token DeepSeek V4.1 Flash mỗi ngày đến hết 8/1/2027, không cần thẻ",
+          "meta": "Inferaft · Ưu đãi API · 30/12",
+          "body": [
+            "Ưu đãi & đối tượng: Inferaft, một cổng API cho các agent lập trình, đang cho dùng miễn phí 10 triệu token DeepSeek V4.1 Flash mỗi ngày. Chỉ 25.000 không gian làm việc đầu tiên được nhận, và trong bất kỳ khoảng 5 giờ nào cũng chỉ dùng được tối đa 4 triệu token. Cách nhận: vào https://inferaft.com/, đăng nhập bằng Google, tạo API key rồi cấu hình cho Claude Code, Codex, OpenCode, Cline hoặc công cụ tương thích theo hướng dẫn trên trang.",
+            "Thời hạn & rủi ro: trang chính thức không nêu ngày bắt đầu và ghi ưu đãi kéo dài đến hết 8/1/2027 theo giờ UTC, tức đến 07:00 ngày 9/1/2027 giờ Việt Nam. Ưu đãi không cần thẻ và phụ thuộc vào năng lực phục vụ còn lại; trang không nêu giới hạn khu vực. Inferaft tự cho biết chỉ lưu siêu dữ liệu và số lượng token của yêu cầu, không lưu nội dung câu lệnh và câu trả lời. Đây là dịch vụ trung gian bên thứ ba, nên cần cân nhắc trước khi gửi mã nguồn hoặc tài liệu nhạy cảm."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "promo"
+          ],
+          "sources": [
+            {
+              "name": "Inferaft",
+              "url": "https://inferaft.com/"
+            }
+          ]
+        },
+        {
+          "headline": "Vercel AI Gateway cho dùng miễn phí hai mô hình giọng nói Fish Audio đến hết 31/12",
+          "meta": "Vercel · Ưu đãi API · 30/12",
+          "body": [
+            "Ưu đãi & đối tượng: từ ngày 2/12/2026, Vercel cho người dùng AI Gateway dùng miễn phí Fish Audio S3 Pro để chuyển văn bản thành giọng nói và Fish Audio Transcribe 2 Pro để chuyển bản ghi âm thành văn bản, có phân biệt người nói. Sắp hết hạn: ưu đãi kết thúc sau ngày 31/12/2026; Vercel không nêu giờ hoặc múi giờ kết thúc. Cách nhận: dùng Vercel AI Gateway với tên mô hình fish-audio/s3-pro hoặc fish-audio/transcribe-2-pro, hoặc thử trực tiếp trên trang mô hình của Vercel mà không cần viết mã.",
+            "Giới hạn & rủi ro: thông báo không nêu hạn mức riêng, yêu cầu thẻ hay giới hạn khu vực cho ưu đãi này. Vercel còn có một điểm truy cập riêng là fish-audio/s3-pro-free, chậm hơn và không bảo đảm độ trễ hay thời gian hoạt động. Khi mua credit của AI Gateway, nhóm sẽ chuyển sang gói trả phí và không còn nhận credit miễn phí hằng tháng, nên cần kiểm tra giá trước khi tiếp tục chạy các tác vụ tự động sau ngày 31/12."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "promo"
+          ],
+          "sources": [
+            {
+              "name": "Vercel Changelog",
+              "url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free"
+            },
+            {
+              "name": "Vercel AI Gateway Pricing",
+              "url": "https://vercel.com/docs/ai-gateway/pricing"
+            }
+          ]
+        },
+        {
+          "headline": "OpenCode Go nhân đôi hạn mức sử dụng hai mô hình SubQ Savant 1.4 và 1.5",
+          "meta": "OpenCode trên X · Ưu đãi AI coding · 29/12",
+          "body": [
+            "Ưu đãi & đối tượng: lúc 04:11 ngày 29/12 giờ Việt Nam, OpenCode thông báo nhân đôi hạn mức sử dụng SubQ Savant 1.4 và 1.5 trong OpenCode Go. Đây là dịch vụ trả phí, hoàn toàn tùy chọn: Go có giá 10 USD/tháng, Go Plus 40 USD/tháng. Cách nhận: đăng ký qua trang https://opencode.ai/docs/go/ rồi chọn một trong hai mô hình SubQ trong OpenCode. Thông báo không nêu hạn mức cụ thể sau khi tăng và cũng không nói rõ các gói khác có được áp dụng hay không.",
+            "Thời hạn & rủi ro: ưu đãi được công bố ngày 29/12 giờ Việt Nam, chưa rõ ngày kết thúc. Gói đăng ký tự động gia hạn nếu người dùng không hủy. OpenCode cho biết dịch vụ chủ yếu dành cho người dùng quốc tế. Theo tài liệu, SubQ không dùng câu lệnh và câu trả lời để huấn luyện, nhưng lưu dữ liệu 30 ngày và có thể giữ lâu hơn nội dung bị đánh dấu để kiểm tra an toàn."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "promo"
+          ],
+          "sources": [
+            {
+              "name": "OpenCode trên X",
+              "url": "https://x.com/opencode/status/2137657622224634331"
+            },
+            {
+              "name": "OpenCode Go Docs",
+              "url": "https://opencode.ai/docs/go/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Xây dựng",
+      "subtitle": "BIM & openBIM",
+      "title": "Xây dựng · BIM & openBIM",
+      "tags": [
+        "construction"
+      ],
+      "items": [
+        {
+          "headline": "Bonsai phát hành sáu bản thử nghiệm mới, mở rộng và sửa nhiều công cụ phân tích kết cấu",
+          "meta": "GitHub IfcOpenShell · Bonsai · 29/12",
+          "body": [
+            "Chiều 29/12 giờ Việt Nam, IfcOpenShell phát hành sáu bản Bonsai 0.9.1 alpha. Các thay đổi tương ứng tập trung vào phân tích kết cấu: Bonsai hiển thị các bảng tải trọng kết cấu và cho phép sửa điều kiện biên trong tệp IFC2X3, thêm phần quản lý nhóm và bộ thuộc tính của mô hình phân tích, đồng thời đặt lại giá trị ban đầu của hộp thoại tải trọng về 0 để tránh lặp lại giá trị đã nhập trước đó.",
+            "Một thay đổi khác thống nhất cách quy đổi đơn vị SI, lấy kilôgam cho khối lượng, và một bản sửa lỗi ngăn việc gán hệ số tải trọng ngoài ý muốn khi đưa sản phẩm vào nhóm. Đây vẫn là các bản thử nghiệm hằng ngày; nhiều yêu cầu thay đổi còn ghi chú cần kiểm tra trên giao diện."
+          ],
+          "tags": [
+            "construction",
+            "bim"
+          ],
+          "sources": [
+            {
+              "name": "IfcOpenShell Releases",
+              "url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/tag/bonsai-0.9.1-alpha2612291006"
+            },
+            {
+              "name": "IfcOpenShell Commit – tải trọng IFC2X3",
+              "url": "https://github.com/IfcOpenShell/IfcOpenShell/commit/a08db32be551d89b37b0e8522e84d12586d3f9b0"
+            },
+            {
+              "name": "IfcOpenShell PR – nhóm phân tích",
+              "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10638"
+            }
+          ]
+        },
+        {
+          "headline": "buildingSMART sửa các quy tắc kiểm tra IFC 4.3 liên quan đến tuyến đường và tuyến công trình",
+          "meta": "GitHub buildingSMART · IFC 4.3 · 29/12",
+          "body": [
+            "Tối 29/12 giờ Việt Nam, buildingSMART hợp nhất ba thay đổi vào kho ifc-gherkin-rules, bộ quy tắc phục vụ kiểm tra tệp IFC. Hai trong số đó sửa lỗi thuộc tính của các quy tắc ALB021, ALB022 và ALB023; thay đổi còn lại giúp bộ kiểm thử xử lý những ngoại lệ trước đây chưa được bắt trong quá trình tích hợp tự động.",
+            "Theo tác giả, lớp Alignment trước đây được thiết kế dựa trên cách hiểu chưa đúng về mẫu khái niệm IFC 4.3 dành cho việc dùng lại bố cục tuyến trên bình đồ. Sau khi sửa, mỗi đối tượng Alignment chỉ có tối đa một bố cục tuyến trên trắc dọc. Đây là thay đổi phù hợp với những ai làm việc với dữ liệu IFC của dự án giao thông và hạ tầng tuyến."
+          ],
+          "tags": [
+            "construction",
+            "bim"
+          ],
+          "sources": [
+            {
+              "name": "buildingSMART PR #588",
+              "url": "https://github.com/buildingSMART/ifc-gherkin-rules/pull/588"
+            },
+            {
+              "name": "buildingSMART PR #589",
+              "url": "https://github.com/buildingSMART/ifc-gherkin-rules/pull/589"
+            },
+            {
+              "name": "buildingSMART PR #587",
+              "url": "https://github.com/buildingSMART/ifc-gherkin-rules/pull/587"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Xây dựng",
+      "subtitle": "Thảo luận cộng đồng",
+      "title": "Xây dựng · Thảo luận cộng đồng",
+      "tags": [
+        "construction"
+      ],
+      "items": [
+        {
+          "headline": "OSArch hướng dẫn người dùng Bonsai nhờ AI agent chuẩn bị việc thử nghiệm các bản sửa lỗi",
+          "meta": "OSArch Forum · Bonsai · 29/12",
+          "body": [
+            "brunopostle chia sẻ một quy trình giúp cả người không biết lập trình tham gia thử nghiệm hàng trăm yêu cầu thay đổi đang chờ xử lý của Bonsai. AI agent tìm bản sửa lỗi, cài đặt và lập danh sách kiểm tra; người dùng tự thao tác trong Blender, chụp ảnh và kiểm tra báo cáo trước khi gửi lên GitHub. Quy trình cần Blender 5.1 trở lên, bản Bonsai thử nghiệm, tài khoản GitHub và Claude Code, Codex hoặc Antigravity. Tác giả khuyên chỉ thử trên bản sao mô hình.",
+            "Nhiều thành viên đã thử và phản hồi tích cực. Massimo dùng OpenCode với một mô hình DeepSeek, còn carlopav thử bằng Claude. brunopostle sau đó công bố thêm một câu lệnh dành cho người bảo trì để AI xem xét chất lượng mã; một thành viên cho biết bước xem xét này đã phát hiện trường hợp mà các bài kiểm thử được tạo tự động bỏ sót."
+          ],
+          "tags": [
+            "construction",
+            "bim"
+          ],
+          "sources": [
+            {
+              "name": "OSArch Forum",
+              "url": "https://community.osarch.org/thread/3943/p1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Bóng đá",
+      "title": "Bóng đá",
+      "tags": [
+        "football"
+      ],
+      "items": [
+        {
+          "headline": "Leeds thắng đậm Hull City 5-0, vươn lên vị trí thứ tư Ngoại hạng Anh",
+          "meta": "ESPN, BBC Sport · Ngoại hạng Anh · 30/12",
+          "body": [
+            "Rạng sáng 30/12 (giờ VN), Leeds United giành chiến thắng 5-0 trên sân Hull City trong trận derby vùng Yorkshire. Dominic Calvert-Lewin mở tỷ số trên chấm phạt đền ở phút 5, sau đó James Justin (phút 37) và Nico Elvedi (phút 40) nâng cách biệt lên ba bàn trước giờ nghỉ. Anton Stach ghi thêm hai bàn ở phút 80 và 87.",
+            "Đây là lần đầu tiên trong mùa giải này Hull thua một trận Ngoại hạng Anh trên sân nhà. Leeds có 30 điểm sau 18 trận, đứng thứ tư, hơn Liverpool cùng số điểm nhờ hiệu số bàn thắng; Liverpool còn chơi ít hơn một trận. Đầu năm mới, Leeds tiếp Everton lúc 03:00 ngày 2/1 (giờ VN)."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879190"
+            },
+            {
+              "name": "BBC Sport",
+              "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo"
+            },
+            {
+              "name": "ESPN",
+              "url": "https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings"
+            }
+          ]
+        },
+        {
+          "headline": "Man City bị Everton cầm hòa 0-0, Haaland dừng chuỗi bàn thắng",
+          "meta": "ESPN, BBC Sport · Ngoại hạng Anh · 30/12",
+          "body": [
+            "Man City chỉ có trận hòa 0-0 trên sân Everton rạng sáng 30/12 (giờ VN). Erling Haaland không ghi được bàn nào, khép lại chuỗi 7 trận liên tiếp nổ súng. HLV Enzo Maresca để Gianluigi Donnarumma ngồi dự bị; Gerónimo Rulli ra mắt Ngoại hạng Anh và giữ sạch mành lưới.",
+            "Đội khách chỉ có hai cú dứt điểm trúng đích, trong khi Everton tạo ra nhiều sức ép, nhất là khoảng thời gian quanh hai đầu giờ nghỉ giữa hiệp. Everton vẫn chưa thắng trong 8 trận gần nhất. Man City đứng thứ hai với 35 điểm, kém đội đầu bảng Arsenal 3 điểm; Arsenal mới đá 17 trận và sẽ làm khách của Fulham trong trận cuối năm."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879192"
+            },
+            {
+              "name": "BBC Sport",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo"
+            },
+            {
+              "name": "ESPN",
+              "url": "https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings"
+            }
+          ]
+        },
+        {
+          "headline": "Tottenham để Brighton gỡ hòa 1-1 dù Marmoush ghi bàn sớm",
+          "meta": "ESPN · Ngoại hạng Anh · 30/12",
+          "body": [
+            "Tottenham hòa Brighton 1-1 trên sân nhà rạng sáng 30/12 (giờ VN). Omar Marmoush, người chỉ vừa trở lại đội hình xuất phát sau khi vắng mặt ở trận gặp Bournemouth, đưa đội chủ nhà vượt lên ngay phút thứ 4. Đó mới là bàn thứ hai của anh trong màu áo Tottenham. Brighton quân bình tỷ số ở phút 33 nhờ cú vô-lê của Charalambos Kostoulas.",
+            "Hiệp hai, Tottenham có thêm cơ hội nhưng cả Marmoush và Pedro Porro đều đưa bóng trúng khung gỗ. Với kết quả này, Tottenham kéo dài chuỗi trận Ngoại hạng Anh không thua tại Tottenham Hotspur Stadium lên 7 trận, kỷ lục của đội tại sân này. Brighton giữ vị trí thứ ba với 34 điểm."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879186"
+            },
+            {
+              "name": "ESPN",
+              "url": "https://site.api.espn.com/apis/v2/sports/soccer/eng.1/standings"
+            }
+          ]
+        },
+        {
+          "headline": "Benfica ngược dòng thắng Sporting CP 3-1, thu hẹp khoảng cách với Porto còn 3 điểm",
+          "meta": "ESPN · Giải vô địch Bồ Đào Nha · 30/12",
+          "body": [
+            "Benfica lội ngược dòng đánh bại Sporting CP 3-1 trong trận derby Lisbon rạng sáng 30/12 (giờ VN). Rodrigo Zalazar mở tỷ số cho Sporting ngay phút 5. Benfica gỡ hòa ở phút 25 nhờ Vangelis Pavlidis và vượt lên ở phút 34 với bàn thắng của Gianluca Prestianni. Phút 90+1, Gonçalo Inácio phản lưới nhà, ấn định tỷ số.",
+            "Sau 16 vòng, Benfica có 43 điểm và đứng thứ hai, chỉ còn kém Porto 3 điểm. Hôm trước, khoảng cách giữa hai đội là 6 điểm khi Benfica còn đá ít hơn Porto một trận. Sporting đứng thứ ba với 33 điểm. Cùng đêm, Casa Pia hòa Famalicão 2-2."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/summary?event=401885350"
+            },
+            {
+              "name": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261229"
+            },
+            {
+              "name": "ESPN",
+              "url": "https://site.api.espn.com/apis/v2/sports/soccer/por.1/standings"
+            }
+          ]
+        },
+        {
+          "headline": "U23 nữ Việt Nam thắng U20 nữ Tân Cương 8-0, khép lại đợt tập huấn ở Trung Quốc",
+          "meta": "Tuổi Trẻ · Bóng đá nữ Việt Nam · 29/12",
+          "body": [
+            "Chiều 29/12, U23 nữ Việt Nam thắng U20 nữ Tân Cương 8-0 ở trận giao hữu cuối cùng trong chuyến tập huấn tại Trung Quốc. Vũ Thị Hoa của Hà Nội ghi bốn bàn trong hiệp một, ở các phút 18, 30, 33 và 36. Ban huấn luyện cho nhiều cầu thủ trẻ thi đấu để thử nghiệm đội hình; trước đó đội đã thắng cả hai trận gặp U18 nữ Quảng Châu.",
+            "HLV Hoàng Văn Phúc ghi nhận sự tiến bộ trong cách đội chơi bóng và chuyển trạng thái, nhưng cho rằng các tuyến vẫn cần phối hợp và trao đổi với nhau tốt hơn. U23 nữ Việt Nam dự kiến trở về nước ngày 30/12."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/u23-nu-viet-nam-thang-u20-nu-tan-cuong-8-0-100261229184928132.htm"
+            }
+          ]
+        },
+        {
+          "headline": "VFF dự kiến ký hợp đồng mới với HLV Kim Sang-sik trong tháng 1/2027",
+          "meta": "Tuổi Trẻ · Đội tuyển Việt Nam · 29/12",
+          "body": [
+            "Liên đoàn Bóng đá Việt Nam (VFF) dự kiến công bố hợp đồng mới với HLV Kim Sang-sik trong tháng 1/2027, trước kỳ đại hội VFF khóa X. Hợp đồng có thời hạn hai năm và tự động gia hạn thêm một năm nếu đạt các mục tiêu đề ra. Theo Tuổi Trẻ, mức lương của ông sẽ tăng đáng kể so với mức 20.000 USD mỗi tháng lúc bắt đầu làm việc tại Việt Nam vào tháng 5/2024.",
+            "Trong nhiệm kỳ mới, ông được kỳ vọng đưa đội tuyển quốc gia tiến ít nhất tới vòng loại thứ ba World Cup 2030, thi đấu tốt ở Asian Cup 2027 và vô địch ASEAN Cup 2028. Kể từ khi dẫn dắt đội tuyển, HLV người Hàn Quốc đã giành 26 thắng, 4 hòa và 6 thua sau 36 trận, cùng hai chức vô địch ASEAN Cup 2024 và 2026."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/hlv-kim-sang-sik-du-kien-ky-hop-dong-3-nam-voi-vff-trong-thang-1-2027-100261229195601721.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Chính trị",
+      "title": "Chính trị",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Nhiều thành viên Hội đồng Bảo an chỉ trích Mỹ không kích Cuba, Mỹ khẳng định hành động để tự bảo vệ",
+          "meta": "The Guardian, BBC · Mỹ Latinh · 30/12",
+          "body": [
+            "Tại phiên họp khẩn ngày 29/12 theo giờ Mỹ, Hội đồng Bảo an Liên Hợp Quốc chứng kiến làn sóng chỉ trích cuộc không kích của Mỹ vào một xưởng đóng tàu ở Havana. Nga, Trung Quốc, Pháp và Anh đều lên án hoặc tỏ ý dè dặt, còn Tổng thư ký Liên Hợp Quốc António Guterres gọi vụ tấn công là vi phạm luật pháp quốc tế và kêu gọi các bên không tiến hành thêm hành động quân sự.",
+            "Đại sứ Mỹ tại Liên Hợp Quốc Mike Waltz nói Washington làm vậy để bảo vệ lãnh thổ và các tuyến hàng hải, cáo buộc Cuba phát triển máy bay không người lái có thể tấn công Florida. Theo BBC, ông không đưa ra bằng chứng mới. Trước đó, Brazil, Canada và Mexico cũng ra tuyên bố chung yêu cầu chấm dứt các hành động quân sự và tôn trọng chủ quyền của Cuba."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba"
+            }
+          ]
+        },
+        {
+          "headline": "Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu rà soát định kỳ, loại bỏ quy định cản trở năng suất",
+          "meta": "Tuổi Trẻ · Việt Nam · 29/12",
+          "body": [
+            "Chiều 29/12, Tổng Bí thư, Chủ tịch nước Tô Lâm chủ trì buổi làm việc về đề án chiến lược quốc gia nâng cao năng suất, chất lượng và năng lực cạnh tranh của nền kinh tế. Ông cơ bản đồng ý với hướng tiếp cận lấy doanh nghiệp làm trung tâm, còn Nhà nước tạo điều kiện thông qua thể chế, hạ tầng, nhân lực và thị trường.",
+            "Ông yêu cầu thiết lập cơ chế thường xuyên xem xét các chính sách để kịp thời bỏ những quy định gây cản trở. Theo ông, khoa học, công nghệ và chuyển đổi số cần là động lực chính; Việt Nam không nên duy trì lợi thế chi phí thấp bằng cách đánh đổi thu nhập của người dân, môi trường hay sự ổn định vĩ mô."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-kip-thoi-loai-bo-nhung-quy-dinh-can-tro-nang-suat-canh-tranh-doi-moi-sang-tao-100261229195147776.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Thủ tướng Lê Minh Hưng yêu cầu không đầu tư sân bay, cảng biển theo phong trào",
+          "meta": "Tuổi Trẻ · Việt Nam · 29/12",
+          "body": [
+            "Tại hội nghị tổng kết của ngành tài chính chiều 29/12, Thủ tướng Lê Minh Hưng yêu cầu Bộ Tài chính thẩm định kỹ các đề xuất đầu tư của địa phương. Ông nhận xét nhiều địa phương cùng đề xuất làm sân bay, cảng biển, trung tâm dữ liệu, khu thương mại tự do và khu kinh tế đặc biệt, và nhấn mạnh cần tránh đầu tư theo phong trào gây lãng phí.",
+            "Năm 2027, Chính phủ đặt mục tiêu tăng trưởng từ 10% trở lên và giữ lạm phát bình quân ở mức 4,5%. Tổng vốn đầu tư toàn xã hội dự kiến đạt gần 6,2 triệu tỷ đồng, tăng 28,4% so với năm 2026, huy động từ cả đầu tư công, tư nhân và vốn nước ngoài."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/thu-tuong-khong-chay-theo-phong-trao-lam-san-bay-cang-bien-khu-thuong-mai-tu-do-10026122920351663.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Thẩm phán Mỹ cho rằng dịch vụ trả phí đọc trước bài đăng Truth Social của ông Trump có thể vi hiến",
+          "meta": "The Guardian · Mỹ · 30/12",
+          "body": [
+            "Ngày 29/12, thẩm phán liên bang J. Paul Oetken nhận định Tổng thống Donald Trump có khả năng vi phạm Hiến pháp khi các công ty Phố Wall có thể trả 100.000 USD mỗi tháng để nhận những bài đăng Truth Social ảnh hưởng tới thị trường trước công chúng. Ông Trump là cổ đông lớn nhất của công ty mẹ Truth Social. Vụ kiện do The Intercept và Freedom of the Press Foundation khởi xướng.",
+            "Thẩm phán bác yêu cầu hủy vụ kiện của phía bị đơn. Tuy nhiên, ông chưa ra lệnh ngay mà chờ các bên nộp thêm lập luận trước ngày 15/1, đồng thời cho biết bất kỳ lệnh nào cũng chỉ nên giới hạn ở các thông báo của chính phủ, không cấm ông Trump đăng bài nói chung."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
+            }
+          ]
+        },
+        {
+          "headline": "Ý gia hạn viện trợ Ukraine đến hết năm 2027 nhưng tạm dừng chuyển giao vũ khí",
+          "meta": "Tuổi Trẻ · Châu Âu · 29/12",
+          "body": [
+            "Chính phủ Ý đã thông qua sắc lệnh tiếp tục viện trợ Ukraine trong cả năm 2027, sau khi giải quyết bất đồng giữa các đảng trong liên minh cầm quyền, theo Reuters ngày 29/12. Ý vẫn duy trì viện trợ nhân đạo, nhưng chưa gửi thêm vũ khí cho tới sau cuộc bầu cử quốc gia năm 2027.",
+            "Thủ tướng Giorgia Meloni vẫn ủng hộ Ukraine, trong khi đảng Liên đoàn của ông Matteo Salvini phản đối việc tiếp tục cung cấp vũ khí và từng dọa ngăn chặn. Quốc hội Ý có nhiệm kỳ đến tháng 10/2027, song một số quan chức cho biết bầu cử có thể được tổ chức sớm vào cuối tháng 5 hoặc tháng 6."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/them-mot-dong-minh-chau-au-dan-do-chuyen-vien-tro-quan-su-cho-ukraine-100261229221223447.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Kiểm toán Nhà nước chuyển 22 vụ việc có dấu hiệu hình sự sang cơ quan điều tra trong năm 2026",
+          "meta": "Thanh Niên · Việt Nam · 29/12",
+          "body": [
+            "Tại hội nghị tổng kết ngày 29/12, Kiểm toán Nhà nước cho biết trong năm 2026 đã chuyển hồ sơ 22 vụ việc có dấu hiệu hình sự cho cơ quan điều tra, gấp năm lần năm 2025. Cơ quan này cũng cung cấp 275 báo cáo, tài liệu phục vụ điều tra và giám sát.",
+            "Từ các cuộc kiểm toán đã phát hành báo cáo, Kiểm toán Nhà nước kiến nghị xử lý gần 116.930 tỷ đồng và hơn 192 triệu USD, đồng thời đề nghị sửa đổi hoặc hủy một số nội dung trong 209 văn bản. Đây là năm đầu tiên toàn bộ báo cáo quyết toán ngân sách của các bộ, ngành trung ương và địa phương được kiểm toán."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/kiem-toan-nha-nuoc-chuyen-co-quan-dieu-tra-22-vu-viec-185261229161552206.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Argentina nâng mức đóng góp để được cấp quốc tịch qua đầu tư lên 500.000 USD",
+          "meta": "Al Jazeera · Mỹ Latinh · 30/12",
+          "body": [
+            "Ngày 29/12, chính phủ Argentina công bố tăng chi phí của chương trình cấp quốc tịch cho nhà đầu tư từ 350.000 USD lên 500.000 USD, đồng thời yêu cầu người nộp đơn chứng minh mình cư trú hợp pháp tại nước này. Chương trình được thông qua lần đầu vào tháng 10.",
+            "Ngoài cách nộp 500.000 USD vào ngân khố, người đăng ký có thể mua ít nhất 1 triệu USD trái phiếu chính phủ kỳ hạn bảy năm; loại trái phiếu này không trả lãi và không được chuyển nhượng. Quyết định nằm trong nỗ lực thu hút vốn nước ngoài của Tổng thống Javier Milei."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Văn hoá",
+      "title": "Văn hoá",
+      "tags": [
+        "culture"
+      ],
+      "items": [
+        {
+          "headline": "Phim truyền hình Harry Potter thu hút 46,8 triệu người xem, lập kỷ lục của HBO",
+          "meta": "BBC · Truyền hình · 29/12",
+          "body": [
+            "Theo Skydance, chủ sở hữu HBO, loạt phim truyền hình Harry Potter đã có hơn 46,8 triệu người xem kể từ khi ra mắt vào ngày Giáng sinh. Con số này vượt xa kỷ lục trước đó của House of the Dragon, phim thu hút 28,8 triệu người xem trong ba ngày đầu năm 2022.",
+            "Hai tập đầu dựa trên cuốn Harry Potter và Hòn đá Phù thủy, với Dominic McLaughlin, Alastair Stout và Arabella Stanton trong vai Harry, Ron và Hermione. HBO dự kiến thực hiện bảy phần phim. Skydance cho biết HBO Max có số lượt đăng ký mới trong 24 giờ cao nhất từ trước tới nay vào ngày phát hành."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo"
+            }
+          ]
+        },
+        {
+          "headline": "Nhà văn Australia đoạt nhiều giải văn học bị cáo buộc dùng AI để viết tác phẩm",
+          "meta": "The Guardian · Văn học · 30/12",
+          "body": [
+            "Kailum Graves, nhà văn ở Brisbane, giành ít nhất tám giải văn học trong năm 2026, năm đầu tiên ông công bố tác phẩm văn chương. Ông đang bị cáo buộc sử dụng trí tuệ nhân tạo tạo sinh để viết thơ và văn xuôi. Một số tài liệu ẩn danh gửi tới các nhà xuất bản và hội đồng trao giải sử dụng công cụ nhận diện văn bản do AI tạo ra.",
+            "Ban tổ chức giải Furphy, giải trao cho Graves 15.000 USD, cho biết đang xem xét lại cả bài dự thi lẫn quá trình chấm giải; thể lệ của giải cấm dùng AI tạo sinh. Graves phủ nhận việc dùng AI để sáng tác và đề nghị hoàn lại tiền thưởng cho một liên hoan văn học khác."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai"
+            }
+          ]
+        },
+        {
+          "headline": "Mỹ Sơn tăng giá vé tham quan từ tháng 4/2027, lần đầu sau hơn 10 năm",
+          "meta": "Thanh Niên · Di sản · 29/12",
+          "body": [
+            "Chiều 29/12, Ban Quản lý di sản văn hóa thế giới Mỹ Sơn thông báo điều chỉnh giá vé từ ngày 2/4/2027. Vé trọn gói cho khách trong nước tăng từ 100.000 lên 150.000 đồng mỗi lượt, còn khách quốc tế tăng từ 150.000 lên 200.000 đồng. Phí tham quan giữ nguyên 40.000 đồng; mức tăng nằm ở phần dịch vụ như xe điện, biểu diễn văn nghệ và trải nghiệm văn hóa Chăm.",
+            "Mức giá hiện tại được áp dụng từ năm 2016. Ban quản lý cho biết cần thêm kinh phí để bảo tồn, tu bổ các đền tháp và bù đắp chi phí vận hành tăng lên. Phần lớn doanh nghiệp lữ hành có mặt tại buổi gặp đồng tình với việc tăng giá."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/my-son-tang-gia-ve-tham-quan-sau-hon-10-nam-doanh-nghiep-noi-gi-18526122916475977.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Triển lãm đa giác quan về Gustav Klimt ở Hà Nội có gần 40.000 lượt đăng ký",
+          "meta": "Tuổi Trẻ · Nghệ thuật · 29/12",
+          "body": [
+            "Sau hơn hai tuần mở cửa, triển lãm Gustav Klimt by GPBank tại 45 Tràng Tiền, Hà Nội, ghi nhận gần 40.000 lượt đăng ký tham quan trực tuyến, theo thông tin ban tổ chức được Tuổi Trẻ đăng ngày 29/12.",
+            "Triển lãm giới thiệu 54 tác phẩm của danh họa Áo qua chín không gian, sử dụng ánh sáng, âm thanh và công nghệ trình chiếu thay cho cách treo tranh thông thường. Một khu riêng dành cho bức The Kiss. Triển lãm bắt đầu từ ngày 12/12/2026 và kéo dài đến 14/2/2027."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/kham-pha-trien-lam-nghe-thuat-dang-thu-hut-nguoi-dan-thu-do-100261229183911309.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Đời sống",
+      "title": "Đời sống",
+      "tags": [
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Metro số 1 TP.HCM miễn vé toàn tuyến ngày 1/1/2027 và chạy thêm chuyến sau giao thừa",
+          "meta": "Tuổi Trẻ · Giao thông · 29/12",
+          "body": [
+            "Tối 29/12, công ty vận hành HURC1 thông báo hành khách được đi miễn phí metro số 1 TP.HCM trong ngày 1/1/2027, với kinh phí do Công ty cổ phần Bóng đá TP.HCM tài trợ. Tuyến sẽ chạy tổng cộng 271 lượt tàu, gồm 21 lượt từ 0h30 đến 2h để đưa người dân về sau khi xem pháo hoa, và 250 lượt từ 5h đến 23h.",
+            "Trong ngày miễn phí, hành khách qua cổng bằng thẻ căn cước hoặc căn cước công dân gắn chip, một số mã QR trên ứng dụng HCMC Metro HURC, Công Dân Số, VNeID, hoặc vé giấy có mã QR lấy tại ki-ốt tự động."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/metro-so-1-tphcm-mien-ve-ngay-1-1-2027-chay-them-chuyen-phuc-vu-nguoi-dan-don-nam-moi-10026122920324376.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Từ năm 2028, thông tin người vi phạm giao thông gây hậu quả lớn sẽ được công khai",
+          "meta": "Tuổi Trẻ · Giao thông · 29/12",
+          "body": [
+            "Tối 29/12, Cục Cảnh sát giao thông giải thích quy định mới về công khai xử phạt vi phạm giao thông trong Luật Xử lý vi phạm hành chính năm 2026, có hiệu lực từ ngày 1/1/2028. Quy định áp dụng cho các vi phạm đường bộ, đường sắt và đường thủy nội địa gây hậu quả lớn hoặc ảnh hưởng xấu tới dư luận.",
+            "Cơ quan ra quyết định xử phạt phải đăng thông tin về cá nhân, tổ chức vi phạm, hành vi, hình thức xử phạt và biện pháp khắc phục lên trang hoặc cổng thông tin điện tử trong vòng 15 ngày làm việc. Thời gian công khai tối thiểu là 30 ngày."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/nhung-vi-pham-giao-thong-nao-se-bi-cong-khai-thong-tin-nguoi-vi-pham-100261229220823767.htm"
+            }
+          ]
+        },
+        {
+          "headline": "UEH bỏ điểm cộng IELTS, quy đổi chứng chỉ sang điểm môn tiếng Anh từ tuyển sinh 2027",
+          "meta": "VnExpress · Giáo dục · 29/12",
+          "body": [
+            "Chiều 29/12, Đại học Kinh tế TP.HCM (UEH) công bố phương án tuyển sinh năm 2027. Thí sinh có IELTS từ 5.5 trở lên sẽ được quy đổi sang điểm thi môn tiếng Anh, thay vì được cộng tối đa 5/100 điểm khuyến khích như năm 2026. Cách quy đổi cụ thể sẽ được công bố sau.",
+            "UEH cũng bổ sung diện cử tuyển và xét điểm thi đánh giá năng lực V-ACT, bên cạnh tuyển thẳng và xét tuyển kết hợp. Điểm xét tuyển kết hợp gồm 70% điểm thi tốt nghiệp THPT và 30% điểm trung bình học bạ, cộng điểm ưu tiên nếu có."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/chi-tiet-phuong-an-tuyen-sinh-nam-2027-cua-dai-hoc-kinh-te-tp-hcm-5161582.html"
+            }
+          ]
+        },
+        {
+          "headline": "Bệnh viện Ung bướu TP.HCM khẳng định vẫn hoàn tiền tạm ứng dù đã quá 60 ngày",
+          "meta": "Tuổi Trẻ · Y tế · 29/12",
+          "body": [
+            "Ngày 29/12, Bệnh viện Ung bướu TP.HCM xác nhận người bệnh vẫn được nhận lại tiền tạm ứng viện phí còn dư ngay cả khi đã quá 60 ngày hoặc không còn giữ phiếu thu bản gốc. Bệnh viện xin lỗi người bệnh sau những phản ánh về việc thư báo hoàn tiền đến chậm.",
+            "Người bệnh có thể nhận tiền qua chuyển khoản, đến trực tiếp cơ sở 1 hoặc cơ sở 2, hay thông qua người được ủy quyền. Bệnh viện hoàn trả trong 5–7 ngày làm việc kể từ khi nhận đủ hồ sơ và không thu phí."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/benh-vien-ung-buou-tphcm-qua-60-ngay-nguoi-benh-van-duoc-hoan-tra-tien-tam-ung-vien-phi-con-du-10026122920225944.htm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer_note": "Daily News · Số sáng Thứ Tư 30/12/2026 · Tổng hợp từ các nguồn công khai có dẫn liên kết, không dịch nguyên văn bài báo của bên thứ ba."
+}
