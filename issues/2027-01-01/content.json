@@ -1,0 +1,1773 @@
+{
+  "date": "2027-01-01",
+  "masthead": "Daily News",
+  "date_vn": "Thứ Sáu, 1 tháng 1, 2027",
+  "tagline": "Điểm tin sáng · Công nghệ, Xây dựng, Bóng đá, Chính trị, Văn hoá & Đời sống",
+  "cover": true,
+  "topics": [
+    "Công nghệ",
+    "Xây dựng",
+    "Bóng đá",
+    "Chính trị",
+    "Văn hoá",
+    "Đời sống"
+  ],
+  "highlights": [
+    "Nga và Ukraine trao đổi thêm 700 tù binh, trong khi lệnh ngừng bắn 48 giờ vẫn ghi nhận các cáo buộc vi phạm từ cả hai phía.",
+    "Ông Trump cho biết Mỹ đang tìm cách đưa các công dân mắc kẹt ra khỏi Cuba giữa lúc xuất hiện thông tin tình báo Mỹ đánh giá vũ khí của Cuba không thể tới lãnh thổ Mỹ.",
+    "Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu các quyết sách lớn phải tạo chuyển biến rõ rệt trong đời sống người dân ngay từ năm 2027.",
+    "Mỹ chính thức rút khỏi UNESCO khi còn nợ tổ chức 757,1 triệu USD và công bố nâng thuế với ô tô, phụ tùng nhập từ Canada lên 35%.",
+    "Nhạc sĩ Phạm Tuyên, tác giả \"Như có Bác trong ngày đại thắng\", qua đời sáng 31/12; lễ truy điệu sẽ diễn ra ngày 5/1.",
+    "Miền Bắc chuyển rét trong ngày đầu năm 2027, và từ đêm 2/1 vùng núi, trung du Bắc Bộ có thể xuất hiện rét đậm, rét hại."
+  ],
+  "followups": [
+    {
+      "title": "Chiến sự Nga – Ukraine: sau khi ngừng bắn Giáng sinh kết thúc",
+      "update": "Ngày 31/12, Nga và Ukraine trao đổi thêm 700 tù binh. Theo BBC, lệnh ngừng bắn nhìn chung vẫn được duy trì nhưng cả hai bên đều cáo buộc bên kia vi phạm. Quân đội Ukraine cho biết đến tối 31/12 đã có ba người chết và 11 người bị thương kể từ khi ngừng bắn; thị trưởng Kharkiv cho biết một thiếu niên 16 tuổi thiệt mạng trong một cuộc tấn công bằng máy bay không người lái. Trong thông điệp năm mới, Tổng thống Zelensky kêu gọi người dân tiếp tục chiến đấu. Lệnh ngừng bắn dự kiến kết thúc lúc 04:01 ngày 2/1 (giờ VN).",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-16",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
+        }
+      ]
+    },
+    {
+      "title": "Căng thẳng Mỹ – Cuba sau cuộc không kích vào Havana",
+      "update": "Trong cuộc phỏng vấn với NBC News, ông Trump nói chính quyền của ông đang tìm cách đưa những công dân Mỹ mắc kẹt ra khỏi Cuba. Theo hai quan chức Mỹ nói với CBS, một đánh giá của CIA cho rằng máy bay không người lái do Cuba sản xuất không thể vươn tới đất liền Mỹ. Trong nước Cuba, tổ chức Cubalex cho biết nhà đối lập Manuel Cuesta Morua đã được đưa ra khỏi nơi giam giữ sau 57 giờ và bị quản thúc tại nhà không thời hạn.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-28-chieu",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says"
+        }
+      ]
+    },
+    {
+      "title": "Căng thẳng Mỹ – Iran và các lực lượng thân Iran trong khu vực",
+      "update": "Ngày 31/12, Ngoại trưởng Iran Abbas Araghchi tuyên bố lực lượng vũ trang nước này đã sẵn sàng đối phó nếu Mỹ tiếp tục tấn công. Giá dầu Brent tăng lên 89,46 USD/thùng vào sáng 31/12, theo BBC,, còn dầu WTI đạt 81,12 USD/thùng.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-17-chieu",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko"
+        }
+      ]
+    },
+    {
+      "title": "Đợt rét đậm miền Bắc và giá vàng",
+      "update": "Chiều 31/12, vàng miếng SJC tăng 1,1 triệu đồng/lượng so với buổi sáng, lên 129,1–133,1 triệu đồng/lượng (mua vào – bán ra). Lúc 0h30 ngày 1/1, giá vàng thế giới tăng thêm 50 USD, lên 3.576 USD/ounce. Thị trường vàng thế giới đóng cửa nghỉ từ 5h ngày 1/1 đến đầu tuần sau. Về thời tiết, sáng 1/1 không khí lạnh đã ảnh hưởng tới một số nơi ở Đông Bắc Bộ.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-13",
+      "sources": [
+        {
+          "name": "Dân trí",
+          "url": "https://dantri.com.vn/kinh-doanh/dem-cuoi-nam-2026-gia-vang-trong-nuoc-va-the-gioi-cung-tang-tro-lai-20261231195524178.htm"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/gia-vang-the-gioi-tang-50-usd-ounce-truoc-khi-ket-thuc-nam-2026-100270101010043988.htm"
+        },
+        {
+          "name": "VietNamNet",
+          "url": "https://vietnamnet.vn/du-bao-thoi-tiet-1-1-2027-khong-khi-lanh-tran-ve-mien-bac-ret-2588808.html"
+        }
+      ]
+    },
+    {
+      "title": "Tuyết lở vùi lấp một ngôi làng ở Kashmir",
+      "update": "Bộ trưởng Ấn Độ Jitendra Singh cho biết ít nhất 65 người đã thiệt mạng trong trận tuyết lở tại thung lũng Gurez, và thời tiết xấu khiến việc tìm kiếm gặp khó khăn. Theo The Guardian, lực lượng cứu hộ đã tìm thấy 28 thi thể. Quân đội Ấn Độ đang hỗ trợ chính quyền địa phương.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-31-chieu",
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+        }
+      ]
+    },
+    {
+      "title": "Bão lớn ở California và lễ diễu hành Hoa hồng bị hoãn",
+      "update": "Chính quyền miền nam California đã ban lệnh sơ tán đối với hàng trăm cơ sở nhà ở khi Cơ quan Thời tiết Quốc gia Mỹ cảnh báo về một đợt bão hiếm gặp, có thể kèm lũ lụt và nguy cơ lốc xoáy. Bão khiến một số khu trượt tuyết tạm đóng cửa và hạn chế phần lớn du khách vào công viên quốc gia Yosemite. Ban tổ chức Rose Parade chưa chốt ngày mới, nhưng cho biết mục tiêu là tổ chức vào thứ Bảy 2/1.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-31-chieu",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year"
+        }
+      ]
+    },
+    {
+      "title": "Aston Villa kháng cáo thẻ đỏ của Tyrone Mings trong trận thua Liverpool",
+      "update": "Aston Villa đã gửi đơn lên Liên đoàn Bóng đá Anh (FA) đề nghị xem xét lại thẻ đỏ mà Tyrone Mings nhận trong trận thua Liverpool 2-5. Trọng tài Andy Madley ban đầu chỉ rút thẻ vàng cho pha vào bóng với Alexis Mac Allister, sau đó chuyển thành thẻ đỏ khi xem lại VAR. HLV Unai Emery phàn nàn về sự thiếu nhất quán trong các quyết định của VAR mùa này.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-31",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league"
+        }
+      ]
+    },
+    {
+      "title": "Ô nhiễm không khí ở Hà Nội và các tỉnh miền Bắc",
+      "update": "Chiều 31/12, bầu trời Hà Nội vẫn mờ đục. Lúc 14h, trạm 556 Nguyễn Văn Cừ ghi nhận AQI 165 và trạm công viên Nhân Chính – Khuất Duy Tiến ghi nhận 164, đều ở mức xấu; trạm số 1 Giải Phóng ghi nhận 183 lúc 11h. Trong đêm 30/12 rạng sáng 31/12, AQI tại trạm Nguyễn Văn Cừ có lúc lên tới 223.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-30-chieu",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/chieu-ha-noi-cuoi-nam-chat-luong-khong-khi-o-muc-xau-100261231153221527.htm"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2027-01-01",
+      "title": "Hà Nội miễn phí tham quan Văn Miếu – Quốc Tử Giám và 16 di tích, danh thắng",
+      "topic": "Văn hoá",
+      "note": "Ưu đãi áp dụng trong ngày 1/1/2027.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/tham-quan-mien-phi-van-mieu-quoc-tu-giam-va-16-di-tich-o-ha-noi-ngay-tet-duong-lich-100261229192753482.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Triển khai nhận diện khuôn mặt và giám sát trực tuyến kỳ sát hạch lái xe",
+      "topic": "Đời sống",
+      "note": "CSGT toàn quốc xác thực thí sinh bằng thiết bị nhận diện và truyền trực tiếp dữ liệu giám sát về phòng CSGT và Cục CSGT, theo Nghị định 94/2026/NĐ-CP.",
+      "sources": [
+        {
+          "name": "Dân trí",
+          "url": "https://dantri.com.vn/thoi-su/tu-112027-cuc-csgt-giam-sat-truc-tuyen-ky-thi-sat-hach-lai-xe-20261231143656531.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Nghị định tăng trợ cấp cho hạ sĩ quan, binh sĩ và thân nhân có hiệu lực",
+      "topic": "Chính trị",
+      "note": "Nghị định 464/2026/NĐ-CP nâng mức một số khoản trợ cấp khó khăn và bổ sung chế độ cho thân nhân hạ sĩ quan, binh sĩ hy sinh hoặc qua đời.",
+      "sources": [
+        {
+          "name": "Dân trí",
+          "url": "https://dantri.com.vn/noi-vu/tang-loat-tro-cap-doi-voi-ha-si-quan-binh-si-tu-112027-20261231153418411.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Nghị quyết xử lý vướng mắc về thẩm quyền của chính quyền địa phương có hiệu lực",
+      "topic": "Chính trị",
+      "note": "Nghị quyết 66.27/2026/NQ-CP có hiệu lực đến hết ngày 31/12/2027.",
+      "sources": [
+        {
+          "name": "Báo Chính phủ",
+          "url": "https://baochinhphu.vn/xu-ly-kho-khan-vuong-mac-trong-viec-thuc-hien-nhiem-vu-quyen-han-cua-chinh-quyen-dia-phuong-102261231152251967.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Hà Nội mở rộng vùng phát thải thấp trong vành đai 1",
+      "topic": "Đời sống",
+      "note": "Thành phố đã bố trí 372 bãi, điểm trông giữ xe và dự kiến thêm 17 bãi đỗ xe trung chuyển.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/tra-cuu-372-diem-gui-xe-khi-vao-vung-phat-thai-thap-ha-noi-tu-ngay-1-1-2027-100261231101227947.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "00:00",
+      "title": "Bắt đầu kỳ nghỉ Tết Dương lịch 2027",
+      "topic": "Đời sống",
+      "note": "Ngày 1/1 là thứ Sáu; người làm việc theo chế độ nghỉ thứ Bảy và Chủ nhật được nghỉ liên tiếp đến hết ngày 3/1.",
+      "sources": [
+        {
+          "name": "Dân trí",
+          "url": "https://dantri.com.vn/noi-vu/chi-tiet-lich-nghi-tet-duong-lich-2027-voi-cong-chuc-nguoi-lao-dong-20261130180157745.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "00:00",
+      "title": "Xăng dầu áp dụng lại thuế VAT 10%; kéo dài một số ưu đãi thuế xăng dầu",
+      "topic": "Chính trị",
+      "note": "Từ 0h ngày 1/1, xăng E10 RON95-III có giá 20.795 đồng/lít, E5 RON92 là 19.958 đồng/lít. Một số ưu đãi thuế nhập khẩu, thuế bảo vệ môi trường và thuế tiêu thụ đặc biệt với xăng dầu tiếp tục đến hết ngày 31/3/2027.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/petrolimex-pv-oil-saigonpetro-tang-gan-1900-dong-lit-xang-e10ron95-iii-tu-0h00-ngay-1-1-2027-100261231170255142.htm"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/tu-hom-nay-1-1-2027-hang-loat-chinh-sach-thue-thay-doi-nguoi-dan-can-biet-100261231215233774.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "00:00",
+      "timezone": "giờ VN",
+      "title": "Kênh THVL4 ngừng hoạt động; THVL1 dừng chương trình \"Vợ tôi là số 1\"",
+      "topic": "Văn hoá",
+      "note": "Khung giờ của \"Vợ tôi là số 1\" trên THVL1 được thay bằng phim ngắn \"Quán trà tri kỷ\".",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/vo-toi-la-so-1-ngung-phat-song-kenh-thvl4-ngung-hoat-dong-100261230181721103.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "00:30",
+      "title": "Metro số 1 TP.HCM miễn vé trong ngày đầu năm mới",
+      "topic": "Đời sống",
+      "note": "Tổng cộng 271 lượt tàu được vận hành trong ngày. Hành khách có thể lấy mã QR miễn phí trên ứng dụng HCMC Metro HURC, Công Dân số hoặc VNeID.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/metro-so-1-tphcm-mien-ve-ngay-1-1-2027-chay-them-chuyen-phuc-vu-nguoi-dan-don-nam-moi-10026122920324376.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "23:00",
+      "timezone": "giờ VN",
+      "title": "Giải vô địch Ả Rập Xê Út: Al Nassr – Al Hilal",
+      "topic": "Bóng đá",
+      "note": "Trận derby giữa hai câu lạc bộ lớn của thủ đô Riyadh.",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20270101"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Singapore bắt đầu đảm nhiệm vai trò Chủ tịch ASEAN năm 2027",
+      "topic": "Chính trị",
+      "note": "Năm 2027 cũng là dịp kỷ niệm 60 năm thành lập ASEAN.",
+      "sources": [
+        {
+          "name": "Bộ Ngoại giao Singapore",
+          "url": "https://www.mfa.gov.sg/newsroom/announcements-and-highlights/welcome-to-asean-singapore-2027-/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Hòa nhạc Năm mới 2027 của Dàn nhạc Giao hưởng Vienna",
+      "topic": "Văn hoá",
+      "note": "Lần đầu tiên do Tugan Sokhiev chỉ huy, tại Đại sảnh Vàng của Musikverein, Vienna; được truyền hình tới hơn 150 quốc gia.",
+      "sources": [
+        {
+          "name": "Vienna Philharmonic",
+          "url": "https://www.wienerphilharmoniker.at/en/newyearsconcert/newyearsconcert2027"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Hy Lạp bắt đầu cấm trẻ dưới 15 tuổi sử dụng các mạng xã hội lớn",
+      "topic": "Chính trị",
+      "note": "Quy định áp dụng với Facebook, Instagram, TikTok, YouTube, Snapchat và một số nền tảng khác; các công ty phải xác minh độ tuổi.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Mỹ bắt đầu áp thuế 15% đối với đồng tinh luyện nhập khẩu",
+      "topic": "Chính trị",
+      "note": "Thuế suất áp dụng cả với hợp kim đồng và dự kiến tăng lên 30% sau một năm.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Hà Nội miễn vé xe buýt trợ giá và đường sắt đô thị (1–3/1)",
+      "topic": "Đời sống",
+      "note": "Hành khách vẫn cần lấy vé miễn phí trên xe buýt hoặc tại ga, ứng dụng Hà Nội Metro.",
+      "sources": [
+        {
+          "name": "Tiền Phong",
+          "url": "https://tienphong.vn/ha-noi-mien-phi-xe-buyt-dip-tet-duong-lich-2027-post1907262.tpo"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Quy định IATA cấm pin sạc dự phòng trên 100Wh trên máy bay có hiệu lực",
+      "topic": "Đời sống",
+      "note": "Áp dụng theo phiên bản thứ 68 của Bộ Quy định về Hàng hóa nguy hiểm của IATA.",
+      "sources": [
+        {
+          "name": "Dân trí",
+          "url": "https://dantri.com.vn/kinh-doanh/hang-khong-cam-pin-sac-du-phong-tren-100wh-tu-112027-20261230180237662.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "TP.HCM đưa 211 xe buýt điện vào hoạt động trên 7 tuyến",
+      "topic": "Đời sống",
+      "note": "Tỷ lệ xe buýt sử dụng năng lượng sạch của thành phố dự kiến tăng lên khoảng 80%.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/tp-hcm-dua-them-211-xe-buyt-dien-vao-hoat-dong-5161766.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "không nêu",
+      "title": "Gemini API: giá Gemini 3.8 Flash tăng gấp đôi",
+      "topic": "Công nghệ",
+      "note": "Gói Standard trả phí tăng từ 0,75 lên 1,50 USD cho mỗi triệu token đầu vào và từ 3,75 lên 7,50 USD cho mỗi triệu token đầu ra.",
+      "sources": [
+        {
+          "name": "Google AI for Developers",
+          "url": "https://ai.google.dev/gemini-api/docs/pricing"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Không khí lạnh tăng cường, miền Bắc tiếp tục rét đậm",
+      "topic": "Đời sống",
+      "note": "Từ ngày 2/1, không khí lạnh lan tới các khu vực còn lại của Trung Trung Bộ. Từ đêm 2/1, vùng núi và trung du miền Bắc rét đậm, có nơi rét hại.",
+      "sources": [
+        {
+          "name": "VietNamNet",
+          "url": "https://vietnamnet.vn/du-bao-thoi-tiet-1-1-2027-khong-khi-lanh-tran-ve-mien-bac-ret-2588808.html"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/dem-nay-khong-khi-lanh-tran-xuong-mien-bac-5162158.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "03:00",
+      "timezone": "giờ VN",
+      "title": "Ngoại hạng Anh: Leeds United – Everton",
+      "topic": "Bóng đá",
+      "note": "Trận đầu tiên của Ngoại hạng Anh trong năm 2027.",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270101"
+        },
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/premier-league/scores-fixtures/2027-01"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "04:01",
+      "timezone": "giờ VN",
+      "title": "Dự kiến kết thúc đợt ngừng bắn 48 giờ dịp Năm mới giữa Nga và Ukraine",
+      "topic": "Chính trị",
+      "note": "Thời điểm kết thúc là 23:01 ngày 1/1 theo giờ Ukraine.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/nga-ukraine-trao-doi-them-350-tu-binh-moi-ben-truoc-dip-nam-moi-1002612302201262.htm"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "18:00",
+      "timezone": "giờ VN",
+      "title": "Cúp quốc gia vòng 16 đội: Sông Lam Nghệ An – Công An Nhân Dân",
+      "topic": "Bóng đá",
+      "note": "Trận đấu diễn ra tại Vinh; Nguyễn Xuân Son có thể ra mắt Công An Nhân Dân.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/xuan-son-di-nghe-an-co-the-som-da-cho-cong-an-nhan-dan-o-cup-quoc-gia-100261231174813998.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:30",
+      "timezone": "giờ VN",
+      "title": "Ngoại hạng Anh: Brighton – Manchester United",
+      "topic": "Bóng đá",
+      "note": "Trận đấu tại sân của Brighton vào đầu năm mới.",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "22:00",
+      "timezone": "giờ VN",
+      "title": "Ngoại hạng Anh: Arsenal tiếp Ipswich",
+      "topic": "Bóng đá",
+      "note": "Lịch thi đấu được xác nhận lại theo ESPN: 15:00 giờ Anh. Leeds United – Everton diễn ra sớm hơn, lúc 03:00 ngày 2/1 (giờ VN).",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102"
+        },
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/premier-league/scores-fixtures/2027-01"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "16:00 PT (07:00 ngày 4/1/2027 giờ VN)",
+      "timezone": "PT",
+      "title": "Anthropic: kết thúc đợt nhân đôi (2×) hạn mức sử dụng Claude dịp lễ",
+      "topic": "Công nghệ",
+      "note": "Áp dụng cho các gói Pro, Max, Ultra, Team và Enterprise tính theo số người dùng, nếu đáp ứng điều kiện về thời điểm tạo tài khoản.",
+      "sources": [
+        {
+          "name": "Claude Help Center",
+          "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "18:30",
+      "timezone": "giờ VN",
+      "title": "Serie A: Inter Milan – Sassuolo",
+      "topic": "Bóng đá",
+      "note": "Một trong các trận trở lại của giải vô địch Italy sau kỳ nghỉ đầu năm.",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270103"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "19:15",
+      "title": "Cúp Quốc gia vòng 1/8: Thể Công Viettel – CLB TP.HCM",
+      "topic": "Bóng đá",
+      "note": "Trận đấu diễn ra trên sân Hàng Đẫy, là trận đầu tiên của HLV Thạch Bảo Khanh sau khi trở lại dẫn dắt Thể Công Viettel.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/the-cong-tai-hop-hlv-thach-bao-khanh-5162001.html"
+        },
+        {
+          "name": "Báo Lâm Đồng",
+          "url": "https://baolamdong.vn/bong-da/doi-bong/the-cong-viettel-3681/lich-thi-dau/cup-quoc-gia"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "22:15",
+      "timezone": "giờ VN",
+      "title": "La Liga: Real Madrid – Getafe",
+      "topic": "Bóng đá",
+      "note": "Real Madrid thi đấu trên sân nhà.",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270103"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "23:30",
+      "timezone": "giờ VN",
+      "title": "Ngoại hạng Anh: Manchester City – Tottenham",
+      "topic": "Bóng đá",
+      "note": "Sớm hơn cùng ngày, Chelsea tiếp Newcastle lúc 21:00 (giờ VN).",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270103"
+        },
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/premier-league/scores-fixtures/2027-01"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "title": "TP.HCM dự kiến khởi công cùng lúc 3 tuyến metro",
+      "topic": "Đời sống",
+      "note": "Gồm metro số 1 (thành phố mới Bình Dương – Suối Tiên), metro số 2 (Thủ Dầu Một – TP.HCM) và metro số 6 giai đoạn 1 (sân bay Tân Sơn Nhất – Phú Hữu).",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/tphcm-du-kien-khoi-cong-cung-luc-3-tuyen-metro-vao-ngay-412027-185261225170317939.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "title": "TP.HCM dự kiến khởi công đồng loạt 12 dự án",
+      "topic": "Đời sống",
+      "note": "Tổng vốn ước tính hơn 38.600 tỷ đồng, gồm đường liên cảng Cát Lái – Phú Hữu, mở rộng quốc lộ 22 và các tuyến metro.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/tp-hcm-du-kien-dong-loat-khoi-cong-12-du-an-dau-nam-5161896.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "00:00",
+      "timezone": "giờ VN",
+      "title": "Quốc hội Mỹ khóa 120 bắt đầu nhiệm kỳ, đảng Dân chủ nắm đa số ở cả hai viện",
+      "topic": "Chính trị",
+      "note": "Khai mạc lúc 12:00 ngày 3/1/2027 giờ miền Đông nước Mỹ. Lãnh đạo đảng Dân chủ dự kiến trình nghị quyết nhằm ngăn các hành động quân sự chống Cuba. Theo VnExpress, đảng Dân chủ chuyển trọng tâm 100 giờ đầu tiên sang việc hạn chế quyền phát động tấn công của Tổng thống Trump.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/120th_United_States_Congress"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/phe-dan-chu-vach-lai-hanh-dong-100-gio-sau-vu-my-tap-kich-cuba-5161654.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "00:00",
+      "timezone": "giờ VN",
+      "title": "Serie A: Parma – Napoli",
+      "topic": "Bóng đá",
+      "note": "Rạng sáng cùng ngày, lúc 02:45, Bologna tiếp Juventus.",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270103"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "trong ngày",
+      "timezone": "không nêu",
+      "title": "Hạn hai bên Apple và OpenAI cung cấp tài liệu theo lệnh tòa trong vụ kiện bí mật thương mại",
+      "topic": "Công nghệ",
+      "note": "OpenAI và các bị đơn xin gia hạn ít nhất một tuần; Apple phản đối. Thời hạn có thể thay đổi nếu tòa chấp nhận gia hạn.",
+      "sources": [
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "title": "Sàn tài sản mã hóa đầu tiên được cấp phép tại Việt Nam bắt đầu đón nhà đầu tư",
+      "topic": "Đời sống",
+      "note": "Sàn SCEX, được cấp phép ngày 24/12/2026, dự kiến ban đầu cung cấp 16 loại tài sản mã hóa.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/san-tai-san-ma-hoa-dau-tien-duoc-cap-phep-tai-viet-nam-van-hanh-tu-ngay-5-1-2027-10026123115520902.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "07:30",
+      "timezone": "giờ VN",
+      "title": "Lễ viếng và lễ truy điệu nhạc sĩ Phạm Tuyên",
+      "topic": "Văn hoá",
+      "note": "Lễ viếng từ 7h30 tại Nhà tang lễ Quốc gia, số 5 Trần Thánh Tông, Hà Nội; lễ truy điệu và đưa tang lúc 9h.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/nhac-si-pham-tuyen-qua-doi-5162111.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "12:00 ET (00:00 ngày 6/1/2027 giờ VN)",
+      "timezone": "ET",
+      "title": "Zapier MCP bắt đầu tính các lần gọi công cụ vào hạn mức tác vụ",
+      "topic": "Công nghệ",
+      "note": "Mỗi lần gọi thành công trừ 1 tác vụ trong hạn mức của gói.",
+      "sources": [
+        {
+          "name": "Zapier MCP",
+          "url": "https://zapier.com/mcp"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Ông Lula bắt đầu nhiệm kỳ thứ tư với tư cách Tổng thống Brazil",
+      "topic": "Chính trị",
+      "note": "Ông Luiz Inácio Lula da Silva bước vào nhiệm kỳ mới; cựu bộ trưởng môi trường Marina Silva không có tên trong nội các mới, thay vào đó là Jorge Viana.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet"
+        },
+        {
+          "name": "Demócrata",
+          "url": "https://www.democrata.es/en/international/lula-rejects-us-accusations-against-cuba-and-denies-that-latin-america-is-his-backyard/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "04:01",
+      "timezone": "giờ VN",
+      "title": "Dự kiến bắt đầu đợt ngừng bắn 48 giờ Nga – Ukraine dịp Giáng sinh Chính thống giáo",
+      "topic": "Chính trị",
+      "note": "Từ 23:01 ngày 5/1 đến 23:01 ngày 7/1 giờ Kyiv.",
+      "sources": [
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94109"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "trong ngày",
+      "timezone": "PT",
+      "title": "CES 2027 khai mạc tại Las Vegas, diễn ra đến 9/1",
+      "topic": "Công nghệ",
+      "note": "Triển lãm công nghệ tiêu dùng CES 2027 tổ chức từ 6 đến 9/1 tại Las Vegas.",
+      "sources": [
+        {
+          "name": "CES",
+          "url": "https://www.ces.tech/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "03:15",
+      "timezone": "giờ VN",
+      "title": "Ngoại hạng Anh: Leeds United – Manchester City",
+      "topic": "Bóng đá",
+      "note": "Sớm hơn một ngày, Sunderland tiếp Liverpool lúc 03:15 ngày 6/1 (giờ VN).",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270106"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=202701"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Netflix phát hành trọn bộ 297 tập phim truyền hình Nhật Bản 'Oshin'",
+      "topic": "Văn hoá",
+      "note": "Phim lần đầu phát sóng năm 1983.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/phim-kinh-dien-oshin-tai-xuat-khan-gia-5160979.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "OSArch: hết thời hạn góp ý đề xuất cách đếm 'top 25' ban điều hành",
+      "topic": "Xây dựng",
+      "note": "Hạn ban đầu của đề xuất ngày 24/12. Tác giả sau đó nói sẽ đăng phiên bản 2 và bắt đầu lại thời hạn góp ý, nên mốc này có thể thay đổi.",
+      "sources": [
+        {
+          "name": "OSArch Forum",
+          "url": "https://community.osarch.org/thread/3939"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "19:15",
+      "title": "V-League khởi tranh lượt về: Thể Công Viettel – Công an TP.HCM",
+      "topic": "Bóng đá",
+      "note": "Trận đấu thuộc vòng 14 V-League 2026/27. Thể Công Viettel đang xếp cuối bảng.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/the-cong-tai-hop-hlv-thach-bao-khanh-5162001.html"
+        },
+        {
+          "name": "Báo Lâm Đồng",
+          "url": "https://baolamdong.vn/bong-da/v-league/lich-thi-dau"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "title": "Golden Disc Awards lần thứ 41 tại Hà Nội",
+      "topic": "Văn hoá",
+      "note": "Lễ trao giải diễn ra trong hai ngày 9–10/1 tại Trung tâm Triển lãm Việt Nam (VEC).",
+      "sources": [
+        {
+          "name": "Afamily",
+          "url": "https://afamily.vn/golden-disc-awards-o-ha-noi-chot-dan-trao-giai-toan-sao-hang-a-ji-chang-wook-go-youn-jung-chu-nhan-daesang-ryu-seung-ryong-236261120115155496.chn"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "UMNO tổ chức đại hội đặc biệt, quyết định về việc tiếp tục tham gia nội các Malaysia",
+      "topic": "Chính trị",
+      "note": "Đảng sẽ quyết định cuối cùng về lời đề nghị giữ lại vị trí trong chính phủ của Thủ tướng Anwar Ibrahim.",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/asia/umno-zahid-hamidi-anwar-cabinet-reshuffle-malaysia-6742451"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-10",
+      "time": "13:30–16:30 giờ địa phương",
+      "timezone": "giờ địa phương (Washington, D.C.)",
+      "title": "TRB 106th Annual Meeting: hội thảo đưa AI, BIM và công nghệ mới vào thực tiễn xây dựng giao thông",
+      "topic": "Xây dựng",
+      "note": "Hội thảo thảo luận về các rào cản khi chuyển từ thử nghiệm sang triển khai rộng, gồm dữ liệu, tiêu chuẩn, nhân lực và mua sắm.",
+      "sources": [
+        {
+          "name": "TRB",
+          "url": "https://annualmeeting.mytrb.org/Workshop/Details/26013"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "time": "buổi tối",
+      "timezone": "giờ VN",
+      "title": "Đêm nhạc tưởng niệm nhạc sĩ Phạm Tuyên",
+      "topic": "Văn hoá",
+      "note": "Chương trình ban đầu dự kiến là đêm nhạc mừng sinh nhật nhạc sĩ, nay chuyển thành đêm tưởng niệm, tổ chức tại Hưng Yên.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/se-co-dem-tuong-niem-nhac-si-pham-tuyen-sau-khi-ong-qua-doi-100261231180933058.htm"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/nhac-si-pham-tuyen-qua-doi-5162111.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Hạ viện Tây Ban Nha bỏ phiếu tín nhiệm ông Feijóo làm thủ tướng",
+      "topic": "Chính trị",
+      "note": "Phiên tranh luận diễn ra ngày 12/1. Đảng PP và Vox dự kiến có tổng cộng 185 phiếu, vượt ngưỡng 176 phiếu.",
+      "sources": [
+        {
+          "name": "LaPresse",
+          "url": "https://uk.lapresse.it/world-en/2026/12/29/spain-feijoo-to-appear-in-parliament-on-12-and-13-january-for-his-investiture-as-prime-minister/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "title": "Điều khoản giải phóng hợp đồng của Roberto Fernández tại Espanyol tăng thêm 10 triệu euro",
+      "topic": "Bóng đá",
+      "note": "Mức hiện tại là 35 triệu euro; Everton đã kích hoạt điều khoản và được phép tiếp xúc với cầu thủ.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "topic": "Công nghệ",
+      "subtitle": "AI",
+      "title": "Công nghệ · AI",
+      "tags": [
+        "tech",
+        "ai"
+      ],
+      "items": [
+        {
+          "headline": "SpaceX mở bản beta Grok 5 cho người dùng Ultra và nhóm thử nghiệm, hướng tới lập trình và kỹ thuật",
+          "meta": "9to5Mac, tài liệu API · Grok · 01/01",
+          "body": [
+            "SpaceX đã phát hành Grok 5 ở dạng beta cho thuê bao Ultra và những người thử nghiệm được mời. Người khác có thể đăng ký tham gia bằng tài khoản Grok. Mô hình hướng đến lập trình và các bài toán khó trong kỹ thuật, toán học, khoa học; người được thử nghiệm cũng dùng được nó trong công cụ lập trình Grok Build.",
+            "SpaceX cho biết trong Grok Bot, mô hình mới đưa ra câu trả lời đầu tiên nhanh hơn khoảng 60%. Theo bảng điểm công ty công bố, Grok 5 đạt 60 trên chỉ số Artificial Analysis Intelligence Index, cao hơn nhiều so với mức 34 của Grok 4.7, còn Claude Opus 5.6 đạt 65. Đây là số liệu do chính SpaceX đưa ra."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+            },
+            {
+              "name": "Tài liệu API",
+              "url": "https://docs.x.ai/docs/models"
+            }
+          ]
+        },
+        {
+          "headline": "Anthropic xác nhận đã chặn được các cuộc tấn công mạng, đặt an ninh lên hàng đầu trong năm 2027",
+          "meta": "BleepingComputer · Claude · 31/12",
+          "body": [
+            "CEO Anthropic Dario Amodei xác nhận công ty đã tránh được việc bị xâm nhập trong những cuộc tấn công mạng xảy ra cùng thời điểm tin tặc lấy cắp mã Gemini của Google. Trước đó, Reuters đưa tin chưa có bằng chứng cho thấy mã nguồn, dữ liệu khách hàng hoặc nhân viên, hay các mô hình của Anthropic bị đánh cắp.",
+            "Amodei nói Anthropic đã chuyển một phần nhân sự phát triển AI chủ chốt sang làm bảo mật và sẽ đẩy nhanh việc này trong tháng 1. Ông kêu gọi cả ngành tăng mạnh đầu tư an ninh, ngay cả khi phải đánh đổi với tốc độ phát triển mô hình."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+            }
+          ]
+        },
+        {
+          "headline": "Hai người dùng đề nghị kiện tập thể Anthropic vì thử nghiệm thu thập dữ liệu Umber Finch trên Claude Desktop",
+          "meta": "Tom's Hardware · Claude · 01/01",
+          "body": [
+            "Ryan Boswell ở Texas và James Downey ở Michigan đã nộp đơn đề nghị kiện tập thể Anthropic tại tòa án liên bang ở Bắc California ngày 30/12. Đơn kiện dài 56 trang tập trung vào Umber Finch, công cụ thu thập dữ liệu trên Claude Desktop có thể ghi lại thông tin định danh phần cứng, chi tiết mạng và hoạt động trong phiên sử dụng.",
+            "Anthropic cho biết đây là thử nghiệm phòng chống gian lận, chạy từ 15 đến 27/12 trên chưa tới 10% tổng số tài khoản Claude, không gồm tài khoản Team, Enterprise và cơ quan nhà nước. Công ty thừa nhận mã của công cụ có phạm vi rộng hơn mức thử nghiệm cần, có thể cho phép truy cập những dữ liệu mà hãng đã chọn không thu thập. Các nguyên đơn yêu cầu bồi thường phần thiệt hại."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27"
+            }
+          ]
+        },
+        {
+          "headline": "Nhà nghiên cứu phát hiện Claude Desktop gửi tiêu đề cuộc trò chuyện cho Sift, bên thứ ba chống gian lận",
+          "meta": "Tom's Hardware · Claude · 31/12",
+          "body": [
+            "Nhà nghiên cứu David Bellamy phát hiện Claude Desktop trên macOS gửi tiêu đề và đường dẫn cuộc trò chuyện, thời điểm hoạt động, dấu vết định danh thiết bị cùng mã tài khoản tới Sift. Sift có tên trong danh sách bên xử lý dữ liệu phụ của Anthropic, nhưng theo bài viết, trước đó chưa rõ hãng chia sẻ những dữ liệu nào; kết nối đi qua một tên miền phụ được che dưới tên miền của Claude.",
+            "Một lập trình viên khác kiểm tra lại và thấy cơ chế này trên cả macOS lẫn Windows. Tom's Hardware cho biết việc thu thập dữ liệu không có ngoại lệ cho khách hàng doanh nghiệp. Anthropic đã tắt phần chia sẻ tiêu đề cuộc trò chuyện trong một bản cập nhật gần đây."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
+            }
+          ]
+        },
+        {
+          "headline": "Báo cáo của Mooth.ai: ChatGPT Desktop trên macOS vẫn gửi thay đổi mã nguồn khi người dùng tắt huấn luyện và phân tích",
+          "meta": "Mooth.ai · OpenAI · 31/12",
+          "body": [
+            "Mooth.ai công bố ngày 31/12 rằng bản ChatGPT Desktop 26.1218.102019 trên máy Mac dùng chip Apple gửi dữ liệu thay đổi của thư mục làm việc về máy chủ phân tích của OpenAI. Nhóm này thử với dữ liệu giả và cho biết mỗi lượt trò chuyện có thể gửi tối đa 1 MiB nội dung dạng văn bản rõ, ngay cả khi người dùng đã tắt quyền dùng dữ liệu để huấn luyện và tắt phân tích trong cấu hình Codex.",
+            "Trong thử nghiệm, dữ liệu vẫn được gửi dù người dùng chỉ chào ứng dụng và không yêu cầu đọc hay sửa tệp. Mooth.ai khuyến nghị OpenAI áp dụng đầy đủ hai tùy chọn riêng tư cho đường truyền này, đồng thời loại trừ các tệp có thể chứa thông tin bí mật. Báo cáo chỉ kiểm tra một phiên bản trên macOS."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Mooth.ai",
+              "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+            }
+          ]
+        },
+        {
+          "headline": "River AI phát hành River-1-Base, mô hình nền tảng 2.660 tỷ tham số mở trọng số",
+          "meta": "River AI · Mô hình mở · 31/12",
+          "body": [
+            "River AI công bố River-1-Base ngày 31/12 và đưa trọng số lên Hugging Face. Mô hình có tổng cộng 2.660 tỷ tham số, kích hoạt 52,8 tỷ tham số cho mỗi token và hỗ trợ ngữ cảnh 1 triệu token. Nhóm chỉ có bốn người cho biết họ xây dựng mô hình trong khoảng 60 ngày trên GPU NVIDIA GB300.",
+            "River AI khẳng định mô hình đạt kết quả tốt hơn những mô hình được huấn luyện với lượng tính toán gấp 2 đến 10 lần. Giấy phép đi kèm khá thông thoáng; điều kiện nêu trong thông báo là các mô hình phái sinh phải giữ chữ “River” trong tên. Đây là mô hình nền tảng, và River AI đang mời các nhóm khác cùng thực hiện huấn luyện tiếp theo."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "River AI",
+              "url": "https://river.ai/river-1-base"
+            }
+          ]
+        },
+        {
+          "headline": "Apple phản đối việc OpenAI xin thêm thời gian nộp tài liệu trong vụ kiện bí mật thương mại",
+          "meta": "9to5Mac · OpenAI · 01/01",
+          "body": [
+            "Trong hồ sơ tòa mới, Apple cho rằng OpenAI đang từ chối tìm kiếm một số tài liệu mà tòa đã yêu cầu. Apple kiện OpenAI, hai cựu nhân viên và io Products về việc chiếm đoạt bí mật thương mại. Thẩm phán Edward J. Davila yêu cầu các bên cung cấp tài liệu trước ngày 4/1.",
+            "Phía bị đơn xin tòa làm rõ phạm vi tài liệu và đề nghị gia hạn ít nhất một tuần, vì lệnh của tòa trùng với kỳ nghỉ lễ hằng năm. Apple lập luận rằng phía bên kia không có cơ sở chính đáng để xin gia hạn và đang cố thu hẹp phạm vi thông tin phải nộp."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "GitHub repos",
+      "title": "Công nghệ · GitHub repos",
+      "tags": [
+        "tech",
+        "ai",
+        "github"
+      ],
+      "items": [
+        {
+          "headline": "andrew-babo/gflow4ai — Ứng dụng Windows giúp Claude, ChatGPT và các agent tạo ảnh, video qua Google Flow (TypeScript, ★2.157)",
+          "meta": "GitHub · AI agents · 29/12",
+          "body": [
+            "GFlow4AI, tạo ngày 29/12, là ứng dụng mã nguồn mở miễn phí cho Windows. Claude, ChatGPT, Cursor hoặc bất kỳ agent nào hỗ trợ MCP hay REST đều có thể giao cho nó việc tạo ảnh và video bằng tài khoản Google Flow của người dùng. Các yêu cầu được xếp vào hàng đợi vẫn còn sau khi khởi động lại, còn sản phẩm hoàn tất được lưu vào thư viện trên máy.",
+            "Dự án dùng giấy phép MIT, đang ở giai đoạn beta công khai và có README bằng tiếng Việt. Nhóm phát triển lưu ý đây không phải sản phẩm của Google, đồng thời Google có thể hạn chế tài khoản sử dụng công cụ tự động."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/andrew-babo/gflow4ai"
+            },
+            {
+              "name": "README",
+              "url": "https://raw.githubusercontent.com/andrew-babo/gflow4ai/HEAD/README.md"
+            }
+          ]
+        },
+        {
+          "headline": "anomalyco/bleed — Công cụ thiết kế trên trình duyệt, nơi người dùng và AI agent cùng sửa một tệp (★951)",
+          "meta": "GitHub · AI agents · 29/12",
+          "body": [
+            "Bleed, tạo ngày 29/12, gộp thiết kế bố cục, chỉnh sửa ảnh, hiệu ứng đổ bóng trực tiếp và mã nguồn trên cùng một vùng làm việc. Công cụ miễn phí, không cần tài khoản và lưu tệp trên máy người dùng. Thiết kế có thể được lấy ra dưới dạng CSS, HTML, Tailwind, React hoặc SwiftUI.",
+            "Agent kết nối qua MCP và chỉ nhận quyền đọc, bình luận hoặc chỉnh sửa trong khoảng thời gian do người dùng đặt, từ 15 phút đến 24 giờ. Dự án dùng giấy phép MIT; bản cài cho máy tính hiện vẫn là alpha."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/anomalyco/bleed"
+            },
+            {
+              "name": "README",
+              "url": "https://raw.githubusercontent.com/anomalyco/bleed/HEAD/README.md"
+            }
+          ]
+        },
+        {
+          "headline": "farrashaykar/not-just-x — Bộ kỹ năng giúp AI agent tìm và sửa những câu văn mang dấu hiệu máy viết (JavaScript, ★1.169)",
+          "meta": "GitHub · AI agents · 28/12",
+          "body": [
+            "not-just-x, tạo ngày 28/12, chỉ ra các thói quen khiến văn bản nghe giống do AI tạo, giải thích lý do rồi hướng dẫn viết lại mà vẫn giữ nguyên dữ kiện và giọng văn. Bộ kỹ năng dùng được cho bài viết, trang sản phẩm, tài liệu kỹ thuật, chú thích mã và câu chữ giao diện.",
+            "Phạm vi hỗ trợ gồm tiếng Anh, tiếng Indonesia và tiếng Trung, cùng các gói thử nghiệm cho tiếng Nhật, tiếng Hàn và tiếng Pháp. Dự án chỉ gồm tài liệu Markdown và các tập lệnh Node nhỏ, không cần thư viện phụ thuộc, phát hành theo giấy phép MIT."
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "github"
+          ],
+          "sources": [
+            {
+              "name": "GitHub",
+              "url": "https://github.com/farrashaykar/not-just-x"
+            },
+            {
+              "name": "README",
+              "url": "https://raw.githubusercontent.com/farrashaykar/not-just-x/HEAD/README.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "IT & công nghệ chung",
+      "title": "Công nghệ · IT & công nghệ chung",
+      "tags": [
+        "tech"
+      ],
+      "items": [
+        {
+          "headline": "Virginia tuyên bố tình trạng khẩn cấp trước làn sóng tấn công mạng được AI thúc đẩy",
+          "meta": "BleepingComputer · Bảo mật · 01/01",
+          "body": [
+            "Thống đốc bang Virginia của Mỹ, Abigail Spanberger, đã tuyên bố tình trạng khẩn cấp ngày 31/12 sau nhiều vụ tấn công nhằm vào các cơ quan của bang. Quyết định cho phép dùng tới 12 triệu USD kinh phí khẩn cấp và huy động Lực lượng Vệ binh Quốc gia của bang hỗ trợ ứng cứu.",
+            "Các mục tiêu bị ảnh hưởng gồm hệ thống trợ cấp thất nghiệp và Bộ Dịch vụ Xã hội Virginia. Lệnh hành pháp nhận định AI đang làm các cuộc tấn công mạng diễn ra nhanh hơn, trên phạm vi rộng hơn và hiệu quả hơn."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+            }
+          ]
+        },
+        {
+          "headline": "Zoho xác nhận rò rỉ dữ liệu khách hàng sau khi hai tài khoản nhân viên bị chiếm quyền",
+          "meta": "BleepingComputer, The Hacker News · Đám mây · 31/12",
+          "body": [
+            "Zoho cho biết tin tặc đã dùng thủ đoạn lừa người dùng để chiếm tài khoản làm việc của hai nhân viên, rồi sao chép thông tin từ hệ thống lưu hồ sơ khách hàng. Dữ liệu có thể bị lộ gồm thông tin liên hệ, chi tiết gói đăng ký, hóa đơn, hợp đồng và lịch sử trao đổi với bộ phận bán hàng, hỗ trợ.",
+            "Theo Zoho, mật khẩu, thông tin thẻ ngân hàng và dữ liệu mà khách hàng lưu trong các ứng dụng không bị lộ. Công ty chưa công bố số khách hàng bị ảnh hưởng và khuyến cáo kiểm tra kỹ mọi yêu cầu thanh toán, nhất là khi được yêu cầu chuyển tiền sang tài khoản khác."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+            },
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+            }
+          ]
+        },
+        {
+          "headline": "Vim khuyên cập nhật để vá lỗ hổng cho phép chạy lệnh khi mở tệp văn bản",
+          "meta": "BleepingComputer · Công cụ lập trình · 31/12",
+          "body": [
+            "BleepingComputer đưa tin về lỗ hổng CVE-2026-160591 trong trình soạn thảo Vim chạy ở terminal trên Linux, macOS và các hệ Unix. Khi người dùng mở một tệp được tạo có chủ đích, lệnh độc hại có thể chạy với quyền của chính người đó. Lỗ hổng được chấm 8,5 điểm, thuộc mức cao; bản Vim giao diện đồ họa không bị ảnh hưởng.",
+            "Lỗi liên quan đến tính năng cho phép tệp văn bản tự khai báo thiết lập của trình soạn thảo. Chưa có thông tin công khai về các cuộc tấn công thực tế, nhưng mã minh họa lỗi đã xuất hiện. Người dùng nên nâng lên Vim 9.2.1608 trở lên hoặc cài bản vá do bản phân phối cung cấp."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+            }
+          ]
+        },
+        {
+          "headline": "ZeroTier yêu cầu khách hàng tạo lại mạng ảo sau vụ xâm nhập qua nền tảng quản lý cũ",
+          "meta": "The Hacker News · Mạng máy tính · 31/12",
+          "body": [
+            "ZeroTier công bố một vụ truy cập trái phép diễn ra từ 18 đến 22/12, bị nghi khai thác lỗi chưa từng được biết đến trong nền tảng Legacy Central. Sự cố liên quan đến mạng nội bộ, cơ sở dữ liệu, một phần dữ liệu thanh toán và có thể cả kho mã nguồn. Công ty đã thay toàn bộ thông tin xác thực và khóa bảo mật, đồng thời vá lỗi.",
+            "Tin tặc có thể đã tiếp cận được các khóa dùng để thay đổi cấu hình mạng của khách hàng, chẳng hạn thêm thiết bị lạ; ZeroTier nói chưa thể xác nhận và chưa thấy bằng chứng điều này xảy ra. Để phòng ngừa, hãng đề nghị khách hàng tạo lại mạng, chuyển toàn bộ thiết bị sang mạng mới và đăng ký lại xác thực đa yếu tố."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+            }
+          ]
+        },
+        {
+          "headline": "Airbus bắt đầu chuẩn bị chuyển 70 ứng dụng nhạy cảm từ AWS sang nhà cung cấp đám mây Pháp Scaleway",
+          "meta": "The Register · Đám mây · 31/12",
+          "body": [
+            "Airbus đang xây dựng hạ tầng ban đầu để chuyển 70 ứng dụng xử lý công việc nhạy cảm từ AWS sang Scaleway, nhà cung cấp đám mây của Pháp. Theo lãnh đạo phụ trách số hóa Catherine Jestin, phần hạ tầng này sẽ sẵn sàng vào đầu năm sau và toàn bộ quá trình chuyển đổi dự kiến hoàn tất cuối năm 2028.",
+            "Airbus không rời bỏ AWS: khoảng 600 ứng dụng khác vẫn nằm ở phía Mỹ và hãng đang gia hạn quan hệ hợp tác. Jestin cho biết công ty chỉ cần hạ tầng đám mây thuộc quyền kiểm soát tại châu Âu cho một phần dữ liệu."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "The Register",
+              "url": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Công nghệ",
+      "subtitle": "Khuyến mãi đặc biệt",
+      "title": "Công nghệ · Khuyến mãi đặc biệt",
+      "tags": [
+        "tech",
+        "ai"
+      ],
+      "items": [
+        {
+          "headline": "SpaceX giảm 50% giá API Grok 5 trong giai đoạn beta cho một số nhóm doanh nghiệp",
+          "meta": "Tài liệu API · Ưu đãi API · 31/12",
+          "body": [
+            "Ưu đãi & đối tượng: API của mô hình grok-5-beta được giảm một nửa giá trong thời gian beta. Mỗi triệu token đầu vào còn 1 USD thay vì 2 USD, mỗi triệu token đầu ra còn 3 USD thay vì 6 USD; cửa sổ ngữ cảnh là 576 nghìn token. Tài liệu chính thức cho biết API hiện chỉ dành cho một số nhóm doanh nghiệp được chọn. Các nhóm đã được cấp quyền có thể dùng mã mô hình grok-5-beta theo hướng dẫn tại https://docs.x.ai/docs/models.",
+            "Thời hạn & rủi ro: mức giảm được công bố ngày 31/12/2026 và áp dụng trong giai đoạn beta; chưa rõ ngày kết thúc. Đây là dịch vụ API tính phí, không phải tín dụng miễn phí. Trang bảng giá không nêu riêng yêu cầu về thẻ hay giới hạn khu vực cho đợt giảm giá này. Các nhóm chưa được cấp quyền truy cập vẫn được hướng dẫn dùng Grok 4.7."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Tài liệu API",
+              "url": "https://docs.x.ai/docs/models"
+            },
+            {
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Xây dựng",
+      "subtitle": "BIM & openBIM",
+      "title": "Xây dựng · BIM & openBIM",
+      "tags": [
+        "construction"
+      ],
+      "items": [
+        {
+          "headline": "IfcOpenShell thống nhất cách đọc đơn vị trong ifc2ca khi mô hình IFC không khai báo đủ đơn vị",
+          "meta": "GitHub IfcOpenShell · Phân tích kết cấu · 31/12",
+          "body": [
+            "IfcOpenShell đã gộp thay đổi cho ifc2ca, công cụ chuyển mô hình IFC sang tính toán bằng Code_Aster. Khi một đại lượng không có đơn vị được gán, công cụ nay đọc giá trị theo cùng cách với hàm quy đổi đơn vị dùng chung của IfcOpenShell.",
+            "Chẳng hạn, trong tệp dùng milimét và kilonewton, tải trọng phân bố trên diện tích và mô đun đàn hồi không ghi đơn vị sẽ được hiểu là kN/mm². Mô đun cắt cũng được quy đổi theo đơn vị lực và chiều dài của tệp. Một số đại lượng vẫn có quy ước riêng: khối lượng riêng thường được đọc bằng kg/m³, hoặc lb/ft³ nếu tệp dùng đơn vị chiều dài hệ Anh."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "GitHub IfcOpenShell",
+              "url": "https://github.com/IfcOpenShell/IfcOpenShell/commit/415a26fd0de5b9be470fc0d4855dfe9617dcb92b"
+            }
+          ]
+        },
+        {
+          "headline": "web-ifc sửa lỗi không đọc được bộ thuộc tính khi một kiểu đối tượng IFC không có thuộc tính nào",
+          "meta": "GitHub ThatOpen · web-ifc · 31/12",
+          "body": [
+            "Dự án web-ifc của ThatOpen đã gộp bản sửa lỗi cho hàm getPropertySets. Trước đây, khi bật tùy chọn lấy cả thuộc tính của kiểu đối tượng, chỉ cần một kiểu không có bộ thuộc tính là hàm báo lỗi và không trả về kết quả cho toàn bộ mô hình. IFC cho phép bỏ trống trường này.",
+            "Tác giả bản sửa cho biết với phiên bản 0.0.81, lỗi xuất hiện ở 16 trong 22 tệp IFC công khai mà anh thử. Sau khi sửa, kiểu không có thuộc tính được bỏ qua và các kiểu còn lại vẫn được đọc như cũ. Bài kiểm thử mới bao gồm IFC2X3, IFC4 và IFC4X3_ADD2."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "GitHub ThatOpen",
+              "url": "https://github.com/ThatOpen/engine_web-ifc/pull/2548"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Xây dựng",
+      "subtitle": "Thảo luận cộng đồng",
+      "title": "Xây dựng · Thảo luận cộng đồng",
+      "tags": [
+        "construction"
+      ],
+      "items": [
+        {
+          "headline": "OSArch: thành viên tìm các quy trình AI thực sự hữu ích trong công việc kiến trúc, kỹ thuật và xây dựng",
+          "meta": "OSArch Forum · AI trong AEC · 31/12",
+          "body": [
+            "Thành viên doia mở cuộc thảo luận hỏi cộng đồng đang dùng những ứng dụng, mô hình và quy trình AI nào trong công việc hằng ngày. Người này muốn thử nghiệm mà không phải đăng ký thêm nhiều dịch vụ hoặc bị khóa dữ liệu trong từng nền tảng, và ưu tiên phần mềm mã nguồn mở, mô hình mở trọng số cùng các định dạng dễ trao đổi.",
+            "doia chia sẻ rằng mình dùng chủ yếu mô hình chạy trên máy cá nhân, kết hợp Revit LT, Blender và AutoCAD. Một trong các việc được nêu là dùng AI hỗ trợ kiểm tra quy chuẩn xây dựng cho các không gian thương mại tại Đức, nơi quy chuẩn thay đổi giữa các bang. Lúc kiểm tra sáng 1/1, bài đăng chưa có phản hồi."
+          ],
+          "tags": [
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "OSArch Forum",
+              "url": "https://community.osarch.org/thread/3945/p1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Bóng đá",
+      "title": "Bóng đá",
+      "tags": [
+        "football"
+      ],
+      "items": [
+        {
+          "headline": "Al Ittihad bị Al Taawoun cầm hòa 2-2 trong ngày cuối năm 2026",
+          "meta": "ESPN · Ả Rập Xê Út · 01/01",
+          "body": [
+            "Al Ittihad chia điểm 2-2 với Al Taawoun trên sân nhà trong trận đấu bắt đầu lúc 0h ngày 1/1 (giờ VN). Youssef En-Nesyri mở tỷ số ở phút 29, Abderrazak Hamdallah san bằng ở phút 57, rồi Ahmed Sharahili nâng tỷ số lên 2-1 ở phút 88. Mohammed Al Aqel ghi bàn quân bình cho đội khách trong thời gian bù giờ.",
+            "Tối 31/12, cùng giải vô địch Ả Rập Xê Út, Al Ettifaq thắng Al Fayha 2-1, còn Al Hazem thắng Al Kholood 3-1 trên sân khách. Tối nay 1/1, Al Nassr sẽ tiếp Al Hilal lúc 23:00 (giờ VN)."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20261231"
+            },
+            {
+              "name": "ESPN",
+              "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ksa.1/scoreboard?dates=20270101"
+            }
+          ]
+        },
+        {
+          "headline": "Real Madrid đạt thỏa thuận chiêu mộ JJ Gabriel, 16 tuổi, từ Man Utd",
+          "meta": "The Guardian · Chuyển nhượng · 01/01",
+          "body": [
+            "Real Madrid xác nhận tiền đạo 16 tuổi JJ Gabriel sẽ gia nhập học viện của câu lạc bộ. Manchester United cho biết đã đồng ý để cầu thủ này ra đi, với điều kiện hoàn tất thủ tục chuyển nhượng quốc tế và đăng ký. Hai bên đã thống nhất khoản bồi thường, được cho là cao hơn mức 300.000 bảng theo quy định của FIFA; Man Utd còn giữ điều khoản hưởng phần phí bán lại đáng kể.",
+            "Gabriel vào học viện Man Utd từ năm 10 tuổi và rời câu lạc bộ hồi tháng 9/2026. Mùa này anh mới ra sân ba trận cho đội trẻ, lần gần nhất là trận UEFA Youth League gặp Sabah ngày 10/9, khi ghi hat-trick."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause"
+            }
+          ]
+        },
+        {
+          "headline": "Everton kích hoạt điều khoản mua tiền đạo Roberto Fernández với giá 35 triệu euro",
+          "meta": "The Guardian · Chuyển nhượng · 01/01",
+          "body": [
+            "Espanyol đã cho phép Everton tiếp xúc với tiền đạo 24 tuổi Roberto Fernández sau khi câu lạc bộ Anh kích hoạt điều khoản giải phóng hợp đồng trị giá 35 triệu euro. Điều khoản này chỉ áp dụng cho Barcelona và các câu lạc bộ Anh, và sẽ tăng thêm 10 triệu euro từ ngày 15/1. Fernández đã ghi 10 bàn sau 18 trận ở mọi đấu trường mùa này.",
+            "HLV David Moyes muốn bổ sung quân số cho hàng công, nơi Thierno Barry hiện là tiền đạo duy nhất. Fernández cũng từng được liên hệ với Manchester United, Tottenham và Milan. Ở ngoài sân cỏ, chủ sở hữu Everton là The Friedkin Group hy vọng hoàn tất việc chuyển giao quyền sở hữu trước mùa giải tới."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause"
+            }
+          ]
+        },
+        {
+          "headline": "Leeds ký hợp đồng mới với HLV Daniel Farke đến năm 2029",
+          "meta": "BBC Sport · Ngoại hạng Anh · 31/12",
+          "body": [
+            "Leeds United gia hạn hợp đồng với HLV Daniel Farke đến năm 2029. Nhà cầm quân 50 tuổi người Đức trước đó đang ở năm cuối của hợp đồng cũ. Tính đến ngày 31/12, Leeds đứng thứ năm Ngoại hạng Anh, kém đội xếp thứ tư là Liverpool ba điểm; đội thắng tám trong 18 trận và vừa đánh bại Hull City 5-0.",
+            "Farke đến Leeds năm 2023 và giúp đội giành chức vô địch Championship mùa 2024/25. Mùa giải năm ngoái, Leeds kết thúc ở vị trí 14 Ngoại hạng Anh và vào bán kết FA Cup."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o"
+            }
+          ]
+        },
+        {
+          "headline": "Xuân Son theo Công An Nhân Dân vào Nghệ An, có thể ra mắt ở Cúp quốc gia",
+          "meta": "Tuổi Trẻ · Bóng đá Việt Nam · 31/12",
+          "body": [
+            "Chiều 31/12, Nguyễn Xuân Son cùng CLB Công An Nhân Dân di chuyển vào Vinh để chuẩn bị cho trận gặp Sông Lam Nghệ An lúc 18h ngày 2/1/2027, thuộc vòng 16 đội Cúp quốc gia 2026-2027. Anh được CLB Nam Định cho mượn từ ngày 24/12 và đã được đăng ký thi đấu giai đoạn hai của giải hạng nhất cũng như Cúp quốc gia.",
+            "Công An Nhân Dân còn mượn tiền đạo Daniel Passira từ Hà Tĩnh. Theo quy định, mỗi đội ở giải hạng nhất chỉ được đăng ký một cầu thủ nước ngoài, nên Passira và Gonzalo Schnorr Fornari, người ghi tám bàn trong lượt đi, chỉ có thể một người được đăng ký. Xuân Son là cầu thủ nhập tịch nên không chiếm suất ngoại binh."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/xuan-son-di-nghe-an-co-the-som-da-cho-cong-an-nhan-dan-o-cup-quoc-gia-100261231174813998.htm"
+            },
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/xuan-son-den-chan-sut-so-1-clb-cand-doi-mat-nguy-co-mat-cho-185261231104152605.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Truyền thông Hàn Quốc khen HLV Kim Sang-sik sau năm đội tuyển Việt Nam trở lại top 100 FIFA",
+          "meta": "Dân trí · Đội tuyển Việt Nam · 31/12",
+          "body": [
+            "Theo Dân trí dẫn lại Chosun Sports, truyền thông Hàn Quốc đánh giá cao năm 2026 của HLV Kim Sang-sik cùng đội tuyển Việt Nam. Đội tuyển đã bảo vệ thành công chức vô địch ASEAN Cup mà không thua trận nào.",
+            "Trong năm, Việt Nam giành 38,83 điểm FIFA, nhiều nhất trong số các đội tuyển châu Á. Thứ hạng của đội tăng tám bậc, từ 107 lên 99, đưa Việt Nam trở lại nhóm 100 đội hàng đầu thế giới."
+          ],
+          "tags": [
+            "football"
+          ],
+          "sources": [
+            {
+              "name": "Dân trí",
+              "url": "https://dantri.com.vn/the-thao/bao-han-quoc-ca-ngoi-thanh-tuu-cua-hlv-kim-sang-sik-trong-nam-2026-20261231100954146.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Chính trị",
+      "title": "Chính trị",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Năm 2027 phải tạo chuyển biến rõ rệt trong đời sống người dân",
+          "meta": "Dân trí · Việt Nam · 01/01",
+          "body": [
+            "Nhân dịp Tết Dương lịch, ông Tô Lâm công bố bài viết \"Nỗ lực Việt Nam trong năm tăng tốc 2027\". Ông yêu cầu ngay trong năm nay, các quyết sách lớn phải đem lại thay đổi rõ rệt cho sản xuất và đời sống, trong đó cần sớm tháo gỡ vướng mắc về đất đai và vốn.",
+            "Bài viết nêu mục tiêu tăng trưởng GDP từ 10% trở lên trong nhiều năm tới, đồng thời giữ ổn định kinh tế vĩ mô và kiểm soát lạm phát. Riêng năm 2027, cả nước phấn đấu tăng năng suất lao động 8,6%, chuyển dần từ tăng trưởng dựa vào vốn, tài nguyên và lao động giá rẻ sang tri thức và công nghệ."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Dân trí",
+              "url": "https://dantri.com.vn/thoi-su/tong-bi-thu-chu-tich-nuoc-no-luc-viet-nam-trong-nam-tang-toc-2027-20261230102323090.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Từ 1/3/2027, người lao động có thêm hai ngày nghỉ lễ hưởng nguyên lương",
+          "meta": "VnExpress · Lao động · 01/01",
+          "body": [
+            "Luật sửa đổi Bộ luật Lao động, Luật Việc làm và ba luật khác, được Quốc hội thông qua tháng 11/2026, sẽ có hiệu lực từ ngày 1/3/2027. Luật bổ sung ngày Tổ quốc Tri ân 27/7 và ngày Văn hóa Việt Nam 24/11 vào danh sách nghỉ lễ hưởng nguyên lương, nâng tổng số ngày nghỉ lên 13 ngày mỗi năm.",
+            "Người làm việc trong các ngày lễ này được trả ít nhất 300% tiền lương làm thêm giờ, chưa tính tiền lương ngày lễ. Nếu ngày lễ trùng ngày nghỉ hằng tuần, người lao động được nghỉ bù vào ngày làm việc tiếp theo. Người lao động cũng được trực tiếp báo tin về tai nạn tại nơi làm việc cho cơ quan nhà nước hoặc công đoàn."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/chinh-sach-moi-tac-dong-truc-tiep-den-lao-dong-nam-2027-5161746.html"
+            }
+          ]
+        },
+        {
+          "headline": "Mỹ chính thức rút khỏi UNESCO, còn nợ tổ chức hơn 757 triệu USD",
+          "meta": "Tuổi Trẻ · Quốc tế · 31/12",
+          "body": [
+            "Ngày 31/12, Mỹ rời Tổ chức Giáo dục, Khoa học và Văn hóa Liên hợp quốc (UNESCO), ba năm sau khi tái gia nhập dưới thời Tổng thống Joe Biden. Đây là lần thứ ba Washington rời tổ chức và là lần thứ hai dưới thời ông Donald Trump. Chính quyền Mỹ từng chỉ trích UNESCO thúc đẩy các mục tiêu xã hội và văn hóa gây chia rẽ, đồng thời phản đối việc tổ chức kết nạp Palestine.",
+            "Mỹ vẫn còn nợ UNESCO 757,1 triệu USD. Theo hiến chương tổ chức, các nghĩa vụ tài chính hiện có vẫn phải được thực hiện, nhưng Bộ Ngoại giao Mỹ chưa trả lời liệu Washington có tiếp tục thanh toán hay không."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/my-chinh-thuc-rut-khoi-unesco-de-lai-khoan-no-hon-750-trieu-usd-100261231161815078.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Mỹ nâng thuế với ô tô và phụ tùng nhập khẩu từ Canada lên 35%",
+          "meta": "NPR · Thương mại · 01/01",
+          "body": [
+            "Trong tuyên bố ngày 31/12, Tổng thống Donald Trump quyết định nâng thuế đối với xe và phụ tùng ô tô nhập từ Canada lên 35%, nhưng không nêu ngày bắt đầu áp dụng. Hồi tháng 8, sau khi đàm phán thương mại giữa hai nước đổ vỡ, ông từng đe dọa mức thuế 50%.",
+            "Nhà Trắng nói quyết định nhằm bảo vệ ngành ô tô và người lao động Mỹ. Năm 2025, Mỹ đã áp thuế 25% với một số loại xe và phụ tùng của Canada. Mức thuế mới làm tăng sức ép lên các nhà cung cấp ở cả hai nước, do chuỗi sản xuất ô tô của Mỹ và Canada gắn bó chặt chẽ, và có thể ảnh hưởng đến người mua xe."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
+            }
+          ]
+        },
+        {
+          "headline": "Ông Trump chọn giám đốc Cơ quan Bảo vệ Môi trường làm quyền đại sứ Mỹ tại Liên hợp quốc",
+          "meta": "Al Jazeera · Mỹ · 01/01",
+          "body": [
+            "Ngày 31/12, Tổng thống Donald Trump thông báo bổ nhiệm Lee Zeldin, người đứng đầu Cơ quan Bảo vệ Môi trường Mỹ (EPA), làm quyền đại sứ Mỹ tại Liên hợp quốc, có hiệu lực ngay lập tức. Ông Zeldin vẫn giữ chức tại EPA.",
+            "Ông thay Mike Waltz, người dự kiến trở thành thư ký báo chí Nhà Trắng từ ngày 1/1. Đây sẽ là người thứ ba đảm nhiệm vị trí thư ký báo chí trong nhiệm kỳ thứ hai của ông Trump."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations"
+            }
+          ]
+        },
+        {
+          "headline": "Ông Lula không đưa cựu bộ trưởng môi trường Marina Silva vào nội các mới",
+          "meta": "Al Jazeera · Brazil · 01/01",
+          "body": [
+            "Tổng thống Brazil Luiz Inácio Lula da Silva đã công bố thêm thông tin về nội các cho nhiệm kỳ bắt đầu ngày 5/1. Cựu bộ trưởng môi trường Marina Silva không có tên trong danh sách; thay vào đó, ông Lula chọn Jorge Viana, kỹ sư lâm nghiệp từng làm thống đốc bang Acre.",
+            "Ông Lula cho rằng bà Silva đã mệt mỏi, nhưng bà bác bỏ lời giải thích này. Mạng lưới các tổ chức khí hậu Climate Observatory chỉ trích quyết định trên, trong khi các nhóm môi trường trước đó đã vận động để bà tiếp tục tham gia chính phủ."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet"
+            }
+          ]
+        },
+        {
+          "headline": "Cựu Tổng thống Panama Martinelli bị tuyên án 10 năm tù vì rửa tiền",
+          "meta": "Al Jazeera · Châu Mỹ · 31/12",
+          "body": [
+            "Một tòa án tại Panama đã tuyên phạt cựu Tổng thống Ricardo Martinelli 10 năm tù và phạt tiền 11,2 triệu USD trong vụ rửa tiền liên quan đến hối lộ của tập đoàn xây dựng Odebrecht của Brazil. Mười người khác, trong đó có bốn cựu bộ trưởng, cũng bị tuyên án.",
+            "Vụ án liên quan đến khoảng 59 triệu USD mà Odebrecht chi trả để giành các dự án xây dựng từ năm 2010 đến 2019. Ông Martinelli, người lãnh đạo Panama giai đoạn 2009–2014, khẳng định mình vô tội. Ông đã xin tị nạn tại Colombia năm 2025 và được cho là khó phải trực tiếp thụ án."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering"
+            }
+          ]
+        },
+        {
+          "headline": "Mỹ tiếp tục cho người Ukraine hưởng tình trạng bảo vệ tạm thời đến tháng 4/2027",
+          "meta": "Al Jazeera · Di trú · 01/01",
+          "body": [
+            "Ngày 31/12, Cơ quan Di trú và Nhập tịch Mỹ (USCIS) thông báo tình trạng bảo vệ tạm thời (TPS) dành cho công dân Ukraine được kéo dài đến ngày 19/4/2027. Đây là ngoại lệ trong bối cảnh chính quyền Tổng thống Trump đã chấm dứt tình trạng này với 15 quốc gia khác.",
+            "Tình trạng bảo vệ vốn hết hạn ngày 20/10/2026 nhưng được tự động gia hạn sáu tháng, vì Bộ An ninh Nội địa cho biết cuộc chiến khiến cơ quan này không thể hoàn tất việc xem xét đúng hạn. Bộ ước tính có khoảng 103.700 công dân Ukraine đang sinh sống tại Mỹ theo diện TPS."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Văn hoá",
+      "title": "Văn hoá",
+      "tags": [
+        "culture"
+      ],
+      "items": [
+        {
+          "headline": "Nhạc sĩ Phạm Tuyên qua đời, đêm nhạc sinh nhật sẽ chuyển thành đêm tưởng niệm",
+          "meta": "VnExpress · Âm nhạc · 31/12",
+          "body": [
+            "Nhạc sĩ Phạm Tuyên, tác giả \"Như có Bác trong ngày đại thắng\", \"Chiếc đèn ông sao\" và \"Cánh én tuổi thơ\", qua đời tại nhà riêng ở Hà Nội sáng 31/12. Con gái ông, nhà báo Hồng Tuyến, cho biết bố ra đi thanh thản bên gia đình.",
+            "Lễ viếng bắt đầu lúc 7h30 ngày 5/1/2027 tại Nhà tang lễ Quốc gia, Hà Nội; lễ truy điệu và đưa tang diễn ra lúc 9h cùng ngày. Gia đình vẫn tổ chức đêm nhạc dự kiến vào tối 12/1 tại Hưng Yên, nhưng chương trình sẽ trở thành đêm tưởng niệm nhạc sĩ."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/nhac-si-pham-tuyen-qua-doi-5162111.html"
+            },
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/se-co-dem-tuong-niem-nhac-si-pham-tuyen-sau-khi-ong-qua-doi-100261231180933058.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Festival Hoa Đà Lạt 2026 bế mạc, thu hút gần 2,5 triệu lượt khách",
+          "meta": "Tuổi Trẻ · Lễ hội · 31/12",
+          "body": [
+            "Festival Hoa Đà Lạt lần thứ XI bế mạc tối 31/12. Theo Phó Chủ tịch UBND tỉnh Lâm Đồng Đinh Văn Tuấn, trong hơn 10 ngày diễn ra lễ hội, tỉnh ước đón 2,4–2,5 triệu lượt khách, với tổng doanh thu khoảng 7.500 tỷ đồng.",
+            "Đây là festival đầu tiên sau khi Lâm Đồng, Bình Thuận và Đắk Nông hợp nhất, nên các hoạt động trải rộng từ cao nguyên xuống biển. Ban tổ chức thực hiện 13 chương trình chính và 29 chương trình hưởng ứng."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/gan-25-trieu-luot-khach-du-festival-hoa-da-lat-2026-100261231224853324.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Hàng trăm người thắp nến tưởng nhớ liệt sĩ tại Đà Nẵng trong đêm giao thừa",
+          "meta": "Tuổi Trẻ · Tưởng niệm · 31/12",
+          "body": [
+            "Tối 31/12, hàng trăm cán bộ, chiến sĩ, đoàn viên và người dân đến khu vực Gò Bô, xã Thu Bồn, TP Đà Nẵng, dâng hoa và thắp nến bên những rãnh đất đang tìm kiếm hài cốt liệt sĩ. Lễ thắp nến bắt đầu từ 20h, sau nghi thức dâng hương.",
+            "Từ ngày 23/12, lực lượng tìm kiếm tại đây đã quy tập được hài cốt sáu liệt sĩ và phát hiện hàng trăm di vật. Theo nhân chứng, khu vực này từng diễn ra trận chiến ác liệt vào khoảng năm 1968; lực lượng chức năng đang tiếp tục mở rộng phạm vi tìm kiếm."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/le-don-giao-thua-dac-biet-xuc-dong-o-da-nang-hang-tram-nguoi-cung-thap-nen-o-ho-khai-quat-hai-cot-liet-si-100261231224745894.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Perfect Crown giành giải Phim truyền hình của năm tại MBC Drama Awards 2026",
+          "meta": "Tuổi Trẻ · Truyền hình · 31/12",
+          "body": [
+            "Perfect Crown, bộ phim có IU và Byeon Woo-seok đóng chính, giành giải Phim truyền hình của năm tại MBC Drama Awards 2026 diễn ra ngày 30/12 ở Seoul. Phim lấy bối cảnh một Hàn Quốc thế kỷ 21 vẫn duy trì chế độ quân chủ lập hiến.",
+            "Giải thưởng đến sau những tranh cãi cho rằng phim xuyên tạc lịch sử, khiến ê kíp phải sửa một số phân đoạn sau khi phát sóng. Khi lên nhận giải, nhà sản xuất điều hành Lee Dae-yong bày tỏ tiếc vì ê kíp chưa chăm chút bộ phim đến cùng."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/perfect-crown-thang-giai-phim-truyen-hinh-cua-nam-10026123118575921.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Thư chưa từng công bố hé lộ bất đồng giữa Stanley Kubrick và tác giả gốc của \"Full Metal Jacket\"",
+          "meta": "The Guardian · Điện ảnh · 31/12",
+          "body": [
+            "The Guardian công bố những lá thư và ghi chép riêng cho thấy mức độ mâu thuẫn giữa đạo diễn Stanley Kubrick và Gustav Hasford, cựu lính thủy quân lục chiến Mỹ. Phim \"Full Metal Jacket\" (1987) được chuyển thể từ tiểu thuyết \"The Short-Timers\" của Hasford, dựa trên trải nghiệm của ông trong chiến tranh Việt Nam.",
+            "Hai người bất đồng về cách khắc họa chiến tranh và việc ghi tên Hasford trong phần biên kịch. Các lá thư được người nhận là Bob Bayer cung cấp cho đoàn làm phim tài liệu \"Kubrick's War: The Making of Full Metal Jacket\", đúng vào năm bộ phim tròn 40 tuổi."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Đời sống",
+      "title": "Đời sống",
+      "tags": [
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Hà Nội bắn 3.548 quả pháo hoa tầm cao tại 5 điểm đón năm 2027",
+          "meta": "Thanh Niên · Tết Dương lịch · 01/01",
+          "body": [
+            "Từ 0h đến 0h15 ngày 1/1, Hà Nội bắn pháo hoa tại năm điểm: hồ Hoàn Kiếm, hồ Tây, Trường đua F1 Mỹ Đình, hồ Văn Quán và khu đô thị Mailand Hanoi City. Thành phố sử dụng tổng cộng 3.548 quả pháo hoa tầm cao và 420 giàn pháo hoa tầm thấp.",
+            "Điểm bắn trước Bưu điện Hà Nội, bên hồ Hoàn Kiếm, có quy mô pháo hoa tầm cao lớn nhất với 1.148 quả. Từ tối 31/12, không gian đi bộ quanh hồ đã đông kín người dân và du khách chờ đón giao thừa."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/ha-noi-phao-hoa-ruc-ro-don-nam-moi-2027-185270101013214329.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Metro TP.HCM quá tải sau màn pháo hoa giao thừa",
+          "meta": "VnExpress · Giao thông · 01/01",
+          "body": [
+            "Sau pháo hoa, lượng khách đổ về tuyến metro Bến Thành – Suối Tiên tăng đột biến. Lúc 1h ngày 1/1, hàng trăm hành khách chen lên tàu đi Suối Tiên tại ga Ba Son; do mỗi lần cửa tàu chỉ mở khoảng 30 giây, có lúc xảy ra xô đẩy.",
+            "Nhân viên phải căng dây để phân luồng hành khách. Trước đó, đơn vị vận hành thông báo cho tàu chạy xuyên đêm giao thừa và miễn vé trong ngày 1/1 để phục vụ người dân đón năm mới."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/dong-nguoi-chen-nhau-len-metro-sau-giao-thua-5162510.html"
+            }
+          ]
+        },
+        {
+          "headline": "Ngày đầu năm mới, miền Bắc chuyển rét; từ đêm 2/1 vùng núi có nơi rét đậm, rét hại",
+          "meta": "VietNamNet · Thời tiết · 01/01",
+          "body": [
+            "Theo Trung tâm Dự báo khí tượng thủy văn quốc gia, ngày 1/1 không khí lạnh tiếp tục lan rộng ở Bắc Bộ và Bắc Trung Bộ. Hà Nội có mưa vài nơi và trời chuyển rét; nhiệt độ thấp nhất tại thủ đô trong đợt này phổ biến 12–14°C. Từ ngày 2/1, không khí lạnh tăng cường, và từ đêm cùng ngày, vùng núi, trung du Bắc Bộ rét đậm, có nơi rét hại.",
+            "Từ chiều tối 2/1 đến hết ngày 3/1, khu vực từ Quảng Trị đến TP Đà Nẵng và phía đông Quảng Ngãi có mưa, cục bộ có nơi mưa to và giông. Nam Bộ ít mưa và có nắng trong cả ba ngày nghỉ 1–3/1."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VietNamNet",
+              "url": "https://vietnamnet.vn/du-bao-thoi-tiet-1-1-2027-khong-khi-lanh-tran-ve-mien-bac-ret-2588808.html"
+            }
+          ]
+        },
+        {
+          "headline": "Từ hôm nay, thuế tiêu thụ đặc biệt với rượu, bia, thuốc lá và nước ngọt có đường tăng",
+          "meta": "Tuổi Trẻ · Giá cả · 01/01",
+          "body": [
+            "Theo lộ trình của Luật Thuế tiêu thụ đặc biệt năm 2025, từ ngày 1/1/2027, thuế suất với bia và rượu từ 20 độ trở lên tăng từ 65% lên 70%; rượu dưới 20 độ tăng từ 35% lên 40%. Nước ngọt có đường bắt đầu chịu thuế tiêu thụ đặc biệt 8%.",
+            "Thuốc lá lần đầu chịu thêm thuế tuyệt đối, ngoài thuế suất 75%: 2.000 đồng cho mỗi bao 20 điếu thuốc lá. Với xăng dầu, VAT trở lại mức 10%, trong khi một số ưu đãi thuế khác được giữ đến hết ngày 31/3/2027."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/tu-hom-nay-1-1-2027-hang-loat-chinh-sach-thue-thay-doi-nguoi-dan-can-biet-100261231215233774.htm"
+            }
+          ]
+        },
+        {
+          "headline": "TP.HCM dự kiến khởi công đồng loạt 12 dự án, tổng vốn hơn 38.600 tỷ đồng",
+          "meta": "VnExpress · Hạ tầng · 01/01",
+          "body": [
+            "Theo Sở Xây dựng TP.HCM, ngày 4/1 thành phố dự kiến khởi công 12 dự án với tổng vốn ước tính hơn 38.600 tỷ đồng. Bốn dự án đường bộ chiếm hơn 24.400 tỷ đồng, trong đó có đường liên cảng Cát Lái – Phú Hữu dài 5,9 km.",
+            "Đợt này cũng bao gồm việc mở rộng quốc lộ 22, một bãi đỗ xe ngầm năm tầng và hai tuyến metro kết nối khu vực Bình Dương cũ. Với hai tuyến metro Thành phố mới Bình Dương – Suối Tiên và Thủ Dầu Một – Tao Đàn, thành phố sẽ bắt đầu di dời hạ tầng kỹ thuật và giải phóng mặt bằng tại những vị trí đủ điều kiện."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/tp-hcm-du-kien-dong-loat-khoi-cong-12-du-an-dau-nam-5161896.html"
+            }
+          ]
+        },
+        {
+          "headline": "Thảo Cầm Viên Sài Gòn đón ba chú wallaby Happy, New, Year trong dịp năm mới",
+          "meta": "Thanh Niên · TP.HCM · 01/01",
+          "body": [
+            "Chiều 31/12, Thảo Cầm Viên Sài Gòn đón ba con wallaby đến từ Hà Lan, được đặt tên Happy, New và Year, ghép lại thành lời chúc mừng năm mới. Chúng khoảng bảy tháng tuổi và nặng khoảng 8 kg mỗi con.",
+            "Cùng về vườn thú còn có hai con thỏ tai cụp Pháp cỡ lớn, mỗi con nặng 6,5 kg. Hai con thỏ được đưa vào khu vườn thú thân thiện, nơi du khách, nhất là trẻ nhỏ, có thể tiếp xúc và tìm hiểu về động vật."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/thao-cam-vien-don-bo-ba-wallaby-happy-new-year-va-2-con-tho-khong-lo-185261231215521669.htm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer_note": "Daily News · Số sáng Thứ Sáu 1/1/2027 · Tổng hợp từ các nguồn công khai có dẫn liên kết, không dịch nguyên văn bài báo của bên thứ ba."
+}

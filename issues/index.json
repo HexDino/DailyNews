@@ -1,6 +1,6 @@
 {
   "masthead": "Daily News",
-  "latest": "2026-12-31-chieu",
+  "latest": "2027-01-01",
   "issues": [
     {
       "date": "2026-10-01",
@@ -1142,6 +1142,12 @@
       "article_count": 29,
       "edition": "chieu",
       "edition_label": "Số buổi chiều"
+    },
+    {
+      "date": "2027-01-01",
+      "path": "2027-01-01/content.json",
+      "article_count": 44,
+      "edition": "sang"
     }
   ]
 }
