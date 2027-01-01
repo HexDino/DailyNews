@@ -1,0 +1,1142 @@
+{
+  "date": "2027-01-01",
+  "masthead": "Daily News",
+  "date_vn": "Thứ Sáu, 01/01/2027",
+  "tagline": "Số buổi chiều · Chính trị · Đời sống · Bên lề & Fact hôm nay",
+  "edition": "chieu",
+  "edition_label": "Số buổi chiều",
+  "cover": true,
+  "topics": [
+    "Chính trị Việt Nam",
+    "Chính trị thế giới",
+    "Đời sống trong nước",
+    "Đời sống quốc tế",
+    "Công nghệ vắn",
+    "Bên lề & Fact hôm nay"
+  ],
+  "highlights": [
+    "Lương tối thiểu vùng chính thức tăng từ 1/1, cao nhất 5,7 triệu đồng/tháng ở vùng I.",
+    "Raúl Castro lần đầu lên tiếng sau cuộc không kích của Mỹ, nói Cuba sẽ vượt qua mọi trở ngại.",
+    "Thủ tướng yêu cầu đưa quản lý an toàn thực phẩm về Bộ Y tế trước ngày 1/4.",
+    "Ukraine cho biết số thường dân thiệt mạng trong thời gian ngừng bắn đã tăng lên 6 người.",
+    "Tổng Bí thư Tô Lâm nêu ba ưu tiên cho năm Việt Nam làm chủ nhà APEC 2027.",
+    "Lãnh đạo Đài Loan bác phát biểu của ông Trump gọi hòn đảo là một phần của Trung Quốc.",
+    "Giá gas tiếp tục tăng đầu tháng 1, bình 12 kg ở miền Đông và Tây Nam Bộ lên 667.500 đồng."
+  ],
+  "followups": [
+    {
+      "title": "Hà Nội mở rộng vùng phát thải thấp từ 1/1/2027",
+      "update": "Từ hôm nay, vùng phát thải thấp của Hà Nội mở rộng từ 1,65 km² lên 3,6 km² tại hai phường Hoàn Kiếm và Cửa Nam. Hà Nội dự kiến lắp đồng bộ camera AI nhận dạng biển số ở các cửa ngõ, đối chiếu dữ liệu đăng kiểm và giấy phép, rồi thông báo vi phạm cho chủ xe qua các ứng dụng như VNeTraffic và VNeID.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-31",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/ha-noi-se-dung-camera-ai-phat-hien-xe-vi-pham-vung-phat-thai-thap-5162219.html"
+        }
+      ]
+    },
+    {
+      "title": "Ô nhiễm không khí ở Hà Nội và các tỉnh miền Bắc",
+      "update": "Lúc 7h ngày 1/1, IQAir ghi nhận chỉ số US AQI tổng hợp của Hà Nội ở mức 156, thuộc nhóm không lành mạnh; bụi mịn PM2.5 là 63 µg/m³. Cùng thời điểm, TP.HCM có chỉ số 56, ở mức trung bình.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-30-chieu",
+      "sources": [
+        {
+          "name": "Thể thao 247",
+          "url": "https://thethao247.vn/395-chat-luong-khong-khi-hom-nay-01-01-chi-so-aqi-ha-noi-va-tphcm-moi-nhat-c123-d454447.html"
+        }
+      ]
+    },
+    {
+      "title": "Chiến sự Nga – Ukraine: sau khi ngừng bắn Giáng sinh kết thúc",
+      "update": "Ngày 1/1, Bộ Tổng tham mưu Ukraine cho biết đã có 6 thường dân thiệt mạng và 15 người bị thương kể từ khi lệnh ngừng bắn bắt đầu ngày 30/12, tăng so với số liệu 3 người chết và 11 người bị thương công bố trước đó. Tính đến 13:00 giờ VN, Ukraine ghi nhận 4.681 cuộc tấn công bằng máy bay không người lái, 990 vụ pháo kích và 55 đợt tấn công. Lệnh ngừng bắn dự kiến kết thúc lúc 04:01 ngày 2/1 (giờ VN).",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-16",
+      "sources": [
+        {
+          "name": "Reuters (qua The Star)",
+          "url": "https://www.thestar.com.my/news/world/2027/01/01/russia-kills-six-in-violation-of-ceasefire-ukraine-says"
+        }
+      ]
+    },
+    {
+      "title": "Căng thẳng Mỹ – Cuba sau cuộc không kích vào Havana",
+      "update": "Ngày 1/1, truyền thông nhà nước Cuba công bố thông điệp năm mới của cựu Chủ tịch Raúl Castro, phát biểu công khai đầu tiên của ông kể từ cuộc không kích của Mỹ. Ông Raúl Castro, 95 tuổi, nói người dân Cuba sẽ đoàn kết để vượt qua mọi trở ngại. Cùng ngày, lãnh đạo Triều Tiên Kim Jong-un gửi thư kêu gọi Chủ tịch Cuba Miguel Díaz-Canel bảo vệ chủ quyền; trước đó, ông Trump nói ông cho rằng gia đình Castro sẽ rời Cuba.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-28-chieu",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes"
+        }
+      ]
+    },
+    {
+      "title": "Căng thẳng Mỹ – Iran và các lực lượng thân Iran trong khu vực",
+      "update": "Ngày 1/1, truyền hình nhà nước Iran đưa tin Tehran dự kiến đón ngoại trưởng Thổ Nhĩ Kỳ, Pakistan, Ai Cập, Ả Rập Xê Út và Qatar tới bàn về an ninh khu vực; thời gian họp chưa được công bố. Người phát ngôn Bộ Ngoại giao Iran nhấn mạnh an ninh bền vững cần có sự tham gia của các nước trong khu vực, không có sự can thiệp từ bên ngoài. BBC cũng đưa tin ông Trump nói chưa có kế hoạch hành động sắp xảy ra nhằm vào Iran, đồng thời cáo buộc Tehran có hành vi sai trái.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-17-chieu",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o"
+        }
+      ]
+    },
+    {
+      "title": "Tuyết lở vùi lấp một ngôi làng ở Kashmir",
+      "update": "Rạng sáng 1/1, các đội cứu hộ và y tế của quân đội Ấn Độ đã đi bộ qua đêm để mở đường tới ngôi làng bị cô lập ở thung lũng Gurez. Quân đội cho biết đã tìm thấy 30 thi thể, cứu được 107 người và còn 26 người mất tích; họ ước tính có khoảng 163 người trong khu vực khi thảm họa xảy ra. Thời tiết xấu vẫn cản trở việc sử dụng trực thăng.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-31-chieu",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o"
+        },
+        {
+          "name": "The Statesman",
+          "url": "https://www.thestatesman.com/india/gurez-avalanche-30-bodies-recovered-107-rescued-26-missing-army-teams-trek-overnight-to-reach-village-1503681019.html"
+        }
+      ]
+    },
+    {
+      "title": "Bão lớn ở California và lễ diễu hành Hoa hồng bị hoãn",
+      "update": "Lốc xoáy đã xảy ra tại Altadena, gần Los Angeles, vào ngày 31/12, làm cây đổ và hư hại nhà cửa; bão gây lũ quét trên khắp miền nam California và buộc một số sự kiện năm mới phải hủy. Ban tổ chức và thành phố Pasadena đã xác nhận lễ diễu hành Hoa hồng sẽ diễn ra lúc 08:00 ngày 2/1 giờ địa phương, tức 23:00 cùng ngày giờ VN.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-31-chieu",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"
+        },
+        {
+          "name": "ABC7 Los Angeles",
+          "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Tăng lương tối thiểu vùng năm 2027",
+      "topic": "Chính trị",
+      "note": "Mức lương tối thiểu tháng theo Nghị định 399/2026/NĐ-CP là 5,7 triệu đồng ở vùng I và 4,04 triệu đồng ở vùng IV.",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/chinh-thuc-tang-luong-toi-thieu-vung-tu-hom-nay-11-185261231152041177.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Cao tốc La Sơn – Hòa Liên bắt đầu hạn chế giao thông đến hết 30/6",
+      "topic": "Đời sống",
+      "note": "Cấm xe khách từ 9 chỗ và xe tải từ 6 trục; các xe khác chạy tối đa 60 km/h.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/cao-toc-la-son-hoa-lien-ap-dung-toc-do-toi-da-60km-h-cam-mot-so-loai-xe-10027010110593766.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Singapore bắt đầu đảm nhiệm vai trò Chủ tịch ASEAN năm 2027",
+      "topic": "Chính trị",
+      "note": "Năm 2027 cũng là dịp kỷ niệm 60 năm thành lập ASEAN.",
+      "sources": [
+        {
+          "name": "Bộ Ngoại giao Singapore",
+          "url": "https://www.mfa.gov.sg/newsroom/announcements-and-highlights/welcome-to-asean-singapore-2027-/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Hòa nhạc Năm mới 2027 của Dàn nhạc Giao hưởng Vienna",
+      "topic": "Văn hoá",
+      "note": "Lần đầu tiên do Tugan Sokhiev chỉ huy, tại Đại sảnh Vàng của Musikverein, Vienna; được truyền hình tới hơn 150 quốc gia.",
+      "sources": [
+        {
+          "name": "Vienna Philharmonic",
+          "url": "https://www.wienerphilharmoniker.at/en/newyearsconcert/newyearsconcert2027"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Hy Lạp bắt đầu cấm trẻ dưới 15 tuổi sử dụng các mạng xã hội lớn",
+      "topic": "Chính trị",
+      "note": "Quy định áp dụng với Facebook, Instagram, TikTok, YouTube, Snapchat và một số nền tảng khác; các công ty phải xác minh độ tuổi.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Mỹ bắt đầu áp thuế 15% đối với đồng tinh luyện nhập khẩu",
+      "topic": "Chính trị",
+      "note": "Thuế suất áp dụng cả với hợp kim đồng và dự kiến tăng lên 30% sau một năm.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Quy định IATA cấm pin sạc dự phòng trên 100Wh trên máy bay có hiệu lực",
+      "topic": "Đời sống",
+      "note": "Áp dụng theo phiên bản thứ 68 của Bộ Quy định về Hàng hóa nguy hiểm của IATA.",
+      "sources": [
+        {
+          "name": "Dân trí",
+          "url": "https://dantri.com.vn/kinh-doanh/hang-khong-cam-pin-sac-du-phong-tren-100wh-tu-112027-20261230180237662.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "EU áp dụng lệnh cấm nhập khẩu LNG Nga theo hợp đồng dài hạn",
+      "topic": "Chính trị",
+      "note": "Lệnh cấm khí đốt đường ống theo hợp đồng dài hạn bắt đầu từ 30/9/2027.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/eu-khoa-van-mua-khi-tu-nhien-hoa-long-tu-nga-100270101124340181.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Anh bắt đầu cấm bán thuốc lá cho người sinh từ 1/1/2009",
+      "topic": "Đời sống",
+      "note": "Lệnh cấm áp dụng suốt đời đối với nhóm này; không áp dụng cho thuốc lá điện tử.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Không khí lạnh tăng cường, miền Bắc tiếp tục rét đậm",
+      "topic": "Đời sống",
+      "note": "Từ ngày 2/1, không khí lạnh lan tới các khu vực còn lại của Trung Trung Bộ. Từ đêm 2/1, vùng núi và trung du miền Bắc rét đậm, có nơi rét hại.",
+      "sources": [
+        {
+          "name": "VietNamNet",
+          "url": "https://vietnamnet.vn/du-bao-thoi-tiet-1-1-2027-khong-khi-lanh-tran-ve-mien-bac-ret-2588808.html"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/dem-nay-khong-khi-lanh-tran-xuong-mien-bac-5162158.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "04:01",
+      "timezone": "giờ VN",
+      "title": "Dự kiến kết thúc đợt ngừng bắn 48 giờ dịp Năm mới giữa Nga và Ukraine",
+      "topic": "Chính trị",
+      "note": "Thời điểm kết thúc là 23:01 ngày 1/1 theo giờ Ukraine.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/nga-ukraine-trao-doi-them-350-tu-binh-moi-ben-truoc-dip-nam-moi-1002612302201262.htm"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+        },
+        {
+          "name": "Reuters (qua The Star)",
+          "url": "https://www.thestar.com.my/news/world/2027/01/01/russia-kills-six-in-violation-of-ceasefire-ukraine-says"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "23:00",
+      "timezone": "giờ VN",
+      "title": "Lễ diễu hành Hoa hồng tại California được tổ chức bù",
+      "topic": "Văn hoá",
+      "note": "Diễn ra lúc 08:00 ngày 2/1 giờ miền Tây nước Mỹ tại Pasadena, sau khi bị hoãn vì bão.",
+      "sources": [
+        {
+          "name": "ABC7 Los Angeles",
+          "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "09:33",
+      "timezone": "giờ VN",
+      "title": "Trái Đất ở vị trí gần Mặt Trời nhất trong năm",
+      "topic": "Đời sống",
+      "note": "Khoảng cách giữa Trái Đất và Mặt Trời khi đó khoảng 147,1 triệu km.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/trai-dat-se-tien-gan-mat-troi-nhat-vao-ngay-2-1-5162415.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "title": "TP.HCM dự kiến khởi công cùng lúc 3 tuyến metro",
+      "topic": "Đời sống",
+      "note": "Gồm metro số 1 (thành phố mới Bình Dương – Suối Tiên), metro số 2 (Thủ Dầu Một – TP.HCM) và metro số 6 giai đoạn 1 (sân bay Tân Sơn Nhất – Phú Hữu).",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/tphcm-du-kien-khoi-cong-cung-luc-3-tuyen-metro-vao-ngay-412027-185261225170317939.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "title": "TP.HCM dự kiến khởi công đồng loạt 12 dự án",
+      "topic": "Đời sống",
+      "note": "Tổng vốn ước tính hơn 38.600 tỷ đồng, gồm đường liên cảng Cát Lái – Phú Hữu, mở rộng quốc lộ 22 và các tuyến metro.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/tp-hcm-du-kien-dong-loat-khoi-cong-12-du-an-dau-nam-5161896.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "00:00",
+      "timezone": "giờ VN",
+      "title": "Quốc hội Mỹ khóa 120 bắt đầu nhiệm kỳ, đảng Dân chủ nắm đa số ở cả hai viện",
+      "topic": "Chính trị",
+      "note": "Khai mạc lúc 12:00 ngày 3/1/2027 giờ miền Đông nước Mỹ. Lãnh đạo đảng Dân chủ dự kiến trình nghị quyết nhằm ngăn các hành động quân sự chống Cuba. Theo VnExpress, đảng Dân chủ chuyển trọng tâm 100 giờ đầu tiên sang việc hạn chế quyền phát động tấn công của Tổng thống Trump.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo"
+        },
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/120th_United_States_Congress"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/phe-dan-chu-vach-lai-hanh-dong-100-gio-sau-vu-my-tap-kich-cuba-5161654.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Kết thúc kỳ nghỉ Tết Dương lịch, trở lại làm việc",
+      "topic": "Đời sống",
+      "note": "Người làm việc theo chế độ nghỉ thứ Bảy và Chủ nhật được nghỉ liên tiếp từ 1/1 đến hết 3/1.",
+      "sources": [
+        {
+          "name": "Dân trí",
+          "url": "https://dantri.com.vn/noi-vu/chi-tiet-lich-nghi-tet-duong-lich-2027-voi-cong-chuc-nguoi-lao-dong-20261130180157745.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Chính phủ Anh bắt đầu chi hỗ trợ 100 bảng Anh cho hóa đơn năng lượng",
+      "topic": "Đời sống",
+      "note": "Khoản hỗ trợ một lần dành cho hơn 20 triệu hộ gia đình.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "title": "Sàn tài sản mã hóa đầu tiên được cấp phép tại Việt Nam bắt đầu đón nhà đầu tư",
+      "topic": "Đời sống",
+      "note": "Sàn SCEX, được cấp phép ngày 24/12/2026, dự kiến ban đầu cung cấp 16 loại tài sản mã hóa.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/san-tai-san-ma-hoa-dau-tien-duoc-cap-phep-tai-viet-nam-van-hanh-tu-ngay-5-1-2027-10026123115520902.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Ông Lula bắt đầu nhiệm kỳ thứ tư với tư cách Tổng thống Brazil",
+      "topic": "Chính trị",
+      "note": "Ông Luiz Inácio Lula da Silva bước vào nhiệm kỳ mới; cựu bộ trưởng môi trường Marina Silva không có tên trong nội các mới, thay vào đó là Jorge Viana.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet"
+        },
+        {
+          "name": "Demócrata",
+          "url": "https://www.democrata.es/en/international/lula-rejects-us-accusations-against-cuba-and-denies-that-latin-america-is-his-backyard/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "04:01",
+      "timezone": "giờ VN",
+      "title": "Dự kiến bắt đầu đợt ngừng bắn 48 giờ Nga – Ukraine dịp Giáng sinh Chính thống giáo",
+      "topic": "Chính trị",
+      "note": "Từ 23:01 ngày 5/1 đến 23:01 ngày 7/1 giờ Kyiv.",
+      "sources": [
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94109"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Quyết định cho bộ phận một cửa Đồng Nai làm việc sáng thứ Bảy có hiệu lực",
+      "topic": "Đời sống",
+      "note": "Bộ phận một cửa các cấp tiếp nhận, giải quyết và trả kết quả hồ sơ vào sáng thứ Bảy hằng tuần, trừ ngày lễ, Tết và các ngày nghỉ khác.",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/bo-phan-mot-cua-cac-cap-o-dong-nai-lam-viec-ca-sang-thu-bay-tu-ngay-61-185261231174243748.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "UMNO tổ chức đại hội đặc biệt, quyết định về việc tiếp tục tham gia nội các Malaysia",
+      "topic": "Chính trị",
+      "note": "Đảng sẽ quyết định cuối cùng về lời đề nghị giữ lại vị trí trong chính phủ của Thủ tướng Anwar Ibrahim.",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/asia/umno-zahid-hamidi-anwar-cabinet-reshuffle-malaysia-6742451"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Hạ viện Tây Ban Nha bỏ phiếu tín nhiệm ông Feijóo làm thủ tướng",
+      "topic": "Chính trị",
+      "note": "Phiên tranh luận diễn ra ngày 12/1. Đảng PP và Vox dự kiến có tổng cộng 185 phiếu, vượt ngưỡng 176 phiếu.",
+      "sources": [
+        {
+          "name": "LaPresse",
+          "url": "https://uk.lapresse.it/world-en/2026/12/29/spain-feijoo-to-appear-in-parliament-on-12-and-13-january-for-his-investiture-as-prime-minister/"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "title": "Chính trị Việt Nam",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Lương tối thiểu vùng tăng từ hôm nay, vùng I lên 5,7 triệu đồng/tháng",
+          "meta": "Thanh Niên · 01/01 06:30",
+          "body": [
+            "Nghị định 399/2026/NĐ-CP bắt đầu được áp dụng từ ngày 1/1, nâng lương tối thiểu tháng ở cả bốn vùng cho người làm việc theo hợp đồng lao động. Mức tăng dao động từ 310.000 đến 390.000 đồng.",
+            "Vùng I tăng nhiều nhất, từ 5,31 triệu lên 5,7 triệu đồng. Vùng II lên 5,08 triệu đồng, vùng III lên 4,45 triệu đồng và vùng IV lên 4,04 triệu đồng. Quy định áp dụng với cả doanh nghiệp, cơ quan và hộ gia đình, cá nhân có thuê lao động."
+          ],
+          "tags": [
+            "politics",
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/chinh-thuc-tang-luong-toi-thieu-vung-tu-hom-nay-11-185261231152041177.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Thủ tướng yêu cầu chuyển quản lý an toàn thực phẩm về một đầu mối là Bộ Y tế",
+          "meta": "VnExpress · 01/01 14:48",
+          "body": [
+            "Theo chỉ thị ngày 31/12 được VnExpress đưa tin hôm nay, Thủ tướng yêu cầu kiểm soát an toàn thực phẩm liên tục từ khâu nguyên liệu, hộ sản xuất cho tới bữa ăn của người dân, đồng thời quy trách nhiệm đến cùng cho người đứng đầu.",
+            "Việc thống nhất đầu mối quản lý về Bộ Y tế phải hoàn tất trước ngày 1/4. Trong quý IV/2027, cơ sở dữ liệu an toàn thực phẩm sẽ đi vào vận hành, với sự hỗ trợ của dữ liệu lớn và trí tuệ nhân tạo để truy xuất nguồn gốc và cảnh báo sớm."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/thu-tuong-muon-quan-ly-nguyen-lieu-den-tung-bua-an-nguoi-dan-5162630.html"
+            }
+          ]
+        },
+        {
+          "headline": "Tổng Bí thư nêu ba ưu tiên của Việt Nam khi làm chủ nhà APEC 2027",
+          "meta": "VnExpress · 01/01 07:00",
+          "body": [
+            "Trong thông điệp quốc gia về năm APEC 2027, Tổng Bí thư, Chủ tịch nước Tô Lâm cho biết đây là lần thứ ba Việt Nam đăng cai diễn đàn. Việt Nam đề xuất chủ đề hướng tới một kỷ nguyên mới tự cường, đổi mới sáng tạo và thịnh vượng chung.",
+            "Ba ưu tiên hợp tác được nêu là tăng năng suất kinh tế, đẩy mạnh thương mại và đầu tư trong khu vực, và nâng cao khả năng tự cường của nền kinh tế cùng chất lượng sống của người dân."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-neu-thong-diep-quoc-gia-ve-nam-apec-2027-5162460.html"
+            }
+          ]
+        },
+        {
+          "headline": "Bộ Chính trị ban hành kết luận về phát triển con người từ trước khi sinh đến tuổi già",
+          "meta": "Tuổi Trẻ · 01/01 11:29",
+          "body": [
+            "Thường trực Ban Bí thư Trần Cẩm Tú đã ký ban hành Kết luận 151 của Bộ Chính trị, yêu cầu tiếp tục đẩy mạnh phát triển con người Việt Nam một cách toàn diện.",
+            "Các chính sách cần được rà soát, bổ sung để bảo đảm tính liên tục qua mọi giai đoạn của đời người, nhất là những lúc chuyển tiếp, đồng thời khắc phục tình trạng phân tán và chồng chéo. Các cấp ủy và người đứng đầu chịu trách nhiệm triển khai."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/bo-chinh-tri-phat-trien-con-nguoi-toan-dien-tu-truoc-khi-sinh-den-tuoi-gia-100270101085120193.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Hơn 1.000 người dân Phú Thọ chính thức về với Hà Nội",
+          "meta": "VnExpress · 01/01 14:34",
+          "body": [
+            "Sáng 1/1, xã Ba Vì công bố thành lập thôn Mom và thôn Bu Chằm cùng chi bộ, các đoàn thể tại đây, sau khi Hà Nội và Phú Thọ điều chỉnh địa giới. Hai thôn trước thuộc xã Thịnh Minh, tỉnh Phú Thọ.",
+            "Chủ tịch Hà Nội Vũ Đại Thắng cho biết đã yêu cầu giữ nguyên các quyền và lợi ích hợp pháp của người dân, chú trọng việc làm, an sinh và việc học của học sinh. Xã cũng đặt một trung tâm hành chính lưu động ngay tại thôn để người dân làm thủ tục."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/hon-1-000-nguoi-phu-tho-tro-thanh-cong-dan-thu-do-5162637.html"
+            }
+          ]
+        },
+        {
+          "headline": "Doanh nhân bất động sản và cấp dưới nhận án 8 năm tù vì đưa hối lộ 45,5 tỷ đồng",
+          "meta": "VnExpress · 01/01 08:00",
+          "body": [
+            "Tối 31/12, TAND TP.HCM tuyên phạt ông Phạm Công Tuyến, chủ Công ty cổ phần Phạm Phúc Gia, và ông Nguyễn Đại Nguyên mỗi người 8 năm tù về tội Đưa hối lộ.",
+            "Theo hồ sơ, ông Tuyến giao ông Nguyên tổng cộng 45,5 tỷ đồng để hối lộ nhằm được giải quyết có lợi cho các thủ tục đất đai, quy hoạch và giấy phép xây dựng của những dự án tại Bà Rịa – Vũng Tàu. Trong số người liên quan, cựu công chức Nguyễn Quang Tú bị cáo buộc nhận 40,9 tỷ đồng."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/dai-gia-bat-dong-san-hoi-lo-45-5-ty-dong-lo-thu-tuc-du-an-5162458.html"
+            }
+          ]
+        },
+        {
+          "headline": "Từ 1/1, cơ sở tín ngưỡng phải báo trước khi quyên góp, kể cả quyên góp online",
+          "meta": "VnExpress · 01/01 12:49",
+          "body": [
+            "Nghị định 414/2026 cùng Luật Tín ngưỡng, tôn giáo có hiệu lực từ hôm nay. Tổ chức tôn giáo và cơ sở tín ngưỡng muốn quyên góp phải gửi thông báo bằng văn bản trước ít nhất 5 ngày làm việc tới UBND cấp xã nếu phạm vi chỉ trong một xã, phường, đặc khu, hoặc trước 7 ngày làm việc tới UBND cấp tỉnh nếu rộng hơn.",
+            "Khi nhận tài trợ từ nước ngoài, các cơ sở phải thông báo trước 12 ngày làm việc, kê khai thông tin và báo cáo việc sử dụng."
+          ],
+          "tags": [
+            "politics",
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/tu-1-1-co-so-tin-nguong-muon-quyen-gop-online-phai-thong-bao-truoc-5-7-ngay-5162582.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chính trị thế giới",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Ông Trump xem xét áp dụng luật chống cộng năm 1954 với người có liên hệ Cuba",
+          "meta": "1/1/2027 · Mỹ – Cuba",
+          "body": [
+            "Tổng thống Donald Trump đã yêu cầu Bộ trưởng Tư pháp Mỹ xem xét khả năng dùng Đạo luật Kiểm soát Cộng sản năm 1954 đối với các cá nhân và tổ chức có liên hệ với chính quyền Cuba. Bản ghi nhớ được Nhà Trắng công bố ngày 31/12 không nêu cụ thể đối tượng nào sẽ bị điều tra.",
+            "Ông Trump cho biết mục tiêu là ngăn các tổ chức cực đoan trong nước Mỹ thông đồng bất hợp pháp với chính phủ Cuba. Động thái này được đưa ra vài ngày sau cuộc không kích của Mỹ vào Havana."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba"
+            }
+          ]
+        },
+        {
+          "headline": "Lãnh đạo Đài Loan phản bác phát biểu của ông Trump về lãnh thổ và ngành chip",
+          "meta": "1/1/2027 · Đài Loan",
+          "body": [
+            "Sau bài phát biểu năm mới, nhà lãnh đạo Đài Loan Lại Thanh Đức bác bỏ những lời của Tổng thống Trump gọi Đài Loan là một phần của Trung Quốc và cho rằng gần như toàn bộ chip được sản xuất tại Trung Quốc. Ông Lại khẳng định Đài Loan và Trung Quốc là hai thực thể riêng biệt, đồng thời nhắc đến quá trình 40 năm xây dựng ngành bán dẫn của hòn đảo.",
+            "Theo Tuổi Trẻ dẫn tin Reuters, phát biểu của ông Trump khiến Đài Bắc lo ngại Washington có thể thay đổi chính sách lâu nay. Ông Lại cũng dẫn các khoản đầu tư của TSMC tại Mỹ, cho rằng Bắc Kinh sẽ không cho phép những hoạt động này nếu kiểm soát Đài Loan."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/lanh-dao-dai-loan-phan-ung-voi-ngon-tu-cua-tong-thong-trump-ngay-ngay-dau-nam-moi-100270101141101102.htm"
+            }
+          ]
+        },
+        {
+          "headline": "EU chính thức chấm dứt nhập khẩu LNG Nga theo hợp đồng dài hạn",
+          "meta": "1/1/2027 · Châu Âu",
+          "body": [
+            "Từ ngày 1/1, Liên minh châu Âu áp dụng lệnh cấm nhập khẩu khí tự nhiên hóa lỏng (LNG) của Nga theo các hợp đồng dài hạn. Với khí đốt đường ống mua theo hợp đồng dài hạn, lệnh cấm sẽ bắt đầu vào ngày 30/9/2027; các hợp đồng ngắn hạn đã bị hạn chế từ năm 2026.",
+            "Theo số liệu Tass dẫn từ Eurostat, trong 10 tháng đầu năm 2026, Nga là nhà cung cấp LNG lớn thứ hai cho EU sau Mỹ, chiếm 15,9% giá trị nhập khẩu."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/eu-khoa-van-mua-khi-tu-nhien-hoa-long-tu-nga-100270101124340181.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Tòa án tối cao California bác đề nghị giảm án tử hình hàng loạt của ông Newsom",
+          "meta": "1/1/2027 · Mỹ",
+          "body": [
+            "Ngày 31/12, Tòa án tối cao bang California không chấp thuận đề nghị của Thống đốc Gavin Newsom nhằm chuyển toàn bộ án tử hình thành án tù chung thân không được ân giảm. Quyết định này ảnh hưởng tới 382 trong số 548 tù nhân đang chờ thi hành án.",
+            "Ông Newsom, người sẽ rời nhiệm sở trong tháng 1, nói sẽ tiếp tục giảm án cho 166 tù nhân còn lại mà không cần tòa phê chuẩn. California chưa thi hành án tử hình nào kể từ năm 2006."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences"
+            }
+          ]
+        },
+        {
+          "headline": "Triều Tiên tuyên bố đã thử nghiệm thành công hệ thống đánh chặn tên lửa đạn đạo",
+          "meta": "1/1/2027 · Triều Tiên",
+          "body": [
+            "Hãng thông tấn KCNA hôm nay đưa tin ông Kim Jong-un, trong chuyến thăm một nhà máy đạn dược, cho biết tổ hợp phòng không do Triều Tiên chế tạo đã đánh chặn được nhiều loại tên lửa đạn đạo trong cuộc thử nghiệm ngày 16/12/2026.",
+            "Ông Kim nói nước này sẽ phát triển công nghệ quân sự và xây dựng thêm nhà máy mỗi năm. KCNA không công bố chi tiết về cuộc thử nghiệm hay hệ thống vũ khí nói trên."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/trieu-tien-thu-thanh-cong-la-chan-ten-lua-dan-dao-5162619.html"
+            }
+          ]
+        },
+        {
+          "headline": "Ông Macron gửi thông điệp năm mới cuối cùng trước khi bàn giao quyền lực",
+          "meta": "1/1/2027 · Pháp",
+          "body": [
+            "Trong bài phát biểu đêm giao thừa, Tổng thống Pháp Emmanuel Macron nhìn lại gần 10 năm cầm quyền và nói lịch sử sẽ đánh giá nhiệm kỳ của ông. Ông dự kiến bàn giao cho người kế nhiệm vào tháng 5, vì hiến pháp không cho phép ông tranh cử nhiệm kỳ thứ ba liên tiếp.",
+            "Ông Macron không ủng hộ công khai ứng viên nào, nhưng cam kết bảo đảm cuộc bầu cử không bị can thiệp hay thao túng. Ông cũng lên án chủ nghĩa phân biệt chủng tộc và bài Do Thái. Vòng đầu cuộc bầu cử tổng thống diễn ra ngày 11/4."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y"
+            }
+          ]
+        },
+        {
+          "headline": "Người ủng hộ Hezbollah chặn đường ở Beirut để phản đối kế hoạch giải trừ vũ khí",
+          "meta": "1/1/2027 · Lebanon",
+          "body": [
+            "Đêm giao thừa, những người ủng hộ Hezbollah đã phong tỏa các tuyến đường chính tại Beirut và vùng ngoại ô phía nam. Đây là đợt phản đối mới nhằm vào kế hoạch đưa vũ khí của lực lượng này về sự kiểm soát của nhà nước. Người biểu tình đốt lốp xe và bắn pháo hoa khi xảy ra xung đột."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut"
+            }
+          ]
+        },
+        {
+          "headline": "Nigeria triệu hồi đại sứ tại Liên hợp quốc sau phát ngôn về vụ Mỹ không kích Cuba",
+          "meta": "1/1/2027 · Nigeria",
+          "body": [
+            "Tổng thống Nigeria Bola Tinubu đã ra lệnh triệu hồi ngay đại sứ nước này tại Liên hợp quốc, ông Jimoh Ibrahim. Truyền thông Nigeria dẫn lời ông Ibrahim nói rằng nước này sẽ không ủng hộ hành động quân sự nhằm can thiệp vào công việc nội bộ của quốc gia khác.",
+            "Bộ trưởng Thông tin Mohammed Idris tuyên bố những phát ngôn đó không được chính phủ cho phép và không đại diện cho lập trường của Nigeria."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống trong nước",
+      "tags": [
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Nhiều ô tô bị ném đá, chai trên cao tốc Cần Thơ – Cà Mau, một tài xế bị thương",
+          "meta": "VnExpress · 01/01 16:24",
+          "body": [
+            "Đêm 31/12, nhiều phương tiện đi qua đoạn cao tốc Cần Thơ – Cà Mau thuộc xã Vĩnh Thuận Đông bị trúng đá và chai, khiến kính vỡ và xe trầy xước. Một nam tài xế bị thương chảy máu ở mặt.",
+            "Một người lái xe bán tải từ Đồng Tháp kể rằng trong khoảng 30 phút dừng kiểm tra xe, anh thấy hơn 10 phương tiện gặp tình trạng tương tự. Công ty quản lý cao tốc và công an đã ghi nhận sự việc."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/loat-oto-bi-nem-da-chai-tren-cao-toc-can-tho-ca-mau-5162653.html"
+            }
+          ]
+        },
+        {
+          "headline": "Giá gas tháng 1 tiếp tục tăng dù giá nhập khẩu tham chiếu giảm",
+          "meta": "Tuổi Trẻ · 01/01 14:00",
+          "body": [
+            "Từ ngày 1/1, Gas South tăng giá bán lẻ gas tại miền Đông và Tây Nam Bộ thêm 30.000 đồng với bình 12 kg, lên 667.500 đồng, đã gồm VAT. Bình 45 kg tăng 112.500 đồng.",
+            "Giá tham chiếu quốc tế tháng này giảm 35 USD, còn 725 USD/tấn. Doanh nghiệp giải thích giá bán lẻ vẫn tăng vì tỷ giá và chi phí nhập khẩu đi lên."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/gia-gas-thang-1-2027-tiep-tuc-tang-100270101125012287.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Bốn bệnh viện lớn TP.HCM bắt đầu vận hành cơ sở mới ở vùng xa",
+          "meta": "VnExpress · 01/01 08:04",
+          "body": [
+            "Từ hôm nay, bốn cơ sở y tế tại Côn Đảo, Phú Mỹ, Bà Rịa và khu vực Hồ Tràm chuyển sang do các bệnh viện lớn của TP.HCM tiếp nhận, vận hành, nhằm đưa dịch vụ khám chữa bệnh chuyên sâu đến gần người dân hơn.",
+            "Cụ thể, Bệnh viện Nhân dân 115 tiếp nhận cơ sở ở Côn Đảo, Bệnh viện Nhân dân Gia Định ở Phú Mỹ và Bệnh viện Đa khoa khu vực Thủ Đức ở Hồ Tràm. Bệnh viện Phạm Ngọc Thạch sáp nhập Bệnh viện Lao và Phổi Phạm Hữu Chí."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/4-co-so-benh-vien-lon-o-vung-xa-tp-hcm-dong-loat-van-hanh-dau-nam-2027-5162527.html"
+            }
+          ]
+        },
+        {
+          "headline": "Bộ Công an: Chưa cần liên kết Facebook, TikTok với VNeID khi nền tảng chưa mở chức năng",
+          "meta": "Tuổi Trẻ · 01/01 12:39",
+          "body": [
+            "Nghị định 320/2026 yêu cầu 11 loại tài khoản giao dịch điện tử, gồm cả tài khoản mạng xã hội tại Việt Nam, liên kết và xác thực với VNeID. Đại tá Trần Hồng Phú, Phó Cục trưởng C06, cho biết các nền tảng nước ngoài cũng thực hiện như nền tảng trong nước sau khi kết nối với VNeID.",
+            "Khi Facebook, TikTok, YouTube chưa có chức năng này, người dùng chưa phải làm gì. Mọi tin nhắn hoặc đường dẫn yêu cầu liên kết trong thời gian này đều bị coi là dấu hiệu lừa đảo."
+          ],
+          "tags": [
+            "politics",
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/bo-cong-an-thong-tin-ve-viec-lien-ket-tai-khoan-mang-xa-hoi-voi-vneid-100270101112458022.htm"
+            }
+          ]
+        },
+        {
+          "headline": "767 giáo viên TP.HCM đủ điều kiện nhưng không được thăng hạng vì đơn vị quên đăng ký chỉ tiêu",
+          "meta": "Tuổi Trẻ · 01/01 13:57",
+          "body": [
+            "Theo kết quả xét thăng hạng chức danh nghề nghiệp năm 2026 công bố ngày 30/12, TP.HCM có 23.789 người trúng tuyển. Tuy nhiên, 767 giáo viên đã nộp hồ sơ và đáp ứng tiêu chuẩn vẫn trượt vì cơ sở công tác không đăng ký chỉ tiêu.",
+            "Sở Giáo dục và Đào tạo TP.HCM đã gửi văn bản xin ý kiến UBND thành phố để giải quyết quyền lợi cho nhóm giáo viên này."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/tphcm-767-giao-vien-rot-oan-vi-loi-cua-don-vi-so-giao-duc-xin-bo-sung-chi-tieu-100270101130818749.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Cao tốc La Sơn – Hòa Liên giới hạn 60 km/h trong sáu tháng đầu năm",
+          "meta": "Tuổi Trẻ · 01/01 11:23",
+          "body": [
+            "Từ ngày 1/1 đến hết 30/6/2027, cao tốc La Sơn – Hòa Liên tổ chức giao thông tạm thời để xử lý sạt trượt và thi công hệ thống giao thông thông minh.",
+            "CSGT Đà Nẵng thông báo cấm xe khách từ 9 chỗ và xe tải từ 6 trục trở lên đi vào tuyến này. Các xe khác chạy tối đa 60 km/h, riêng đoạn sạt lở tại km50+700 chỉ được chạy tối đa 30 km/h."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/cao-toc-la-son-hoa-lien-ap-dung-toc-do-toi-da-60km-h-cam-mot-so-loai-xe-10027010110593766.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Hà Nội mở đợt cao điểm trước Tết, xử lý 364 bãi giữ xe không phép",
+          "meta": "Tuổi Trẻ · 01/01 14:56",
+          "body": [
+            "Thường trực Thành ủy Hà Nội yêu cầu tổ chức đợt cao điểm từ nay đến Tết Nguyên đán nhằm giải quyết năm điểm nghẽn của thành phố, trong đó có ùn tắc giao thông, trật tự đô thị, vệ sinh môi trường và an toàn thực phẩm.",
+            "Thành phố yêu cầu khẩn trương xử lý 364 điểm trông giữ xe không phép còn lại, đồng thời bố trí chỗ gửi xe hợp lý dịp Tết. Các địa phương cũng phải đẩy nhanh giải tỏa chợ cóc và tăng cường quản lý chợ hoa, chợ Tết."
+          ],
+          "tags": [
+            "politics",
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/thuong-truc-thanh-uy-ha-noi-yeu-cau-xu-ly-364-bai-giu-xe-khong-phep-giai-toa-nhanh-cho-coc-100270101141215712.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống quốc tế",
+      "tags": [
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Vụ nổ tại lễ đốt lửa trại đón năm mới ở Pháp làm 20 người bị thương",
+          "meta": "1/1/2027 · Pháp",
+          "body": [
+            "Năm phút trước giao thừa, một vụ nổ xảy ra khi người dân đốt lửa trại tại sân thể thao ở Montataire, thị trấn cách Paris khoảng 45 km về phía bắc. Sáu người bị bỏng hoặc chấn thương nặng và đang trong tình trạng nguy kịch; 14 người khác bị thương nhẹ. Vụ nổ còn làm vỡ nhiều cửa kính và cửa xe xung quanh.",
+            "Khoảng 120 lính cứu hỏa cùng 100 cảnh sát được huy động tới hiện trường. Nguyên nhân vụ nổ chưa được xác định."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/no-lon-khi-dot-lua-trai-don-nam-moi-o-phap-5162605.html"
+            }
+          ]
+        },
+        {
+          "headline": "New York đông nghịt người đón 2027, thủ đô Nigeria lần đầu tổ chức bắn pháo hoa năm mới",
+          "meta": "1/1/2027 · Mỹ, Nigeria",
+          "body": [
+            "Dù trời lạnh, đông đảo người dân đã chờ nhiều giờ tại Quảng trường Thời đại ở New York để xem quả cầu hạ xuống lúc nửa đêm. Thị trưởng Zohran Mamdani cùng phu nhân thực hiện nghi thức bắt đầu đếm ngược.",
+            "Tại Nigeria, thủ đô Abuja lần đầu tiên tổ chức chương trình bắn pháo hoa chính thức để chào năm mới."
+          ],
+          "tags": [
+            "lifestyle",
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/video/2027/01/01/crowds-fill-times-square-as-new-york-welcomes-2027-with-ball-drop"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks"
+            }
+          ]
+        },
+        {
+          "headline": "Người dân Thụy Sĩ tưởng niệm một năm vụ cháy quán bar ở Crans-Montana",
+          "meta": "1/1/2027 · Thụy Sĩ",
+          "body": [
+            "Ngày 1/1, nhiều người tập trung tại khu nghỉ dưỡng trượt tuyết Crans-Montana của Thụy Sĩ để tưởng nhớ 41 người thiệt mạng trong vụ cháy quán bar đúng một năm trước, khi họ đang đón năm mới. Cuộc điều tra hình sự về vụ việc vẫn đang tiếp diễn."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "France 24",
+              "url": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire"
+            }
+          ]
+        },
+        {
+          "headline": "Giá trần năng lượng sinh hoạt tại Anh tăng 26% từ đầu năm",
+          "meta": "1/1/2027 · Vương quốc Anh",
+          "body": [
+            "Mức giá trần mới của cơ quan quản lý Ofgem bắt đầu có hiệu lực, khiến chi phí năng lượng tăng 26% đối với các hộ sử dụng biểu giá biến động ở Anh, Scotland và xứ Wales. Nguyên nhân chủ yếu là giá khí đốt bán buôn tăng do ảnh hưởng của cuộc chiến tại Iran.",
+            "Từ thứ Hai tuần tới, chính phủ sẽ bắt đầu chi hỗ trợ một lần 100 bảng Anh cho hơn 20 triệu hộ gia đình. Các tổ chức từ thiện vẫn lo ngại nhiều gia đình sẽ khó thanh toán, nhất là khi thời tiết đang trở lạnh."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo"
+            }
+          ]
+        },
+        {
+          "headline": "Anh bắt đầu cấm bán thuốc lá suốt đời với người sinh từ năm 2009",
+          "meta": "1/1/2027 · Vương quốc Anh",
+          "body": [
+            "Luật mới có hiệu lực ngày 1/1 cấm bán thuốc lá điếu và các sản phẩm từ thuốc lá cho bất kỳ ai sinh từ ngày 1/1/2009 trở đi tại Vương quốc Anh. Vì vậy, những người đủ 18 tuổi từ hôm nay sẽ không bao giờ được mua thuốc lá hợp pháp. Quy định này không áp dụng cho thuốc lá điện tử.",
+            "Chính phủ kỳ vọng luật sẽ giúp hàng trăm nghìn người tránh được đột quỵ, ung thư phổi và các ca tử vong liên quan đến hút thuốc. Một số ý kiến ủng hộ gọi đây là bước ngoặt, trong khi phía phản đối cho rằng quy định hạn chế quyền tự do."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo"
+            }
+          ]
+        },
+        {
+          "headline": "Bão Eric mang tuyết và gió mạnh tới nhiều nơi ở Anh trong ngày đầu năm",
+          "meta": "1/1/2027 · Vương quốc Anh",
+          "body": [
+            "Tuyết, băng và gió mạnh do bão Eric đe dọa làm gián đoạn việc đi lại tại một số khu vực của Vương quốc Anh ngày 1/1. Cơ quan Khí tượng Anh đã phát các cảnh báo thời tiết nguy hiểm.",
+            "Toàn bộ nước Anh cũng nằm trong diện cảnh báo sức khỏe do rét trong suốt cuối tuần, với mức cảnh báo nghiêm trọng hơn ở miền bắc. Người cao tuổi và người có bệnh nền được cho là dễ chịu ảnh hưởng nhất."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Công nghệ vắn",
+      "tags": [
+        "tech",
+        "ai"
+      ],
+      "items": [
+        {
+          "headline": "Hy Lạp chính thức cấm trẻ dưới 15 tuổi dùng mạng xã hội",
+          "meta": "1/1/2027 · Châu Âu",
+          "body": [
+            "Hy Lạp trở thành nước EU đầu tiên áp dụng giới hạn tuổi trên phạm vi toàn quốc đối với mạng xã hội. Lệnh cấm áp dụng cho cả tài khoản mới và tài khoản hiện có, không có ngoại lệ dù cha mẹ đồng ý; các nền tảng chịu trách nhiệm thực thi."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+            }
+          ]
+        },
+        {
+          "headline": "Mỹ cho phép Starcloud triển khai tối đa 88.000 vệ tinh làm trung tâm dữ liệu AI",
+          "meta": "1/1/2027 · Mỹ",
+          "body": [
+            "Ủy ban Truyền thông Liên bang Mỹ (FCC) đã chấp thuận cho Starcloud xây dựng trung tâm dữ liệu AI ở quỹ đạo thấp quanh Trái Đất. Đây là dự án thứ hai thuộc loại này được FCC cho phép, sau dự án Starmind của SpaceX; việc triển khai phải hoàn tất trước ngày 30/12/2040."
+          ],
+          "tags": [
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Engadget",
+              "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bên lề & Fact hôm nay",
+      "tags": [
+        "culture",
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Ca sĩ MONO hóa hoàng tử trong lễ ban lịch của triều Nguyễn ở Huế",
+          "meta": "VnExpress · 01/01 11:26",
+          "body": [
+            "Sáng 1/1, lễ Ban sóc được tái hiện trước Ngọ Môn theo nghi thức thời vua Minh Mạng, mở đầu Festival Huế 2027. Ca sĩ MONO đảm nhận vai hoàng tử trong một số phần của nghi lễ.",
+            "Thời Nguyễn, lễ này diễn ra vào cuối năm âm lịch sau khi Khâm Thiên Giám soạn xong lịch mới. Kết thúc chương trình, ban tổ chức tặng lịch năm 2027 cho đại biểu và du khách."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/tai-hien-le-ban-lich-nam-moi-cua-trieu-nguyen-tai-ngo-mon-5162588.html"
+            }
+          ]
+        },
+        {
+          "headline": "Những em bé đầu tiên của năm 2027 chào đời ngay sau giao thừa tại Hà Nội",
+          "meta": "VnExpress · 01/01 10:57",
+          "body": [
+            "Lúc 0h01 ngày 1/1, bé Minh Ngọc nặng 3 kg chào đời tại Bệnh viện Phụ sản Hà Nội; hai phút sau, bệnh viện đón thêm bé Phạm Minh Anh nặng 2,8 kg.",
+            "Bệnh viện Phụ sản Trung ương cũng đón hai bé trai, còn Bệnh viện Bạch Mai đón em bé đầu tiên của năm mới, một bé trai nặng 3,7 kg."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/nhung-em-be-chao-doi-phut-giao-thua-5162579.html"
+            }
+          ]
+        },
+        {
+          "headline": "Du khách quốc tế kéo đến xem 'thác nước' ở Anh chỉ là một dòng nước nhỏ",
+          "meta": "VnExpress · 01/01 10:37",
+          "body": [
+            "Những bài đánh giá 5 sao mang tính đùa cợt trên Google Maps đã khiến du khách từ Hà Lan, Tây Ban Nha, Pakistan và Campuchia tìm đến thác Levenshulme ở Manchester. Trên thực tế, đây chỉ là dòng nước nhỏ trong công viên Highfield Country.",
+            "Theo The Guardian (bài đăng ngày 29/12/2026, được VnExpress dẫn lại hôm nay), nhiều người thất vọng và gọi nơi này là một vũng nước."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/du-khach-bi-lua-den-xem-vung-nuoc-o-anh-vi-danh-gia-5-sao-5162068.html"
+            }
+          ]
+        },
+        {
+          "headline": "Fact hôm nay: Ngày 1/1/1901, Australia trở thành một liên bang",
+          "meta": "Wikipedia",
+          "body": [
+            "Vào ngày 1/1/1901, sáu thuộc địa của Anh gồm New South Wales, Victoria, Queensland, Nam Úc, Tây Úc và Tasmania hợp nhất thành Liên bang Australia. Edmund Barton là thủ tướng đầu tiên. Hôm nay đánh dấu tròn 126 năm kể từ sự kiện này."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/January_1"
+            }
+          ]
+        },
+        {
+          "headline": "Fact hôm nay: Đồng euro ra đời ngày 1/1/1999, cùng mốc đầu năm với nhiều biến cố lịch sử",
+          "meta": "Wikipedia",
+          "body": [
+            "Ngày 1/1/1999, đồng euro được đưa vào sử dụng tại 11 nước thành viên Liên minh châu Âu. Trước đó 40 năm, ngày 1/1/1959, chế độ của Fulgencio Batista ở Cuba bị lực lượng của Fidel Castro lật đổ; còn ngày 1/1/1863, Tuyên ngôn Giải phóng nô lệ bắt đầu có hiệu lực tại các vùng lãnh thổ của phe Liên minh miền Nam trong Nội chiến Mỹ."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/January_1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer_note": "Daily News · Số buổi chiều Thứ Sáu 01/01/2027 · Tổng hợp từ các nguồn báo chí công khai, cập nhật đến khoảng 17:30 giờ Việt Nam."
+}
