@@ -1,0 +1,1375 @@
+{
+  "date": "2027-01-02",
+  "masthead": "Daily News",
+  "date_vn": "Thứ Bảy, 02/01/2027",
+  "tagline": "Số buổi chiều · Chính trị · Đời sống · Bên lề & Fact hôm nay",
+  "edition": "chieu",
+  "edition_label": "Số buổi chiều",
+  "cover": true,
+  "topics": [
+    "Chính trị Việt Nam",
+    "Chính trị thế giới",
+    "Đời sống trong nước",
+    "Đời sống quốc tế",
+    "Bên lề & Fact hôm nay"
+  ],
+  "highlights": [
+    "Chính phủ kéo dài ưu đãi thuế xăng dầu đến hết ngày 31/3/2027.",
+    "Mỹ và Israel nối lại không kích Iran, Tehran phản kích trên khắp Trung Đông",
+    "Thanh tra Chính phủ yêu cầu rà soát 1.851 sổ đỏ cấp sai tại khu du lịch ở Nha Trang.",
+    "Iran đe dọa các tàu dầu tại vịnh Ba Tư và vịnh Oman",
+    "Hai người tử vong nghi do ngạt khí tại xưởng nhuộm ở TP.HCM.",
+    "Ukraine cáo buộc Nga vi phạm 9.775 lần trong đợt ngừng bắn Năm mới",
+    "Cứu toàn bộ 16 ngư dân trên tàu cá bốc cháy gần Trường Sa."
+  ],
+  "followups": [
+    {
+      "title": "Hà Nội mở rộng vùng phát thải thấp từ 1/1/2027",
+      "update": "VnExpress ngày 2/1 ghi nhận tài xế công nghệ chạy xe máy xăng phải tìm cách thích ứng với lệnh cấm tại vùng phát thải thấp. Một số người tính thu hẹp khu vực hoạt động; người khác cân nhắc mua xe điện trả góp. Một tài xế ở phường Cửa Nam dự kiến mua xe khoảng 30 triệu đồng, trả góp trong hai năm.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-31",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/tai-xe-cong-nghe-tinh-duong-muu-sinh-khi-pho-co-cam-xe-xang-5159285.html"
+        }
+      ]
+    },
+    {
+      "title": "Ô nhiễm không khí ở Hà Nội và các tỉnh miền Bắc",
+      "update": "Lúc 7h ngày 2/1, Cổng thông tin quan trắc môi trường thủ đô Hà Nội ghi nhận AQI ở mức 72, thuộc nhóm trung bình. Cùng thời điểm, nhiệt độ được ghi nhận là 17 độ C.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-30-chieu",
+      "sources": [
+        {
+          "name": "Cổng thông tin quan trắc môi trường thủ đô Hà Nội",
+          "url": "https://moitruongthudo.vn/"
+        }
+      ]
+    },
+    {
+      "title": "Ba trẻ em từ TP.HCM mất tích khi tắm biển ở Lâm Đồng",
+      "update": "Sáng 2/1, lực lượng chức năng tìm thấy thi thể một em 11 tuổi trên biển, cách bờ Kê Gà khoảng 3 hải lý. Hai em còn lại vẫn đang được tìm kiếm.",
+      "status": "đang diễn biến",
+      "first_issue": "2027-01-02",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/tim-thay-1-trong-3-em-mat-tich-khi-tam-bien-ke-ga-185270101215810105.htm"
+        },
+        {
+          "name": "VietNamNet",
+          "url": "https://vietnamnet.vn/tim-thay-thi-the-mot-tre-em-o-tphcm-mat-tich-khi-tam-bien-2590722.html"
+        }
+      ]
+    },
+    {
+      "title": "Căng thẳng Mỹ – Iran và các lực lượng thân Iran trong khu vực",
+      "update": "Mỹ và Israel đã nối lại các cuộc không kích Iran rạng sáng 2/1 (giờ VN). Iran xác nhận cố vấn cấp cao Saeed Jalili thiệt mạng và đã phản kích nhằm vào Israel cùng nhiều nước trong khu vực. Iran cấm tàu dầu thả neo tại các cảng ở vịnh Ba Tư và vịnh Oman từ 20:30 tối nay.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-17-chieu",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/iran-ra-toi-hau-thu-cho-cac-tau-dau-tai-vinh-ba-tu-5162827.html"
+        }
+      ]
+    },
+    {
+      "title": "Chiến sự Nga – Ukraine: sau khi ngừng bắn Giáng sinh kết thúc",
+      "update": "Tổng kết đợt ngừng bắn Năm mới, Bộ Tổng tham mưu Ukraine ghi nhận 9.775 vụ Nga vi phạm, làm 16 thường dân thiệt mạng. Trong thời gian ngừng bắn, Nga không tiến hành các đợt tấn công tên lửa lớn. Đợt ngừng bắn tiếp theo dự kiến bắt đầu ngày 6/1.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-16",
+      "sources": [
+        {
+          "name": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/"
+        },
+        {
+          "name": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-kills-3-injures-over-20-in-ukraine-over-past-day-despite-new-years-ceasefire/"
+        }
+      ]
+    },
+    {
+      "title": "Căng thẳng Mỹ – Cuba sau cuộc không kích vào Havana",
+      "update": "Ngày 2/1, Hạ nghị sĩ Ro Khanna cho biết ông và nghị sĩ đắc cử Angela Gonzales-Torres dự kiến trình các điều khoản luận tội ông Trump vì cuộc tập kích Cuba và việc nối lại chiến tranh với Iran. Ông Khanna cũng yêu cầu cắt ngân sách cho hoạt động quân sự tại hai nước.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-28-chieu",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/nghi-si-my-doi-luan-toi-tong-thong-trump-vi-tap-kich-iran-cuba-5162834.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran"
+        }
+      ]
+    },
+    {
+      "title": "Tuyết lở vùi lấp một ngôi làng ở Kashmir",
+      "update": "Ngày 2/1, Không quân Ấn Độ tiếp tục sơ tán dân bằng trực thăng tại Gurez. National Herald cho biết 1.160 người đã được không quân sơ tán, số người chết lên tới 73 và 10 người vẫn mất tích.",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-31-chieu",
+      "sources": [
+        {
+          "name": "National Herald",
+          "url": "https://www.nationalheraldindia.com/national/gurez-avalanche-army-iaf-rescue-operations-1160-evacuated"
+        },
+        {
+          "name": "India Today",
+          "url": "https://www.indiatoday.in/india/story/gurez-avalanche-rescue-army-searches-10-missing-after-72-deaths-ptag-3073780-2027-01-02"
+        }
+      ]
+    },
+    {
+      "title": "Bão lớn ở California và lễ diễu hành Hoa hồng bị hoãn",
+      "update": "Lực lượng cứu hộ đã đưa 111 người khỏi khu nhà lưu động ngập lụt ở Victorville; ít nhất tám người mất tích theo cập nhật tối 1/1 giờ địa phương. Lễ diễu hành Hoa hồng vẫn dự kiến tổ chức bù lúc 23:00 ngày 2/1 (giờ VN).",
+      "status": "đang diễn biến",
+      "first_issue": "2026-12-31-chieu",
+      "sources": [
+        {
+          "name": "The Watchers",
+          "url": "https://watchers.news/2027/01/02/mojave-river-flooding-victorville/"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2027-01-02",
+      "title": "Miền Bắc tiếp tục rét đậm, vùng núi có nơi rét hại",
+      "topic": "Đời sống",
+      "note": "Hôm nay Bắc Bộ từ 11–14 độ C, có nơi dưới 8 độ C; Hà Nội 12–14 độ C. Từ đêm 2/1, vùng núi và trung du Bắc Bộ rét đậm, có nơi rét hại.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/mien-bac-ret-sau-mau-son-xuong-4-5-do-c-5162761.html"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/thoi-tiet-hom-nay-2-1-vung-nui-bac-bo-ret-dam-nam-bo-sang-mat-me-100270101160224796.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "18:00",
+      "timezone": "giờ VN",
+      "title": "Cúp quốc gia vòng 16 đội: Sông Lam Nghệ An – Công An Nhân Dân",
+      "topic": "Bóng đá",
+      "note": "Trận đấu diễn ra tại Vinh; Nguyễn Xuân Son có thể ra mắt Công An Nhân Dân.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/xuan-son-di-nghe-an-co-the-som-da-cho-cong-an-nhan-dan-o-cup-quoc-gia-100261231174813998.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "18:00",
+      "timezone": "giờ VN",
+      "title": "Cúp quốc gia vòng 16 đội: Nam Định – Xuân Thiện Phú Thọ",
+      "topic": "Bóng đá",
+      "note": "Nam Định dẫn đầu V-League sau lượt đi. Cùng giờ, Bắc Ninh tiếp Đại học Văn Hiến.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/lich-truc-tiep-vong-16-doi-cup-quoc-gia-cho-xuan-son-ra-mat-clb-cong-an-nhan-dan-100261231225643113.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:30",
+      "timezone": "giờ VN",
+      "title": "Ngoại hạng Anh: Brighton – Manchester United",
+      "topic": "Bóng đá",
+      "note": "Trận đấu tại sân của Brighton vào đầu năm mới.",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "21:00",
+      "timezone": "giờ VN",
+      "title": "Serie A: Fiorentina – Lazio",
+      "topic": "Bóng đá",
+      "note": "Cùng giờ, Torino tiếp Venezia.",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270102"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "22:00",
+      "timezone": "giờ VN",
+      "title": "Ngoại hạng Anh: Arsenal tiếp Ipswich",
+      "topic": "Bóng đá",
+      "note": "Cùng khung giờ 22:00, Liverpool tiếp Coventry City, Brentford tiếp Crystal Palace, Nottingham Forest tiếp Fulham và Sunderland tiếp Hull City.",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270102"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "23:00",
+      "timezone": "giờ VN",
+      "title": "Lễ diễu hành Hoa hồng tại California được tổ chức bù",
+      "topic": "Văn hoá",
+      "note": "Lễ diễu hành tại Pasadena được tổ chức bù sau khi hoãn vì bão; trận Rose Bowl cũng được dời sang ngày 2/1.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"
+        },
+        {
+          "name": "Pasadena Now",
+          "url": "https://pasadenanow.com/main/rose-parade-officially-rescheduled-for-saturday-jan-2-at-8-a-m"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "buổi tối",
+      "timezone": "giờ VN",
+      "title": "Cần Thơ trình diễn lại ánh sáng 3D mapping",
+      "topic": "Văn hoá",
+      "note": "Màn trình diễn tại trụ sở UBND TP Cần Thơ; các hoạt động vui chơi của lễ hội kéo dài đến hết 4/1.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/can-tho-dong-dao-nguoi-dan-xem-trinh-dien-anh-sang-3d-mapping-nhieu-diem-vui-choi-tu-2-den-4-1-100270101212152617.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "title": "Miền Bắc còn rét trong ngày cuối kỳ nghỉ Tết Dương lịch",
+      "topic": "Đời sống",
+      "note": "Nhiệt độ phổ biến 15–17 độ C; vùng núi và trung du 12–14 độ C, có nơi dưới 10 độ C.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/mien-bac-ret-sau-mau-son-xuong-4-5-do-c-5162761.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "title": "Iran dự kiến tiếp ngoại trưởng năm nước trong khu vực bàn về an ninh",
+      "topic": "Chính trị",
+      "note": "Ngoại trưởng Iran Abbas Araghchi cho biết Tehran đang chuẩn bị đăng cai cuộc họp này khi Mỹ và Israel nối lại tấn công.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "03:00",
+      "timezone": "giờ VN",
+      "title": "La Liga: Espanyol – Barcelona",
+      "topic": "Bóng đá",
+      "note": "Trận đấu trên sân của Espanyol.",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270102"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "18:30",
+      "timezone": "giờ VN",
+      "title": "Serie A: Inter Milan – Sassuolo",
+      "topic": "Bóng đá",
+      "note": "Một trong các trận trở lại của giải vô địch Italy sau kỳ nghỉ đầu năm.",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270103"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "19:15",
+      "title": "Cúp Quốc gia vòng 1/8: Thể Công Viettel – CLB TP.HCM",
+      "topic": "Bóng đá",
+      "note": "Trận đấu diễn ra tại Hàng Đẫy, là trận đầu tiên của HLV Thạch Bảo Khanh sau khi trở lại dẫn dắt Thể Công Viettel. Cùng giờ, Công An TP.HCM gặp Becamex TP.HCM tại sân Thống Nhất.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/lich-truc-tiep-vong-16-doi-cup-quoc-gia-cho-xuan-son-ra-mat-clb-cong-an-nhan-dan-100261231225643113.htm"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/the-cong-tai-hop-hlv-thach-bao-khanh-5162001.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "22:15",
+      "timezone": "giờ VN",
+      "title": "La Liga: Real Madrid – Getafe",
+      "topic": "Bóng đá",
+      "note": "Real Madrid thi đấu trên sân nhà.",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20270103"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "23:30",
+      "timezone": "giờ VN",
+      "title": "Ngoại hạng Anh: Manchester City – Tottenham",
+      "topic": "Bóng đá",
+      "note": "Sớm hơn cùng ngày, Chelsea tiếp Newcastle lúc 21:00 (giờ VN).",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270103"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "title": "TP.HCM dự kiến khởi công cùng lúc 3 tuyến metro",
+      "topic": "Đời sống",
+      "note": "Gồm metro số 1 (thành phố mới Bình Dương – Suối Tiên), metro số 2 (Thủ Dầu Một – TP.HCM) và metro số 6 giai đoạn 1 (sân bay Tân Sơn Nhất – Phú Hữu).",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/tphcm-du-kien-khoi-cong-cung-luc-3-tuyen-metro-vao-ngay-412027-185261225170317939.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "title": "TP.HCM dự kiến khởi công đồng loạt 12 dự án",
+      "topic": "Đời sống",
+      "note": "Tổng vốn ước tính hơn 38.600 tỷ đồng, gồm đường liên cảng Cát Lái – Phú Hữu, mở rộng quốc lộ 22 và các tuyến metro.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/tp-hcm-du-kien-dong-loat-khoi-cong-12-du-an-dau-nam-5161896.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "title": "TP.HCM dự kiến khởi công dự án bãi đỗ xe ngầm tại công viên Lê Văn Tám",
+      "topic": "Đời sống",
+      "note": "Dự án kết hợp bãi đỗ xe, trung tâm thương mại ngầm và công viên; các bên đang hoàn thiện thủ tục.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/ngay-4-1-tphcm-se-khoi-cong-du-an-bai-dau-xe-trung-tam-thuong-mai-ngam-5-tang-o-cong-vien-le-van-tam-100270102102429086.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "00:00",
+      "timezone": "giờ VN",
+      "title": "Quốc hội Mỹ khóa 120 bắt đầu nhiệm kỳ, đảng Dân chủ nắm đa số ở cả hai viện",
+      "topic": "Chính trị",
+      "note": "Khai mạc lúc 12:00 ngày 3/1/2027 giờ miền Đông nước Mỹ. Hạ nghị sĩ Ro Khanna và nghị sĩ đắc cử Angela Gonzales-Torres dự kiến trình các điều khoản luận tội Tổng thống Trump liên quan đến Cuba và Iran trong ngày làm việc đầu tiên.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/nghi-si-my-doi-luan-toi-tong-thong-trump-vi-tap-kich-iran-cuba-5162834.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "00:00",
+      "timezone": "giờ VN",
+      "title": "Serie A: Parma – Napoli",
+      "topic": "Bóng đá",
+      "note": "Rạng sáng cùng ngày, lúc 02:45, Bologna tiếp Juventus.",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20270103"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "02:45",
+      "timezone": "giờ VN",
+      "title": "Ligue 1: Lens – Paris Saint-Germain",
+      "topic": "Bóng đá",
+      "note": "Trận đấu trên sân của Lens.",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20270103"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Kết thúc kỳ nghỉ Tết Dương lịch, trở lại làm việc",
+      "topic": "Đời sống",
+      "note": "Người làm việc theo chế độ nghỉ thứ Bảy và Chủ nhật được nghỉ liên tiếp từ 1/1 đến hết 3/1.",
+      "sources": [
+        {
+          "name": "Dân trí",
+          "url": "https://dantri.com.vn/noi-vu/chi-tiet-lich-nghi-tet-duong-lich-2027-voi-cong-chuc-nguoi-lao-dong-20261130180157745.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Chính phủ Anh bắt đầu chi hỗ trợ 100 bảng Anh cho hóa đơn năng lượng",
+      "topic": "Đời sống",
+      "note": "Khoản hỗ trợ một lần dành cho hơn 20 triệu hộ gia đình.",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "title": "Sàn tài sản mã hóa đầu tiên được cấp phép tại Việt Nam bắt đầu đón nhà đầu tư",
+      "topic": "Đời sống",
+      "note": "Sàn SCEX, được cấp phép ngày 24/12/2026, dự kiến ban đầu cung cấp 16 loại tài sản mã hóa.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/san-tai-san-ma-hoa-dau-tien-duoc-cap-phep-tai-viet-nam-van-hanh-tu-ngay-5-1-2027-10026123115520902.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "07:30",
+      "timezone": "giờ VN",
+      "title": "Lễ viếng và lễ truy điệu nhạc sĩ Phạm Tuyên",
+      "topic": "Văn hoá",
+      "note": "Lễ viếng từ 7h30 tại Nhà tang lễ Quốc gia, số 5 Trần Thánh Tông, Hà Nội; lễ truy điệu và đưa tang lúc 9h.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/nhac-si-pham-tuyen-qua-doi-5162111.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Ông Lula bắt đầu nhiệm kỳ thứ tư với tư cách Tổng thống Brazil",
+      "topic": "Chính trị",
+      "note": "Ông Luiz Inácio Lula da Silva bước vào nhiệm kỳ mới; cựu bộ trưởng môi trường Marina Silva không có tên trong nội các mới, thay vào đó là Jorge Viana.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "04:01",
+      "timezone": "giờ VN",
+      "title": "Dự kiến bắt đầu đợt ngừng bắn 48 giờ Nga – Ukraine dịp Giáng sinh Chính thống giáo",
+      "topic": "Chính trị",
+      "note": "Từ 23:01 ngày 5/1 đến 23:01 ngày 7/1 giờ Kyiv. Đây là đợt thứ ba trong các đợt ngừng bắn dịp lễ do Mỹ làm trung gian.",
+      "sources": [
+        {
+          "name": "TASS",
+          "url": "https://tass.com/defense/2244141"
+        },
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94109"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "trong ngày",
+      "timezone": "giờ VN",
+      "title": "Quyết định cho bộ phận một cửa Đồng Nai làm việc sáng thứ Bảy có hiệu lực",
+      "topic": "Đời sống",
+      "note": "Bộ phận một cửa các cấp tiếp nhận, giải quyết và trả kết quả hồ sơ vào sáng thứ Bảy hằng tuần, trừ ngày lễ, Tết và các ngày nghỉ khác.",
+      "sources": [
+        {
+          "name": "Thanh Niên",
+          "url": "https://thanhnien.vn/bo-phan-mot-cua-cac-cap-o-dong-nai-lam-viec-ca-sang-thu-bay-tu-ngay-61-185261231174243748.htm"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "trong ngày",
+      "timezone": "PT",
+      "title": "CES 2027 khai mạc tại Las Vegas, diễn ra đến 9/1",
+      "topic": "Công nghệ",
+      "note": "Triển lãm công nghệ tiêu dùng CES 2027 tổ chức từ 6 đến 9/1 tại Las Vegas.",
+      "sources": [
+        {
+          "name": "CES",
+          "url": "https://www.ces.tech/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "03:15",
+      "timezone": "giờ VN",
+      "title": "Ngoại hạng Anh: Leeds United – Manchester City",
+      "topic": "Bóng đá",
+      "note": "Sớm hơn một ngày, Sunderland tiếp Liverpool lúc 03:15 ngày 6/1 (giờ VN).",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20270106"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "19:15",
+      "title": "V-League khởi tranh lượt về: Thể Công Viettel – Công an TP.HCM",
+      "topic": "Bóng đá",
+      "note": "Trận đấu thuộc vòng 14 V-League 2026/27. Thể Công Viettel đang xếp cuối bảng.",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/the-cong-tai-hop-hlv-thach-bao-khanh-5162001.html"
+        },
+        {
+          "name": "Báo Lâm Đồng",
+          "url": "https://baolamdong.vn/bong-da/v-league/lich-thi-dau"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "title": "Golden Disc Awards lần thứ 41 tại Hà Nội",
+      "topic": "Văn hoá",
+      "note": "Lễ trao giải diễn ra trong hai ngày 9–10/1 tại Trung tâm Triển lãm Việt Nam (VEC).",
+      "sources": [
+        {
+          "name": "Afamily",
+          "url": "https://afamily.vn/golden-disc-awards-o-ha-noi-chot-dan-trao-giai-toan-sao-hang-a-ji-chang-wook-go-youn-jung-chu-nhan-daesang-ryu-seung-ryong-236261120115155496.chn"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "UMNO tổ chức đại hội đặc biệt, quyết định về việc tiếp tục tham gia nội các Malaysia",
+      "topic": "Chính trị",
+      "note": "Đảng sẽ quyết định cuối cùng về lời đề nghị giữ lại vị trí trong chính phủ của Thủ tướng Anwar Ibrahim.",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/asia/umno-zahid-hamidi-anwar-cabinet-reshuffle-malaysia-6742451"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "time": "buổi tối",
+      "timezone": "giờ VN",
+      "title": "Đêm nhạc tưởng niệm nhạc sĩ Phạm Tuyên",
+      "topic": "Văn hoá",
+      "note": "Chương trình ban đầu dự kiến là đêm nhạc mừng sinh nhật nhạc sĩ, nay chuyển thành đêm tưởng niệm, tổ chức tại Hưng Yên.",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/se-co-dem-tuong-niem-nhac-si-pham-tuyen-sau-khi-ong-qua-doi-100261231180933058.htm"
+        },
+        {
+          "name": "VnExpress",
+          "url": "https://vnexpress.net/nhac-si-pham-tuyen-qua-doi-5162111.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "time": "trong ngày",
+      "timezone": "giờ địa phương",
+      "title": "Hạ viện Tây Ban Nha bỏ phiếu tín nhiệm ông Feijóo làm thủ tướng",
+      "topic": "Chính trị",
+      "note": "Phiên tranh luận diễn ra ngày 12/1. Đảng PP và Vox dự kiến có tổng cộng 185 phiếu, vượt ngưỡng 176 phiếu.",
+      "sources": [
+        {
+          "name": "LaPresse",
+          "url": "https://uk.lapresse.it/world-en/2026/12/29/spain-feijoo-to-appear-in-parliament-on-12-and-13-january-for-his-investiture-as-prime-minister/"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "title": "Chính trị Việt Nam",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Chính phủ kéo dài ưu đãi thuế xăng dầu đến hết ngày 31/3/2027",
+          "meta": "Dân trí · 02/01 16:46",
+          "body": [
+            "Theo Nghị quyết 54/2026 ban hành ngày 31/12/2026, Chính phủ tiếp tục áp dụng thuế nhập khẩu ưu đãi 0% với một số mặt hàng xăng dầu, nguyên liệu sản xuất xăng dầu và nhiên liệu bay đến hết quý I/2027. Thuế bảo vệ môi trường đối với các mặt hàng này cũng tiếp tục ở mức giảm đã được Quốc hội thông qua.",
+            "Trước đó, Nghị quyết 52/2026 cho phép kéo dài hiệu lực giấy phép của các thương nhân đầu mối xăng dầu trong giai đoạn chuyển tiếp, giúp doanh nghiệp duy trì hoạt động trong lúc hoàn tất thủ tục theo quy định mới."
+          ],
+          "tags": [
+            "politics",
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Dân trí",
+              "url": "https://dantri.com.vn/kinh-doanh/loat-chi-dao-moi-cua-chinh-phu-keo-dai-uu-dai-thue-xang-dau-20270102163836338.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Thanh tra Chính phủ yêu cầu Khánh Hòa rà soát 1.851 sổ đỏ cấp sai tại Nha Trang",
+          "meta": "VnExpress · 02/01 15:18",
+          "body": [
+            "Kết luận thanh tra dự án Khu du lịch và giải trí Sông Lô ở Nha Trang, do Công ty cổ phần Hoàn Cầu Nha Trang làm chủ đầu tư, chỉ ra bốn nhóm sai phạm có dấu hiệu tội phạm. Hồ sơ đã được chuyển sang Bộ Công an.",
+            "Giai đoạn 2013–2016, lãnh đạo UBND tỉnh Khánh Hòa cho phép chuyển hơn 38,6 ha đất dịch vụ có thời hạn sang hình thức đất ở sử dụng lâu dài, dẫn tới việc cấp 1.851 sổ đỏ trái quy định. Thanh tra đề nghị tỉnh xây dựng phương án xử lý, đồng thời bảo vệ quyền lợi hợp pháp của bên thứ ba ngay tình."
+          ],
+          "tags": [
+            "politics",
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/vu-cap-sai-1-851-so-do-tai-khu-du-lich-6-000-ty-dong-kien-nghi-bao-ve-ben-ngay-tinh-5162831.html"
+            },
+            {
+              "name": "Dân trí",
+              "url": "https://dantri.com.vn/bat-dong-san/can-canh-du-an-hon-6100-ty-dong-bi-chuyen-ho-so-sang-bo-cong-an-dieu-tra-20270101114726188.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Phó Thủ tướng cho phép điều chỉnh thời gian thực hiện dự án sân bay Long Thành",
+          "meta": "Dân trí · 02/01 16:30",
+          "body": [
+            "Phó Thủ tướng Thường trực Phạm Gia Túc giao ACV, chủ đầu tư và các cơ quan liên quan quyết định điều chỉnh thời gian thực hiện dự án sân bay Long Thành theo thẩm quyền, sau đề nghị của Bộ Xây dựng và ACV cuối tháng 12/2026.",
+            "Việc điều chỉnh không được ảnh hưởng đến tiến độ, chất lượng, gây thất thoát, lãng phí hoặc phát sinh khiếu kiện. Bộ Xây dựng sẽ tổng hợp và báo cáo Ủy ban Thường vụ Quốc hội cùng các cấp có thẩm quyền."
+          ],
+          "tags": [
+            "politics",
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "Dân trí",
+              "url": "https://dantri.com.vn/thoi-su/chi-dao-moi-ve-dieu-chinh-thoi-gian-thuc-hien-du-an-san-bay-long-thanh-20270102154832823.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Truy tố vắng mặt cựu trưởng chi nhánh đăng kiểm bị Interpol truy nã đỏ",
+          "meta": "VnExpress · 02/01 08:00",
+          "body": [
+            "Viện Kiểm sát nhân dân Hà Nội vừa ban hành cáo trạng truy tố vắng mặt Vũ Xuân Chiến, cựu Trưởng Chi nhánh đăng kiểm Hà Bắc, về tội nhận hối lộ. Ông này bị cáo buộc cùng các đăng kiểm viên nhận tiền để xác nhận tàu thủy thiếu thiết bị an toàn vẫn đủ điều kiện hoạt động.",
+            "Ông Chiến xuất cảnh vào tháng 7/2023 và bị Interpol phát thông báo truy nã đỏ ngày 24/7/2026. Cơ quan chức năng chưa bắt được bị can."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/sep-dang-kiem-nhan-hoi-lo-tron-lenh-truy-na-do-cua-interpol-5162202.html"
+            }
+          ]
+        },
+        {
+          "headline": "Bộ Xây dựng yêu cầu rà soát toàn diện dự án tồn đọng, làm rõ trách nhiệm",
+          "meta": "Dân trí · 02/01 10:02",
+          "body": [
+            "Trong Chương trình tiết kiệm, chống lãng phí năm 2027 do Bộ trưởng Trần Hồng Minh ký ban hành, Bộ Xây dựng yêu cầu rà soát tất cả công trình, dự án tồn đọng thuộc phạm vi quản lý.",
+            "Với mỗi dự án, các đơn vị phải xác định vốn đã đầu tư, khối lượng còn lại, chi phí phát sinh do chậm tiến độ, nguyên nhân, trách nhiệm và thời hạn xử lý."
+          ],
+          "tags": [
+            "politics",
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "Dân trí",
+              "url": "https://dantri.com.vn/bat-dong-san/bo-xay-dung-ra-soat-du-an-ton-dong-lam-ro-trach-nhiem-xu-ly-20270102084617009.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Bộ Giáo dục và Đào tạo yêu cầu các trường đại học rà soát học phí",
+          "meta": "Tuổi Trẻ · 02/01 10:44",
+          "body": [
+            "Bộ Giáo dục và Đào tạo yêu cầu các trường đại học, cao đẳng kiểm tra lại chi phí đào tạo, mức học phí và lộ trình tăng học phí, đồng thời công khai tài chính cùng các khoản thu.",
+            "Riêng trường đại học tư thục phải tách bạch tài chính của nhà trường với nhà đầu tư, theo kết luận của Thanh tra Chính phủ và Luật Giáo dục đại học."
+          ],
+          "tags": [
+            "politics",
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/bo-gd-dt-yeu-cau-dai-hoc-ra-soat-hoc-phi-va-lo-trinh-tang-hoc-phi-100270102090804074.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Phê duyệt chiến lược dịch vụ vận tải đến năm 2035",
+          "meta": "VTV · 02/01 07:20",
+          "body": [
+            "Phó Thủ tướng Phạm Gia Túc đã ký Quyết định 2668/QĐ-TTg ngày 31/12/2026 phê duyệt Chiến lược phát triển dịch vụ vận tải đến năm 2035, định hướng đến năm 2050. Chiến lược tập trung phát triển các tuyến đường sắt lớn, trong đó có đường sắt tốc độ cao Bắc – Nam và Lào Cai – Hà Nội – Hải Phòng.",
+            "Đến năm 2035, vận tải hành khách được đặt mục tiêu đạt 15,7–17,1 tỷ lượt. Chiến lược hướng tới giảm chi phí logistics và đưa năng lực cạnh tranh của ngành vận tải Việt Nam vào nhóm dẫn đầu ASEAN."
+          ],
+          "tags": [
+            "politics",
+            "construction"
+          ],
+          "sources": [
+            {
+              "name": "VTV",
+              "url": "https://vtv.vn/phe-duyet-chien-luoc-phat-trien-dich-vu-van-tai-den-nam-2035-dinh-huong-den-nam-2050-100270101221411241.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Đà Nẵng còn hơn 16.000 thửa đất chưa xác thực được chủ sử dụng",
+          "meta": "Tuổi Trẻ · 02/01 12:18",
+          "body": [
+            "Ngày 2/1, Sở Nông nghiệp và Môi trường Đà Nẵng thông báo đã yêu cầu 32 xã, phường bổ sung dữ liệu đất đai. Tính đến hết ngày 28/12/2026, thành phố còn 16.380 thửa đất chưa xác thực được chủ sử dụng và 13.772 thửa cần đăng ký bổ sung.",
+            "Một thửa đất có thể thuộc cả hai nhóm. Các địa phương được yêu cầu xác minh từng trường hợp và bổ sung thông tin người sử dụng đất."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/da-nang-con-16380-thua-dat-chua-xac-thuc-duoc-chu-su-dung-100270102101350356.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chính trị thế giới",
+      "tags": [
+        "politics"
+      ],
+      "items": [
+        {
+          "headline": "Mỹ và Israel nối lại không kích Iran, Tehran xác nhận một cố vấn cấp cao thiệt mạng",
+          "meta": "BBC, Al Jazeera · 02/01 16:33",
+          "body": [
+            "Sau khi số báo buổi sáng đưa tin Anh rút nhân viên khỏi Tehran, Mỹ và Israel đã phát động đợt tấn công mới vào Iran, bắt đầu khoảng 05:15 ngày 2/1 (giờ VN). Các cuộc tập kích nhắm vào cơ sở quân sự, hạt nhân, hạ tầng và những lãnh đạo cấp cao, khiến cuộc chiến khởi đầu từ tháng 2/2026 bùng phát trở lại.",
+            "Đài truyền hình nhà nước Iran đưa tin ông Saeed Jalili, cố vấn của Lãnh tụ Tối cao, đã thiệt mạng cùng gia đình. Ông Trump nói với The New York Times rằng ông tin Lãnh tụ Tối cao Mojtaba Khamenei cũng đã chết, nhưng thông tin này chưa được xác nhận."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes"
+            }
+          ]
+        },
+        {
+          "headline": "Iran bắn trả vào nhiều nước Trung Đông, đe dọa các tàu dầu từ 20:30 tối nay",
+          "meta": "VnExpress, Al Jazeera · 02/01 15:42",
+          "body": [
+            "Lực lượng Vệ binh Cách mạng Hồi giáo Iran tuyên bố từ 20:30 ngày 2/1 (giờ VN), mọi tàu dầu bị cấm thả neo tại các cảng dầu khí ở vịnh Ba Tư và vịnh Oman. Lực lượng này cảnh báo cảng nào vi phạm sẽ trở thành mục tiêu, đồng thời đe dọa đánh vào hạ tầng của các đồng minh của Mỹ nếu các cuộc tấn công vào hạ tầng dân sự của Iran tiếp diễn.",
+            "Iran đã phóng tên lửa và máy bay không người lái nhằm vào Israel cùng một số nước trong khu vực. Tại Dubai, mảnh vỡ sau khi phòng không đánh chặn rơi xuống một tòa nhà làm một công dân Ấn Độ thiệt mạng và 12 người bị thương."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/iran-ra-toi-hau-thu-cho-cac-tau-dau-tai-vinh-ba-tu-5162827.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+            }
+          ]
+        },
+        {
+          "headline": "Tổng kết đợt ngừng bắn Năm mới, Ukraine cáo buộc Nga vi phạm 9.775 lần",
+          "meta": "The Kyiv Independent · 02/01 12:08",
+          "body": [
+            "Bộ Tổng tham mưu Ukraine ngày 2/1 cho biết đã ghi nhận tổng cộng 9.775 vụ Nga vi phạm trong suốt 48 giờ ngừng bắn, khiến 16 thường dân thiệt mạng và 44 người bị thương. Theo Ukraine, Nga không dùng tên lửa hay bom trên không trong thời gian này nhưng vẫn sử dụng nhiều máy bay không người lái, pháo kích và tiếp tục tiến công.",
+            "Bộ Tư lệnh Mỹ tại châu Âu đánh giá việc không có các đợt tấn công tầm xa quy mô lớn là một bước tiến đáng chú ý trước đợt ngừng bắn tiếp theo nhân Giáng sinh Chính thống giáo. Đây là đợt thứ hai trong ba đợt ngừng bắn dịp lễ do Mỹ làm trung gian."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "The Kyiv Independent",
+              "url": "https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/"
+            },
+            {
+              "name": "The Kyiv Independent",
+              "url": "https://kyivindependent.com/russia-kills-3-injures-over-20-in-ukraine-over-past-day-despite-new-years-ceasefire/"
+            }
+          ]
+        },
+        {
+          "headline": "Nghị sĩ Mỹ chuẩn bị trình điều khoản luận tội ông Trump vì tấn công Cuba và Iran",
+          "meta": "VnExpress · 02/01 15:18",
+          "body": [
+            "Hạ nghị sĩ Dân chủ Ro Khanna thông báo ngày 2/1 rằng ông cùng nữ nghị sĩ đắc cử Angela Gonzales-Torres đang soạn các điều khoản luận tội Tổng thống Trump, liên quan đến cuộc tập kích Cuba cuối năm 2026 và việc nối lại chiến tranh với Iran. Hai người dự kiến trình chúng ra Hạ viện vào ngày 3/1 theo giờ Mỹ.",
+            "Ông Khanna cũng kêu gọi cắt ngân sách cho các hoạt động quân sự tại cả hai nước. Trong khi đó, lãnh đạo phe Dân chủ ở Hạ viện Hakeem Jeffries muốn thông qua một nghị quyết có tính ràng buộc để hạn chế quyền phát động thêm các cuộc tấn công của ông Trump vào Iran."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/nghi-si-my-doi-luan-toi-tong-thong-trump-vi-tap-kich-iran-cuba-5162834.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran"
+            }
+          ]
+        },
+        {
+          "headline": "Luật mới siết khả năng tiếp cận chip AI của Trung Quốc có hiệu lực dù ông Trump không ký",
+          "meta": "Reuters qua Yahoo News · 02/01 12:32",
+          "body": [
+            "Một đạo luật mở rộng các hạn chế đối với việc Trung Quốc tiếp cận công nghệ chip tiên tiến của Mỹ đã trở thành luật, sau khi ông Trump không ký cũng không phủ quyết trước hạn chót 1/1. Quốc hội Mỹ đã thông qua dự luật vào tháng 12, sau vụ bê bối tại Nvidia.",
+            "Luật yêu cầu doanh nghiệp theo dõi chip để chống buôn lậu và siết việc các đồng minh của Mỹ xuất khẩu thiết bị sản xuất chip sang Trung Quốc. Bắc Kinh cảnh báo sẽ có biện pháp đối phó, cho rằng đạo luật làm tổn hại nghiêm trọng quan hệ song phương."
+          ],
+          "tags": [
+            "politics",
+            "tech",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Reuters / Yahoo News",
+              "url": "https://finance.yahoo.com/news/us-chip-curbs-china-set-143115081.html"
+            }
+          ]
+        },
+        {
+          "headline": "Thủ tướng Anh nói đã đề nghị ông Trump cân nhắc phương án khác thay cho không kích Iran",
+          "meta": "BBC · 02/01 16:57",
+          "body": [
+            "Văn phòng Thủ tướng Anh cho biết trong cuộc điện đàm tối 1/1 theo giờ Anh, Thủ tướng Andy Burnham đã thúc giục ông Trump xem xét mọi phương án thay thế hành động quân sự ở Trung Đông. Ông Burnham nhấn mạnh tất cả các bên cần kiềm chế.",
+            "BBC được biết Mỹ không sử dụng các căn cứ của Anh trong đợt tấn công này. Trước đó, chính phủ Anh nói Mỹ chỉ có thể dùng căn cứ của nước này cho những hoạt động phòng thủ cụ thể."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o"
+            }
+          ]
+        },
+        {
+          "headline": "Thổ Nhĩ Kỳ yêu cầu Israel chấm dứt ngay các cuộc tấn công ở Gaza",
+          "meta": "Hürriyet Daily News · 02/01 09:57",
+          "body": [
+            "Bộ Ngoại giao Thổ Nhĩ Kỳ đã lên án các cuộc tấn công của Israel tại Gaza trong ngày đầu năm mới, cho rằng chúng cản trở nỗ lực quốc tế nhằm thực hiện kế hoạch hòa bình cho Gaza. Ankara yêu cầu Israel dừng ngay các cuộc tấn công.",
+            "Ankara nói người dân Gaza không thể tiếp tục sống dưới nguy cơ chết chóc thường trực trong khi lệnh ngừng bắn vẫn tồn tại, đồng thời nhận định hành động của Israel trái với những phát ngôn về hòa bình của nước này."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Hürriyet Daily News",
+              "url": "https://www.hurriyetdailynews.com/turkiye-condemns-israels-deadly-new-years-day-attacks-on-gaza-231294"
+            }
+          ]
+        },
+        {
+          "headline": "Bạo lực tại quê nhà cựu Thủ tướng Bangladesh Hasina làm sáu người chết",
+          "meta": "Thanh Niên · 02/01 14:58",
+          "body": [
+            "Một quan chức Bệnh viện Đại học Y Gopalganj xác nhận sáng sớm 2/1 rằng sáu người đã chết vì trúng đạn và 20 người bị thương trong bạo lực bùng phát từ tối 1/1 tại Tungipara, Bangladesh. Chính quyền sau đó cấm mọi hoạt động tụ tập trong khu vực.",
+            "Những người ủng hộ bà Sheikh Hasina phản đối chiến dịch trấn áp nhắm vào họ, sau khi bà không thể trở về từ Ấn Độ vào cuối tháng 12. Đảng của bà cáo buộc lực lượng an ninh sử dụng vũ khí gây chết người; chính phủ Bangladesh nói lực lượng này phải đáp trả khi người biểu tình tấn công họ."
+          ],
+          "tags": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/bao-luc-bung-phat-khi-cuu-thu-tuong-bangladesh-khong-the-ve-nuoc-185270102141423883.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống trong nước",
+      "tags": [
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Rét sâu ngày 2/1: Mẫu Sơn ghi nhận 4,5 độ C, Sa Pa 7 độ C",
+          "meta": "VnExpress · 02/01 09:51",
+          "body": [
+            "Số liệu thực đo sáng 2/1 cho thấy nhiều vùng núi phía Bắc đã xuống dưới 10 độ C: Mẫu Sơn (Lạng Sơn) 4,5 độ C, Sa Pa (Lào Cai) 7 độ C, Đồng Văn (Tuyên Quang) 9,6 độ C.",
+            "Đáng chú ý cho ngày cuối kỳ nghỉ, ngày 3/1 vùng núi và trung du miền Bắc dự kiến có nhiệt độ phổ biến 12–14 độ C, có nơi dưới 10 độ C. Từ chiều 2/1 đến sáng 3/1, nhiều tỉnh miền Trung có mưa và giông, cục bộ mưa to."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/mien-bac-ret-sau-mau-son-xuong-4-5-do-c-5162761.html"
+            }
+          ]
+        },
+        {
+          "headline": "Hai người tử vong nghi do ngạt khí khi xuống hầm nước thải ở TP.HCM",
+          "meta": "VnExpress · 02/01 15:00",
+          "body": [
+            "Chiều 1/1, tại một xưởng nhuộm ở xã Bình Lợi, TP.HCM, một công nhân rơi xuống hầm nước thải sâu hơn 3 m. Chủ xưởng và nhiều công nhân lần lượt xuống cứu cũng bị bất tỉnh. Chủ xưởng và người công nhân rơi xuống đầu tiên đã tử vong.",
+            "Bác sĩ cho rằng các nạn nhân có thể bị ngộ độc khí hydro sulfua. Đến ngày 2/1, theo gia đình, ba công nhân còn lại đã ổn định và một người khác đã qua cơn nguy kịch."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/hai-nguoi-tu-vong-nghi-do-ngat-khi-tai-xuong-nhuom-o-tp-hcm-5162832.html"
+            }
+          ]
+        },
+        {
+          "headline": "Cứu toàn bộ 16 ngư dân trên tàu cá bốc cháy gần Trường Sa",
+          "meta": "Thanh Niên · 02/01 11:20",
+          "body": [
+            "Tàu cá KH 91580 TS bất ngờ bốc cháy khi đang đánh bắt cách đảo Thuyền Chài khoảng 5 hải lý về phía tây nam. Tối 1/1, tàu Cảnh sát biển 8001 tiếp nhận thông tin và phối hợp với hải quân, dân quân cùng ngư dân trong khu vực cứu nạn.",
+            "Đến rạng sáng 2/1, cả 16 ngư dân được cứu an toàn, sức khỏe cơ bản ổn định, theo Bộ Tư lệnh Vùng Cảnh sát biển 3."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/canh-sat-bien-cuu-16-ngu-dan-tren-tau-ca-bi-chay-o-truong-sa-18527010210474677.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Tìm thấy thi thể một trong ba trẻ em mất tích khi tắm biển Kê Gà",
+          "meta": "Thanh Niên · 02/01 08:41",
+          "body": [
+            "Sáng 2/1, lực lượng chức năng tỉnh Lâm Đồng tìm thấy thi thể em N.T.C., 11 tuổi, trên biển cách bờ khoảng 3 hải lý. Em cùng hai bạn khác ở TP.HCM mất tích chiều 1/1 khi tắm tại biển Kê Gà.",
+            "Việc tìm kiếm hai trẻ còn lại vẫn tiếp tục trong điều kiện sóng lớn và gió mạnh."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/tim-thay-1-trong-3-em-mat-tich-khi-tam-bien-ke-ga-185270101215810105.htm"
+            },
+            {
+              "name": "VietNamNet",
+              "url": "https://vietnamnet.vn/tim-thay-thi-the-mot-tre-em-o-tphcm-mat-tich-khi-tam-bien-2590722.html"
+            }
+          ]
+        },
+        {
+          "headline": "Emirates hủy bốn chuyến bay giữa Việt Nam và Dubai do xung đột Trung Đông",
+          "meta": "VnExpress · 02/01 15:50",
+          "body": [
+            "Emirates đã hủy các chuyến khứ hồi nối Dubai với Hà Nội và TP.HCM trong ngày 2/1, sau khi UAE đóng một phần không phận vì xung đột ở Trung Đông. Tổng cộng hãng hủy 58 chuyến đi và đến Dubai.",
+            "Hành khách bị ảnh hưởng có thể đổi hoặc hoàn vé theo hướng dẫn của hãng. Người quá cảnh qua Trung Đông được khuyên kiểm tra lịch bay trước khi đến sân bay."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/bon-chuyen-bay-viet-nam-dubai-bi-huy-do-xung-dot-trung-dong-5162836.html"
+            }
+          ]
+        },
+        {
+          "headline": "Thuế tiêu thụ đặc biệt tăng, bia và nước ngọt chịu áp lực tăng giá trước Tết",
+          "meta": "Dân trí · 02/01 16:02",
+          "body": [
+            "Từ ngày 1/1/2027, thuế tiêu thụ đặc biệt với bia và rượu từ 20 độ trở lên tăng từ 65% lên 70%. Đồ uống có hàm lượng đường trên 5 g/100 ml lần đầu chịu loại thuế này, ở mức 8% trong năm 2027.",
+            "Một đại lý tại TP.HCM cho biết giá nhiều loại bia có thể tăng 10.000–15.000 đồng mỗi thùng, nhưng cửa hàng này vẫn tạm giữ giá cũ để giữ khách dịp cao điểm."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Dân trí",
+              "url": "https://dantri.com.vn/kinh-doanh/thue-moi-co-hieu-luc-gia-bia-va-nuoc-ngot-chiu-ap-luc-tang-truoc-tet-nguyen-dan-20270102154822932.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Hà Nội sửa kết quả thăng hạng của 158 giáo viên",
+          "meta": "VnExpress · 02/01 14:19",
+          "body": [
+            "Sở Nội vụ Hà Nội đã thay đổi kết quả xét thăng hạng chức danh nghề nghiệp của 158 giáo viên: 84 người chuyển từ đỗ sang trượt và 74 người chuyển từ trượt sang đỗ.",
+            "Việc điều chỉnh diễn ra sau khi khoảng 250 giáo viên phản ánh về kết quả công bố hồi đầu tháng 11/2026. Một số trường hợp được sửa do lỗi kỹ thuật khi tổng hợp và nhập dữ liệu."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "VnExpress",
+              "url": "https://vnexpress.net/84-giao-vien-ha-noi-tu-do-thanh-truot-thang-hang-5162822.html"
+            }
+          ]
+        },
+        {
+          "headline": "Tám bệnh viện ở Cà Mau nợ gần 186 tỷ đồng",
+          "meta": "Thanh Niên · 02/01 06:21",
+          "body": [
+            "Theo báo cáo của Sở Y tế Cà Mau, tám bệnh viện trên địa bàn tỉnh nợ tổng cộng 185,97 tỷ đồng. Trong đó, nợ lương, phụ cấp và các chế độ cho người lao động là 40,93 tỷ đồng; nợ nhà cung cấp là 145,04 tỷ đồng.",
+            "Tính đến cuối tháng 10/2026, bảy trong tám bệnh viện thiếu nguồn thanh toán, ảnh hưởng đến việc chi trả cho nhân viên và hoạt động khám, chữa bệnh."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Thanh Niên",
+              "url": "https://thanhnien.vn/8-benh-vien-o-ca-mau-no-gan-186-ti-7-noi-thieu-nguon-de-thanh-toan-185270101172320697.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống quốc tế",
+      "tags": [
+        "lifestyle"
+      ],
+      "items": [
+        {
+          "headline": "Sau bão Eric, vẫn còn 350.000 hộ dân Pháp mất điện sáng 2/1",
+          "meta": "Le Figaro · 02/01 15:43",
+          "body": [
+            "Bão Eric từng khiến tới 550.000 hộ gia đình ở Pháp mất điện vào ngày 1/1. Đơn vị phân phối điện Enedis đã huy động 2.000 kỹ thuật viên và khôi phục điện cho khoảng 200.000 khách hàng qua đêm, nhưng đến 08:00 sáng 2/1 giờ địa phương vẫn còn 350.000 hộ chưa có điện.",
+            "Bourgogne-Franche-Comté là vùng bị ảnh hưởng nhiều nhất, với 75.000 khách hàng mất điện, tiếp theo là Bretagne và Normandie."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/tempete-eric-350-000-foyers-toujours-prives-d-electricite-samedi-matin-20270102"
+            }
+          ]
+        },
+        {
+          "headline": "California cứu 111 người khỏi khu nhà lưu động ngập lụt, ít nhất tám người mất tích",
+          "meta": "The Watchers · 02/01 16:35",
+          "body": [
+            "Lực lượng cứu hộ đã đưa 111 người ra khỏi một khu nhà lưu động ở Victorville, bang California, vào ngày 1/1, khi sông Mojave tràn qua đê. Lực lượng phòng cháy quận San Bernardino cho biết tính đến tối cùng ngày, ít nhất tám người vẫn mất tích.",
+            "Thành phố đã mở một nơi trú ẩn tạm tại nhà thi đấu của trường trung học cơ sở Hook. Các nhà dự báo cũng dự kiến lũ ở mức vừa phải tại Barstow, khu vực hạ lưu."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "The Watchers",
+              "url": "https://watchers.news/2027/01/02/mojave-river-flooding-victorville/"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"
+            }
+          ]
+        },
+        {
+          "headline": "Không quân Ấn Độ đưa 1.160 người rời Kashmir, tiếp tục tìm người mất tích sau tuyết lở",
+          "meta": "National Herald, India Today · 02/01 14:52",
+          "body": [
+            "Không quân Ấn Độ ngày 2/1 tiếp tục điều trực thăng tới thung lũng Gurez để sơ tán dân và chuyển nhu yếu phẩm. Theo National Herald, không quân đã sơ tán 1.160 người và chuyển 11.100 kg hàng cứu trợ; quân đội dự kiến di dời thêm 2.164 người.",
+            "Các đội chuyên trách, trong đó có đội chó nghiệp vụ, đang tìm 10 người còn mất tích. National Herald đưa tin số người chết trong các trận tuyết lở đã lên 73."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "National Herald",
+              "url": "https://www.nationalheraldindia.com/national/gurez-avalanche-army-iaf-rescue-operations-1160-evacuated"
+            },
+            {
+              "name": "India Today",
+              "url": "https://www.indiatoday.in/india/story/gurez-avalanche-rescue-army-searches-10-missing-after-72-deaths-ptag-3073780-2027-01-02"
+            }
+          ]
+        },
+        {
+          "headline": "Hãng hàng không Ấn Độ hủy và chuyển hướng nhiều chuyến bay vì chiến sự Trung Đông",
+          "meta": "Moneycontrol · 02/01 10:49",
+          "body": [
+            "Air India đã chuyển hướng ít nhất 10 chuyến bay quốc tế trong ngày 2/1 sau khi các cuộc tấn công mới vào Iran dẫn đến những hạn chế không phận ở Tây Á. Các máy bay hạ cánh xuống sân bay tại London, Rome, Vienna và Frankfurt.",
+            "IndiGo hủy các chuyến bay đến và đi từ Kuwait, Bahrain, Doha và UAE cho đến 02:00 ngày 3/1, đồng thời cho phép hành khách bị ảnh hưởng nhận hoàn tiền toàn bộ hoặc đổi lịch bay."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Moneycontrol",
+              "url": "https://www.moneycontrol.com/world/iran-war-air-india-warns-of-flight-delays-cancellations-as-indigo-revises-international-schedules-article-14115207.html"
+            }
+          ]
+        },
+        {
+          "headline": "Tòa án Trung Quốc tuyên bố Tập đoàn Bất động sản Evergrande phá sản",
+          "meta": "Tuổi Trẻ · 02/01 13:50",
+          "body": [
+            "Theo CCTV News, Tòa án nhân dân trung cấp Quảng Châu đã tuyên bố Tập đoàn Bất động sản Evergrande phá sản vào ngày 31/12/2026. Tòa xác định doanh nghiệp không thể trả các khoản nợ đến hạn và tài sản không đủ để thực hiện nghĩa vụ nợ.",
+            "Quyết định được đưa ra sau đơn yêu cầu của một ngân hàng địa phương từ tháng 8/2026. Sự sụp đổ của Evergrande tiếp tục ảnh hưởng đến thị trường bất động sản, người mua nhà và tài chính của nhiều địa phương ở Trung Quốc."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "Tuổi Trẻ",
+              "url": "https://tuoitre.vn/toa-an-trung-quoc-tuyen-bo-tap-doan-bat-dong-san-evergrande-pha-san-100270102130844821.htm"
+            }
+          ]
+        },
+        {
+          "headline": "Nhiều vụ nổ súng mừng năm mới ở Texas làm một người chết, tám người bị thương",
+          "meta": "BBC · 02/01 02:52",
+          "body": [
+            "Ít nhất một người chết và tám người bị thương trong các vụ nổ súng khi đón năm mới tại Texas, Mỹ. Ở Houston, một người đã hướng súng vào đám đông trong lúc nhiều người bắn súng lên trời, làm sáu người bị thương, trong đó có một trẻ em tám tuổi đang trong tình trạng nguy kịch.",
+            "Một người đàn ông cũng thiệt mạng tại Houston khi đang ăn mừng cùng gia đình; nhà chức trách tin rằng viên đạn đến từ hoạt động bắn súng mừng lễ. Hai người khác ở San Antonio bị đạn từ trên cao rơi xuống."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bên lề & Fact hôm nay",
+      "tags": [
+        "lifestyle",
+        "culture"
+      ],
+      "items": [
+        {
+          "headline": "Máy bay JetBlue trượt khỏi đường băng khi hạ cánh không có bánh trước",
+          "meta": "View from the Wing · 02/01 06:28",
+          "body": [
+            "Chuyến bay 1784 của JetBlue từ Cartagena, Colombia, đã hạ cánh khi bánh trước không hạ xuống tại Fort Lauderdale, bang Florida, vào chiều 1/1 giờ địa phương. Máy bay trượt một phần ra khỏi đường băng, và hành khách phải thoát hiểm bằng phao trượt. Theo trang View from the Wing, trên máy bay có 141 người và ba người bị thương.",
+            "Đây cũng là chiếc máy bay từng hạ cánh với bánh trước bị xoay ngang trong một sự cố được truyền hình trực tiếp."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "View from the Wing",
+              "url": "https://viewfromthewing.com/jetblue-plane-lands-on-its-nose-in-fort-lauderdale-the-same-aircraft-landed-with-its-front-wheels-sideways-on-live-tv/"
+            }
+          ]
+        },
+        {
+          "headline": "Bảy người bị bắt tại Anh sau khi 52 con chó bị đưa khỏi cơ sở nuôi phục vụ nghiên cứu",
+          "meta": "BBC · 02/01 16:15",
+          "body": [
+            "Cảnh sát Cambridgeshire cho biết bảy người đã bị bắt vì nghi đột nhập vào cơ sở MBR Acres gần Huntingdon, nơi nuôi chó beagle phục vụ nghiên cứu khoa học, y học và thú y. Có 52 con chó bị lấy đi, trong đó 13 con đã được đưa trở lại cơ sở.",
+            "Cảnh sát nhấn mạnh người biểu tình có thể bày tỏ quan điểm một cách hòa bình và trong khuôn khổ pháp luật."
+          ],
+          "tags": [
+            "lifestyle"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c68jjgx81r8po"
+            }
+          ]
+        },
+        {
+          "headline": "Khách mời tới dự tiệc đón năm mới thì chứng kiến đám cưới bí mật của Nigel Farage",
+          "meta": "BBC · 02/01 02:33",
+          "body": [
+            "Lãnh đạo đảng Reform UK Nigel Farage, 62 tuổi, đã kết hôn với bạn đời lâu năm Laure Ferrari, 47 tuổi, tại Clacton, hạt Essex. Hai người trước đó chưa từng công bố đính hôn.",
+            "Theo báo The Sun, khách mời ban đầu tưởng mình chỉ được mời tới một bữa tiệc đêm giao thừa. Hai người gặp nhau ở Strasbourg vào cuối những năm 2000, khi bà Ferrari còn làm nhân viên phục vụ."
+          ],
+          "tags": [
+            "lifestyle",
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo"
+            }
+          ]
+        },
+        {
+          "headline": "Ca sĩ Rain biểu diễn đón năm mới tại Myanmar dù có lời kêu gọi hủy show",
+          "meta": "BBC · 02/01 09:33",
+          "body": [
+            "Ngôi sao Hàn Quốc Rain đã hát trong đêm nhạc đếm ngược tại Yangon, trở thành nghệ sĩ K-pop lớn nhất biểu diễn ở Myanmar kể từ cuộc đảo chính năm 2021. Nhiều người hâm mộ đến xem vì đây là dịp hiếm có.",
+            "Một số người hâm mộ và nhà hoạt động nhân quyền từng yêu cầu ông hủy buổi diễn vì lo ngại việc này giúp chính quyền Myanmar cải thiện hình ảnh. Đại diện của Rain nói đây thuần túy là sự kiện văn hóa dân sự dịp năm mới."
+          ],
+          "tags": [
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo"
+            }
+          ]
+        },
+        {
+          "headline": "Fact hôm nay: Vở kịch đưa từ 'robot' ra thế giới công diễn lần đầu ngày 2/1/1921",
+          "meta": "Wikipedia · 02/01",
+          "body": [
+            "Ngày 2/1/1921, vở kịch khoa học viễn tưởng R.U.R. của nhà văn Séc Karel Čapek được công diễn lần đầu tại Hradec Králové. Vở kịch đã đưa từ \"robot\" vào tiếng Anh và văn học khoa học viễn tưởng.",
+            "R.U.R. là viết tắt của cụm từ Rossum's Universal Robots. Đến năm 1923, tác phẩm đã được dịch sang 30 ngôn ngữ."
+          ],
+          "tags": [
+            "culture",
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "Wikipedia · R.U.R.",
+              "url": "https://en.wikipedia.org/wiki/R.U.R."
+            },
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/January_2"
+            }
+          ]
+        },
+        {
+          "headline": "Fact hôm nay: Liên Xô phóng tàu Luna 1 vào ngày 2/1/1959",
+          "meta": "Wikipedia · 02/01",
+          "body": [
+            "Liên Xô phóng Luna 1 ngày 2/1/1959. Đây là tàu vũ trụ đầu tiên đến được vùng lân cận Mặt Trăng và đi vào quỹ đạo quanh Mặt Trời."
+          ],
+          "tags": [
+            "tech"
+          ],
+          "sources": [
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/January_2"
+            }
+          ]
+        },
+        {
+          "headline": "Fact hôm nay: Viện Kỹ sư Xây dựng Anh do sáu kỹ sư thành lập ngày 2/1/1818",
+          "meta": "Wikipedia · 02/01",
+          "body": [
+            "Ngày 2/1/1818, sáu kỹ sư đã thành lập Viện Kỹ sư Xây dựng của Anh. Thomas Telford sau này trở thành chủ tịch đầu tiên của tổ chức này."
+          ],
+          "tags": [
+            "construction",
+            "culture"
+          ],
+          "sources": [
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/January_2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footer_note": "Daily News · Số buổi chiều Thứ Sáu 01/01/2027 · Tổng hợp từ các nguồn báo chí công khai, cập nhật đến khoảng 17:30 giờ Việt Nam."
+}
